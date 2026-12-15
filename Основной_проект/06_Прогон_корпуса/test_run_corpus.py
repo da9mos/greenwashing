@@ -1,5 +1,6 @@
 import importlib.util
 import csv
+import json
 from pathlib import Path
 import tempfile
 import unittest
@@ -83,15 +84,22 @@ class IntegrityTests(unittest.TestCase):
             with (root / 'Сводка_прогона.csv').open(encoding='utf-8-sig', newline='') as stream:
                 row = next(csv.DictReader(stream, delimiter=';'))
             self.assertEqual(row['pending_classifications'], '2')
-            markdown = (root / 'output/Company/Сводка_компании.md').read_text()
+            markdown = (root / 'output/Company/Сводка_компании.md').read_text(encoding='utf-8')
             self.assertIn('Неоднозначных классификаций', markdown)
             self.assertIn('| 0 | 0 | 2 |', markdown)
 
     def test_old_complete_result_without_mandatory_risk_checks_is_not_current(self):
         packet = controller.worker.base.read(controller.worker.FACT / 'examples/synthetic_response.json')
-        self.assertTrue(controller.current_research_complete({'result': {'status': 'complete', 'packet': packet}, 'verification_policy_sha256': controller.verification_policy_sha256()}))
+        review = {'report_id': 'report', 'claim_id': 'claim', 'packaged_md_sha256': 'hash',
+                  'quote': packet['quote'], 'review_sha256': 'review-v1'}
+        case = {'result': {'status': 'complete', 'packet': packet}, 'report_id': 'report',
+                'claim_id': 'claim', 'source_sha256': 'hash', 'source_review_sha256': 'review-v1',
+                'verification_policy_sha256': controller.verification_policy_sha256()}
+        self.assertTrue(controller.current_research_complete(case, review))
+        self.assertFalse(controller.current_research_complete(case))
+        self.assertFalse(controller.current_research_complete(case, {**review, 'review_sha256': 'review-v2'}))
         packet.pop('risk_checks')
-        self.assertFalse(controller.current_research_complete({'result': {'status': 'complete', 'packet': packet}, 'verification_policy_sha256': controller.verification_policy_sha256()}))
+        self.assertFalse(controller.current_research_complete(case, review))
 
     def test_external_research_can_start_from_partial_extraction(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -101,18 +109,123 @@ class IntegrityTests(unittest.TestCase):
             summary = {'accepted_batches': 1, 'total_batches': 100}
             packet = controller.worker.base.read(controller.worker.FACT / 'examples/synthetic_response.json')
             result = {'status': 'complete', 'packet': packet}
+            review = {'report_id': 'report', 'claim_id': claim['id'], 'packaged_md_sha256': 'hash',
+                      'quote': packet['quote'], 'review_sha256': 'review-v1'}
             with patch.object(controller, 'OUTPUT', root / 'output'), \
                     patch.object(controller, 'CONTROL', root / 'control'), \
                     patch.object(controller, 'registry', return_value=[report]), \
                     patch.object(controller, 'inspect_report', return_value=(summary, {'claims': [claim]})), \
-                    patch.object(controller, 'source_review_for', return_value=None), \
+                    patch.object(controller, 'source_review_for', return_value=review), \
                     patch.object(controller, 'snapshot'), \
                     patch.object(controller.worker, 'search_claim', return_value=result) as search:
                 self.assertTrue(controller.research_step())
                 search.assert_called_once()
-                self.assertTrue(controller.research_path(report, claim).exists())
+                self.assertEqual(search.call_args.args[0]['source_review'], review)
+                case = controller.worker.base.read(controller.research_path(report, claim))
+                self.assertEqual(case['source_review_sha256'], review['review_sha256'])
                 self.assertFalse(controller.research_step())
                 self.assertEqual(search.call_count, 1)
+
+    def test_controller_lock_excludes_a_second_owner_until_release(self):
+        with tempfile.TemporaryDirectory() as directory:
+            with patch.object(controller, 'CONTROL', Path(directory)):
+                with controller.exclusive():
+                    with self.assertRaises(OSError), controller.exclusive():
+                        self.fail('unexpected concurrent lock acquisition')
+                with controller.exclusive():
+                    self.assertTrue((Path(directory) / 'runner.lock').exists())
+
+
+class SourceReviewTests(unittest.TestCase):
+    def setUp(self):
+        temporary = tempfile.TemporaryDirectory()
+        self.addCleanup(temporary.cleanup)
+        self.path = Path(temporary.name) / 'source_reviews.json'
+        self.report = {'report_id': 'reviewed-report', 'packaged_md_sha256': 'a' * 64, 'physical_pages': 10}
+        self.claim = {'id': 'batch::claim', 'statement': 'Точная цитата', 'evidence': [
+            {'role': 'statement', 'block_id': 'reviewed-report:p7:b1', 'quote': 'Точная цитата'},
+            {'role': 'context', 'block_id': 'reviewed-report:p8:b2', 'quote': 'Контекст'},
+        ]}
+        self.record = {
+            'report_id': self.report['report_id'], 'packaged_md_sha256': self.report['packaged_md_sha256'],
+            'claim_id': self.claim['id'], 'quote': self.claim['statement'], 'status': 'verified',
+            'pdf_sha256': 'b' * 64, 'method': 'Визуальная сверка',
+            'reviewed_by': 'reviewer', 'reviewed_at': '2026-12-14T10:00:00+05:00',
+            'source_locator': {'pdf_page': 7, 'section': 'Технологические показатели'},
+        }
+
+    def write_registry(self, *records):
+        self.path.write_text(json.dumps({'schema_version': 1, 'reviews': records}, ensure_ascii=False),
+                             encoding='utf-8')
+
+    def lookup(self):
+        return controller.source_review_for(self.report, self.claim, self.path)
+
+    def test_handoff_carries_exact_identity_locator_and_provenance(self):
+        self.write_registry(self.record)
+        handoff = self.lookup()
+        self.assertEqual(handoff['status'], 'verified')
+        self.assertEqual(handoff['quote'], self.claim['statement'])
+        self.assertEqual(handoff['source_locator'], self.record['source_locator'])
+        self.assertEqual(json.loads(handoff['locator']), self.record['source_locator'])
+        self.assertEqual(handoff['pdf_sha256'], self.record['pdf_sha256'])
+        self.assertEqual(handoff['proof_sha256'], controller.worker.base.sha(self.path))
+        self.assertEqual(handoff['reviewed_by'], self.record['reviewed_by'])
+        self.write_registry(self.record, {**self.record, 'claim_id': 'unrelated'})
+        self.assertEqual(self.lookup()['review_sha256'], handoff['review_sha256'])
+        self.assertNotEqual(self.lookup()['proof_sha256'], handoff['proof_sha256'])
+
+    def test_stale_cross_report_unverified_or_incomplete_rows_fail_closed(self):
+        invalid_values = (
+            {'report_id': 'another-report'}, {'claim_id': 'another-claim'}, {'packaged_md_sha256': '1' * 64},
+            {'quote': self.record['quote'] + ' '}, {'status': 'pending'}, {'reviewed_by': ' '},
+            {'method': ''}, {'reviewed_at': '2026-12-14'}, {'pdf_sha256': 'missing'},
+            {'source_locator': {'pdf_page': 8, 'section': 'точный заголовок'}},
+            {'source_locator': {'pdf_page': 7}},
+            {'source_locator': {'pdf_page': 7, 'bbox': [30, 20, 10, 40], 'coordinate_system': 'points'}},
+        )
+        for values in invalid_values:
+            with self.subTest(values=values):
+                self.write_registry({**self.record, **values})
+                self.assertIsNone(self.lookup())
+        self.write_registry(self.record, self.record)
+        self.assertIsNone(self.lookup())
+
+    def test_pdf_version_mismatch_and_unanchored_quote_fail_closed(self):
+        self.write_registry(self.record)
+        self.report['pdf_sha256'] = 'c' * 64
+        self.assertIsNone(self.lookup())
+        self.report.pop('pdf_sha256')
+        self.claim['evidence'][0]['block_id'] = 'another-report:p7:b1'
+        self.assertIsNone(self.lookup())
+        self.claim['evidence'] = [
+            {'role': 'statement', 'block_id': 'reviewed-report:p7:b1', 'quote': 'Точная'},
+            {'role': 'statement', 'block_id': 'reviewed-report:p8:b2', 'quote': 'цитата'},
+        ]
+        self.assertIsNone(self.lookup())
+        self.claim['evidence'][1]['block_id'] = 'reviewed-report:p7:b2'
+        self.assertIsNotNone(self.lookup())
+        self.claim['evidence'].clear()
+        self.assertIsNone(self.lookup())
+
+    def test_legacy_proof_restricted_to_report_version_exact_page_and_quote(self):
+        proof = controller.worker.base.read(controller.PROJECT / controller.LEGACY_REVIEW)
+        record = proof['claims'][0]
+        quote, page = record['output_locator']['excerpt'], record['pdf_page']
+        self.report.update(report_id='GAZP-2023-ЭО', physical_pages=84,
+                           packaged_md_sha256=proof['patched_output']['sha256'])
+        self.claim.update(statement=quote, evidence=[
+            {'role': 'statement', 'block_id': f'GAZP-2023-ЭО:p{page}:b1', 'quote': quote}])
+        self.assertIsNone(self.lookup())
+        self.path.write_text('{', encoding='utf-8')
+        self.assertIsNone(self.lookup())
+        self.write_registry()
+        self.assertEqual(self.lookup()['proof_file'], str(Path(controller.LEGACY_REVIEW)))
+        self.write_registry({**self.record, **self.report, 'claim_id': self.claim['id'], 'status': 'pending'})
+        self.assertIsNone(self.lookup())
+        self.write_registry()
+        self.claim['evidence'][0]['block_id'] = f'GAZP-2023-ЭО:p{page + 1}:b1'
+        self.assertIsNone(self.lookup())
 
 
 if __name__ == '__main__':

@@ -9,6 +9,7 @@ import unittest
 SCRIPTS = Path(__file__).resolve().parents[1]/'scripts'
 sys.path.insert(0, str(SCRIPTS))
 import esg_agent_v3_1 as agent
+from test_annual_table import ACCIDENTS, SHLZ_TABLE
 
 
 class DecisionTests(unittest.TestCase):
@@ -28,6 +29,13 @@ class DecisionTests(unittest.TestCase):
     def response(self):
         path=self.root/'response.json';agent.base.write(path,self.data);return path
     def decision(self):return self.data['claims'][0]['decision']
+    def prepare_selection(self, work, source=None):
+        manifest = agent.prepare(source or self.src, work, 'TEST-2024', self.prompt,
+                                 self.taxonomy, self.rules, for_iteration3=True)
+        self.data.update(source_sha256=manifest['source_sha256'], prompt_sha256=manifest['prompt_sha256'],
+                         selection_profile=manifest['selection_profile'])
+        return manifest
+
     def test_valid_trace(self):
         _,stats=agent.check(self.work,self.data);self.assertEqual(stats['pending_classifications'],0)
     def test_missing_decision(self):
@@ -61,6 +69,20 @@ class DecisionTests(unittest.TestCase):
         self.decision().update(classification_status='pending',ambiguity_note='Two plausible topics')
         with self.assertRaises(ValueError):agent.export(self.work,[self.response()],self.root/'out')
         self.assertFalse((self.root/'out').exists())
+    def test_model_inputs_omit_bibliography_and_export_restores_rule_refs(self):
+        policy = agent.load_policy(self.rules)
+        model_files = agent.write_model_inputs(self.root / 'model', self.manifest, policy)
+        rules = agent.base.read(model_files['decision_rules'])
+        self.assertNotIn('sources', rules)
+        self.assertEqual(rules['classification_rules']['E1'], {'block': 'E', 'description': 'Climate'})
+        self.assertNotIn('https://', Path(model_files['decision_rules']).read_text(encoding='utf-8'))
+        self.decision().pop('source_refs')
+        response = self.response()
+        data, _ = agent.check(self.work, response)
+        self.assertNotIn('source_refs', data['claims'][0]['decision'])
+        out, _ = agent.export(self.work, [response], self.root / 'out')
+        self.assertEqual(agent.base.read(out / 'claims.json')['claims'][0]['decision']['source_refs'], ['ESRS'])
+        self.assertNotIn('source_refs', agent.base.read(response)['claims'][0]['decision'])
     def test_pending_preserved_in_draft_and_csv(self):
         self.decision().update(classification_status='pending',ambiguity_note='Two plausible topics')
         out,summary=agent.export(self.work,[self.response()],self.root/'out',True)
@@ -68,6 +90,8 @@ class DecisionTests(unittest.TestCase):
         for filename in ('claims.csv','E.csv'):
             with (out/filename).open(encoding='utf-8-sig',newline='') as f:rows=list(csv.DictReader(f,delimiter=';'))
             self.assertEqual(rows[0]['classification_status'],'pending');self.assertEqual(rows[0]['source_refs'],'ESRS');self.assertEqual(rows[0]['statement'],'Мы снизили выбросы.')
+            self.assertEqual(rows[0]['report_id'], self.manifest['report_id'])
+            self.assertEqual(agent.base.json.loads(rows[0]['evidence_json']), self.data['claims'][0]['evidence'])
         self.assertEqual(agent.base.read(out/'claims.json')['claims'][0]['decision'],self.decision())
     def test_all_three_topics_preserved(self):
         self.data['claims'][0]['block2']='S';self.decision()['secondary_blocks']=['S','G']
@@ -93,5 +117,193 @@ class DecisionTests(unittest.TestCase):
         out=self.root/'bad'
         with self.assertRaises(ValueError):agent.prepare(self.src,out,'TEST',self.prompt,self.taxonomy,self.rules)
         self.assertFalse(out.exists())
+
+    def test_iteration3_profile_checks_and_exports_selection(self):
+        work = self.root/'iteration3'
+        manifest = self.prepare_selection(work)
+        self.assertIn('Отбор для третьей итерации', Path(manifest['prompt_path']).read_text(encoding='utf-8'))
+        policy = agent.policy_for(work)
+        self.assertIn('X7', policy['exclusion_rules'])
+        self.assertNotIn('X7', agent.policy_for(self.work)['exclusion_rules'])
+        paths = agent.write_model_inputs(self.root/'model', manifest, policy)
+        self.assertEqual(agent.base.read(paths['decision_rules'])['selection_profile'], agent.iteration3.PROFILE)
+        with self.assertRaisesRegex(ValueError, 'нет обоснования отбора'):
+            agent.check(work, self.data)
+        self.decision()['iteration3'] = {'basis': 'practice', 'reason': 'Снижение выбросов от конкретной меры'}
+        self.data['coverage'][1]['exclusion_rule'] = 'X7'
+        out, summary = agent.export(work, [self.response()], self.root/'out')
+        self.assertEqual(summary['selection_profile'], agent.iteration3.PROFILE)
+        with (out/'claims.csv').open(encoding='utf-8-sig', newline='') as stream:
+            self.assertEqual(next(csv.DictReader(stream, delimiter=';'))['iteration3_basis'], 'practice')
+
+    def test_iteration3_checkable_declaration_and_absolute_compliance(self):
+        work = self.root/'iteration3'
+        for statement, basis in (
+            ('Экологическая политика действует для всех подрядчиков группы.', 'practice'),
+            ('В 2024 году экологическое законодательство соблюдалось без исключений.', 'incident'),
+        ):
+            with self.subTest(basis=basis):
+                source = self.root/f'{basis}.md'
+                source.write_text(f'<!-- pdf_page: 1 -->{statement}\n\nОглавление', encoding='utf-8')
+                directory = work/basis
+                self.prepare_selection(directory, source)
+                claim = self.data['claims'][0]
+                claim.update(type='декларация', statement=statement)
+                claim['evidence'][0]['quote'] = statement
+                self.decision()['iteration3'] = {'basis': basis, 'reason': statement}
+                agent.check(directory, self.data)
+        self.decision()['iteration3']['basis'] = 'indicator'
+        with self.assertRaisesRegex(ValueError, 'у декларации нет проверяемого основания'):
+            agent.check(directory, self.data)
+
+    def test_iteration3_rejects_repeated_claim_with_new_id(self):
+        work = self.root/'iteration3'
+        self.prepare_selection(work)
+        self.decision()['iteration3'] = {'basis': 'practice', 'reason': 'Снижение выбросов'}
+        duplicate = copy.deepcopy(self.data['claims'][0])
+        duplicate.update(id='c2', reason='Похожее объяснение')
+        self.data['claims'].append(duplicate)
+        self.data['coverage'][0]['claim_ids'].append('c2')
+        with self.assertRaisesRegex(ValueError, 'c2: повтор заявления c1'):
+            agent.check(work, self.data)
+
+    def test_iteration3_checks_annual_table_in_normal_batch_validation(self):
+        source = self.root/'table.md'
+        source.write_text(f'<!-- pdf_page: 1 -->Группа\n\n{SHLZ_TABLE}', encoding='utf-8')
+        work = self.root/'table'
+        manifest = self.prepare_selection(work, source)
+        batch = agent.base.read(work / manifest['batches'][0]['file'])
+        subject_id, table_id = batch['target_block_ids']
+        claim = self.data['claims'][0]
+        claim.update(type='результат', block='S', topic='персонал', source_kind='table',
+                     statement=f'{ACCIDENTS}, 2024: 5 шт.', quantitative=True,
+                     metric=ACCIDENTS, value='5', unit='шт.', period='2024', entity_scope='Группа')
+        claim['evidence'] = [
+            {'block_id': table_id, 'role': role, 'quote': quote}
+            for role, quote in [('metric', ACCIDENTS), ('value', '5'), ('unit', 'шт.'), ('period', '2024')]
+        ] + [{'block_id': subject_id, 'role': 'subject', 'quote': 'Группа'}]
+        claim['decision'].update(classification_rule='S1', source_refs=['GRI'], subject='Группа',
+                                 proposition='Количество несчастных случаев в 2024', esg_object=ACCIDENTS,
+                                 iteration3={'basis': 'indicator', 'reason': 'Производственная безопасность'})
+        self.data['coverage'] = [{'block_id': bid, 'status': 'extracted', 'reason': 'Опора', 'claim_ids': ['c1']}
+                                 for bid in batch['target_block_ids']]
+        agent.check(work, self.data)
+        claim.update(value='7', statement=f'{ACCIDENTS}, 2024: 7 шт.')
+        claim['evidence'][1]['quote'] = '7'
+        with self.assertRaisesRegex(ValueError, 'ячейке'):
+            agent.check(work, self.data)
+        self.data['prompt_sha256'] = '0' * 64
+        with self.assertRaisesRegex(ValueError, 'SHA промпта'):
+            agent.check(work, self.data)
+
+    def test_iteration3_target_exports_zero_threshold_and_checks_deadline(self):
+        statement = 'Группа обязуется снизить выбросы до 0 тонн к концу 2028 года.'
+        self.src.write_text(f'<!-- pdf_page: 1 -->{statement}\n\nОглавление', encoding='utf-8')
+        work = self.root/'target'
+        self.prepare_selection(work)
+        claim = self.data['claims'][0]
+        block_id = claim['evidence'][0]['block_id']
+        claim.update(type='обязательство', statement=statement, quantitative=True, metric='выбросы',
+                     value='0', unit='тонн', period='к концу 2028 года', entity_scope='Группа')
+        claim['evidence'] = [
+            {'block_id': block_id, 'role': role, 'quote': quote}
+            for role, quote in (('statement', statement), ('metric', 'выбросы'), ('value', '0'),
+                                ('unit', 'тонн'), ('period', 'к концу 2028 года'), ('subject', 'Группа'))
+        ]
+        target = {'operator': '<=', 'deadline': claim['period'], 'baseline_year': None, 'reference': 'absolute'}
+        self.decision()['iteration3'] = {'basis': 'target', 'reason': 'Цель по выбросам', 'target': target}
+        out, _ = agent.export(work, [self.response()], self.root/'out')
+        saved = agent.base.read(out/'claims.json')['claims'][0]
+        self.assertEqual(saved['decision']['iteration3']['target'], target)
+        with (out/'claims.csv').open(encoding='utf-8-sig', newline='') as stream:
+            row = next(csv.DictReader(stream, delimiter=';'))
+        self.assertEqual(row['value'], '0')
+        self.assertEqual(agent.base.json.loads(row['iteration3_target_json']), target)
+        target['deadline'] = '2029'
+        with self.assertRaisesRegex(ValueError, 'срок цели'):
+            agent.check(work, self.data)
+        target.update(deadline=claim['period'], baseline_year=2020, reference='relative')
+        with self.assertRaisesRegex(ValueError, 'базовый год'):
+            agent.check(work, self.data)
+
+    def test_iteration3_assurance_requires_explicit_status(self):
+        claim = {'id': 'c1', 'type': 'результат', 'block': 'G', 'quantitative': False,
+                 'evidence': [{'role': 'statement', 'quote': 'Общественное заверение за 2024 год не проводилось.'}],
+                 'decision': {'iteration3': {'basis': 'assurance', 'reason': 'Явное отсутствие заверения',
+                                             'assurance': {'kind': 'public', 'status': 'no', 'period': '2024'}}}}
+        agent.iteration3.check_claim(claim, agent.base.require)
+        claim['decision']['iteration3']['assurance']['status'] = 'unknown'
+        with self.assertRaisesRegex(ValueError, 'явное сообщение'):
+            agent.iteration3.check_claim(claim, agent.base.require)
+
+    def test_iteration3_comparison_preserves_zero_gaps_and_assurance_loss(self):
+        compare = agent.iteration3.compare
+        series = {'id': 'injuries', 'better': 'lower', 'values': {
+            '2023': {'value': 0, 'basis': 'workers', 'source': 'report 23'},
+            '2024': {'value': 2, 'basis': 'workers', 'source': 'report 24'},
+            '2025': {'value': 5, 'basis': 'workers and contractors', 'source': 'report 25'},
+        }}
+        payload = {'metrics': [series], 'as_of_year': 2025, 'goals': [
+            {'id': 'zero', 'metric': 'injuries', 'basis': 'workers', 'deadline': 2024, 'operator': '<=', 'threshold': 0},
+        ], 'assurance': {'public': {
+            '2024': {'status': 'yes', 'source': 'statement 24'},
+            '2025': {'status': 'no', 'source': 'report explicitly says no'},
+        }}}
+        result = compare(payload)
+        self.assertEqual(result['metrics']['injuries']['changes'], [
+            {'delta': 2, 'signal': '-'}, {'delta': None, 'signal': 'Несопоставимо'},
+        ])
+        self.assertEqual(result['goals']['zero'], 'Не достигнута')
+        self.assertEqual(result['assurance']['public']['changes'], ['Не установлено', 'Прекратилось'])
+        del series['values']['2024']
+        self.assertEqual(compare(payload)['goals']['zero'], 'Исполнение не установлено')
+
+    def test_iteration3_compares_relative_goals_to_percent_change(self):
+        series = {'id': 'energy', 'better': 'higher', 'values': {}}
+        goal = {'id': 'energy_growth', 'metric': 'energy', 'basis': 'production',
+                'deadline': 2025, 'operator': '>=', 'threshold': 15, 'unit': '%',
+                'reference': 'relative', 'baseline_year': 2024}
+        payload = {'metrics': [series], 'as_of_year': 2025, 'goals': [goal], 'assurance': {}}
+
+        for before, after, threshold, operator, expected in (
+            (100, 110, 15, '>=', 'Не достигнута'),
+            (5, 6, 15, '>=', 'Достигнута'),
+            (1, 1.15, 15, '>=', 'Достигнута'),
+            (100, 80, -15, '<=', 'Достигнута'),
+        ):
+            with self.subTest(before=before, after=after):
+                series['values'] = {
+                    '2024': {'value': before, 'basis': 'production', 'source': 'report 24'},
+                    '2025': {'value': after, 'basis': 'production', 'source': 'report 25'},
+                }
+                goal.update(threshold=threshold, operator=operator)
+                self.assertEqual(agent.iteration3.compare(payload)['goals']['energy_growth'], expected)
+
+    def test_iteration3_leaves_relative_goals_open_without_a_comparable_positive_baseline(self):
+        series = {'id': 'energy', 'better': 'higher', 'values': {
+            '2024': {'value': 0, 'basis': 'production', 'source': 'report 24'},
+            '2025': {'value': 20, 'basis': 'production', 'source': 'report 25'},
+        }}
+        goal = {'id': 'energy_growth', 'metric': 'energy', 'basis': 'production',
+                'deadline': 2025, 'operator': '>=', 'threshold': 15, 'unit': '%',
+                'reference': 'relative', 'baseline_year': 2024}
+        payload = {'metrics': [series], 'as_of_year': 2025, 'goals': [goal], 'assurance': {}}
+
+        for before, basis, year, unit in (
+            (None, 'production', 2024, '%'),
+            (0, 'production', 2024, '%'),
+            (-100, 'production', 2024, '%'),
+            (10, 'another entity', 2024, '%'),
+            (10, 'production', None, '%'),
+            (10, 'production', 2025, '%'),
+            (10, 'production', 2024, 'п. п.'),
+        ):
+            with self.subTest(before=before, basis=basis, year=year, unit=unit):
+                series['values']['2024'] = None if before is None else {
+                    'value': before, 'basis': basis, 'source': 'report 24',
+                }
+                goal.update(baseline_year=year, unit=unit)
+                self.assertEqual(agent.iteration3.compare(payload)['goals']['energy_growth'],
+                                 'Исполнение не установлено')
 
 if __name__=='__main__':unittest.main()
