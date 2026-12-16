@@ -1,0 +1,1479 @@
+{
+  "schema_version": "esg-extraction-3.0",
+  "source_sha256": "4e4c95d8786e060b09dee54cbea2a0e15a01086bcdf5a15b786555ae066e51f1",
+  "batch_id": "SHLZ-2024-ОУР_b0004",
+  "reviewer": "Sol",
+  "claims": [
+    {
+      "id": "shlz24-p4-iso14001",
+      "type": "результат",
+      "block": "E",
+      "topic": "другое",
+      "block2": "",
+      "statement": "Получен сертификат соответствия системе экологического менеджмента ISO 14001²",
+      "source_kind": "text",
+      "source_status": "needs_pdf_review",
+      "reason": "Сертификат экологического менеджмента имеет опубликованный регистрационный номер.",
+      "quantitative": false,
+      "decision": {
+        "inclusion_rule": "I1",
+        "classification_rule": "E1",
+        "subject": "АО ЩЛЗ",
+        "proposition": "Получен сертификат экологического менеджмента ISO 14001.",
+        "esg_object": "другое",
+        "classification_status": "resolved",
+        "secondary_blocks": [],
+        "ambiguity_note": "",
+        "iteration3": {
+          "basis": "practice",
+          "reason": "Сертификат экологического менеджмента имеет опубликованный регистрационный номер."
+        }
+      },
+      "evidence": [
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b10",
+          "role": "statement",
+          "quote": "Получен сертификат соответствия системе"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b12",
+          "role": "statement",
+          "quote": "экологического менеджмента ISO 14001²"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b66",
+          "role": "context",
+          "quote": "² Сертификат соответствия № RU.MCK.084.126.CM.17994."
+        }
+      ]
+    },
+    {
+      "id": "shlz24-p4-workforce",
+      "type": "результат",
+      "block": "S",
+      "topic": "персонал и оплата",
+      "block2": "",
+      "statement": "На конец 2024 года среднесписочная численность персонала составила 1360 чел.",
+      "source_kind": "text",
+      "source_status": "needs_pdf_review",
+      "reason": "Численность описывает кадровый периметр производственного предприятия.",
+      "quantitative": true,
+      "decision": {
+        "inclusion_rule": "I4",
+        "classification_rule": "S1",
+        "subject": "АО ЩЛЗ",
+        "proposition": "Среднесписочная численность на конец 2024 года составила 1360 человек.",
+        "esg_object": "персонал и оплата",
+        "classification_status": "resolved",
+        "secondary_blocks": [],
+        "ambiguity_note": "",
+        "iteration3": {
+          "basis": "indicator",
+          "reason": "Численность описывает кадровый периметр производственного предприятия."
+        }
+      },
+      "metric": "численность персонала",
+      "value": "1360",
+      "unit": "чел.",
+      "period": "На конец 2024 года",
+      "entity_scope": "ЩЛЗ",
+      "evidence": [
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b11",
+          "role": "statement",
+          "quote": "На конец 2024 года среднесписочная"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b13",
+          "role": "statement",
+          "quote": "численность персонала составила 1360 чел."
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b15",
+          "role": "context",
+          "quote": "(+13,6% по сравнению с 2023 г.)."
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b13",
+          "role": "metric",
+          "quote": "численность персонала"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b13",
+          "role": "value",
+          "quote": "1360"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b13",
+          "role": "unit",
+          "quote": "чел."
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b11",
+          "role": "period",
+          "quote": "На конец 2024 года"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b6",
+          "role": "subject",
+          "quote": "ЩЛЗ"
+        }
+      ]
+    },
+    {
+      "id": "shlz24-p4-age",
+      "type": "результат",
+      "block": "S",
+      "topic": "персонал и оплата",
+      "block2": "",
+      "statement": "Средний возраст персонала снизился до 44 лет (-2,2% по сравнению с 2023 г.)",
+      "source_kind": "text",
+      "source_status": "needs_pdf_review",
+      "reason": "Возраст сотрудников характеризует кадровую структуру.",
+      "quantitative": true,
+      "decision": {
+        "inclusion_rule": "I4",
+        "classification_rule": "S1",
+        "subject": "АО ЩЛЗ",
+        "proposition": "Средний возраст персонала составил 44 года.",
+        "esg_object": "персонал и оплата",
+        "classification_status": "resolved",
+        "secondary_blocks": [],
+        "ambiguity_note": "",
+        "iteration3": {
+          "basis": "indicator",
+          "reason": "Возраст сотрудников характеризует кадровую структуру."
+        }
+      },
+      "metric": "Средний возраст персонала",
+      "value": "44",
+      "unit": "лет",
+      "period": "за 2024 год",
+      "entity_scope": "ЩЛЗ",
+      "evidence": [
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b18",
+          "role": "statement",
+          "quote": "Средний возраст персонала снизился до 44"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b20",
+          "role": "statement",
+          "quote": "лет (-2,2% по сравнению с 2023 г.)"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b18",
+          "role": "metric",
+          "quote": "Средний возраст персонала"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b18",
+          "role": "value",
+          "quote": "44"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b20",
+          "role": "unit",
+          "quote": "лет"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b7",
+          "role": "period",
+          "quote": "за 2024 год"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b6",
+          "role": "subject",
+          "quote": "ЩЛЗ"
+        }
+      ]
+    },
+    {
+      "id": "shlz24-p4-tenure",
+      "type": "результат",
+      "block": "S",
+      "topic": "персонал и оплата",
+      "block2": "",
+      "statement": "а средний стаж работы вырос до 8,5 года (+2,4% по сравнению с 2023 г.).",
+      "source_kind": "text",
+      "source_status": "needs_pdf_review",
+      "reason": "Средний стаж характеризует устойчивость кадрового состава.",
+      "quantitative": true,
+      "decision": {
+        "inclusion_rule": "I4",
+        "classification_rule": "S1",
+        "subject": "АО ЩЛЗ",
+        "proposition": "Средний стаж работы составил 8,5 года.",
+        "esg_object": "персонал и оплата",
+        "classification_status": "resolved",
+        "secondary_blocks": [],
+        "ambiguity_note": "",
+        "iteration3": {
+          "basis": "indicator",
+          "reason": "Средний стаж характеризует устойчивость кадрового состава."
+        }
+      },
+      "metric": "стаж работы",
+      "value": "8,5",
+      "unit": "года",
+      "period": "за 2024 год",
+      "entity_scope": "ЩЛЗ",
+      "evidence": [
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b20",
+          "role": "statement",
+          "quote": "а средний"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b22",
+          "role": "statement",
+          "quote": "стаж работы вырос до 8,5 года (+2,4% по"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b23",
+          "role": "statement",
+          "quote": "сравнению с 2023 г.)."
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b22",
+          "role": "metric",
+          "quote": "стаж работы"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b22",
+          "role": "value",
+          "quote": "8,5"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b22",
+          "role": "unit",
+          "quote": "года"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b7",
+          "role": "period",
+          "quote": "за 2024 год"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b6",
+          "role": "subject",
+          "quote": "ЩЛЗ"
+        }
+      ]
+    },
+    {
+      "id": "shlz24-p4-energy-2022",
+      "type": "результат",
+      "block": "E",
+      "topic": "энергия",
+      "block2": "",
+      "statement": "Объём сэкономленной энергии увеличился с 959,7 кВт·ч в 2022 г. до 3847,0 кВт·ч в 2024 г.",
+      "source_kind": "text",
+      "source_status": "needs_pdf_review",
+      "reason": "Измеримая экономия энергии имеет конкретный год и единицу.",
+      "quantitative": true,
+      "decision": {
+        "inclusion_rule": "I4",
+        "classification_rule": "E1",
+        "subject": "АО ЩЛЗ",
+        "proposition": "Объём сэкономленной энергии за 2022 год составил 959,7 кВт·ч.",
+        "esg_object": "энергия",
+        "classification_status": "resolved",
+        "secondary_blocks": [],
+        "ambiguity_note": "",
+        "iteration3": {
+          "basis": "indicator",
+          "reason": "Измеримая экономия энергии имеет конкретный год и единицу."
+        }
+      },
+      "metric": "Объём сэкономленной энергии",
+      "value": "959,7",
+      "unit": "кВт·ч",
+      "period": "2022 г.",
+      "entity_scope": "ЩЛЗ",
+      "evidence": [
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b24",
+          "role": "statement",
+          "quote": "Объём сэкономленной энергии увеличился"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b27",
+          "role": "statement",
+          "quote": "с 959,7 кВт·ч в 2022 г. до 3847,0 кВт·ч в 2024 г."
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b25",
+          "role": "context",
+          "quote": "более чем в четыре раза"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b24",
+          "role": "metric",
+          "quote": "Объём сэкономленной энергии"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b27",
+          "role": "value",
+          "quote": "959,7"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b27",
+          "role": "unit",
+          "quote": "кВт·ч"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b27",
+          "role": "period",
+          "quote": "2022 г."
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b6",
+          "role": "subject",
+          "quote": "ЩЛЗ"
+        }
+      ]
+    },
+    {
+      "id": "shlz24-p4-energy-2024",
+      "type": "результат",
+      "block": "E",
+      "topic": "энергия",
+      "block2": "",
+      "statement": "Объём сэкономленной энергии увеличился с 959,7 кВт·ч в 2022 г. до 3847,0 кВт·ч в 2024 г.",
+      "source_kind": "text",
+      "source_status": "needs_pdf_review",
+      "reason": "Измеримая экономия энергии имеет конкретный год и единицу.",
+      "quantitative": true,
+      "decision": {
+        "inclusion_rule": "I4",
+        "classification_rule": "E1",
+        "subject": "АО ЩЛЗ",
+        "proposition": "Объём сэкономленной энергии за 2024 год составил 3847,0 кВт·ч.",
+        "esg_object": "энергия",
+        "classification_status": "resolved",
+        "secondary_blocks": [],
+        "ambiguity_note": "",
+        "iteration3": {
+          "basis": "indicator",
+          "reason": "Измеримая экономия энергии имеет конкретный год и единицу."
+        }
+      },
+      "metric": "Объём сэкономленной энергии",
+      "value": "3847,0",
+      "unit": "кВт·ч",
+      "period": "2024 г.",
+      "entity_scope": "ЩЛЗ",
+      "evidence": [
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b24",
+          "role": "statement",
+          "quote": "Объём сэкономленной энергии увеличился"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b27",
+          "role": "statement",
+          "quote": "с 959,7 кВт·ч в 2022 г. до 3847,0 кВт·ч в 2024 г."
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b25",
+          "role": "context",
+          "quote": "более чем в четыре раза"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b24",
+          "role": "metric",
+          "quote": "Объём сэкономленной энергии"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b27",
+          "role": "value",
+          "quote": "3847,0"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b27",
+          "role": "unit",
+          "quote": "кВт·ч"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b27",
+          "role": "period",
+          "quote": "2024 г."
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b6",
+          "role": "subject",
+          "quote": "ЩЛЗ"
+        }
+      ]
+    },
+    {
+      "id": "shlz24-p4-energy-attribution",
+      "type": "результат",
+      "block": "E",
+      "topic": "энергия",
+      "block2": "",
+      "statement": "Объём сэкономленной энергии увеличился с 959,7 кВт·ч в 2022 г. до 3847,0 кВт·ч в 2024 г. благодаря модернизации оборудования и повышению энергоэффективности производства.",
+      "source_kind": "text",
+      "source_status": "needs_pdf_review",
+      "reason": "Отчёт связывает измеримое изменение с модернизацией и повышением энергоэффективности.",
+      "quantitative": false,
+      "decision": {
+        "inclusion_rule": "I1",
+        "classification_rule": "E1",
+        "subject": "АО ЩЛЗ",
+        "proposition": "Компания связывает рост экономии энергии с модернизацией оборудования и ростом энергоэффективности.",
+        "esg_object": "энергия",
+        "classification_status": "resolved",
+        "secondary_blocks": [],
+        "ambiguity_note": "",
+        "iteration3": {
+          "basis": "practice",
+          "reason": "Отчёт связывает измеримое изменение с модернизацией и повышением энергоэффективности."
+        }
+      },
+      "evidence": [
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b24",
+          "role": "statement",
+          "quote": "Объём сэкономленной энергии увеличился"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b27",
+          "role": "statement",
+          "quote": "с 959,7 кВт·ч в 2022 г. до 3847,0 кВт·ч в 2024 г."
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b29",
+          "role": "statement",
+          "quote": "благодаря модернизации оборудования и"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b31",
+          "role": "statement",
+          "quote": "повышению энергоэффективности"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b32",
+          "role": "statement",
+          "quote": "производства."
+        }
+      ]
+    },
+    {
+      "id": "shlz24-p4-women",
+      "type": "результат",
+      "block": "S",
+      "topic": "персонал и оплата",
+      "block2": "",
+      "statement": "Доля женщин составила 24,4%",
+      "source_kind": "text",
+      "source_status": "needs_pdf_review",
+      "reason": "Доля женщин характеризует гендерный состав персонала.",
+      "quantitative": true,
+      "decision": {
+        "inclusion_rule": "I4",
+        "classification_rule": "S1",
+        "subject": "АО ЩЛЗ",
+        "proposition": "Доля женщин составила 24,4%.",
+        "esg_object": "персонал и оплата",
+        "classification_status": "resolved",
+        "secondary_blocks": [],
+        "ambiguity_note": "",
+        "iteration3": {
+          "basis": "indicator",
+          "reason": "Доля женщин характеризует гендерный состав персонала."
+        }
+      },
+      "metric": "Доля женщин",
+      "value": "24,4",
+      "unit": "%",
+      "period": "за 2024 год",
+      "entity_scope": "ЩЛЗ",
+      "evidence": [
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b26",
+          "role": "statement",
+          "quote": "Доля женщин составила 24,4%"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b26",
+          "role": "metric",
+          "quote": "Доля женщин"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b26",
+          "role": "value",
+          "quote": "24,4"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b26",
+          "role": "unit",
+          "quote": "%"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b7",
+          "role": "period",
+          "quote": "за 2024 год"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b6",
+          "role": "subject",
+          "quote": "ЩЛЗ"
+        }
+      ]
+    },
+    {
+      "id": "shlz24-p4-disability",
+      "type": "результат",
+      "block": "S",
+      "topic": "персонал и оплата",
+      "block2": "",
+      "statement": "доля людей с ОВЗ – 2% от среднесписочной численности персонала.",
+      "source_kind": "text",
+      "source_status": "needs_pdf_review",
+      "reason": "Доля работников с ОВЗ характеризует представительство.",
+      "quantitative": true,
+      "decision": {
+        "inclusion_rule": "I4",
+        "classification_rule": "S1",
+        "subject": "АО ЩЛЗ",
+        "proposition": "Доля людей с ОВЗ составляет 2% от среднесписочной численности персонала.",
+        "esg_object": "персонал и оплата",
+        "classification_status": "resolved",
+        "secondary_blocks": [],
+        "ambiguity_note": "",
+        "iteration3": {
+          "basis": "indicator",
+          "reason": "Доля работников с ОВЗ характеризует представительство."
+        }
+      },
+      "metric": "с ОВЗ",
+      "value": "2",
+      "unit": "%",
+      "period": "за 2024 год",
+      "entity_scope": "ЩЛЗ",
+      "evidence": [
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b26",
+          "role": "statement",
+          "quote": "доля людей"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b28",
+          "role": "statement",
+          "quote": "с ОВЗ – 2% от среднесписочной"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b30",
+          "role": "statement",
+          "quote": "численности персонала."
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b28",
+          "role": "metric",
+          "quote": "с ОВЗ"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b28",
+          "role": "value",
+          "quote": "2"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b28",
+          "role": "unit",
+          "quote": "%"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b7",
+          "role": "period",
+          "quote": "за 2024 год"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b6",
+          "role": "subject",
+          "quote": "ЩЛЗ"
+        }
+      ]
+    },
+    {
+      "id": "shlz24-p4-zero-fatal",
+      "type": "результат",
+      "block": "S",
+      "topic": "безопасность труда",
+      "block2": "",
+      "statement": "Предприятие более 3 лет подряд сохраняет нулевой уровень смертельного травматизма.",
+      "source_kind": "text",
+      "source_status": "needs_pdf_review",
+      "reason": "Явное отсутствие смертельного травматизма более трёх лет.",
+      "quantitative": false,
+      "decision": {
+        "inclusion_rule": "I1",
+        "classification_rule": "S1",
+        "subject": "АО ЩЛЗ",
+        "proposition": "Предприятие утверждает нулевой уровень смертельного травматизма более трёх лет подряд.",
+        "esg_object": "безопасность труда",
+        "classification_status": "resolved",
+        "secondary_blocks": [],
+        "ambiguity_note": "",
+        "iteration3": {
+          "basis": "incident",
+          "reason": "Явное отсутствие смертельного травматизма более трёх лет."
+        }
+      },
+      "evidence": [
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b33",
+          "role": "statement",
+          "quote": "Предприятие более 3 лет подряд сохраняет"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b34",
+          "role": "statement",
+          "quote": "нулевой уровень смертельного"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b36",
+          "role": "statement",
+          "quote": "травматизма."
+        }
+      ]
+    },
+    {
+      "id": "shlz24-p4-training",
+      "type": "результат",
+      "block": "S",
+      "topic": "обучение",
+      "block2": "",
+      "statement": "523 работника прошли обучение за счет организации по программам подготовки, переподготовки и повышения квалификации за 2024 год.",
+      "source_kind": "text",
+      "source_status": "needs_pdf_review",
+      "reason": "Число обученных работников фиксирует охват корпоративной подготовки.",
+      "quantitative": true,
+      "decision": {
+        "inclusion_rule": "I4",
+        "classification_rule": "S1",
+        "subject": "АО ЩЛЗ",
+        "proposition": "523 работника прошли обучение за счёт предприятия в 2024 году.",
+        "esg_object": "обучение",
+        "classification_status": "resolved",
+        "secondary_blocks": [],
+        "ambiguity_note": "",
+        "iteration3": {
+          "basis": "indicator",
+          "reason": "Число обученных работников фиксирует охват корпоративной подготовки."
+        }
+      },
+      "metric": "прошли обучение",
+      "value": "523",
+      "unit": "работника",
+      "period": "за 2024 год",
+      "entity_scope": "ЩЛЗ",
+      "evidence": [
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b39",
+          "role": "statement",
+          "quote": "523 работника прошли обучение за счет"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b41",
+          "role": "statement",
+          "quote": "организации по программам подготовки,"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b43",
+          "role": "statement",
+          "quote": "переподготовки и повышения"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b45",
+          "role": "statement",
+          "quote": "квалификации за 2024 год."
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b39",
+          "role": "metric",
+          "quote": "прошли обучение"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b39",
+          "role": "value",
+          "quote": "523"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b39",
+          "role": "unit",
+          "quote": "работника"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b45",
+          "role": "period",
+          "quote": "за 2024 год"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b6",
+          "role": "subject",
+          "quote": "ЩЛЗ"
+        }
+      ]
+    },
+    {
+      "id": "shlz24-p4-recycled",
+      "type": "результат",
+      "block": "E",
+      "topic": "отходы",
+      "block2": "",
+      "statement": "Объём отходов, переданных на переработку, увеличился на 14,2% по сравнению с 2023 г. и составил 2171,8 тонны",
+      "source_kind": "text",
+      "source_status": "needs_pdf_review",
+      "reason": "Масса переданных на переработку отходов характеризует обращение с отходами.",
+      "quantitative": true,
+      "decision": {
+        "inclusion_rule": "I4",
+        "classification_rule": "E1",
+        "subject": "АО ЩЛЗ",
+        "proposition": "Масса переданных на переработку отходов составила 2171,8 тонны.",
+        "esg_object": "отходы",
+        "classification_status": "resolved",
+        "secondary_blocks": [],
+        "ambiguity_note": "",
+        "iteration3": {
+          "basis": "indicator",
+          "reason": "Масса переданных на переработку отходов характеризует обращение с отходами."
+        }
+      },
+      "metric": "Объём отходов",
+      "value": "2171,8",
+      "unit": "тонны",
+      "period": "за 2024 год",
+      "entity_scope": "ЩЛЗ",
+      "evidence": [
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b52",
+          "role": "statement",
+          "quote": "Объём отходов, переданных на"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b54",
+          "role": "statement",
+          "quote": "переработку, увеличился на 14,2% по"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b56",
+          "role": "statement",
+          "quote": "сравнению с 2023 г. и составил 2171,8 тонны"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b52",
+          "role": "metric",
+          "quote": "Объём отходов"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b56",
+          "role": "value",
+          "quote": "2171,8"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b56",
+          "role": "unit",
+          "quote": "тонны"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b7",
+          "role": "period",
+          "quote": "за 2024 год"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b6",
+          "role": "subject",
+          "quote": "ЩЛЗ"
+        }
+      ]
+    },
+    {
+      "id": "shlz24-p4-recycled-change",
+      "type": "результат",
+      "block": "E",
+      "topic": "отходы",
+      "block2": "",
+      "statement": "Объём отходов, переданных на переработку, увеличился на 14,2% по сравнению с 2023 г. и составил 2171,8 тонны",
+      "source_kind": "text",
+      "source_status": "needs_pdf_review",
+      "reason": "Темп изменения массы отходов, направленных на переработку, относится к опубликованным годам.",
+      "quantitative": true,
+      "decision": {
+        "inclusion_rule": "I4",
+        "classification_rule": "E1",
+        "subject": "АО ЩЛЗ",
+        "proposition": "Масса переданных на переработку отходов выросла на 14,2% против 2023 года.",
+        "esg_object": "отходы",
+        "classification_status": "resolved",
+        "secondary_blocks": [],
+        "ambiguity_note": "",
+        "iteration3": {
+          "basis": "indicator",
+          "reason": "Темп изменения массы отходов, направленных на переработку, относится к опубликованным годам."
+        }
+      },
+      "metric": "Объём отходов",
+      "value": "14,2",
+      "unit": "%",
+      "period": "сравнению с 2023 г.",
+      "entity_scope": "ЩЛЗ",
+      "evidence": [
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b52",
+          "role": "statement",
+          "quote": "Объём отходов, переданных на"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b54",
+          "role": "statement",
+          "quote": "переработку, увеличился на 14,2% по"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b56",
+          "role": "statement",
+          "quote": "сравнению с 2023 г. и составил 2171,8 тонны"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b7",
+          "role": "context",
+          "quote": "за 2024 год"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b52",
+          "role": "metric",
+          "quote": "Объём отходов"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b54",
+          "role": "value",
+          "quote": "14,2"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b54",
+          "role": "unit",
+          "quote": "%"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b56",
+          "role": "period",
+          "quote": "сравнению с 2023 г."
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b6",
+          "role": "subject",
+          "quote": "ЩЛЗ"
+        }
+      ]
+    },
+    {
+      "id": "shlz24-p4-no-fines",
+      "type": "результат",
+      "block": "E",
+      "topic": "другое",
+      "block2": "",
+      "statement": "С 2021 года у предприятия отсутствуют штрафы за нарушения в области охраны окружающей среды.",
+      "source_kind": "text",
+      "source_status": "needs_pdf_review",
+      "reason": "Явное отсутствие экологических штрафов за заявленный период.",
+      "quantitative": false,
+      "decision": {
+        "inclusion_rule": "I1",
+        "classification_rule": "E1",
+        "subject": "АО ЩЛЗ",
+        "proposition": "Компания заявляет об отсутствии экологических штрафов у предприятия с 2021 года.",
+        "esg_object": "другое",
+        "classification_status": "resolved",
+        "secondary_blocks": [],
+        "ambiguity_note": "",
+        "iteration3": {
+          "basis": "incident",
+          "reason": "Явное отсутствие экологических штрафов за заявленный период."
+        }
+      },
+      "evidence": [
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b62",
+          "role": "statement",
+          "quote": "С 2021 года у предприятия отсутствуют"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b64",
+          "role": "statement",
+          "quote": "штрафы за нарушения в области охраны"
+        },
+        {
+          "block_id": "SHLZ-2024-ОУР:p4:b65",
+          "role": "statement",
+          "quote": "окружающей среды."
+        }
+      ]
+    }
+  ],
+  "coverage": [
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b1",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X1",
+      "reason": "Заголовок, навигация либо техническая пометка корпуса."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b2",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X1",
+      "reason": "Заголовок, навигация либо техническая пометка корпуса."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b3",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X1",
+      "reason": "Заголовок, навигация либо техническая пометка корпуса."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b4",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X1",
+      "reason": "Заголовок, навигация либо техническая пометка корпуса."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b5",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X1",
+      "reason": "Заголовок, навигация либо техническая пометка корпуса."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b6",
+      "claim_ids": [
+        "shlz24-p4-workforce",
+        "shlz24-p4-age",
+        "shlz24-p4-tenure",
+        "shlz24-p4-energy-2022",
+        "shlz24-p4-energy-2024",
+        "shlz24-p4-women",
+        "shlz24-p4-disability",
+        "shlz24-p4-training",
+        "shlz24-p4-recycled",
+        "shlz24-p4-recycled-change"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b7",
+      "claim_ids": [
+        "shlz24-p4-age",
+        "shlz24-p4-tenure",
+        "shlz24-p4-women",
+        "shlz24-p4-disability",
+        "shlz24-p4-recycled",
+        "shlz24-p4-recycled-change"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b8",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X1",
+      "reason": "Заголовок, навигация либо техническая пометка корпуса."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b9",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X1",
+      "reason": "Заголовок, навигация либо техническая пометка корпуса."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b10",
+      "claim_ids": [
+        "shlz24-p4-iso14001"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b11",
+      "claim_ids": [
+        "shlz24-p4-workforce"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b12",
+      "claim_ids": [
+        "shlz24-p4-iso14001"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b13",
+      "claim_ids": [
+        "shlz24-p4-workforce"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b14",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X6",
+      "reason": "Широкая оценка приверженности и эффективности без отдельного проверяемого результата."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b15",
+      "claim_ids": [
+        "shlz24-p4-workforce"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b16",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X6",
+      "reason": "Широкая оценка приверженности и эффективности без отдельного проверяемого результата."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b17",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X6",
+      "reason": "Широкая оценка приверженности и эффективности без отдельного проверяемого результата."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b18",
+      "claim_ids": [
+        "shlz24-p4-age"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b19",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X6",
+      "reason": "Широкая оценка приверженности и эффективности без отдельного проверяемого результата."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b20",
+      "claim_ids": [
+        "shlz24-p4-age",
+        "shlz24-p4-tenure"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b21",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X6",
+      "reason": "Широкая оценка приверженности и эффективности без отдельного проверяемого результата."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b22",
+      "claim_ids": [
+        "shlz24-p4-tenure"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b23",
+      "claim_ids": [
+        "shlz24-p4-tenure"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b24",
+      "claim_ids": [
+        "shlz24-p4-energy-2022",
+        "shlz24-p4-energy-2024",
+        "shlz24-p4-energy-attribution"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b25",
+      "claim_ids": [
+        "shlz24-p4-energy-2022",
+        "shlz24-p4-energy-2024"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b26",
+      "claim_ids": [
+        "shlz24-p4-women",
+        "shlz24-p4-disability"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b27",
+      "claim_ids": [
+        "shlz24-p4-energy-2022",
+        "shlz24-p4-energy-2024",
+        "shlz24-p4-energy-attribution"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b28",
+      "claim_ids": [
+        "shlz24-p4-disability"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b29",
+      "claim_ids": [
+        "shlz24-p4-energy-attribution"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b30",
+      "claim_ids": [
+        "shlz24-p4-disability"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b31",
+      "claim_ids": [
+        "shlz24-p4-energy-attribution"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b32",
+      "claim_ids": [
+        "shlz24-p4-energy-attribution"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b33",
+      "claim_ids": [
+        "shlz24-p4-zero-fatal"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b34",
+      "claim_ids": [
+        "shlz24-p4-zero-fatal"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b35",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X3",
+      "reason": "Новизна продукта и позиционирование в ВИЭ без измеримого воздействия."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b36",
+      "claim_ids": [
+        "shlz24-p4-zero-fatal"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b37",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X3",
+      "reason": "Новизна продукта и позиционирование в ВИЭ без измеримого воздействия."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b38",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X3",
+      "reason": "Новизна продукта и позиционирование в ВИЭ без измеримого воздействия."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b39",
+      "claim_ids": [
+        "shlz24-p4-training"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b40",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X3",
+      "reason": "Новизна продукта и позиционирование в ВИЭ без измеримого воздействия."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b41",
+      "claim_ids": [
+        "shlz24-p4-training"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b42",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X3",
+      "reason": "Новизна продукта и позиционирование в ВИЭ без измеримого воздействия."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b43",
+      "claim_ids": [
+        "shlz24-p4-training"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b44",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X3",
+      "reason": "Новизна продукта и позиционирование в ВИЭ без измеримого воздействия."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b45",
+      "claim_ids": [
+        "shlz24-p4-training"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b46",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X3",
+      "reason": "Новизна продукта и позиционирование в ВИЭ без измеримого воздействия."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b47",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X3",
+      "reason": "Новизна продукта и позиционирование в ВИЭ без измеримого воздействия."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b48",
+      "claim_ids": [],
+      "status": "pending",
+      "reason": "Нужна сверка периметра и характера поставок по PDF: социальная программа или обычные коммерческие поставки."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b49",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X3",
+      "reason": "Новизна продукта и позиционирование в ВИЭ без измеримого воздействия."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b50",
+      "claim_ids": [],
+      "status": "pending",
+      "reason": "До визуальной сверки открыты периметр, период и характер установки в учебных заведениях."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b51",
+      "claim_ids": [],
+      "status": "pending",
+      "reason": "До визуальной сверки открыты периметр, период и характер поставок для медицинских учреждений."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b52",
+      "claim_ids": [
+        "shlz24-p4-recycled",
+        "shlz24-p4-recycled-change"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b53",
+      "claim_ids": [],
+      "status": "pending",
+      "reason": "Продолжение открытого блока о поставках для медицинских учреждений."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b54",
+      "claim_ids": [
+        "shlz24-p4-recycled",
+        "shlz24-p4-recycled-change"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b55",
+      "claim_ids": [],
+      "status": "pending",
+      "reason": "Продолжение открытого блока о географии поставок."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b56",
+      "claim_ids": [
+        "shlz24-p4-recycled",
+        "shlz24-p4-recycled-change"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b57",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X3",
+      "reason": "Доход от продажи вторсырья без самостоятельной меры экологического воздействия."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b58",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X7",
+      "reason": "Экскурсии без раскрытого образовательного результата или системной программы."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b59",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X3",
+      "reason": "Доход от продажи вторсырья без самостоятельной меры экологического воздействия."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b60",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X7",
+      "reason": "Экскурсии без раскрытого образовательного результата или системной программы."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b61",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X7",
+      "reason": "Экскурсии без раскрытого образовательного результата или системной программы."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b62",
+      "claim_ids": [
+        "shlz24-p4-no-fines"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b63",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X7",
+      "reason": "Экскурсии без раскрытого образовательного результата или системной программы."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b64",
+      "claim_ids": [
+        "shlz24-p4-no-fines"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b65",
+      "claim_ids": [
+        "shlz24-p4-no-fines"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b66",
+      "claim_ids": [
+        "shlz24-p4-iso14001"
+      ],
+      "status": "extracted",
+      "reason": "Дословный фрагмент утверждения, единицы, периода или контекста."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b67",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X1",
+      "reason": "Заголовок, навигация либо техническая пометка корпуса."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b68",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X1",
+      "reason": "Заголовок, навигация либо техническая пометка корпуса."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b69",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X1",
+      "reason": "Заголовок, навигация либо техническая пометка корпуса."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b70",
+      "claim_ids": [],
+      "status": "pending",
+      "reason": "OCR-строка со спорными пересечениями и повреждёнными цифрами. Нужен растр страницы."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b71",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X1",
+      "reason": "Заголовок, навигация либо техническая пометка корпуса."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b72",
+      "claim_ids": [],
+      "status": "pending",
+      "reason": "Полная страница включает визуальный материал. Нужна сверка с PDF."
+    },
+    {
+      "block_id": "SHLZ-2024-ОУР:p4:b73",
+      "claim_ids": [],
+      "status": "excluded",
+      "exclusion_rule": "X1",
+      "reason": "Заголовок, навигация либо техническая пометка корпуса."
+    }
+  ]
+}

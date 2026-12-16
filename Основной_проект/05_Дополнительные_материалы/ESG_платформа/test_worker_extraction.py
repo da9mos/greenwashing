@@ -90,6 +90,22 @@ class ExtractionRetryTests(unittest.TestCase):
         worker.profile.check(work, accepted)
         return accepted
 
+    def test_requested_batch_skips_earlier_pages_and_pins_model(self):
+        source = self.repo / 'source.md'
+        source.write_text('<!-- pdf_page: 1 -->Титульный лист.\n<!-- pdf_page: 2 -->Мы снизили выбросы.',
+                          encoding='utf-8')
+        self.report['packaged_md_sha256'] = worker.base.sha(source)
+        self.valid_attempts = {1}
+        with patch.object(worker, 'REPO', self.repo), \
+                patch.object(worker.subprocess, 'run', side_effect=self.fake_run):
+            result = worker.process(self.report, 1, state_root=self.root, pages_per_batch=1,
+                                    batch_ids={'RETRY_b0002'})
+        self.assertEqual(result['attempted'], 1)
+        self.assertEqual(result['processed'], 1)
+        self.assertEqual(self.calls[0][0][self.calls[0][0].index('-m') + 1], 'gpt-6.2-sol')
+        self.assertTrue(list(self.root.rglob('accepted/RETRY_b0002.json')))
+        self.assertFalse(list(self.root.rglob('accepted/RETRY_b0001.json')))
+
     def test_invalid_then_valid_preserves_first_and_accepts_second(self):
         result = self.execute({2})
         self.assertEqual(result['status'], 'extracted')
@@ -110,6 +126,14 @@ class ExtractionRetryTests(unittest.TestCase):
         self.assertIn('statement', retry_prompt)
         for name in ('esg_agent_v3_1.md', 'decision_rules_v3_1.json', 'taxonomy_v3_1.csv', 'batch.json'):
             self.assertIn(name, retry_prompt)
+        args = self.calls[0][0]
+        self.assertIn('web_search="disabled"', args)
+        scratch = Path(args[args.index('-C') + 1])
+        policy = worker.base.read(scratch / 'decision_rules_v3_1.json')
+        self.assertNotIn('sources', policy)
+        self.assertNotIn('source_refs', policy['classification_rules']['E1'])
+        taxonomy = (scratch / 'taxonomy_v3_1.csv').read_text(encoding='utf-8-sig')
+        self.assertNotIn('источник', taxonomy.splitlines()[0])
 
     def test_twice_invalid_rejects_and_preserves_both(self):
         result = self.execute(set(), timeout=10000)

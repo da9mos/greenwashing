@@ -10,6 +10,7 @@ from pathlib import Path
 import sys
 from collections import Counter
 from datetime import datetime
+from urllib.parse import urldefrag
 
 SCHEMA = 'esg-factcheck-1.0'
 VERDICTS = {'true', 'false', 'partial', 'insufficient_evidence', 'not_verifiable', 'not_due'}
@@ -124,7 +125,11 @@ def prepare(source, run, prompt=None):
     batch_ids = {b['id'] for b in extraction_manifest.get('batches', [])}
     if batch_ids:
         coverage = obj.get('coverage', [])
-        coverage_complete = (isinstance(coverage, list) and bool(coverage)
+        accepted = obj.get('accepted_batch_ids')
+        batches_complete = ('accepted_batch_ids' not in obj or
+                            (isinstance(accepted, list) and all(nonempty(i) for i in accepted)
+                             and len(accepted) == len(batch_ids) and set(accepted) == batch_ids))
+        coverage_complete = (batches_complete and isinstance(coverage, list) and bool(coverage)
                              and all(e.get('status') in {'extracted', 'excluded'} for e in coverage)
                              and all(c.get('source_status') != 'needs_pdf_review'
                                      and c.get('decision', {}).get('classification_status') != 'pending'
@@ -177,6 +182,7 @@ def validate(packet, plan):
     claim = next((c for c in plan['claims'] if c['id'] == packet.get('claim_id')), None)
     require(claim is not None, 'unknown claim ID')
     require(packet.get('quote') == claim['quote'], 'claim quote changed')
+    original_url = claim.get('original', {}).get('source_url')
     require(nonempty(packet.get('reviewer')), 'reviewer required')
     timestamp(packet.get('checked_at'))
     require(type(packet.get('revision')) is int and packet['revision'] >= 1, 'revision integer >=1 required')
@@ -254,12 +260,17 @@ def validate(packet, plan):
             a = align.get(axis, {})
             require(a.get('status') in {'matched', 'not_applicable', 'mismatch', 'unknown'} and nonempty(a.get('reason')), f'alignment {axis} missing')
         if 'evidence_basis' in e:
-            primary_record_basis(e, sm[e['source_id']], target, packet['quote'],
-                                 claim.get('original', {}).get('source_url'))
+            primary_record_basis(e, sm[e['source_id']], target, packet['quote'], original_url)
     def usable(eid, relation):
         e = em[eid]; s = sm[e['source_id']]
-        fit = (s['independence'] == 'independent'
-               or primary_record_basis(e, s, target, packet['quote'], claim.get('original', {}).get('source_url')))
+        own_document = bool(original_url and urldefrag(s['url']).url.rstrip('/') ==
+                            urldefrag(original_url).url.rstrip('/'))
+        if own_document:
+            excerpt, quote = (' '.join(text.split()) for text in (e['quote'], packet['quote']))
+            if excerpt in quote or quote in excerpt:
+                return False
+        fit = ((s['independence'] == 'independent' and not own_document)
+               or primary_record_basis(e, s, target, packet['quote'], original_url))
         return (e['relation'] == relation and s['access'] != 'snippet' and fit
                 and all(e['alignment'][a]['status'] in {'matched', 'not_applicable'} for a in AXES))
     aspects = packet.get('aspects', [])

@@ -68,6 +68,26 @@ class Tests(unittest.TestCase):
         self.ingest()
         with self.assertRaises(ValueError):self.ingest()
         self.p['revision']=2;self.ingest();self.assertEqual(len(list((self.run/'results').glob('*.json'))),2)
+
+    def test_report_cannot_be_its_own_independent_confirmation(self):
+        source = self.p['sources'][0]
+        self.plan['claims'][0]['original']['source_url'] = source['url'] + '#page=1'
+        source['url'] += '#page=2'
+        with self.assertRaisesRegex(ValueError, 'decisive aspect'):
+            f.validate(self.p, self.plan)
+
+    def test_partial_extraction_manifest_cannot_certify_complete_coverage(self):
+        source = self.root / 'partially-extracted.json'
+        source.write_bytes(f.encoded({
+            'manifest': {'batches': [{'id': 'b1'}, {'id': 'b2'}]},
+            'accepted_batch_ids': ['b1'],
+            'coverage': [{'status': 'extracted'}],
+            'claims': [{'id': 'c1', 'statement': 'Saved claim'}],
+        }))
+        run = self.root / 'partial-input-run'
+        f.prepare(source, run)
+        self.assertFalse(f.load(run)['extraction_coverage_complete'])
+
     def test_mixed_aspects_partial_and_complete_export(self):
         e=copy.deepcopy(self.p['evidence'][0]);e.update(id='e2',relation='contradicts')
         self.p['evidence'].append(e)

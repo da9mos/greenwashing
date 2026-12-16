@@ -1,0 +1,206 @@
+{
+  "audit_scope": "Structural checks of supplied records and declared provenance. Human independence, cited evidence, completeness and index calculation need review.",
+  "annotation_protocol_declared": true,
+  "common_gold_rows": 150,
+  "pre_adjudication_disagreements": 16,
+  "cohen_kappa": 0.8068565910188314,
+  "gold_prediction_counts": {
+    "contradicted": 9,
+    "declarative": 87,
+    "supported": 54
+  },
+  "gold_noncategorical_predictions": {},
+  "gold_prediction_coverage": 1.0,
+  "strict_all_gold": {
+    "denominator": 150,
+    "class_order": [
+      "supported",
+      "declarative",
+      "contradicted"
+    ],
+    "macro_f1": 0.8868982956921162,
+    "by_class": {
+      "supported": {
+        "support": 67,
+        "predicted": 54,
+        "tp": 51,
+        "fp": 3,
+        "fn": 16,
+        "precision": 0.9444444444444444,
+        "recall": 0.7611940298507462,
+        "f1": 0.8429752066115702
+      },
+      "declarative": {
+        "support": 75,
+        "predicted": 87,
+        "tp": 71,
+        "fp": 16,
+        "fn": 4,
+        "precision": 0.8160919540229885,
+        "recall": 0.9466666666666667,
+        "f1": 0.8765432098765432
+      },
+      "contradicted": {
+        "support": 8,
+        "predicted": 9,
+        "tp": 8,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1": 0.9411764705882353
+      }
+    }
+  },
+  "categorical_only_diagnostic": {
+    "denominator": 150,
+    "class_order": [
+      "supported",
+      "declarative",
+      "contradicted"
+    ],
+    "macro_f1": 0.8868982956921162,
+    "by_class": {
+      "supported": {
+        "support": 67,
+        "predicted": 54,
+        "tp": 51,
+        "fp": 3,
+        "fn": 16,
+        "precision": 0.9444444444444444,
+        "recall": 0.7611940298507462,
+        "f1": 0.8429752066115702
+      },
+      "declarative": {
+        "support": 75,
+        "predicted": 87,
+        "tp": 71,
+        "fp": 16,
+        "fn": 4,
+        "precision": 0.8160919540229885,
+        "recall": 0.9466666666666667,
+        "f1": 0.8765432098765432
+      },
+      "contradicted": {
+        "support": 8,
+        "predicted": 9,
+        "tp": 8,
+        "fp": 1,
+        "fn": 0,
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1": 0.9411764705882353
+      }
+    }
+  },
+  "provisional_metrics_ready": true,
+  "final_tz_metrics_gate_passed": true,
+  "pilot": {
+    "required_company_ids": [
+      "GAZP",
+      "ROSN",
+      "LKOH",
+      "TATN",
+      "NORN",
+      "RUAL",
+      "CHMF",
+      "SIBR",
+      "PHOR"
+    ],
+    "companies": {
+      "GAZP": {
+        "in_scope": 0,
+        "status_counts": {},
+        "workflow_completed": 0,
+        "categorical": 0,
+        "researched_open": 0,
+        "incomplete_claim_ids": [],
+        "references_present": false,
+        "ready": false
+      },
+      "ROSN": {
+        "in_scope": 0,
+        "status_counts": {},
+        "workflow_completed": 0,
+        "categorical": 0,
+        "researched_open": 0,
+        "incomplete_claim_ids": [],
+        "references_present": false,
+        "ready": false
+      },
+      "LKOH": {
+        "in_scope": 0,
+        "status_counts": {},
+        "workflow_completed": 0,
+        "categorical": 0,
+        "researched_open": 0,
+        "incomplete_claim_ids": [],
+        "references_present": false,
+        "ready": false
+      },
+      "TATN": {
+        "in_scope": 0,
+        "status_counts": {},
+        "workflow_completed": 0,
+        "categorical": 0,
+        "researched_open": 0,
+        "incomplete_claim_ids": [],
+        "references_present": false,
+        "ready": false
+      },
+      "NORN": {
+        "in_scope": 0,
+        "status_counts": {},
+        "workflow_completed": 0,
+        "categorical": 0,
+        "researched_open": 0,
+        "incomplete_claim_ids": [],
+        "references_present": false,
+        "ready": false
+      },
+      "RUAL": {
+        "in_scope": 0,
+        "status_counts": {},
+        "workflow_completed": 0,
+        "categorical": 0,
+        "researched_open": 0,
+        "incomplete_claim_ids": [],
+        "references_present": false,
+        "ready": false
+      },
+      "CHMF": {
+        "in_scope": 0,
+        "status_counts": {},
+        "workflow_completed": 0,
+        "categorical": 0,
+        "researched_open": 0,
+        "incomplete_claim_ids": [],
+        "references_present": false,
+        "ready": false
+      },
+      "SIBR": {
+        "in_scope": 0,
+        "status_counts": {},
+        "workflow_completed": 0,
+        "categorical": 0,
+        "researched_open": 0,
+        "incomplete_claim_ids": [],
+        "references_present": false,
+        "ready": false
+      },
+      "PHOR": {
+        "in_scope": 0,
+        "status_counts": {},
+        "workflow_completed": 0,
+        "categorical": 0,
+        "researched_open": 0,
+        "incomplete_claim_ids": [],
+        "references_present": false,
+        "ready": false
+      }
+    },
+    "companies_ready": 0,
+    "traceable_contradiction_case_present": false
+  },
+  "pilot_structurally_ready": false
+}

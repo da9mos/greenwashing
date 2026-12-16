@@ -4,7 +4,6 @@ No model, SSH or actual external research is invoked. HOME is temporary.
 """
 import copy
 import json
-import os
 from pathlib import Path
 import subprocess
 import tempfile
@@ -18,7 +17,7 @@ class ProjectResearchWorkerTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory(prefix='esg-worker-unit-fixtures-')
         self.addCleanup(self.tmp.cleanup)
-        self.enterContext(patch.dict(os.environ, {'HOME': self.tmp.name}))
+        self.enterContext(patch.object(worker.Path, 'home', return_value=Path(self.tmp.name)))
         self.fixture = json.loads((worker.FACT / 'examples/synthetic_response.json').read_text())
         self.job = {
             'report': {'report_id': 'UNIT-FIXTURE-REPORT', 'packaged_md_sha256': 'unit-fixture-md-hash'},
@@ -36,6 +35,7 @@ class ProjectResearchWorkerTests(unittest.TestCase):
 
         def run(args, **kwargs):
             self.assertEqual(args[0:3], ['codex', '--search', 'exec'])
+            self.assertEqual(args[args.index('-m') + 1], 'gpt-6.2-sol')
             self.assertNotIn('synthetic_response', args[-1])
             root = Path(args[args.index('-C') + 1])
             plan = worker.factcheck.load(root / 'run')
@@ -43,6 +43,7 @@ class ProjectResearchWorkerTests(unittest.TestCase):
             expected_revision = old['revision'] + 1 if old else 1
             self.assertIn(f'revision={expected_revision}', args[-1])
             self.assertEqual((root / 'contract.md').read_text(), (worker.FACT / 'README.md').read_text())
+            self.assertEqual((root / 'run/SOURCES.md').read_bytes(), (worker.FACT / 'SOURCES.md').read_bytes())
             packet = copy.deepcopy(self.fixture)
             packet.update(source_sha256='wrong-unit-hash' if wrong_hash else plan['source_sha256'],
                           claim_id=plan['claims'][0]['id'], quote=plan['claims'][0]['quote'],
@@ -68,6 +69,16 @@ class ProjectResearchWorkerTests(unittest.TestCase):
     def invoke(self, **options):
         with patch.object(worker.subprocess, 'run', side_effect=self.model(**options)):
             return worker.search_claim(self.job)
+
+    def test_changed_review_invalidates_cache_but_unrelated_registry_edit_does_not(self):
+        proof = {'status': 'verified', 'review_sha256': 'first review', 'proof_sha256': 'old registry'}
+        self.job['source_review'] = proof
+        first = self.invoke()
+        proof['proof_sha256'] = 'updated registry'
+        with patch.object(worker.subprocess, 'run', side_effect=AssertionError('model relaunched')):
+            self.assertEqual(worker.search_claim(self.job)['research_run'], first['research_run'])
+        proof['review_sha256'] = 'new review'
+        self.assertNotEqual(self.invoke()['research_run'], first['research_run'])
 
     def assert_rejected(self, result, message):
         self.assertEqual(result['status'], 'failed')
