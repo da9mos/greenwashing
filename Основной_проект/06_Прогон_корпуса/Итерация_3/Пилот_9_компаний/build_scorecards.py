@@ -21,6 +21,36 @@ from iteration3_scope import PILOT_COMPANIES
 NIKITA = (PROJECT / '05_Дополнительные_материалы' / 'Работы_Никиты_2026-11-15' / '03_итерация_3_пайплайн'
           / 'outputs' / 'review_v3' / 'workbook_input.json')
 ARCHIVE = HERE / 'Архивные_заявления_9_компаний.csv'
+WEB_FACTCHECKS = HERE / 'web_factchecks_48.csv'
+
+WEB_VERDICT_TO_RAW = {
+    'supported': 'true',
+    'contradicted': 'false',
+    'partial': 'partial',
+    'insufficient_evidence': 'insufficient_evidence',
+    'not_verifiable': 'not_verifiable',
+    'not_due': 'not_due',
+}
+
+
+def load_web_factchecks():
+    if not WEB_FACTCHECKS.exists():
+        return {}
+    result = {}
+    for r in read_csv(WEB_FACTCHECKS):
+        cid = (r.get('claim_id') or '').strip()
+        raw_status = WEB_VERDICT_TO_RAW.get((r.get('verdict') or '').strip().lower())
+        if not cid or not raw_status:
+            continue
+        url = (r.get('evidence_url') or '').strip() or (r.get('report_id') or '').strip()
+        locator = (r.get('locator') or '').strip() or f"p{(r.get('page') or '').strip()}"
+        result[cid] = {
+            'verdict': raw_status,
+            'reason': (r.get('reason') or '').strip(),
+            'evidence': [{'source': url, 'locator': locator}],
+            'review_level': (r.get('checker') or 'web_priority_check').strip(),
+        }
+    return result
 
 
 def read_csv(path):
@@ -65,7 +95,10 @@ def main():
     facts = bridge.load_external_facts(facts_path)
     links = bridge.load_claim_fact_links(links_path)
     dynamics = bridge.load_dynamics_verdicts(dyn_path)
-    preds, stats = bridge.evaluate_claims_batch(claims, external_facts=facts, claim_links=links, dynamics=dynamics)
+    web_factchecks = load_web_factchecks()
+    preds, stats = bridge.evaluate_claims_batch(
+        claims, external_facts=facts, claim_links=links, dynamics=dynamics, web_factchecks=web_factchecks
+    )
     company_of = {c['id']: c['company_id'] for c in claims}
     for p in preds:
         p['company_id'] = company_of[p['claim_id']]
