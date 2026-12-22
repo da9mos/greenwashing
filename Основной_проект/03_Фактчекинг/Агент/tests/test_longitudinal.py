@@ -3,7 +3,9 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from longitudinal import attainment, compare_disclosures, goal_operator, locate_pdf_quote, locate_unique_page, normalized, page_match, restatement_candidates, screen_event, truncated_pdf_quote
+from longitudinal import (attainment, compare_disclosures, goal_operator, locate_pdf_quote,
+                          locate_unique_page, normalized, page_match, restatement_candidates,
+                          screen_event, truncated_pdf_quote, truncated_word_suggestion)
 
 
 class LongitudinalTests(unittest.TestCase):
@@ -56,6 +58,9 @@ class LongitudinalTests(unittest.TestCase):
         self.assertFalse(truncated_pdf_quote(variants, 16, 'прошли провер'))
         self.assertFalse(truncated_pdf_quote(variants, 15, 'шли провер'))
         self.assertEqual(locate_pdf_quote(variants, 15, 'прошли провер'), (None, 'missing'))
+        self.assertEqual(truncated_word_suggestion(variants[15], 'прошли провер'), 'проверку')
+        self.assertIsNone(truncated_word_suggestion(('прошли проверку', 'прошли проверки'), 'прошли провер'))
+        self.assertIsNone(truncated_word_suggestion(('всё проверено',), 'прошли провер'))
 
     def test_literal_comparison_must_match_archived_threshold(self):
         self.assertEqual(goal_operator('x <= 0.238', 0.238), '<=')

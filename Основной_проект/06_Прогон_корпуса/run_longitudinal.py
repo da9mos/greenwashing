@@ -19,7 +19,8 @@ GOLD = HERE / 'Итерация_3/Оценка_эталона_150/gold_150_v2.cs
 sys.path.insert(0, str(PROJECT / '03_Фактчекинг/Агент'))
 import factcheck
 from longitudinal import (amount, attainment, compare_disclosures, goal_operator, locate_pdf_quote, locate_unique_page, normalized, page_numbers, page_match,
-                          report_structure, restatement_candidates, screen_event, truncated_pdf_quote)
+                          report_structure, restatement_candidates, screen_event, truncated_pdf_quote,
+                          truncated_word_suggestion)
 
 STATUSES = {
     'supported': 'Подтверждено в архиве',
@@ -424,13 +425,14 @@ def emit_company(output, company, reports, claims, goals, differences, events, r
         raise ValueError(f'Unexpected Excel error or formula in {path.name}')
 
 
-def export_citation_queue(output, originals, claims, reports):
+def export_citation_queue(output, originals, claims, reports, pdf_dir=None):
     grouped = defaultdict(list)
     for row in originals:
         grouped[row['Компания'], str(row['Год'])].append(row)
     with output.open('w', encoding='utf-8-sig', newline='') as dst:
         writer = csv.writer(dst, delimiter=';', lineterminator='\n')
-        writer.writerow(('claim_id', 'company', 'report_id', 'cited_page', 'review_reason', 'source_url'))
+        writer.writerow(('claim_id', 'company', 'report_id', 'cited_page', 'review_reason', 'source_url',
+                         'word_for_review'))
         for company_year in sorted(grouped):
             for row, result in zip(grouped[company_year], claims[company_year], strict=True):
                 if row['Точная цитата'] != result[0]:
@@ -443,8 +445,16 @@ def export_citation_queue(output, originals, claims, reports):
                 cited = page_numbers(reference)
                 report = reports[rid]
                 page = cited[0] if len(cited) == 1 and 1 <= cited[0] <= report['physical_pages'] else None
+                word = None
+                if pdf_dir and page and status.startswith('Цитата обрывается'):
+                    import pymupdf
+                    with pymupdf.open(pdf_dir / f'{rid}.pdf') as document:
+                        text = document[page - 1]
+                        word = truncated_word_suggestion(
+                            (normalized(text.get_text(sort=order)) for order in (True, False)),
+                            row['Точная цитата'])
                 writer.writerow((row['Заявление ID'], row['Компания'], rid, reference, status,
-                                 pdf_link(report['pdf_source_url'], page)))
+                                 pdf_link(report['pdf_source_url'], page), word))
 
 
 def export_evidence_register(output, originals, reports, live):
@@ -580,7 +590,8 @@ def main():
     current = live_results(args.research_results)
     pdf_matches = scan_unmatched_pdf_quotes(data['Заявления'], pages, pdf_pages, args.pdf_dir)
     claims, counts = claim_rows(data['Заявления'], reports, pages, pilot, pdf_pages, current, pdf_matches)
-    export_citation_queue(args.output / 'Очередь_сверки_цитат.csv', data['Заявления'], claims, reports)
+    export_citation_queue(args.output / 'Очередь_сверки_цитат.csv', data['Заявления'],
+                          claims, reports, args.pdf_dir)
     if current:
         export_evidence_register(args.output / 'Журнал_внешних_свидетельств.xlsx', data['Заявления'], reports, current)
     pdf_rescan = Counter(kind for _, kind in pdf_matches.values())

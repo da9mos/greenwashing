@@ -68,6 +68,17 @@ def truncated_pdf_quote(pages, page_ref, quote):
     return any(prefix.search(text) for page in page_numbers(page_ref) for text in pages.get(page, ()))
 
 
+def truncated_word_suggestion(variants, quote):
+    """Return the normalized completed word only if all exact hits agree."""
+    needle = normalized(quote)
+    last = re.search(r'\w+$', needle)
+    if last is None:
+        return None
+    prefix = re.compile(r'(?<!\S)' + re.escape(needle) + r'(\w+)')
+    words = {last.group() + match.group(1) for text in variants for match in prefix.finditer(text)}
+    return next(iter(words)) if len(words) == 1 else None
+
+
 def report_structure(report, path, pdf=None):
     raw = path.read_bytes()
     source = raw.decode('utf-8')
