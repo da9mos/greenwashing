@@ -206,10 +206,11 @@ def claim_rows(claims, reports, pages, pilot, pdf_pages, live):
                 status = 'Внешняя проверка частичная'
                 reason = packet['reason']
             sources = {src['id']: src['url'] for src in packet['sources']}
-            source_id = next((e['source_id'] for e in packet['evidence'] if 'evidence_basis' in e), None)
-            url = sources.get(source_id)
+            primary = next((e['source_id'] for e in packet['evidence'] if 'evidence_basis' in e), None)
+            fallback = next((e['source_id'] for e in packet['evidence']), None)
+            url = sources.get(primary or fallback)
             if url:
-                proof_link = ('Открыть документ', url)
+                proof_link = ('Открыть документ' if primary else 'Источник из журнала', url)
         counts[status] += 1
         output[company, year].append((quote, claim['Тип'], claim['Блок'], status, reason, quote_status,
                                       (f"{rid}, с. {page or claim['Страница']}", pdf_link(report['pdf_source_url'], page)),

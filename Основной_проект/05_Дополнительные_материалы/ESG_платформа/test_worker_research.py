@@ -26,7 +26,7 @@ class ProjectResearchWorkerTests(unittest.TestCase):
         }
 
     def model(self, *, complete=True, verdict='insufficient_evidence', revision=None,
-              events=None, wrong_hash=False, self_ingest=False, conflicting_response=False):
+              events=None, wrong_hash=False, self_ingest=False, conflicting_response=False, timeout=False):
         """Mock model output, binding a synthetic fixture to the actual created plan."""
         if events is None:
             events = [{'type': 'item.completed', 'item': {'id': 'unit-fixture-search',
@@ -66,12 +66,23 @@ class ProjectResearchWorkerTests(unittest.TestCase):
             for event in events:
                 kwargs['stdout'].write(json.dumps(event) + '\n')
             kwargs['stdout'].flush()
+            if timeout:
+                raise subprocess.TimeoutExpired(args, 480)
             return subprocess.CompletedProcess(args, 0)
         return run
 
     def invoke(self, **options):
         with patch.object(worker.subprocess, 'run', side_effect=self.model(**options)):
             return worker.search_claim(self.job)
+
+    def test_timeout_preserves_only_validated_unfinished_packet(self):
+        draft = self.invoke(complete=False, verdict='not_verifiable', timeout=True)
+        self.assertEqual(draft['status'], 'partial')
+        self.assertEqual(draft['packet']['research_status'], 'partial')
+        finished = self.invoke(timeout=True)
+        self.assertEqual(finished['status'], 'failed')
+        run = Path(draft['research_run'])
+        self.assertEqual(worker.factcheck.results(run, worker.factcheck.load(run))['C000001']['revision'], 1)
 
     def test_page_context_is_bound_to_manifest_and_physical_page(self):
         root = Path(self.tmp.name)

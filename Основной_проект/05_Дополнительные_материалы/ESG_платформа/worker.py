@@ -289,7 +289,8 @@ def search_claim(job, *, state_root=None):
         "Фактчекинг одного ESG-заявления. Прочитай run/prompt.md, run/plan.json, report.json, source_review.json "
         "и contract.md с описанием формата. Если есть report-page.md, это доступная страница Markdown. "
         "Метод и локатор исходной сверки возьми из source_review.json. Не ищи локальные файлы вне рабочей папки. "
-        "Начни с run/SOURCES.md. Используй live web search "
+        "Начни с run/SOURCES.md. Для первого прохода выбери по одному узкому запросу на обязательный шаг "
+        "и по одной проверке на обязательную категорию риска. Используй live web search "
         "по порядку required_search_stages. Укажи stage для каждого запроса, для СМИ запиши переход к первичной "
         "записи. Для решающих доказательств заполни evidence_basis. Не выполняй ручное рецензирование. "
         "Ищи подтверждения и опровержения. Проверь, какие реестры регуляторов, раскрытия, заключения "
@@ -303,7 +304,8 @@ def search_claim(job, *, state_root=None):
         "Заполни четыре risk_checks с category, search_indexes (0-based), finding, entity_scope, period_scope; "
         "у соответствующих searches укажи category. Запиши response.json. Проверь его командой "
         "python3 -c \"import factcheck as f; f.validate(f.read('response.json'), f.load('run'))\". "
-        "Меняй только response.json. Принятие результата выполнит контроллер. "
+        "Меняй только response.json. Сохрани промежуточный открытый пакет по мере поиска, затем уточняй его. "
+        "Принятие результата выполнит контроллер. "
         "Если часть источников недоступна, сохрани частичный ответ. Ставь unresolved, если пригодной "
         "первичной записи нет. Не копируй синтетические данные."
     )
@@ -312,13 +314,19 @@ def search_claim(job, *, state_root=None):
         stage_claim_context(root, report, row, source_review)
         log_path = attempt / 'native_events.jsonl'
         (root / 'response.json').unlink(missing_ok=True)
-        with log_path.open("w", encoding="utf-8") as events_file:
-            subprocess.run(
-                ["codex", "--search", "exec", "--json", "--skip-git-repo-check", "-C", str(root),
-                 "--sandbox", "workspace-write", "-m", MODEL, "-c", "model_reasoning_effort=medium", prompt],
-                stdin=subprocess.DEVNULL, stdout=events_file, stderr=subprocess.STDOUT, text=True,
-                check=True, timeout=480,
-            )
+        timed_out = False
+        try:
+            with log_path.open("w", encoding="utf-8") as events_file:
+                subprocess.run(
+                    ["codex", "--search", "exec", "--json", "--skip-git-repo-check", "-C", str(root),
+                     "--sandbox", "workspace-write", "-m", MODEL, "-c", "model_reasoning_effort=medium", prompt],
+                    stdin=subprocess.DEVNULL, stdout=events_file, stderr=subprocess.STDOUT, text=True,
+                    check=True, timeout=480,
+                )
+        except subprocess.TimeoutExpired:
+            if not (root / 'response.json').is_file():
+                raise
+            timed_out = True
         events = []
         for line in log_path.read_text(encoding='utf-8').splitlines():
             try:
@@ -332,6 +340,8 @@ def search_claim(job, *, state_root=None):
         packet = base.read(root / "response.json")
         base.write(attempt / 'response.json', packet)
         factcheck.validate(packet, plan)
+        if timed_out and packet['research_status'] == 'complete':
+            raise ValueError('Запуск прерван по времени; пакет заявляет завершённый поиск')
         if packet.get('revision') != revision:
             raise ValueError('Ответ имеет неверную ревизию')
         if packet['verdict'] in {'true', 'false', 'partial'} and (job.get('source_review') or {}).get('status') != 'verified':
