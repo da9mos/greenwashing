@@ -18,8 +18,8 @@ PILOT = HERE / 'Итерация_3/Пилот_9_компаний'
 GOLD = HERE / 'Итерация_3/Оценка_эталона_150/gold_150_v2.csv'
 sys.path.insert(0, str(PROJECT / '03_Фактчекинг/Агент'))
 import factcheck
-from longitudinal import (attainment, compare_disclosures, locate_pdf_quote, locate_unique_page, normalized, page_numbers, page_match,
-                          report_structure, restatement_candidates, screen_event)
+from longitudinal import (amount, attainment, compare_disclosures, goal_operator, locate_pdf_quote, locate_unique_page, normalized, page_numbers, page_match,
+                          report_structure, restatement_candidates, screen_event, truncated_pdf_quote)
 
 STATUSES = {
     'supported': 'Подтверждено в архиве',
@@ -191,6 +191,8 @@ def claim_rows(claims, reports, pages, pilot, pdf_pages, live, pdf_matches=None)
                 location_label = 'Найдена на другой странице PDF'
             elif kind == 'ambiguous':
                 quote_status = 'Несколько совпадений в PDF. Уточнить физическую страницу'
+            elif kind == 'truncated':
+                quote_status = 'Цитата обрывается внутри слова на указанной странице PDF'
         counts[location_label] += 1
         status = 'Общая декларация' if claim['Проверка утверждения'] == 'нет операционального критерия' else STATUSES['not_researched']
         reason, proof_link = 'Требуется проверка первичных сведений.', ('', '')
@@ -250,12 +252,17 @@ def observations(data, reports, pages, pdf_pages):
 
 def goal_rows(data, reports, pages, pdf_pages):
     observed = observations(data, reports, pages, pdf_pages)
+    checked_rules = {}
     for sample in read_json(HERE / 'Итерация_3/Контроль_целей.json'):
         rid, page = sample['report'], sample['page']
         orig, original_page = sample['original_report'], sample['original_page']
         if not (page_match(pages[rid], page, sample['excerpt'])
                 and page_match(pages[orig], original_page, sample['original_excerpt'])):
             raise ValueError(f'Cannot locate goal and result for {sample["goal_id"]}')
+        if sample.get('original_anchor') and not page_match(pages[orig], original_page, sample['original_anchor']):
+            raise ValueError(f'Cannot locate baseline for {sample["goal_id"]}')
+        if 'operator' in sample:
+            checked_rules[sample['goal_id']] = (sample['operator'], amount(sample['target']))
         observed[sample['goal_id']].append({
             'period': sample['period'], 'report_year': int(reports[rid]['year']), 'value': sample['value'],
             'page': page, 'comparable': True, 'link': pdf_link(reports[rid]['pdf_source_url'], page),
@@ -277,11 +284,17 @@ def goal_rows(data, reports, pages, pdf_pages):
             differences[company].append((metric, str(first['period']), scope, first['value'], second['value'],
                                          status, (first['report'], first['link']), (second['report'], second['link'])))
         revised = historical['После проверки v3'] in {'изменена', 'несопоставимая база'}
-        goal = dict(deadline=deadline, revised=revised, unit=item['Единица'],
-                    target=item['Цель'], operator=item['Правило сравнения'])
+        rule = item['Правило сравнения']
+        if gid in checked_rules:
+            rule, target = checked_rules[gid]
+            if target is None or target != amount(item['Цель']):
+                raise ValueError(f'Checked threshold does not match {gid}')
+        goal = dict(deadline=deadline, revised=revised, unit=item['Единица'], target=item['Цель'], operator=rule)
         status, hit, reason = attainment(goal, entries, 2025)
         counts[status] += 1
-        goals[company].append((metric, f"{goal['operator']} {goal['target']} {goal['unit']}",
+        op = goal_operator(goal['operator'], goal['target'])
+        criterion = f"{op} {goal['target']} {goal['unit']}" if op else str(goal['operator'])
+        goals[company].append((metric, criterion,
                                str(deadline), scope, status, reason,
                                (f"{hit['report']}, с. {hit['page']}", hit['link']) if hit else ('', ''),
                                ('Отчёт цели', item['Отчёт цели']), historical['Вывод и исправления']))
@@ -400,6 +413,29 @@ def emit_company(output, company, reports, claims, goals, differences, events, r
         raise ValueError(f'Unexpected Excel error or formula in {path.name}')
 
 
+def export_citation_queue(output, originals, claims, reports):
+    grouped = defaultdict(list)
+    for row in originals:
+        grouped[row['Компания'], str(row['Год'])].append(row)
+    with output.open('w', encoding='utf-8-sig', newline='') as dst:
+        writer = csv.writer(dst, delimiter=';', lineterminator='\n')
+        writer.writerow(('claim_id', 'company', 'report_id', 'cited_page', 'review_reason', 'source_url'))
+        for company_year in sorted(grouped):
+            for row, result in zip(grouped[company_year], claims[company_year], strict=True):
+                if row['Точная цитата'] != result[0]:
+                    raise ValueError(f'Citation queue order changed: {row["Заявление ID"]}')
+                status = result[5]
+                if status.startswith(('Найдена', 'В Markdown найдена', 'В текстовом слое PDF найдена')):
+                    continue
+                rid = row['Отчёт']
+                reference = row['Страница']
+                cited = page_numbers(reference)
+                report = reports[rid]
+                page = cited[0] if len(cited) == 1 and 1 <= cited[0] <= report['physical_pages'] else None
+                writer.writerow((row['Заявление ID'], row['Компания'], rid, reference, status,
+                                 pdf_link(report['pdf_source_url'], page)))
+
+
 def read_cited_pdf_pages(data, gold, diagnostics, pdf_dir):
     if pdf_dir is None:
         return {}
@@ -443,8 +479,11 @@ def scan_unmatched_pdf_quotes(claims, md_pages, cited_pdf_pages, pdf_dir):
                 for i, page in enumerate(doc, 1)
             }
         for row in rows:
-            matches[row['Заявление ID']] = locate_pdf_quote(
-                variants, row['Страница'], row['Точная цитата'])
+            quote, reference = row['Точная цитата'], row['Страница']
+            page, kind = locate_pdf_quote(variants, reference, quote)
+            if kind == 'missing' and truncated_pdf_quote(variants, reference, quote):
+                kind = 'truncated'
+            matches[row['Заявление ID']] = page, kind
     return matches
 
 
@@ -497,6 +536,7 @@ def main():
     current = live_results(args.research_results)
     pdf_matches = scan_unmatched_pdf_quotes(data['Заявления'], pages, pdf_pages, args.pdf_dir)
     claims, counts = claim_rows(data['Заявления'], reports, pages, pilot, pdf_pages, current, pdf_matches)
+    export_citation_queue(args.output / 'Очередь_сверки_цитат.csv', data['Заявления'], claims, reports)
     pdf_rescan = Counter(kind for _, kind in pdf_matches.values())
     goals, differences, goal_counts = goal_rows(data, reports, pages, pdf_pages)
     events = event_rows(read_json(HERE / 'Итерация_3/Первичные_события.json'), data, reports, pages, args.pdf_dir)

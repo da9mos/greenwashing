@@ -1,0 +1,126 @@
+"""Prepare a blind review workbook and compare two independently returned copies."""
+import argparse
+import json
+from pathlib import Path
+
+from openpyxl import load_workbook
+from openpyxl.worksheet.datavalidation import DataValidation
+
+from iteration3_acceptance import cohen_kappa
+from run_longitudinal import GOLD, PROJECT, ReportBook, csv_rows, pdf_link, read_json, substantial_url
+
+LABELS = {
+    'подтверждено': 'supported',
+    'декларативно': 'declarative',
+    'противоречит фактам': 'contradicted',
+}
+TAB = 'Разметка 150'
+HEADERS = ('ID', 'Компания', 'Отчёт', 'Физическая страница', 'Заявление', 'PDF',
+           'Класс', 'Обоснование', 'Источник проверки', 'Страница или локатор')
+
+
+def frozen_sample():
+    reports = {row['report_id']: row for row in read_json(PROJECT / '00_Отчёты/manifest.json')}
+    sample = []
+    for row in csv_rows(GOLD):
+        rid = row['отчёт']
+        page = int(row['страница отчёта'])
+        report = reports[rid]
+        if report['company_id'] != row['код компании'] or not 1 <= page <= report['physical_pages']:
+            raise ValueError(f'Некорректный источник эталонной строки {row["claim_id"]}')
+        sample.append((row['claim_id'], row['компания'], rid, page, row['текст заявления'],
+                       pdf_link(report['pdf_source_url'], page)))
+    if len(sample) != 150 or len({row[0] for row in sample}) != 150:
+        raise ValueError('Эталон должен содержать ровно 150 уникальных строк')
+    return sample
+
+
+def write_template(output, sample):
+    book = ReportBook()
+    sheet = book.table(TAB, HEADERS, (23, 27, 24, 15, 72, 22, 25, 55, 40, 30),
+                       [(*row[:5], ('Открыть страницу', row[5]), None, None, None, None)
+                        for row in sample])
+    choices = DataValidation(type='list', formula1='"' + ','.join(LABELS) + '"',
+                             allow_blank=True, showErrorMessage=True, errorStyle='stop')
+    choices.error = 'Выберите класс по кодбуку.'
+    sheet.add_data_validation(choices)
+    choices.add('G2:G151')
+    book.save(output)
+
+
+def read_reviews(path, sample):
+    workbook = load_workbook(path)
+    sheet = workbook[TAB]
+    if tuple(c.value for c in sheet[1]) != HEADERS:
+        raise ValueError(f'Заголовки разметки изменены: {path.name}')
+    expected = {r[0]: r for r in sample}
+    seen, annotations = set(), {}
+    for cells in list(sheet.rows)[1:]:
+        if all(c.value is None for c in cells):
+            continue
+        values = tuple(c.value for c in cells)
+        cid = values[0]
+        original = expected.get(cid)
+        if (cid in seen or not original or values[:5] != original[:5]
+                or not cells[5].hyperlink or cells[5].hyperlink.target != original[5]):
+            raise ValueError(f'Строка отсутствует, изменена или задвоена: {cid}')
+        seen.add(cid)
+        label, reason, source, locator = values[6:]
+        if not any(v is not None for v in values[6:]):
+            continue
+        if (any(c.data_type == 'f' for c in cells[6:]) or label not in LABELS
+                or not all(isinstance(x, str) and x.strip() for x in (reason, source))
+                or not substantial_url(source.strip())
+                or locator is None or not str(locator).strip()):
+            raise ValueError(f'Нужны класс, обоснование, ссылка и локатор: {cid}')
+        annotations[cid] = {'label': LABELS[label], 'reason': reason.strip(),
+                            'source': source.strip(), 'locator': str(locator).strip()}
+    if seen != set(expected):
+        raise ValueError(f'Часть строк удалена: {path.name}')
+    return annotations
+
+
+def compare(left, right, sample, names):
+    if len({name.strip().casefold() for name in names if name.strip()}) != 2:
+        raise ValueError('Укажите имена двух разных участников')
+    if left.resolve() == right.resolve():
+        raise ValueError('Нужны два независимо заполненных файла')
+    first = read_reviews(left, sample)
+    second = read_reviews(right, sample)
+    ids = [row[0] for row in sample if row[0] in first and row[0] in second]
+    disagreements = [{'claim_id': cid, 'first': first[cid], 'second': second[cid]}
+                     for cid in ids if first[cid]['label'] != second[cid]['label']]
+    complete = len(ids) == len(sample)
+    kappa = cohen_kappa([first[cid]['label'] for cid in ids], [second[cid]['label'] for cid in ids]) if complete else None
+    return {
+        'first_reviewer': names[0].strip(), 'second_reviewer': names[1].strip(),
+        'total': len(sample), 'first_annotated': len(first), 'second_annotated': len(second),
+        'both_annotated': len(ids), 'kappa_before_adjudication': kappa,
+        'disagreements': disagreements,
+        'method': 'Проверены строки, классы и ссылки; независимость работы участники подтверждают отдельно.',
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest='command', required=True)
+    tmpl = sub.add_parser('template')
+    tmpl.add_argument('output', type=Path)
+    check = sub.add_parser('compare')
+    check.add_argument('first', type=Path)
+    check.add_argument('second', type=Path)
+    check.add_argument('--first-reviewer', required=True)
+    check.add_argument('--second-reviewer', required=True)
+    args = parser.parse_args()
+    sample = frozen_sample()
+    if args.command == 'template':
+        if args.output.exists():
+            raise FileExistsError(args.output)
+        write_template(args.output, sample)
+    else:
+        print(json.dumps(compare(args.first, args.second, sample,
+                                 (args.first_reviewer, args.second_reviewer)), ensure_ascii=False, indent=2))
+
+
+if __name__ == '__main__':
+    main()

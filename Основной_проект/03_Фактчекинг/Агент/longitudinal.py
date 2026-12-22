@@ -59,6 +59,15 @@ def locate_pdf_quote(pages, page_ref, quote):
     return None, 'ambiguous' if matches else 'missing'
 
 
+def truncated_pdf_quote(pages, page_ref, quote):
+    """Recognise a contiguous excerpt cut inside a word on the cited page."""
+    needle = normalized(quote)
+    if not needle or not re.search(r'\w$', needle):
+        return False
+    prefix = re.compile(r'(?<!\S)' + re.escape(needle) + r'\w')
+    return any(prefix.search(text) for page in page_numbers(page_ref) for text in pages.get(page, ()))
+
+
 def report_structure(report, path, pdf=None):
     raw = path.read_bytes()
     source = raw.decode('utf-8')
@@ -121,6 +130,17 @@ def compare_disclosures(observations):
     return comparisons
 
 
+def goal_operator(raw_rule, target):
+    """Convert a literal comparison only when its explicit threshold agrees."""
+    rule = str(raw_rule).strip().replace('≤', '<=').replace('≥', '>=').replace('−', '-')
+    if rule in OPS:
+        return rule
+    match = re.fullmatch(r'x\s*(<=|>=|<|>|=)\s*([-+]?\d+(?:[.,]\d+)?)', rule)
+    if match and amount(match[2]) == amount(target):
+        return match[1]
+    return None
+
+
 def attainment(goal, observations, as_of):
     deadline = goal['deadline']
     if deadline > as_of:
@@ -130,15 +150,17 @@ def attainment(goal, observations, as_of):
     comparables = [r for r in observations if r['period'] == deadline and r['page']
                    and r['comparable'] and amount(r['value']) is not None]
     values = {amount(r['value']) for r in comparables}
-    if len(values) != 1 or goal['operator'] not in OPS or amount(goal['target']) is None:
+    target = amount(goal['target'])
+    op = goal_operator(goal['operator'], goal['target'])
+    if len(values) != 1 or op is None or target is None:
         reason = ('Несколько разных значений на срок. Нужна сверка пересчёта и периметра.'
-                  if len(values) > 1 else 'Нет подтверждённого сопоставимого значения на срок.')
+                  if len(values) > 1 else 'Нет подтверждённого сопоставимого значения на срок.'
+                  if not values else 'Требуется сверка правила сравнения и числового порога.')
         return 'Требует проверки', None, reason
     actual = values.pop()
-    target = amount(goal['target'])
-    reached = OPS[goal['operator']](actual, target)
+    reached = OPS[op](actual, target)
     result = 'Порог достигнут' if reached else 'Порог не достигнут — к сверке'
-    return result, comparables[-1], f'{actual} {goal["unit"]} при условии {goal["operator"]} {target} {goal["unit"]}.'
+    return result, comparables[-1], f'{actual} {goal["unit"]} при условии {op} {target} {goal["unit"]}.'
 
 
 def screen_event(event, reports):

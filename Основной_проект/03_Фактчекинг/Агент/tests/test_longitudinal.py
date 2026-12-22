@@ -3,7 +3,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from longitudinal import attainment, compare_disclosures, locate_pdf_quote, locate_unique_page, normalized, page_match, restatement_candidates, screen_event
+from longitudinal import attainment, compare_disclosures, goal_operator, locate_pdf_quote, locate_unique_page, normalized, page_match, restatement_candidates, screen_event, truncated_pdf_quote
 
 
 class LongitudinalTests(unittest.TestCase):
@@ -49,6 +49,19 @@ class LongitudinalTests(unittest.TestCase):
         self.assertEqual(page_match(pages, '15', 'Выбросы 10,2 11,4'), 15)
         self.assertIsNone(page_match(pages, '14', 'Выбросы 10,2 11,4'))
         self.assertIsNone(page_match(pages, '15', 'Выбросы 10,2 114'))
+
+    def test_partial_token_is_flagged_but_is_not_an_exact_match(self):
+        variants = {15: ('требования прошли проверку полностью',)}
+        self.assertTrue(truncated_pdf_quote(variants, 15, 'прошли провер'))
+        self.assertFalse(truncated_pdf_quote(variants, 16, 'прошли провер'))
+        self.assertFalse(truncated_pdf_quote(variants, 15, 'шли провер'))
+        self.assertEqual(locate_pdf_quote(variants, 15, 'прошли провер'), (None, 'missing'))
+
+    def test_literal_comparison_must_match_archived_threshold(self):
+        self.assertEqual(goal_operator('x <= 0.238', 0.238), '<=')
+        self.assertEqual(goal_operator('x ≥ 12', '12'), '>=')
+        self.assertIsNone(goal_operator('x <= 0.238', '0.25'))
+        self.assertIsNone(goal_operator('x >= 80; observed x > 90', '80'))
 
     def test_new_page_requires_unique_exact_text(self):
         pages = {1: 'краткий отчёт', 4: 'выбросы составили 12 тонн'}
