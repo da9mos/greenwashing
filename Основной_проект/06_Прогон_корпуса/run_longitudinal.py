@@ -18,7 +18,7 @@ PILOT = HERE / 'Итерация_3/Пилот_9_компаний'
 GOLD = HERE / 'Итерация_3/Оценка_эталона_150/gold_150_v2.csv'
 sys.path.insert(0, str(PROJECT / '03_Фактчекинг/Агент'))
 import factcheck
-from longitudinal import (attainment, compare_disclosures, normalized, page_numbers, page_match,
+from longitudinal import (attainment, compare_disclosures, locate_unique_page, normalized, page_numbers, page_match,
                           report_structure, restatement_candidates, screen_event)
 
 STATUSES = {
@@ -173,15 +173,20 @@ def claim_rows(claims, reports, pages, pilot, pdf_pages, live):
         if page is None:
             page = page_match(pdf_pages.get(rid, {}), claim['Страница'], quote)
             source = 'текстовом слое PDF'
+        cited_page_confirmed = bool(page)
         quote_status = f'Найдена в {source} на указанной странице' if page else 'Сверить цитату в PDF'
-        counts[quote_status] += 1
+        if page is None:
+            page = locate_unique_page(pages[rid], quote)
+            if page:
+                quote_status = f'В Markdown найдена на другой странице. В выборке указана с. {claim["Страница"]}'
+        counts['Найдена на другой странице Markdown' if page and not cited_page_confirmed else quote_status] += 1
         status = 'Общая декларация' if claim['Проверка утверждения'] == 'нет операционального критерия' else STATUSES['not_researched']
         reason, proof_link = 'Требуется проверка первичных сведений.', ('', '')
         if status == 'Общая декларация':
             reason = 'Исходный отбор не выделил измеримый критерий.'
         if cid in pilot:
             old, result = pilot[cid]
-            if page and old['report_id'] == rid and old['statement'].strip() == quote.strip():
+            if cited_page_confirmed and old['report_id'] == rid and old['statement'].strip() == quote.strip():
                 status = STATUSES[result['label']]
                 if result['label'] != 'not_researched':
                     reason = result['reason']
@@ -207,7 +212,7 @@ def claim_rows(claims, reports, pages, pilot, pdf_pages, live):
                 proof_link = ('Открыть документ', url)
         counts[status] += 1
         output[company, year].append((quote, claim['Тип'], claim['Блок'], status, reason, quote_status,
-                                      (f"{rid}, с. {claim['Страница']}", pdf_link(report['pdf_source_url'], page)),
+                                      (f"{rid}, с. {page or claim['Страница']}", pdf_link(report['pdf_source_url'], page)),
                                       proof_link))
     return output, counts
 

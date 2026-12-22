@@ -35,6 +35,14 @@ def page_match(pages, page_ref, quote):
     return None
 
 
+def locate_unique_page(pages, quote):
+    needle = normalized(quote)
+    if not needle:
+        return None
+    matches = [page for page, content in pages.items() if f' {needle} ' in f' {content} ']
+    return matches[0] if len(matches) == 1 else None
+
+
 def report_structure(report, path, pdf=None):
     raw = path.read_bytes()
     source = raw.decode('utf-8')
@@ -56,8 +64,9 @@ def report_structure(report, path, pdf=None):
         'id_ok': heading_ok, 'sequence_ok': numbers == expected, 'anchors_ok': page_anchors_ok,
         'checksum_ok': sha == report['packaged_md_sha256'],
         'pdf_count_ok': pdf_pages == len(expected) if pdf is not None else None,
-        'headings': sum(bool(re.match(r'^#{1,6} ', line)) for line in source.splitlines()),
-        'pages_with_tables': sum(bool(re.search(r'^\s*\|.+\|\s*$', page, re.M)) for page in parts[2::2]),
+        'headings': len(re.findall(r'(?m)^#{1,6} |<h[1-6](?=[\s>])', source, re.I)),
+        'pages_with_tables': sum(bool(re.search(r'^\s*\|.+\|\s*$|<table(?=[\s>])',
+                                                page, re.M | re.I)) for page in parts[2::2]),
         'visual_references': report['visual_reference_count'],
     }
     return diagnostics, {page: normalized(ANCHOR.sub('', body)) for page, body in zip(numbers, parts[2::2])}
