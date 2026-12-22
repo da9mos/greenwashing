@@ -7,7 +7,7 @@ from openpyxl import load_workbook
 from openpyxl.worksheet.datavalidation import DataValidation
 
 from iteration3_acceptance import cohen_kappa
-from run_longitudinal import GOLD, PROJECT, ReportBook, csv_rows, pdf_link, read_json, substantial_url
+from run_longitudinal import GOLD, PILOT, PROJECT, ReportBook, csv_rows, pdf_link, read_json, sheets, substantial_url
 
 LABELS = {
     'подтверждено': 'supported',
@@ -35,6 +35,37 @@ def frozen_sample():
     return sample
 
 
+def source_packet(ids):
+    facts = {row['fact_id']: row for row in csv_rows(PILOT / 'external_facts.csv')}
+    linked = []
+    for row in csv_rows(PILOT / 'claim_fact_links.csv'):
+        cid = row['claim_id']
+        fact = facts.get(row['fact_id'])
+        if cid in ids and fact and substantial_url(fact['source_url']):
+            linked.append((cid, fact['event_date'], fact['publisher'], fact['locator'],
+                           fact['excerpt'], ('Открыть источник', fact['source_url'])))
+    dynamics = []
+    for row in csv_rows(PILOT / 'dynamics.csv'):
+        if row['claim_id'] in ids and substantial_url(row['source_url']):
+            dynamics.append((row['claim_id'], row['indicator'], row['unit'], row['basis_scope'],
+                             row['year_2023'], row['year_2024'], row['year_2025'],
+                             row['locator'], ('Открыть источник', row['source_url'])))
+    archived = next(PROJECT.glob('05_Дополнительные_материалы/Работы_Никиты_2026-11-15/03_*/outputs/review_v3/workbook_input.json'), None)
+    measurements = []
+    if archived:
+        data = sheets(archived)
+        relevant = {row['Цель ID']: row for row in data['Динамика'] if row['Заявление ID'] in ids}
+        for row in data['Новые доказательства']:
+            goal = relevant.get(row['Цель ID'])
+            if (not goal or row['Заменено проверкой'] or row['Сопоставимо'] != 'Да'
+                    or row['Компания'] != goal['Компания'] or not substantial_url(row['Источник'] or '')):
+                continue
+            measurements.append((goal['Заявление ID'], goal['Показатель'], row['Год'], row['Найденное значение'],
+                                 row['Отчёт'], row['Страница'], row['Точная цитата'],
+                                 ('Открыть источник', row['Источник'])))
+    return linked, dynamics, measurements
+
+
 def write_template(output, sample):
     book = ReportBook()
     sheet = book.table(TAB, HEADERS, (23, 27, 24, 15, 72, 22, 25, 55, 40, 30),
@@ -45,6 +76,16 @@ def write_template(output, sample):
     choices.error = 'Выберите класс по кодбуку.'
     sheet.add_data_validation(choices)
     choices.add('G2:G151')
+    linked, dynamics, measurements = source_packet({row[0] for row in sample})
+    book.table('Внешние свидетельства', ('ID', 'Дата события', 'Издатель', 'Локатор',
+                                         'Фрагмент источника', 'Источник'),
+               (24, 17, 38, 38, 72, 24), linked)
+    book.table('Ряды показателей', ('ID', 'Показатель', 'Единица', 'Периметр и база',
+                                    '2023', '2024', '2025', 'Локатор', 'Источник'),
+               (24, 60, 18, 48, 14, 14, 14, 38, 24), dynamics)
+    book.table('Измерения по отчётам', ('ID', 'Показатель', 'Год измерения', 'Значение',
+                                       'Отчёт', 'Страница', 'Фрагмент источника', 'Источник'),
+               (24, 52, 18, 17, 28, 15, 68, 23), measurements)
     book.save(output)
 
 
