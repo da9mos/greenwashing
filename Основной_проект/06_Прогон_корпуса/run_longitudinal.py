@@ -436,6 +436,39 @@ def export_citation_queue(output, originals, claims, reports):
                                  pdf_link(report['pdf_source_url'], page)))
 
 
+def export_evidence_register(output, originals, reports, live):
+    keys = {(row['Заявление ID'], row['Отчёт'], row['Точная цитата'],
+             reports[row['Отчёт']]['packaged_md_sha256']) for row in originals}
+    states = {'partial': 'Частичная проверка', 'complete': 'Завершена', 'blocked': 'Поиск ограничен',
+              'pending_review': 'К ручной сверке', 'returned': 'Возвращена на доработку'}
+    origins = {'issuer': 'Компания', 'issuer_republication': 'Перепечатка материалов компании',
+               'independent': 'Независимый', 'unknown': 'Не установлена'}
+    access = {'full_text': 'Полный текст', 'excerpt': 'Фрагмент документа',
+              'snippet': 'Фрагмент из выдачи'}
+    relations = {'supports': 'Поддерживает', 'contradicts': 'Противоречит', 'context': 'Контекст'}
+    checks, sources, evidence = [], [], []
+    for key in sorted(keys.intersection(live)):
+        cid, rid, _, _ = key
+        status, packet = live[key]
+        checks.append((cid, rid, states[status], packet['reason'],
+                       len(packet['searches']), len(packet['evidence'])))
+        for source in packet['sources']:
+            sources.append((cid, source['id'], source['publisher'], source.get('publication_date'),
+                            source['locator'], origins[source['independence']], access[source['access']],
+                            ('Открыть источник', source['url'])))
+        for item in packet['evidence']:
+            evidence.append((cid, item['id'], item['source_id'], relations[item['relation']], item['reason']))
+    book = ReportBook()
+    book.table('Проверки', ('Заявление', 'Отчёт', 'Состояние', 'Основание', 'Записей поиска', 'Связей'),
+               (24, 25, 18, 75, 20, 14), checks)
+    book.table('Источники', ('Заявление', 'ID источника', 'Издатель', 'Дата публикации', 'Локатор',
+                            'Независимость', 'Доступ', 'Источник'),
+               (24, 15, 42, 20, 38, 23, 17, 24), sources)
+    book.table('Связь с заявлением', ('Заявление', 'ID связи', 'ID источника', 'Отношение', 'Обоснование'),
+               (24, 14, 15, 21, 75), evidence)
+    book.save(output)
+
+
 def read_cited_pdf_pages(data, gold, diagnostics, pdf_dir):
     if pdf_dir is None:
         return {}
@@ -537,6 +570,8 @@ def main():
     pdf_matches = scan_unmatched_pdf_quotes(data['Заявления'], pages, pdf_pages, args.pdf_dir)
     claims, counts = claim_rows(data['Заявления'], reports, pages, pilot, pdf_pages, current, pdf_matches)
     export_citation_queue(args.output / 'Очередь_сверки_цитат.csv', data['Заявления'], claims, reports)
+    if current:
+        export_evidence_register(args.output / 'Журнал_внешних_свидетельств.xlsx', data['Заявления'], reports, current)
     pdf_rescan = Counter(kind for _, kind in pdf_matches.values())
     goals, differences, goal_counts = goal_rows(data, reports, pages, pdf_pages)
     events = event_rows(read_json(HERE / 'Итерация_3/Первичные_события.json'), data, reports, pages, args.pdf_dir)
