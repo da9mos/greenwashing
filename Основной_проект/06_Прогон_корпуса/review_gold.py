@@ -22,6 +22,7 @@ LABELS = {
 TAB = 'Разметка 150'
 HEADERS = ('ID', 'Компания', 'Отчёт', 'Физическая страница', 'Заявление', 'PDF',
            'Класс', 'Обоснование', 'Источник проверки', 'Страница или локатор')
+AUDIT = GOLD.with_name('Сверка_цитат_эталона.csv')
 
 
 def frozen_sample():
@@ -91,6 +92,20 @@ def write_template(output, sample):
     book.table('Измерения по отчётам', ('ID', 'Показатель', 'Год измерения', 'Значение',
                                        'Отчёт', 'Страница', 'Фрагмент источника', 'Источник'),
                (24, 52, 18, 17, 28, 15, 68, 23), measurements)
+    if AUDIT.is_file():
+        audit = csv_rows(AUDIT)
+        expected = [(item[0], item[2], str(item[3])) for item in sample]
+        actual = [(item['ID'], item['Отчёт'], item['Страница в эталоне']) for item in audit]
+        if expected != actual:
+            raise ValueError('Сверка цитат относится к другой версии выборки')
+        if any(row['PDF'] != pdf_link(item[5], row['Найденная страница'] or item[3])
+               for row, item in zip(audit, sample)):
+            raise ValueError('Ссылка в сверке цитат не совпадает с источником эталона')
+        book.table('Сверка цитат', ('ID', 'Страница в эталоне', 'Сверка', 'Найденная страница',
+                                   'Источник совпадения', 'PDF'),
+                   (24, 21, 37, 22, 24, 23),
+                   [(item['ID'], item['Страница в эталоне'], item['Сверка'], item['Найденная страница'],
+                     item['Источник совпадения'], ('Открыть страницу', item['PDF'])) for item in audit])
     book.save(output)
 
 

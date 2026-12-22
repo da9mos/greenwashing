@@ -17,8 +17,10 @@ class BlindReviewTests(unittest.TestCase):
             for name in (first, second):
                 write_template(name, sample)
                 book = load_workbook(name)
-                self.assertEqual(book.sheetnames, [TAB, 'Внешние свидетельства', 'Ряды показателей', 'Измерения по отчётам'])
+                self.assertEqual(book.sheetnames, [TAB, 'Внешние свидетельства', 'Ряды показателей',
+                                                  'Измерения по отчётам', 'Сверка цитат'])
                 self.assertEqual(book[TAB].max_row, 151)
+                self.assertEqual(book['Сверка цитат'].max_row, 151)
                 self.assertEqual(read_reviews(name, sample), {})
             report = compare(first, second, sample, ('Reviewer One', 'Reviewer Two'))
             self.assertEqual(report['both_annotated'], 0)
