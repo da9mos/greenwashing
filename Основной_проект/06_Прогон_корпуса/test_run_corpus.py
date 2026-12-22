@@ -6,12 +6,29 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
+from run_longitudinal import event_rows, normalized
+
 spec = importlib.util.spec_from_file_location('corpus_controller', Path(__file__).with_name('run_corpus.py'))
 controller = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(controller)
 
 
 class IntegrityTests(unittest.TestCase):
+    def test_event_screen_returns_late_disclosure_for_review(self):
+        reports = {
+            'R2024': {'report_id': 'R2024', 'company_id': 'R', 'year': '2024'},
+            'R2025': {'report_id': 'R2025', 'company_id': 'R', 'year': '2025'},
+        }
+        event = {'date': '2024-01-02', 'company': 'R', 'event': 'Муниципальная авария',
+                 'materiality': 'Авария указана ведомством', 'anchors': ['посёлок', 'трубопровод'],
+                 'url': 'https://example.org/event'}
+        pages = {'R2024': {1: normalized('отчёт без подробностей')},
+                 'R2025': {5: normalized('посёлок и трубопровод упомянуты')}}
+        with patch('run_longitudinal.read_json', return_value={}):
+            result = event_rows([event], {'Внешние факты': []}, reports, pages, None)
+        self.assertEqual(result['R'][0][3:5], ('Найдено позднее упоминание — сверить раскрытие',
+                                             'R2025, с. 5'))
+
     def test_unfinished_batches_cannot_be_complete(self):
         self.assertEqual(controller.extraction_status(10, 9, 0, []), 'Частичное извлечение')
 

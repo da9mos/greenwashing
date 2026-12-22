@@ -328,6 +328,10 @@ def event_rows(events, data, reports, pages, pdf_dir):
     for event in events:
         company, year = event['company'], event['date'][:4]
         status, hits = screen_event(event, groups[company, year])
+        if not hits and not event.get('disclosure'):
+            _, later_hits = screen_event(event, groups[company, str(int(year) + 1)])
+            if later_hits:
+                status, hits = 'Найдено позднее упоминание — сверить раскрытие', later_hits
         refs = ', '.join(f'{rid}, с. {page}' for rid, page in hits)
         materiality = event['materiality']
         disclosure = event.get('disclosure')
