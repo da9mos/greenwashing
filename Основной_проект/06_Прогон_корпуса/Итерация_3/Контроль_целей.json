@@ -178,5 +178,18 @@
     "original_report": "MINV-2023-ОУР",
     "original_page": 90,
     "original_excerpt": "К 2025 году достигнуть нулевого смертельного травматизма"
+  },
+  {
+    "goal_id": "T-SIBR-001",
+    "period": 2025,
+    "value": "93",
+    "report": "SIBR-2025-ИО",
+    "page": 108,
+    "excerpt": "Вовлеченность персонала, % 76,0 79,8 87,0 90,5 93,0 2021 2022 2023 2024 2025",
+    "original_report": "SIBR-2023-ИО",
+    "original_page": 148,
+    "original_excerpt": "До 80% увеличить вовлеченность сотрудников компании",
+    "operator": ">=",
+    "target": "80"
   }
 ]
