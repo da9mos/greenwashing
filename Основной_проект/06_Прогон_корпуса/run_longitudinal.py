@@ -310,6 +310,9 @@ def goal_rows(data, reports, pages, pdf_pages):
             raise ValueError(f'Missing metric row {row["report"]} p.{row["page"]}')
         if not page_match(pages[row['report']], row['page'], row['year_header']):
             raise ValueError(f'Missing years header {row["report"]} p.{row["page"]}')
+        if row.get('restatement') and not page_match(pages[row['report']],
+                                                     row['restatement_page'], row['restatement']):
+            raise ValueError(f'Missing restatement note {row["report"]} p.{row["restatement_page"]}')
     for first, second, status in compare_disclosures(reviewed):
         differences[first['entity']].append((first['metric'], str(first['period']), first['boundary'],
             first['value'], second['value'], status, (f"{first['report']}, с. {first['page']}", first['link']),
