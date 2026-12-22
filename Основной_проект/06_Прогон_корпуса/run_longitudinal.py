@@ -332,12 +332,26 @@ def event_rows(events, data, reports, pages, pdf_dir):
     groups = defaultdict(list)
     for report in reports.values():
         groups[report['company_id'], report['year']].append((report['report_id'], pages[report['report_id']]))
+    pdf_event_pages = {}
+
+    def find_in_year(event, company, year):
+        group = groups[company, year]
+        status, hits = screen_event(event, group)
+        if hits or not pdf_dir or not group:
+            return status, hits
+        import pymupdf
+        for rid, _ in group:
+            if rid not in pdf_event_pages:
+                with pymupdf.open(pdf_dir / f'{rid}.pdf') as pdf:
+                    pdf_event_pages[rid] = {page.number + 1: normalized(page.get_text(sort=True)) for page in pdf}
+        return screen_event(event, [(rid, pdf_event_pages[rid]) for rid, _ in group])
+
     rows = defaultdict(list)
     for event in events:
         company, year = event['company'], event['date'][:4]
-        status, hits = screen_event(event, groups[company, year])
+        status, hits = find_in_year(event, company, year)
         if not hits and not event.get('disclosure'):
-            _, later_hits = screen_event(event, groups[company, str(int(year) + 1)])
+            _, later_hits = find_in_year(event, company, str(int(year) + 1))
             if later_hits:
                 status, hits = 'Найдено позднее упоминание — сверить раскрытие', later_hits
         refs = ', '.join(f'{rid}, с. {page}' for rid, page in hits)
