@@ -229,7 +229,7 @@ def claim_rows(claims, reports, pages, pilot, pdf_pages, live, pdf_matches=None)
         counts[status] += 1
         output[company, year].append((quote, claim['Тип'], claim['Блок'], status, reason, quote_status,
                                       (f"{rid}, с. {page or claim['Страница']}", pdf_link(report['pdf_source_url'], page)),
-                                      proof_link))
+                                      proof_link, cid))
     return output, counts
 
 
@@ -397,8 +397,8 @@ def emit_company(output, company, reports, claims, goals, differences, events, r
                  'Данные по событиям отражают найденные свидетельства и открытые проверки.')])
     for year in years:
         book.table(year, ('№', 'Заявление', 'Тип заявления', 'E/S/G', 'Проверка', 'Причина (источник)',
-                          'Сверка цитаты', 'Страница отчёта', 'Внешний источник'),
-                   (6, 70, 17, 9, 29, 57, 28, 28, 23),
+                          'Сверка цитаты', 'Страница отчёта', 'Внешний источник', 'ID заявления'),
+                   (6, 70, 17, 9, 29, 57, 28, 28, 23, 22),
                    [(number, *r) for number, r in enumerate(claims[company, year], 1)])
     book.table('Динамика', ('Показатель', 'Год измерения', 'Периметр', 'Первое значение',
                            'Следующее значение', 'Результат', 'Первый отчёт', 'Следующий отчёт'),
@@ -419,7 +419,7 @@ def emit_company(output, company, reports, claims, goals, differences, events, r
     for year in years:
         actual = list(loaded[year].values)[1:]
         expected = claims[company, year]
-        if [row[1] for row in actual] != [row[0] for row in expected]:
+        if [(row[1], row[9]) for row in actual] != [(row[0], row[8]) for row in expected]:
             raise ValueError(f'Export lost or changed claims: {company} {year}')
     if any(cell.data_type in ('e', 'f') for sheet in loaded for row in sheet for cell in row):
         raise ValueError(f'Unexpected Excel error or formula in {path.name}')
@@ -611,16 +611,26 @@ def main():
                                            sum(len(rows) for (c, _), rows in claims.items() if c == cid),
                                            len(goals[cid]), len(events[cid])) for cid, name in companies.items()])
     predictions, benchmark_metrics = benchmark(gold)
+    audit_path = GOLD.with_name('Сверка_цитат_эталона.csv')
+    citation_audit = {(r['ID'], r['Отчёт'], r['Страница в эталоне']): r['Сверка']
+                      for r in csv_rows(audit_path)} if audit_path.is_file() else {}
+    gold_export = []
+    predicted_labels = {'supported': 'Подтверждено', 'declarative': 'Декларативно',
+                        'contradicted': 'Противоречит фактам'}
+    for number, row in enumerate(gold, 1):
+        cid, rid, page = row['claim_id'], row['отчёт'], row['страница отчёта']
+        quote = row['текст заявления']
+        citation = citation_audit.get((cid, rid, page))
+        if citation is None:
+            exact = any(page_match(source.get(rid, {}), page, quote) for source in (pages, pdf_pages))
+            citation = 'Найдена на странице' if exact else 'Сверить в PDF'
+        gold_export.append((number, row['компания'], row['год'], quote, row['gold_label'],
+                            row['gold_reason'], citation, 'Слепая модельная разметка',
+                            predicted_labels[predictions[cid]], None, None, None, cid))
     book.table('Эталон 150', ('№', 'Компания', 'Год', 'Заявление', 'Класс эталона', 'Обоснование',
-                             'Сверка цитаты', 'Основание разметки', 'Прежняя оценка агента', 'Оценка 1', 'Оценка 2', 'Решение команды'),
-               (6, 26, 10, 68, 21, 52, 29, 32, 29, 19, 19, 23),
-               [(i, row['компания'], row['год'], row['текст заявления'], row['gold_label'], row['gold_reason'],
-                 'Найдена на странице' if any(page_match(book_pages.get(row['отчёт'], {}), row['страница отчёта'],
-                                                        row['текст заявления']) for book_pages in (pages, pdf_pages))
-                 else 'Сверить в PDF',
-                 'Слепая модельная разметка',
-                 {'supported': 'Подтверждено', 'declarative': 'Декларативно',
-                  'contradicted': 'Противоречит фактам'}[predictions[row['claim_id']]], None, None, None) for i, row in enumerate(gold, 1)])
+                             'Сверка цитаты', 'Основание разметки', 'Прежняя оценка агента', 'Оценка 1', 'Оценка 2',
+                             'Решение команды', 'ID заявления'),
+               (6, 26, 10, 68, 21, 52, 32, 32, 29, 19, 19, 23, 22), gold_export)
     book.save(args.output / 'Сводка.xlsx')
     summary = {'reports': len(diagnostics), 'pdfs_opened': sum(r['pdf_pages'] is not None for r in diagnostics),
                'pages': sum(r['pages'] for r in diagnostics), 'companies': len(companies),
