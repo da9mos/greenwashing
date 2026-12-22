@@ -1,0 +1,264 @@
+[
+  {
+    "agency": "АКРА",
+    "year": 2023,
+    "n": 1,
+    "spearman": null,
+    "kendall_tau_b": null,
+    "pairs": [
+      {
+        "company_id": "NORN",
+        "index_score": 0.063,
+        "year": 2023,
+        "ordinal_rank": 16,
+        "rating_raw": "ESG-2 (ESG-B)"
+      }
+    ]
+  },
+  {
+    "agency": "АКРА",
+    "year": 2024,
+    "n": 0,
+    "spearman": null,
+    "kendall_tau_b": null,
+    "pairs": []
+  },
+  {
+    "agency": "АКРА",
+    "year": 2025,
+    "n": 1,
+    "spearman": null,
+    "kendall_tau_b": null,
+    "pairs": [
+      {
+        "company_id": "CHMF",
+        "index_score": 0.271,
+        "year": 2025,
+        "ordinal_rank": 15,
+        "rating_raw": "ESG-3 (AA)"
+      }
+    ]
+  },
+  {
+    "agency": "Эксперт РА",
+    "year": 2023,
+    "n": 2,
+    "spearman": null,
+    "kendall_tau_b": null,
+    "pairs": [
+      {
+        "company_id": "NORN",
+        "index_score": 0.063,
+        "year": 2023,
+        "ordinal_rank": 8,
+        "rating_raw": "ESG-III(a)"
+      },
+      {
+        "company_id": "SIBR",
+        "index_score": 0.239,
+        "year": 2023,
+        "ordinal_rank": 10,
+        "rating_raw": "ESG-II(b)"
+      }
+    ]
+  },
+  {
+    "agency": "Эксперт РА",
+    "year": 2024,
+    "n": 3,
+    "spearman": 0.8660254037844387,
+    "kendall_tau_b": 0.8164965809277261,
+    "pairs": [
+      {
+        "company_id": "NORN",
+        "index_score": 0.063,
+        "year": 2024,
+        "ordinal_rank": 9,
+        "rating_raw": "ESG-II(c)"
+      },
+      {
+        "company_id": "RUAL",
+        "index_score": 0.157,
+        "year": 2024,
+        "ordinal_rank": 10,
+        "rating_raw": "ESG-II(b)"
+      },
+      {
+        "company_id": "SIBR",
+        "index_score": 0.239,
+        "year": 2024,
+        "ordinal_rank": 10,
+        "rating_raw": "ESG-II(b)"
+      }
+    ]
+  },
+  {
+    "agency": "Эксперт РА",
+    "year": 2025,
+    "n": 2,
+    "spearman": null,
+    "kendall_tau_b": null,
+    "pairs": [
+      {
+        "company_id": "NORN",
+        "index_score": 0.063,
+        "year": 2025,
+        "ordinal_rank": 9,
+        "rating_raw": "ESG-A+"
+      },
+      {
+        "company_id": "CHMF",
+        "index_score": 0.271,
+        "year": 2025,
+        "ordinal_rank": 10,
+        "rating_raw": "ESG-AA-"
+      }
+    ]
+  },
+  {
+    "agency": "RAEX",
+    "year": 2023,
+    "n": 9,
+    "spearman": -0.10540925533894598,
+    "kendall_tau_b": -0.0629940788348712,
+    "pairs": [
+      {
+        "company_id": "GAZP",
+        "index_score": 0.181,
+        "year": 2023,
+        "ordinal_rank": 7,
+        "rating_raw": "BBB"
+      },
+      {
+        "company_id": "ROSN",
+        "index_score": 0.46,
+        "year": 2023,
+        "ordinal_rank": 6,
+        "rating_raw": "BB"
+      },
+      {
+        "company_id": "LKOH",
+        "index_score": 0.196,
+        "year": 2023,
+        "ordinal_rank": 8,
+        "rating_raw": "A"
+      },
+      {
+        "company_id": "TATN",
+        "index_score": 0.303,
+        "year": 2023,
+        "ordinal_rank": 9,
+        "rating_raw": "AA"
+      },
+      {
+        "company_id": "NORN",
+        "index_score": 0.063,
+        "year": 2023,
+        "ordinal_rank": 8,
+        "rating_raw": "A"
+      },
+      {
+        "company_id": "RUAL",
+        "index_score": 0.157,
+        "year": 2023,
+        "ordinal_rank": 8,
+        "rating_raw": "A"
+      },
+      {
+        "company_id": "CHMF",
+        "index_score": 0.271,
+        "year": 2023,
+        "ordinal_rank": 8,
+        "rating_raw": "A"
+      },
+      {
+        "company_id": "SIBR",
+        "index_score": 0.239,
+        "year": 2023,
+        "ordinal_rank": 7,
+        "rating_raw": "BBB"
+      },
+      {
+        "company_id": "PHOR",
+        "index_score": 0.209,
+        "year": 2023,
+        "ordinal_rank": 9,
+        "rating_raw": "AA"
+      }
+    ]
+  },
+  {
+    "agency": "RAEX",
+    "year": 2024,
+    "n": 4,
+    "spearman": -0.2581988897471611,
+    "kendall_tau_b": -0.23570226039551587,
+    "pairs": [
+      {
+        "company_id": "ROSN",
+        "index_score": 0.46,
+        "year": 2024,
+        "ordinal_rank": 9,
+        "rating_raw": "AA"
+      },
+      {
+        "company_id": "NORN",
+        "index_score": 0.063,
+        "year": 2024,
+        "ordinal_rank": 9,
+        "rating_raw": "AA"
+      },
+      {
+        "company_id": "CHMF",
+        "index_score": 0.271,
+        "year": 2024,
+        "ordinal_rank": 9,
+        "rating_raw": "AA"
+      },
+      {
+        "company_id": "PHOR",
+        "index_score": 0.209,
+        "year": 2024,
+        "ordinal_rank": 10,
+        "rating_raw": "AAA"
+      }
+    ]
+  },
+  {
+    "agency": "RAEX",
+    "year": 2025,
+    "n": 4,
+    "spearman": -0.8944271909999159,
+    "kendall_tau_b": -0.8164965809277261,
+    "pairs": [
+      {
+        "company_id": "ROSN",
+        "index_score": 0.46,
+        "year": 2025,
+        "ordinal_rank": 9,
+        "rating_raw": "AA"
+      },
+      {
+        "company_id": "NORN",
+        "index_score": 0.063,
+        "year": 2025,
+        "ordinal_rank": 10,
+        "rating_raw": "AAA"
+      },
+      {
+        "company_id": "CHMF",
+        "index_score": 0.271,
+        "year": 2025,
+        "ordinal_rank": 9,
+        "rating_raw": "AA"
+      },
+      {
+        "company_id": "PHOR",
+        "index_score": 0.209,
+        "year": 2025,
+        "ordinal_rank": 10,
+        "rating_raw": "AAA"
+      }
+    ]
+  }
+]
