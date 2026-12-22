@@ -288,7 +288,7 @@ def goal_rows(data, reports, pages, pdf_pages):
     return goals, differences, counts
 
 
-def event_rows(events, data, reports, pages):
+def event_rows(events, data, reports, pages, pdf_dir):
     groups = defaultdict(list)
     for report in reports.values():
         groups[report['company_id'], report['year']].append((report['report_id'], pages[report['report_id']]))
@@ -297,7 +297,26 @@ def event_rows(events, data, reports, pages):
         company, year = event['company'], event['date'][:4]
         status, hits = screen_event(event, groups[company, year])
         refs = ', '.join(f'{rid}, с. {page}' for rid, page in hits)
-        rows[company].append((event['date'], event['event'], event['materiality'], status,
+        materiality = event['materiality']
+        disclosure = event.get('disclosure')
+        if disclosure:
+            rid, page = disclosure['report'], disclosure['page']
+            report = reports[rid]
+            if report['company_id'] != company or report['year'] != year:
+                raise ValueError(f'Wrong disclosure scope: {rid}')
+            text = pages[rid][page]
+            if pdf_dir:
+                import pymupdf
+                with pymupdf.open(pdf_dir / f'{rid}.pdf') as pdf:
+                    text = normalized(pdf[page - 1].get_text())
+            actual_match = all(f' {normalized(term)} ' in f' {text} ' for term in disclosure['anchors'])
+            if actual_match:
+                status = disclosure['status']
+                materiality = f"{materiality} {disclosure['note']}"
+                refs = (f'{rid}, с. {page}', pdf_link(report['pdf_source_url'], page))
+            elif pdf_dir:
+                raise ValueError(f'Disclosure not found in PDF text layer: {rid}, {page}')
+        rows[company].append((event['date'], event['event'], materiality, status,
                               refs, ('Документ ведомства', event['url'])))
     for event in data['Внешние факты']:
         company = event['Компания']
@@ -418,7 +437,7 @@ def main():
     current = live_results(args.research_results)
     claims, counts = claim_rows(data['Заявления'], reports, pages, pilot, pdf_pages, current)
     goals, differences, goal_counts = goal_rows(data, reports, pages, pdf_pages)
-    events = event_rows(read_json(HERE / 'Итерация_3/Первичные_события.json'), data, reports, pages)
+    events = event_rows(read_json(HERE / 'Итерация_3/Первичные_события.json'), data, reports, pages, args.pdf_dir)
     restatements = defaultdict(list)
     for rid, report in reports.items():
         for page, years, clue in restatement_candidates(pages[rid], int(report['year'])):
