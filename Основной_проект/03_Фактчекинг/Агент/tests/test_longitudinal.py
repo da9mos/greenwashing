@@ -45,6 +45,18 @@ class LongitudinalTests(unittest.TestCase):
         self.assertEqual(attainment(goal, [third], 2026)[0], 'Порог достигнут')
         self.assertEqual(attainment(dict(goal, revised=True), [third], 2026)[0], 'Цель или база изменены')
 
+    def test_report_accepts_earlier_measurement_without_changing_its_year(self):
+        goal = {'deadline': 2025, 'operator': '>=', 'target': 65, 'unit': 'п. п.'}
+        earlier = self.observation(period=2024, report_year=2025, value=76)
+        self.assertEqual(attainment(goal, [earlier], 2025)[0], 'Требует проверки')
+        earlier.update(assessment_period=2025, assessment_basis='В отчёте принят последний опрос.')
+        status, hit, reason = attainment(goal, [earlier], 2025)
+        self.assertEqual(status, 'Порог достигнут')
+        self.assertEqual(hit['period'], 2024)
+        self.assertIn('Данные за 2024 год.', reason)
+        conflicting = self.observation(period=2025, report_year=2025, value=61)
+        self.assertEqual(attainment(goal, [earlier, conflicting], 2025)[0], 'Требует проверки')
+
     def test_html_cells_keep_multi_year_decimals_separate(self):
         body = '<tr><td>Выбросы</td><td>10,2</td><td>11,4</td></tr>'
         pages = {15: normalized(body)}

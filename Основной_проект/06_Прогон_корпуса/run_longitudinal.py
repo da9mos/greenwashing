@@ -267,10 +267,17 @@ def goal_rows(data, reports, pages, pdf_pages):
                                               pdf_link(reports[orig]['pdf_source_url'], original_page))
         if 'operator' in sample:
             checked_rules[sample['goal_id']] = (sample['operator'], amount(sample['target']))
-        observed[sample['goal_id']].append({
+        evidence = {
             'period': sample['period'], 'report_year': int(reports[rid]['year']), 'value': sample['value'],
             'page': page, 'comparable': True, 'link': pdf_link(reports[rid]['pdf_source_url'], page),
-            'report': rid})
+            'report': rid}
+        if 'assessment_period' in sample:
+            period = sample['assessment_period']
+            if (not sample.get('assessment_basis') or not sample['period'] < period <= evidence['report_year']
+                    or not page_match(pages[rid], page, sample['assessment_anchor'])):
+                raise ValueError(f'Cannot verify carried-forward measurement for {sample["goal_id"]}')
+            evidence.update(assessment_period=period, assessment_basis=sample['assessment_basis'])
+        observed[sample['goal_id']].append(evidence)
 
     revisions = {row['Цель ID']: row for row in data['Сопоставления']}
     goals, differences = defaultdict(list), defaultdict(list)

@@ -158,7 +158,7 @@ def attainment(goal, observations, as_of):
         return 'Срок впереди', None, 'Факт исполнения проверяется после срока.'
     if goal.get('revised'):
         return 'Цель или база изменены', None, 'Для исходной цели требуется сопоставимый итог.'
-    comparables = [r for r in observations if r['period'] == deadline and r['page']
+    comparables = [r for r in observations if r.get('assessment_period', r['period']) == deadline and r['page']
                    and r['comparable'] and amount(r['value']) is not None]
     values = {amount(r['value']) for r in comparables}
     target = amount(goal['target'])
@@ -171,7 +171,11 @@ def attainment(goal, observations, as_of):
     actual = values.pop()
     reached = OPS[op](actual, target)
     result = 'Порог достигнут' if reached else 'Порог не достигнут — к сверке'
-    return result, comparables[-1], f'{actual} {goal["unit"]} при условии {op} {target} {goal["unit"]}.'
+    evidence = comparables[-1]
+    reason = f'{actual} {goal["unit"]} при условии {op} {target} {goal["unit"]}.'
+    if evidence['period'] != deadline:
+        reason += f' Данные за {evidence["period"]} год. {evidence["assessment_basis"]}'
+    return result, evidence, reason
 
 
 def screen_event(event, reports):
