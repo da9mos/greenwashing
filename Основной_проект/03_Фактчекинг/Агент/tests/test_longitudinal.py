@@ -3,7 +3,7 @@ import sys
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from longitudinal import attainment, compare_disclosures, locate_unique_page, normalized, page_match, restatement_candidates, screen_event
+from longitudinal import attainment, compare_disclosures, locate_pdf_quote, locate_unique_page, normalized, page_match, restatement_candidates, screen_event
 
 
 class LongitudinalTests(unittest.TestCase):
@@ -55,6 +55,13 @@ class LongitudinalTests(unittest.TestCase):
         self.assertEqual(locate_unique_page(pages, 'выбросы составили 12 тонн'), 4)
         pages[5] = pages[4]
         self.assertIsNone(locate_unique_page(pages, 'выбросы составили 12 тонн'))
+
+    def test_pdf_lookup_uses_both_reading_orders_and_requires_a_unique_page(self):
+        pages = {3: ('проект итог', 'итог проект'), 5: ('проект итог',)}
+        self.assertEqual(locate_pdf_quote(pages, 3, 'итог проект'), (3, 'cited'))
+        self.assertEqual(locate_pdf_quote(pages, 4, 'итог проект'), (3, 'other'))
+        self.assertEqual(locate_pdf_quote(pages, 4, 'проект итог'), (None, 'ambiguous'))
+        self.assertEqual(locate_pdf_quote(pages, 4, 'проект 10 итог'), (None, 'missing'))
 
     def test_restatement_scan_returns_page_and_clue(self):
         pages = {2: 'показатель за 2023 год пересчитан вследствие изменения методики',

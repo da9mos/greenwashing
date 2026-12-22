@@ -96,6 +96,17 @@ class ProjectResearchWorkerTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "реестром"):
                 worker.stage_claim_context(root, report, {"page": 2}, {})
 
+    def test_prepared_pdf_text_is_hash_bound(self):
+        raw = 'A statement from the PDF text layer'
+        self.job['source_page_text'] = raw
+        self.job['source_review'] = {
+            'status': 'verified', 'method': 'pdf_text_layer',
+            'source_page_sha256': worker.factcheck.digest(raw.encode()),
+        }
+        result = self.invoke(complete=False, verdict='not_verifiable')
+        self.assertEqual(result['status'], 'partial')
+        self.assertEqual((Path(result['research_run']).parent / 'report-page.md').read_text(), raw)
+
     def test_contradiction_waits_for_review_then_uses_same_search(self):
         self.job['source_review'] = {'status': 'verified', 'review_sha256': 'fixture'}
         pending = self.invoke(verdict='false')
@@ -188,6 +199,8 @@ class ProjectResearchWorkerTests(unittest.TestCase):
         self.assertEqual(second['packet']['revision'], 2)
         self.assertEqual((run / 'results/C000001.r000001.json').read_bytes(), first_history)
         self.assertEqual(first_journal.read_bytes(), first_journal_bytes)
+        continuation, = (run.parent / 'attempts').glob('*/previous-response.json')
+        self.assertEqual(json.loads(continuation.read_text()), first['packet'])
         self.assertEqual(len(list((run.parent / 'attempts').iterdir())), 2)
         self.assertEqual(worker.factcheck.results(run, worker.factcheck.load(run))['C000001']['revision'], 2)
 

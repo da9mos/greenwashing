@@ -43,6 +43,22 @@ def locate_unique_page(pages, quote):
     return matches[0] if len(matches) == 1 else None
 
 
+def locate_pdf_quote(pages, page_ref, quote):
+    """Return a cited or unique physical page across PDF text orderings."""
+    needle = normalized(quote)
+    if not needle:
+        return None, 'missing'
+    phrase = f' {needle} '
+    matches = {page for page, variants in pages.items()
+               if any(phrase in f' {text} ' for text in variants)}
+    cited = matches.intersection(page_numbers(page_ref))
+    if len(cited) == 1:
+        return next(iter(cited)), 'cited'
+    if len(matches) == 1:
+        return next(iter(matches)), 'other'
+    return None, 'ambiguous' if matches else 'missing'
+
+
 def report_structure(report, path, pdf=None):
     raw = path.read_bytes()
     source = raw.decode('utf-8')

@@ -283,11 +283,17 @@ def search_claim(job, *, state_root=None):
     base.write(root / 'source_review.json', source_review)
     if state == 'returned':
         base.write(attempt / 'return.json', decision)
+    if previous:
+        base.write(attempt / 'previous-response.json', previous)
     prompt = (
         (f"Прочитай замечания в {attempt.relative_to(root)}/return.json. " if state == 'returned' else '') +
+        (f"Продолжи проверку с {attempt.relative_to(root)}/previous-response.json. "
+         "Используй уже открытые документы с теми же URL, датами и локаторами. "
+         "Сосредоточь новый поиск на недостающем шаге или неразрешённом аспекте. "
+         "Не переноси выводы, которые остались без надёжной ссылки. " if previous else '') +
         "Выполни именно проектного агента FACT_CHECK_AGENT: run/prompt.md — полная обязательная инструкция. "
         "Фактчекинг одного ESG-заявления. Прочитай run/prompt.md, run/plan.json, report.json, source_review.json "
-        "и contract.md с описанием формата. Если есть report-page.md, это доступная страница Markdown. "
+        "и contract.md с описанием формата. Если есть report-page.md, это текст доступной страницы отчёта. "
         "Метод и локатор исходной сверки возьми из source_review.json. Не ищи локальные файлы вне рабочей папки. "
         "Начни с run/SOURCES.md. Для первого прохода выбери по одному узкому запросу на обязательный шаг "
         "и по одной проверке на обязательную категорию риска. Используй live web search "
@@ -311,7 +317,13 @@ def search_claim(job, *, state_root=None):
     )
     try:
         copy2(FACT / 'factcheck.py', root / 'factcheck.py')
-        stage_claim_context(root, report, row, source_review)
+        page_text = job.get('source_page_text')
+        if page_text is None:
+            stage_claim_context(root, report, row, source_review)
+        else:
+            if factcheck.digest(page_text.encode('utf-8')) != source_review.get('source_page_sha256'):
+                raise ValueError('Контрольная сумма текста исходной страницы PDF не совпадает')
+            (root / 'report-page.md').write_text(page_text, encoding='utf-8')
         log_path = attempt / 'native_events.jsonl'
         (root / 'response.json').unlink(missing_ok=True)
         timed_out = False

@@ -18,7 +18,7 @@ PILOT = HERE / 'Итерация_3/Пилот_9_компаний'
 GOLD = HERE / 'Итерация_3/Оценка_эталона_150/gold_150_v2.csv'
 sys.path.insert(0, str(PROJECT / '03_Фактчекинг/Агент'))
 import factcheck
-from longitudinal import (attainment, compare_disclosures, locate_unique_page, normalized, page_numbers, page_match,
+from longitudinal import (attainment, compare_disclosures, locate_pdf_quote, locate_unique_page, normalized, page_numbers, page_match,
                           report_structure, restatement_candidates, screen_event)
 
 STATUSES = {
@@ -153,7 +153,8 @@ def live_results(directories):
     return recorded
 
 
-def claim_rows(claims, reports, pages, pilot, pdf_pages, live):
+def claim_rows(claims, reports, pages, pilot, pdf_pages, live, pdf_matches=None):
+    pdf_matches = pdf_matches or {}
     output = defaultdict(list)
     counts = Counter()
     seen = set()
@@ -179,7 +180,18 @@ def claim_rows(claims, reports, pages, pilot, pdf_pages, live):
             page = locate_unique_page(pages[rid], quote)
             if page:
                 quote_status = f'В Markdown найдена на другой странице. В выборке указана с. {claim["Страница"]}'
-        counts['Найдена на другой странице Markdown' if page and not cited_page_confirmed else quote_status] += 1
+        location_label = 'Найдена на другой странице Markdown' if page and not cited_page_confirmed else quote_status
+        if page is None and cid in pdf_matches:
+            page, kind = pdf_matches[cid]
+            if kind == 'cited':
+                cited_page_confirmed = True
+                quote_status = location_label = 'Найдена в текстовом слое PDF на указанной странице'
+            elif kind == 'other':
+                quote_status = f'В текстовом слое PDF найдена на другой странице. В выборке указана с. {claim["Страница"]}'
+                location_label = 'Найдена на другой странице PDF'
+            elif kind == 'ambiguous':
+                quote_status = 'Несколько совпадений в PDF. Уточнить физическую страницу'
+        counts[location_label] += 1
         status = 'Общая декларация' if claim['Проверка утверждения'] == 'нет операционального критерия' else STATUSES['not_researched']
         reason, proof_link = 'Требуется проверка первичных сведений.', ('', '')
         if status == 'Общая декларация':
@@ -318,11 +330,31 @@ def event_rows(events, data, reports, pages, pdf_dir):
                 raise ValueError(f'Disclosure not found in PDF text layer: {rid}, {page}')
         rows[company].append((event['date'], event['event'], materiality, status,
                               refs, ('Документ ведомства', event['url'])))
+    source_reviews = read_json(HERE / 'Итерация_3/Сверка_внешних_фактов.json')
     for event in data['Внешние факты']:
         company = event['Компания']
-        rows[company].append((event['Дата события'], event['Содержание'], event['Ограничения'],
-                              'Архивное свидетельство — требуется оценка раскрытия', '',
-                              ('Архивный источник', event['Источник'])))
+        url = event['Источник']
+        review = source_reviews.get(event['Факт ID'])
+        status, refs, label = 'Архивное свидетельство — требуется оценка раскрытия', '', 'Архивный источник'
+        note = event['Ограничения']
+        if review and review['url'] == url:
+            status, note, label = review['status'], review['note'], 'Сверенный документ'
+            rid = review.get('report')
+            if rid:
+                report, page = reports[rid], review['page']
+                if report['company_id'] != company or report['year'] != event['Дата события'][:4]:
+                    raise ValueError(f'Wrong report for archive event {event["Факт ID"]}')
+                text = pages[rid][page]
+                if pdf_dir:
+                    import pymupdf
+                    with pymupdf.open(pdf_dir / f'{rid}.pdf') as pdf:
+                        text = normalized(pdf[page - 1].get_text())
+                if all(f' {normalized(anchor)} ' in f' {text} ' for anchor in review['anchors']):
+                    refs = (f'{rid}, с. {page}', pdf_link(report['pdf_source_url'], page))
+                elif pdf_dir:
+                    raise ValueError(f'Archive event context not found: {rid}, {page}')
+        rows[company].append((event['Дата события'], event['Содержание'], note,
+                              status, refs, (label, url)))
     return rows
 
 
@@ -388,6 +420,34 @@ def read_cited_pdf_pages(data, gold, diagnostics, pdf_dir):
     return result
 
 
+def scan_unmatched_pdf_quotes(claims, md_pages, cited_pdf_pages, pdf_dir):
+    """Search the full text layer for unresolved quotes with exact normalized matching."""
+    if pdf_dir is None:
+        return {}
+    import pymupdf
+    pending = defaultdict(list)
+    for row in claims:
+        rid = row['Отчёт']
+        quote = row['Точная цитата']
+        reference = row['Страница']
+        if (page_match(md_pages[rid], reference, quote)
+                or page_match(cited_pdf_pages.get(rid, {}), reference, quote)
+                or locate_unique_page(md_pages[rid], quote)):
+            continue
+        pending[rid].append(row)
+    matches = {}
+    for rid, rows in pending.items():
+        with pymupdf.open(pdf_dir / f'{rid}.pdf') as doc:
+            variants = {
+                i: tuple(dict.fromkeys(normalized(page.get_text(sort=order)) for order in (False, True)))
+                for i, page in enumerate(doc, 1)
+            }
+        for row in rows:
+            matches[row['Заявление ID']] = locate_pdf_quote(
+                variants, row['Страница'], row['Точная цитата'])
+    return matches
+
+
 def benchmark(gold):
     from iteration3_acceptance import classification_metrics, cohen_kappa
     false_rows = {row['claim_id']: row for row in csv_rows(GOLD.with_name('error_analysis_150.csv'))}
@@ -435,7 +495,9 @@ def main():
     gold = csv_rows(GOLD)
     pdf_pages = read_cited_pdf_pages(data, gold, diagnostics, args.pdf_dir)
     current = live_results(args.research_results)
-    claims, counts = claim_rows(data['Заявления'], reports, pages, pilot, pdf_pages, current)
+    pdf_matches = scan_unmatched_pdf_quotes(data['Заявления'], pages, pdf_pages, args.pdf_dir)
+    claims, counts = claim_rows(data['Заявления'], reports, pages, pilot, pdf_pages, current, pdf_matches)
+    pdf_rescan = Counter(kind for _, kind in pdf_matches.values())
     goals, differences, goal_counts = goal_rows(data, reports, pages, pdf_pages)
     events = event_rows(read_json(HERE / 'Итерация_3/Первичные_события.json'), data, reports, pages, args.pdf_dir)
     restatements = defaultdict(list)
@@ -466,7 +528,7 @@ def main():
     summary = {'reports': len(diagnostics), 'pdfs_opened': sum(r['pdf_pages'] is not None for r in diagnostics),
                'pages': sum(r['pages'] for r in diagnostics), 'companies': len(companies),
                'claims': sum(len(v) for v in claims.values()), 'claim_statuses': dict(counts),
-               'linked_live_packets': len(current), 'goals': dict(goal_counts), 'interyear_comparisons': sum(map(len, differences.values())),
+               'full_pdf_quote_rescan': dict(pdf_rescan), 'linked_live_packets': len(current), 'goals': dict(goal_counts), 'interyear_comparisons': sum(map(len, differences.values())),
                'event_candidates': sum(map(len, events.values())),
                'restatement_candidate_pages': sum(map(len, restatements.values())), 'pilot_replay': pilot_stats,
                'benchmark_rows': len(gold), 'benchmark_method': 'model_annotation',
