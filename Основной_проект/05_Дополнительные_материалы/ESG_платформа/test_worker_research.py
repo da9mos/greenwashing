@@ -73,6 +73,18 @@ class ProjectResearchWorkerTests(unittest.TestCase):
         with patch.object(worker.subprocess, 'run', side_effect=self.model(**options)):
             return worker.search_claim(self.job)
 
+    def test_page_context_is_bound_to_manifest_and_physical_page(self):
+        root = Path(self.tmp.name)
+        source = root / "report.md"
+        source.write_text("<!-- pdf_page: 1 -->\nFirst page\n<!-- pdf_page: 2 -->\nSecond page")
+        report = {"repository_path": "report.md", "packaged_md_sha256": worker.base.sha(source)}
+        with patch.object(worker, "REPO", root):
+            worker.stage_claim_context(root, report, {"page": 2}, {})
+            self.assertIn("Second page", (root / "report-page.md").read_text())
+            source.write_text("changed")
+            with self.assertRaisesRegex(ValueError, "реестром"):
+                worker.stage_claim_context(root, report, {"page": 2}, {})
+
     def test_contradiction_waits_for_review_then_uses_same_search(self):
         self.job['source_review'] = {'status': 'verified', 'review_sha256': 'fixture'}
         pending = self.invoke(verdict='false')

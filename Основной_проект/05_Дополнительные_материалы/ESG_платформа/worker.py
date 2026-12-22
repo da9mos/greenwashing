@@ -227,6 +227,22 @@ def research_result(result, run, plan, packet):
                         else 'Поиск требует продолжения', 'reason': packet['reason'], 'links': links}}
 
 
+def stage_claim_context(root, report, row, review):
+    locator = review.get('source_locator') or {}
+    page = locator.get('pdf_page') or row.get('page') or row.get('pdf_page')
+    relative_path = report.get('repository_path')
+    if type(page) is not int or not relative_path:
+        return
+    source = (REPO / relative_path).resolve()
+    if not source.is_relative_to(REPO.resolve()) or not source.is_file():
+        return
+    if base.sha(source) != report.get('packaged_md_sha256'):
+        raise ValueError('Версия Markdown не совпадает с реестром')
+    pages, _ = base.load_pages(source)
+    if 1 <= page <= len(pages):
+        (root / 'report-page.md').write_text(pages[page - 1]['text'], encoding='utf-8')
+
+
 def search_claim(job, *, state_root=None):
     row, report = dict(job['claim']), job['report']
     rid, cid = report["report_id"], row["id"]
@@ -271,7 +287,9 @@ def search_claim(job, *, state_root=None):
         (f"Прочитай замечания в {attempt.relative_to(root)}/return.json. " if state == 'returned' else '') +
         "Выполни именно проектного агента FACT_CHECK_AGENT: run/prompt.md — полная обязательная инструкция. "
         "Фактчекинг одного ESG-заявления. Прочитай run/prompt.md, run/plan.json, report.json, source_review.json "
-        "и contract.md с описанием формата. Начни с run/SOURCES.md. Используй live web search "
+        "и contract.md с описанием формата. Если есть report-page.md, это доступная страница Markdown. "
+        "Метод и локатор исходной сверки возьми из source_review.json. Не ищи локальные файлы вне рабочей папки. "
+        "Начни с run/SOURCES.md. Используй live web search "
         "по порядку required_search_stages. Укажи stage для каждого запроса, для СМИ запиши переход к первичной "
         "записи. Для решающих доказательств заполни evidence_basis. Не выполняй ручное рецензирование. "
         "Ищи подтверждения и опровержения. Проверь, какие реестры регуляторов, раскрытия, заключения "
@@ -283,9 +301,15 @@ def search_claim(job, *, state_root=None):
         "и не придумывай просмотр PDF. Обязательно проверь штрафы и предписания Росприроднадзора, "
         "Ростехнадзора, судебную практику, сообщения СМИ об авариях и инцидентах по юрлицу и периоду. "
         "Заполни четыре risk_checks с category, search_indexes (0-based), finding, entity_scope, period_scope; "
-        "у соответствующих searches укажи category. Сохрани реальный пакет проверки в response.json. Не копируй синтетические данные."
+        "у соответствующих searches укажи category. Запиши response.json. Проверь его командой "
+        "python3 -c \"import factcheck as f; f.validate(f.read('response.json'), f.load('run'))\". "
+        "Меняй только response.json. Принятие результата выполнит контроллер. "
+        "Если часть источников недоступна, сохрани частичный ответ. Ставь unresolved, если пригодной "
+        "первичной записи нет. Не копируй синтетические данные."
     )
     try:
+        copy2(FACT / 'factcheck.py', root / 'factcheck.py')
+        stage_claim_context(root, report, row, source_review)
         log_path = attempt / 'native_events.jsonl'
         (root / 'response.json').unlink(missing_ok=True)
         with log_path.open("w", encoding="utf-8") as events_file:

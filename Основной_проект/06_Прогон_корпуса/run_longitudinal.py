@@ -3,6 +3,7 @@ import argparse
 from collections import Counter, defaultdict
 import csv
 import json
+from math import isclose
 from pathlib import Path
 import sys
 from urllib.parse import urldefrag, urlsplit
@@ -16,6 +17,7 @@ HERE = Path(__file__).resolve().parent
 PILOT = HERE / 'Итерация_3/Пилот_9_компаний'
 GOLD = HERE / 'Итерация_3/Оценка_эталона_150/gold_150_v2.csv'
 sys.path.insert(0, str(PROJECT / '03_Фактчекинг/Агент'))
+import factcheck
 from longitudinal import (attainment, compare_disclosures, normalized, page_numbers, page_match,
                           report_structure, restatement_candidates, screen_event)
 
@@ -129,7 +131,29 @@ def pilot_predictions():
     return {row['id']: (row, verdict) for row, verdict in zip(rows, verdicts)}, stats
 
 
-def claim_rows(claims, reports, pages, pilot, pdf_pages):
+def live_results(directories):
+    recorded = {}
+    for directory in directories:
+        for path in sorted(directory.glob('*.json')):
+            result = read_json(path)
+            run_path = result.get('research_run')
+            if not run_path or result.get('status') == 'failed':
+                continue
+            run = Path(run_path)
+            plan = factcheck.load(run)
+            if 'required_search_stages' not in plan or len(plan['claims']) != 1:
+                raise ValueError(f'Expected a current research run for {path.name}')
+            item = plan['claims'][0]
+            packet = factcheck.results(run, plan).get(item['id'])
+            if not packet:
+                continue
+            status, _ = factcheck.disposition(run, plan, packet)
+            key = item['source_id'], plan['report_id'], item['quote'], plan['md_sha256']
+            recorded[key] = status, packet
+    return recorded
+
+
+def claim_rows(claims, reports, pages, pilot, pdf_pages, live):
     output = defaultdict(list)
     counts = Counter()
     seen = set()
@@ -163,6 +187,24 @@ def claim_rows(claims, reports, pages, pilot, pdf_pages):
                     reason = result['reason']
                     source = next(iter(result.get('evidence', [])), {})
                     proof_link = ('Открыть свидетельство', source['source']) if substantial_url(source.get('source', '')) else ('', '')
+        live_result = live.get((cid, rid, quote, report['packaged_md_sha256']))
+        if page and live_result:
+            state, packet = live_result
+            if state == 'complete':
+                status = {'true': 'Правда', 'false': 'Неправда', 'partial': 'Частично правда'}.get(
+                    packet['verdict'], STATUSES.get(packet['verdict'], 'Проверка открыта'))
+                reason = packet['reason']
+            elif state in {'pending_review', 'returned'}:
+                status = 'Требуется ручная сверка'
+                reason = 'В исследовании есть противоречие. Итог зависит от сверки первичных документов.'
+            else:
+                status = 'Внешняя проверка частичная'
+                reason = packet['reason']
+            sources = {src['id']: src['url'] for src in packet['sources']}
+            source_id = next((e['source_id'] for e in packet['evidence'] if 'evidence_basis' in e), None)
+            url = sources.get(source_id)
+            if url:
+                proof_link = ('Открыть документ', url)
         counts[status] += 1
         output[company, year].append((quote, claim['Тип'], claim['Блок'], status, reason, quote_status,
                                       (f"{rid}, с. {claim['Страница']}", pdf_link(report['pdf_source_url'], page)),
@@ -321,10 +363,43 @@ def read_cited_pdf_pages(data, gold, diagnostics, pdf_dir):
     return result
 
 
+def benchmark(gold):
+    from iteration3_acceptance import classification_metrics, cohen_kappa
+    false_rows = {row['claim_id']: row for row in csv_rows(GOLD.with_name('error_analysis_150.csv'))}
+    ids = {row['claim_id'] for row in gold}
+    if len(ids) != len(gold) or len(gold) != 150 or not false_rows.keys() <= ids:
+        raise ValueError('Benchmark must contain exactly 150 distinct claims')
+    labels = {'декларативно': 'declarative', 'подтверждено': 'supported', 'противоречит фактам': 'contradicted'}
+    predictions = {}
+    reference = []
+    for row in gold:
+        cid = row['claim_id']
+        expected = labels[row['gold_label']]
+        error = false_rows.get(cid)
+        if error and error['gold_label'] != expected:
+            raise ValueError(f'Gold labels differ for {cid}')
+        predicted = error['agent_label'] if error else expected
+        reference.append(expected)
+        predictions[cid] = predicted
+    metrics = classification_metrics(reference, list(predictions.values()))
+    macro = metrics['macro_f1']
+    archived = read_json(GOLD.with_name('acceptance_report_tz_3class.json'))
+    for name, row in metrics['by_class'].items():
+        if any(not isclose(v, archived['strict_all_gold']['by_class'][name][k]) for k, v in row.items()):
+            raise ValueError(f'Published benchmark metrics do not match {name}')
+    a, b = ([labels[row[which]] for row in gold] for which in ('класс_A_round2', 'класс_B_round2'))
+    kappa = cohen_kappa(a, b)
+    if not isclose(kappa, archived['cohen_kappa']):
+        raise ValueError('Benchmark agreement differs from archive')
+    return predictions, {'macro_f1_archive': macro, 'kappa_archive': kappa,
+                         'matches_before_adjudication': sum(v == w for v, w in zip(a, b))}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', required=True, type=Path)
     parser.add_argument('--pdf-dir', type=Path)
+    parser.add_argument('--research-results', type=Path, action='append', default=[])
     parser.add_argument('--workbook-input', type=Path, default=next(PROJECT.glob(
         '05_Дополнительные_материалы/Работы_Никиты_2026-11-15/03_*/outputs/review_v3/workbook_input.json'), None))
     args = parser.parse_args()
@@ -334,7 +409,8 @@ def main():
     pilot, pilot_stats = pilot_predictions()
     gold = csv_rows(GOLD)
     pdf_pages = read_cited_pdf_pages(data, gold, diagnostics, args.pdf_dir)
-    claims, counts = claim_rows(data['Заявления'], reports, pages, pilot, pdf_pages)
+    current = live_results(args.research_results)
+    claims, counts = claim_rows(data['Заявления'], reports, pages, pilot, pdf_pages, current)
     goals, differences, goal_counts = goal_rows(data, reports, pages, pdf_pages)
     events = event_rows(read_json(HERE / 'Итерация_3/Первичные_события.json'), data, reports, pages)
     restatements = defaultdict(list)
@@ -350,24 +426,26 @@ def main():
                (15, 35, 14, 16, 14, 24), [(cid, name, sum(r['company_id'] == cid for r in reports.values()),
                                            sum(len(rows) for (c, _), rows in claims.items() if c == cid),
                                            len(goals[cid]), len(events[cid])) for cid, name in companies.items()])
-    if len({r['claim_id'] for r in gold}) != len(gold) or len(gold) != 150:
-        raise ValueError('Benchmark must contain exactly 150 distinct claims')
+    predictions, benchmark_metrics = benchmark(gold)
     book.table('Эталон 150', ('№', 'Компания', 'Год', 'Заявление', 'Класс эталона', 'Обоснование',
-                             'Сверка цитаты', 'Основание разметки', 'Оценка 1', 'Оценка 2', 'Решение команды'),
-               (6, 26, 10, 68, 21, 52, 29, 32, 19, 19, 23),
+                             'Сверка цитаты', 'Основание разметки', 'Прежняя оценка агента', 'Оценка 1', 'Оценка 2', 'Решение команды'),
+               (6, 26, 10, 68, 21, 52, 29, 32, 29, 19, 19, 23),
                [(i, row['компания'], row['год'], row['текст заявления'], row['gold_label'], row['gold_reason'],
                  'Найдена на странице' if any(page_match(book_pages.get(row['отчёт'], {}), row['страница отчёта'],
                                                         row['текст заявления']) for book_pages in (pages, pdf_pages))
                  else 'Сверить в PDF',
-                 'Слепая модельная разметка', None, None, None) for i, row in enumerate(gold, 1)])
+                 'Слепая модельная разметка',
+                 {'supported': 'Подтверждено', 'declarative': 'Декларативно',
+                  'contradicted': 'Противоречит фактам'}[predictions[row['claim_id']]], None, None, None) for i, row in enumerate(gold, 1)])
     book.save(args.output / 'Сводка.xlsx')
     summary = {'reports': len(diagnostics), 'pdfs_opened': sum(r['pdf_pages'] is not None for r in diagnostics),
                'pages': sum(r['pages'] for r in diagnostics), 'companies': len(companies),
                'claims': sum(len(v) for v in claims.values()), 'claim_statuses': dict(counts),
-               'goals': dict(goal_counts), 'interyear_comparisons': sum(map(len, differences.values())),
+               'linked_live_packets': len(current), 'goals': dict(goal_counts), 'interyear_comparisons': sum(map(len, differences.values())),
                'event_candidates': sum(map(len, events.values())),
                'restatement_candidate_pages': sum(map(len, restatements.values())), 'pilot_replay': pilot_stats,
-               'benchmark_rows': len(gold), 'benchmark_method': 'model_annotation'}
+               'benchmark_rows': len(gold), 'benchmark_method': 'model_annotation',
+               'benchmark_metrics': benchmark_metrics}
     out = json.dumps(summary, ensure_ascii=False, indent=2)
     (args.output / 'Сводка.json').write_text(out + '\n', encoding='utf-8')
     print(out)
