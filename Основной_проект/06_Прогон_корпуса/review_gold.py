@@ -1,5 +1,6 @@
 """Prepare a blind review workbook and compare two independently returned copies."""
 import argparse
+import csv
 import json
 from pathlib import Path
 
@@ -7,7 +8,11 @@ from openpyxl import load_workbook
 from openpyxl.worksheet.datavalidation import DataValidation
 
 from iteration3_acceptance import cohen_kappa
-from run_longitudinal import GOLD, PILOT, PROJECT, ReportBook, csv_rows, pdf_link, read_json, sheets, substantial_url
+from run_longitudinal import (
+    GOLD, PILOT, PROJECT, ReportBook, csv_rows, locate_unique_page, page_match,
+    pdf_link, read_cited_pdf_pages, read_json, report_structure, scan_unmatched_pdf_quotes,
+    sheets, substantial_url,
+)
 
 LABELS = {
     'подтверждено': 'supported',
@@ -142,6 +147,48 @@ def compare(left, right, sample, names):
     }
 
 
+def audit_citations(sample, pdf_dir, output):
+    registry = {row['report_id']: row for row in read_json(PROJECT / '00_Отчёты/manifest.json')}
+    md_pages = {}
+    diagnostics = []
+    originals = []
+    for cid, _, rid, page, quote, _ in sample:
+        originals.append({'Заявление ID': cid, 'Отчёт': rid, 'Страница': page, 'Точная цитата': quote})
+        if rid not in md_pages:
+            diag, md_pages[rid] = report_structure(
+                registry[rid], PROJECT / registry[rid]['repository_path'], pdf_dir / f'{rid}.pdf')
+            diagnostics.append(diag)
+    inputs = {'Заявления': originals, 'Новые доказательства': []}
+    pdf_pages = read_cited_pdf_pages(inputs, [], diagnostics, pdf_dir)
+    original_order = read_cited_pdf_pages(inputs, [], diagnostics, pdf_dir, sort=False)
+    matches = scan_unmatched_pdf_quotes(
+        [row for row in originals if not page_match(original_order[row['Отчёт']],
+                                                   row['Страница'], row['Точная цитата'])],
+        md_pages, pdf_pages, pdf_dir)
+    descriptions = {'cited': 'Совпадает на указанной странице', 'other': 'Найдена на другой странице',
+                    'ambiguous': 'Совпадение на нескольких страницах', 'missing': 'Требуется сверка',
+                    'truncated': 'Обрыв цитаты посреди слова'}
+    with output.open('x', encoding='utf-8-sig', newline='') as stream:
+        writer = csv.writer(stream, delimiter=';', lineterminator='\n')
+        writer.writerow(('ID', 'Компания', 'Отчёт', 'Страница в эталоне', 'Сверка',
+                         'Найденная страница', 'Источник совпадения', 'PDF'))
+        for cid, company, rid, cited, quote, link in sample:
+            page = page_match(pdf_pages[rid], cited, quote) or page_match(original_order[rid], cited, quote)
+            origin = 'Текстовый слой PDF'
+            if page is None:
+                page = page_match(md_pages[rid], cited, quote)
+                origin = 'Markdown'
+            kind = 'cited'
+            if page is None:
+                page = locate_unique_page(md_pages[rid], quote)
+                kind = 'other'
+            if page is None:
+                page, kind = matches[cid]
+                origin = 'Текстовый слой PDF' if page else ''
+            writer.writerow((cid, company, rid, cited, descriptions[kind], page, origin,
+                             pdf_link(link, page or cited)))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
@@ -152,15 +199,20 @@ def main():
     check.add_argument('second', type=Path)
     check.add_argument('--first-reviewer', required=True)
     check.add_argument('--second-reviewer', required=True)
+    audit = sub.add_parser('audit')
+    audit.add_argument('--pdf-dir', required=True, type=Path)
+    audit.add_argument('output', type=Path)
     args = parser.parse_args()
     sample = frozen_sample()
     if args.command == 'template':
         if args.output.exists():
             raise FileExistsError(args.output)
         write_template(args.output, sample)
-    else:
+    elif args.command == 'compare':
         print(json.dumps(compare(args.first, args.second, sample,
                                  (args.first_reviewer, args.second_reviewer)), ensure_ascii=False, indent=2))
+    else:
+        audit_citations(sample, args.pdf_dir, args.output)
 
 
 if __name__ == '__main__':

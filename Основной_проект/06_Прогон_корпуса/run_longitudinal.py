@@ -253,6 +253,7 @@ def observations(data, reports, pages, pdf_pages):
 def goal_rows(data, reports, pages, pdf_pages):
     observed = observations(data, reports, pages, pdf_pages)
     checked_rules = {}
+    checked_origins = {}
     for sample in read_json(HERE / 'Итерация_3/Контроль_целей.json'):
         rid, page = sample['report'], sample['page']
         orig, original_page = sample['original_report'], sample['original_page']
@@ -261,6 +262,8 @@ def goal_rows(data, reports, pages, pdf_pages):
             raise ValueError(f'Cannot locate goal and result for {sample["goal_id"]}')
         if sample.get('original_anchor') and not page_match(pages[orig], original_page, sample['original_anchor']):
             raise ValueError(f'Cannot locate baseline for {sample["goal_id"]}')
+        checked_origins[sample['goal_id']] = (f'{orig}, с. {original_page}',
+                                              pdf_link(reports[orig]['pdf_source_url'], original_page))
         if 'operator' in sample:
             checked_rules[sample['goal_id']] = (sample['operator'], amount(sample['target']))
         observed[sample['goal_id']].append({
@@ -297,7 +300,8 @@ def goal_rows(data, reports, pages, pdf_pages):
         goals[company].append((metric, criterion,
                                str(deadline), scope, status, reason,
                                (f"{hit['report']}, с. {hit['page']}", hit['link']) if hit else ('', ''),
-                               ('Отчёт цели', item['Отчёт цели']), historical['Вывод и исправления']))
+                               checked_origins.get(gid, ('Отчёт цели', item['Отчёт цели'])),
+                               historical['Вывод и исправления']))
     reviewed = read_json(HERE / 'Итерация_3/Межгодовые_наблюдения.json')
     for row in reviewed:
         report = reports[row['report']]
@@ -469,7 +473,7 @@ def export_evidence_register(output, originals, reports, live):
     book.save(output)
 
 
-def read_cited_pdf_pages(data, gold, diagnostics, pdf_dir):
+def read_cited_pdf_pages(data, gold, diagnostics, pdf_dir, *, sort=True):
     if pdf_dir is None:
         return {}
     import pymupdf
@@ -484,7 +488,7 @@ def read_cited_pdf_pages(data, gold, diagnostics, pdf_dir):
         if not requested[rid]:
             continue
         with pymupdf.open(pdf_dir / f'{rid}.pdf') as doc:
-            result[rid] = {n: normalized(doc[n-1].get_text(sort=True))
+            result[rid] = {n: normalized(doc[n-1].get_text(sort=sort))
                            for n in requested[rid] if 1 <= n <= len(doc)}
     return result
 
