@@ -136,7 +136,15 @@ class AutoTextReviewTests(unittest.TestCase):
             'aspects': aspects,
             'research_status': 'complete',
         }
-        return {'status': 'complete', 'packet': packet}
+        result = {'status': 'complete', 'packet': packet}
+        if verdict in {'partial', 'false'}:
+            contract = run_corpus.worker.factcheck
+            result['human_review'] = {
+                'claim_id': packet['claim_id'], 'revision': packet['revision'],
+                'packet_sha256': contract.packet_digest(packet),
+                'reviewer': 'synthetic second reviewer', 'reason': 'fixture comparison',
+                'checked_originals': True, 'decision': 'approve', 'reviewed_at': packet['checked_at']}
+        return result
 
     def test_review_claims_preserves_manual_gate_by_default(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -263,10 +271,11 @@ class AutoTextReviewTests(unittest.TestCase):
             run_corpus.PROJECT.parents[1]
             / 'outputs/iteration3-delivery/shlz-live/reports/SHLZ-2024-ОУР/claims.json'
         )
-        if not shlz_claims.is_file():
-            self.skipTest(f'Real fixture missing: {shlz_claims}')
-
-        data = json.loads(shlz_claims.read_text(encoding='utf-8'))
+        if shlz_claims.is_file():
+            data = json.loads(shlz_claims.read_text(encoding='utf-8'))
+        else:
+            fixture = HERE / 'Итерация_3/Проверки_агента/SHLZ-2024-ОУР_b0004.response.json'
+            data, _ = run_corpus.canonical_batch(json.loads(fixture.read_text(encoding='utf-8')))
         report = next(r for r in run_corpus.registry() if r['report_id'] == 'SHLZ-2024-ОУР')
         claims = data['claims']
         self.assertEqual(len(claims), 14)

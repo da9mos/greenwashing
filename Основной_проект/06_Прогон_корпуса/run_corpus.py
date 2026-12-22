@@ -23,9 +23,9 @@ else:
 
 HERE = Path(__file__).resolve().parent
 PROJECT = HERE.parent
-PLATFORM = PROJECT.parent.parents[1] / '4_итерация/ESG_платформа'
+PLATFORM = PROJECT / '05_Дополнительные_материалы/ESG_платформа'
 if not (PLATFORM / 'worker.py').exists():
-    PLATFORM = PROJECT / '05_Дополнительные_материалы/ESG_платформа'
+    PLATFORM = PROJECT.parent.parents[1] / '4_итерация/ESG_платформа'
 spec = importlib.util.spec_from_file_location('sber_existing_worker', PLATFORM / 'worker.py')
 worker = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(worker)
@@ -294,7 +294,7 @@ def verification_policy_sha256():
 def current_research_complete(case, source_review=None):
     result = case.get('result', {})
     packet = result.get('packet') or {}
-    if (result.get('status') != 'complete' or not packet
+    if (result.get('status') != 'complete' or packet.get('research_status') != 'complete'
             or case.get('verification_policy_sha256') != verification_policy_sha256()):
         return False
     review_sha = source_review['review_sha256'] if source_review else None
@@ -312,10 +312,23 @@ def current_research_complete(case, source_review=None):
         worker.factcheck.validate(packet, {
             'source_sha256': packet['source_sha256'],
             'claims': [{'id': packet['claim_id'], 'quote': packet['quote']}],
-            'required_risk_categories': list(worker.factcheck.RISK_CATEGORIES)})
+            **worker.factcheck.research_policy()})
+        worker.factcheck.require_final(packet, result.get('human_review'))
     except (ValueError, KeyError, TypeError):
         return False
     return True
+
+
+def waiting_for_review(case, source_review):
+    result = case.get('result', {})
+    if (result.get('review_status') != 'pending_review'
+            or case.get('verification_policy_sha256') != verification_policy_sha256()
+            or case.get('source_review_sha256') != (source_review or {}).get('review_sha256')):
+        return False
+    run = Path(result['research_run'])
+    packet = result['candidate']
+    return (worker.factcheck.results(run, worker.factcheck.load(run)).get(packet['claim_id']) == packet
+            and worker.factcheck.read_review(run, packet) is None)
 
 
 def research_step():
@@ -329,6 +342,7 @@ def research_step():
             if path.exists():
                 previous = worker.base.read(path)
                 if (current_research_complete(previous, source_review)
+                        or waiting_for_review(previous, source_review)
                         or (previous.get('verification_policy_sha256') == verification_policy_sha256()
                             and previous.get('source_review_sha256') == review_sha
                             and previous.get('retry_after_epoch', 0) > time.time())):
@@ -342,7 +356,9 @@ def research_step():
                           'source_sha256': report['packaged_md_sha256'], 'updated_at': now(), 'result': result,
                           'source_review_sha256': review_sha, 'source_review': source_review,
                           'verification_policy_sha256': verification_policy_sha256(),
-                          'retry_after_epoch': 0 if result.get('status') == 'complete' else time.time() + 3600})
+                          'retry_after_epoch': 0 if (result.get('status') == 'complete'
+                                                     or result.get('review_status') == 'pending_review')
+                          else time.time() + 3600})
             finished = {'state': 'research_complete' if result.get('status') == 'complete' else 'research_open',
                         'report_id': report['report_id'], 'claim_id': claim['id'], 'updated_at': now()}
             atomic(CONTROL / 'current.json', finished)

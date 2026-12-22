@@ -9,7 +9,7 @@ import os
 from pathlib import Path
 import sys
 from collections import Counter
-from datetime import datetime
+from datetime import datetime, timezone
 from urllib.parse import urldefrag
 
 SCHEMA = 'esg-factcheck-1.0'
@@ -67,6 +67,76 @@ def lock(run):
 
 
 RISK_CATEGORIES = ('rosp_enforcement', 'rost_enforcement', 'court_cases', 'media_incidents')
+STAGES = ('disclosures', 'registry', 'courts', 'regulators', 'media')
+CATEGORY_STAGE = {'court_cases': 'courts', 'rosp_enforcement': 'regulators',
+                  'rost_enforcement': 'regulators', 'media_incidents': 'media'}
+ASSURANCE = {'unspecified': 85, 'limited': 90, 'reasonable': 100}
+
+
+def research_policy():
+    return {'required_risk_categories': list(RISK_CATEGORIES),
+            'required_search_stages': list(STAGES)}
+
+
+def document(url):
+    return urldefrag(url).url.rstrip('/')
+
+
+def validate_search_path(searches, sources, complete):
+    covered, media, followed = [], set(), set()
+    previous_time = None
+    for q in searches:
+        stage = q.get('stage')
+        require(stage in (*STAGES, 'primary'), 'unknown search stage')
+        if 'category' in q:
+            require(CATEGORY_STAGE.get(q['category']) == stage, 'risk category in wrong stage')
+        when = datetime.fromisoformat(q['searched_at'].replace('Z', '+00:00'))
+        require(previous_time is None or previous_time <= when, 'searches must be chronological')
+        previous_time = when
+        if stage == 'primary':
+            mid = q.get('media_id')
+            require(mid in media, 'primary follow-up needs an earlier media source')
+            followed.add(mid)
+            continue
+        if stage == 'media':
+            media.update(q['source_ids'])
+        if q['status'] == 'completed' and stage not in covered:
+            covered.append(stage)
+    media_urls = {document(sources[mid]['url']) for mid in media}
+    for q in searches:
+        if q['stage'] == 'primary':
+            for sid in q['source_ids']:
+                source = sources[sid]
+                require(document(source['url']) not in media_urls and source['access'] != 'snippet'
+                        and source['independence'] in {'independent', 'issuer'},
+                        'media follow-up requires a distinct opened record')
+    if complete:
+        require(covered == list(STAGES), 'complete research needs all five ordered search stages')
+        require(media == followed, 'follow each media lead to the primary record or document the failed attempt')
+    return media_urls
+
+
+def assurance_score(e, sources, media_urls):
+    """Only a scoped independent assurance statement can raise the baseline."""
+    if 'assurance' not in e:
+        return 80
+    a = e['assurance']
+    require(isinstance(a, dict) and a.get('level') in ASSURANCE, 'invalid assurance level')
+    report = sources.get(a.get('source_id'))
+    source = sources[e['source_id']]
+    require(report and report['independence'] == 'independent' and report['access'] != 'snippet'
+            and report['origin_group'].strip().casefold() != source['origin_group'].strip().casefold()
+            and document(report['url']) not in media_urls
+            and document(report['url']) != document(source['url']),
+            'assurance requires a separate independent report')
+    require(nonempty(a.get('locator')) and nonempty(a.get('quote')) and a['quote'] in report['content']
+            and nonempty(a.get('scope_reason')), 'assurance needs exact quote, locator and scope reason')
+    require(all(a.get(axis) == 'matched' and e['alignment'][axis]['status'] == 'matched'
+                for axis in ('entity', 'period', 'boundary', 'metric')),
+            'assurance must cover this entity, period, boundary and metric')
+    return ASSURANCE[a['level']]
+
+
 PRIMARY_RECORD_TYPES = {
     'ownership': {'ownership_disclosure', 'company_register', 'court_decision'},
     'disclosed_quantity': {'accounting_record', 'statistical_record', 'audited_report'},
@@ -150,9 +220,13 @@ def prepare(source, run, prompt=None):
             'report_id': extraction_manifest.get('report_id'), 'md_sha256': extraction_manifest.get('source_sha256'),
             'extraction_coverage_complete': coverage_complete,
             'search_directions': ['support', 'contradiction'],
-            'required_risk_categories': list(RISK_CATEGORIES),
+            **research_policy(),
+            'primary_record_types': {k: sorted(v) for k, v in PRIMARY_RECORD_TYPES.items()},
             'instruction': 'Researcher must specify atomic aspects, entity/period/boundary, then run both search directions. This is a queue, not completed research.'}
     files = {'input.json': raw, 'plan.json': encoded(plan), 'prompt.md': prompt_bytes}
+    catalog = HERE / 'SOURCES.md'
+    if catalog.is_file():
+        files['SOURCES.md'] = catalog.read_bytes()
     run.mkdir(parents=True)
     for name, data in files.items():
         atomic(run / name, data)
@@ -176,7 +250,17 @@ def load(run):
 
 
 def validate(packet, plan):
+    evaluate(packet, plan)
+    return packet
+
+
+def evaluate(packet, plan):
     require(isinstance(packet, dict), 'packet object required')
+    strict = 'required_search_stages' in plan
+    if strict:
+        require(plan['required_search_stages'] == list(STAGES), 'unsupported search stages')
+        require(not any(key in packet for key in ('human_review', 'reliability', 'review_status')),
+                'review and reliability are computed outside the researcher packet')
     require(packet.get('schema_version') == SCHEMA, 'schema mismatch')
     require(packet.get('source_sha256') == plan['source_sha256'], 'wrong input hash')
     claim = next((c for c in plan['claims'] if c['id'] == packet.get('claim_id')), None)
@@ -250,6 +334,8 @@ def validate(packet, plan):
             if state == 'complete':
                 require(any(q['status'] == 'completed' for q in queries),
                         'completed research requires a completed search for each risk category')
+    media_urls = validate_search_path(searches, sm, state == 'complete') if strict else set()
+    scores = {}
     for e in evidence:
         require(e.get('source_id') in sm, 'unknown evidence source')
         require(nonempty(e.get('quote')) and e['quote'] in sm[e['source_id']]['content'], 'evidence quote not exact in snapshot')
@@ -260,22 +346,31 @@ def validate(packet, plan):
             a = align.get(axis, {})
             require(a.get('status') in {'matched', 'not_applicable', 'mismatch', 'unknown'} and nonempty(a.get('reason')), f'alignment {axis} missing')
         if 'evidence_basis' in e:
-            primary_record_basis(e, sm[e['source_id']], target, packet['quote'], original_url)
-    def usable(eid, relation):
+            require(primary_record_basis(e, sm[e['source_id']], target, packet['quote'], original_url),
+                    'empty primary record basis')
+        if strict:
+            scores[e['id']] = assurance_score(e, sm, media_urls)
+    def usable(eid, relation, *, decisive=True):
         e = em[eid]; s = sm[e['source_id']]
-        own_document = bool(original_url and urldefrag(s['url']).url.rstrip('/') ==
-                            urldefrag(original_url).url.rstrip('/'))
+        own_document = bool(original_url and document(s['url']) == document(original_url))
         if own_document:
             excerpt, quote = (' '.join(text.split()) for text in (e['quote'], packet['quote']))
             if excerpt in quote or quote in excerpt:
                 return False
-        fit = ((s['independence'] == 'independent' and not own_document)
-               or primary_record_basis(e, s, target, packet['quote'], original_url))
+        # Every supplied basis has already passed primary_record_basis above.
+        fit = (s['independence'] == 'independent' and not own_document) or 'evidence_basis' in e
+        if strict and decisive:
+            fit = ('evidence_basis' in e and document(s['url']) not in media_urls
+                   and s['independence'] in {'issuer', 'independent'}
+                   and e['alignment']['entity']['status'] == 'matched'
+                   and (e['evidence_basis']['claim_kind'] != 'disclosed_quantity'
+                        or all(e['alignment'][axis]['status'] == 'matched' for axis in AXES)))
         return (e['relation'] == relation and s['access'] != 'snippet' and fit
                 and all(e['alignment'][a]['status'] in {'matched', 'not_applicable'} for a in AXES))
     aspects = packet.get('aspects', [])
     require(isinstance(aspects, list) and aspects, 'atomic aspects required')
     index(aspects, 'aspect')
+    aspect_scores = {}
     for a in aspects:
         require(nonempty(a.get('proposition')) and nonempty(a.get('reason')), 'aspect proposition/reason required')
         require(a.get('status') in {'supported', 'contradicted', 'unresolved'}, 'invalid aspect status')
@@ -283,11 +378,13 @@ def validate(packet, plan):
         require(isinstance(ids, list) and len(ids) == len(set(ids)) and set(ids) <= em.keys(), 'invalid evidence links')
         if a['status'] != 'unresolved':
             rel = 'supports' if a['status'] == 'supported' else 'contradicts'
-            require(any(usable(eid, rel) for eid in ids),
-                    'decisive aspect needs independent or competent primary, non-snippet, aligned evidence')
+            decisive_ids = [eid for eid in ids if usable(eid, rel)]
+            require(decisive_ids, 'decisive aspect needs competent primary, non-snippet, aligned evidence')
+            if strict:
+                aspect_scores[a['id']] = max(scores[eid] for eid in decisive_ids)
             opposite = 'contradicts' if rel == 'supports' else 'supports'
             # Preserve all relevant evidence. Contradictions cannot disappear through selective aspect links.
-            conflicts = [eid for eid in ids if usable(eid, opposite)]
+            conflicts = [eid for eid in ids if usable(eid, opposite, decisive=False)]
             if conflicts:
                 require(nonempty(a.get('conflict_resolution')), 'conflicting evidence requires adjudication rationale')
     used = {eid for a in aspects for eid in a['evidence_ids']}
@@ -315,7 +412,10 @@ def validate(packet, plan):
         require(nonempty(target.get('due_date')) and nonempty(target.get('deadline_basis')), 'fulfillment deadline required')
         due = datetime.fromisoformat(target['due_date']).date()
         require(due <= datetime.fromisoformat(packet['checked_at'].replace('Z', '+00:00')).date(), 'promise not yet due; no failure verdict')
-    return packet
+    if not strict:
+        return None
+    return {'by_aspect': aspect_scores,
+            'score': min(aspect_scores.values()) if verdict in {'true', 'false', 'partial'} else None}
 
 
 def results(run, plan):
@@ -348,54 +448,169 @@ def ingest(run, response):
         return {'accepted': cid, 'revision': packet['revision']}
 
 
-def queue(run):
-    plan = load(run); done = results(run, plan)
-    return [{'claim_id': c['id'], 'quote': c['quote'], 'original': c['original'],
-             'research_status': done.get(c['id'], {}).get('research_status', 'not_researched'),
-             'next_revision': done.get(c['id'], {}).get('revision', 0)+1}
-            for c in plan['claims'] if done.get(c['id'], {}).get('research_status') != 'complete']
+def needs_review(packet):
+    return (packet['research_status'] == 'complete'
+            and any(e['relation'] == 'contradicts' for e in packet['evidence']))
+
+
+def review_path(run, packet):
+    return Path(run) / 'reviews' / f"{packet['claim_id']}.r{packet['revision']:06}.json"
+
+
+def packet_digest(packet):
+    return digest(json.dumps(packet, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode())
+
+
+def validate_review(packet, decision):
+    require(isinstance(decision, dict) and decision.get('decision') in ('approve', 'return'),
+            'manual review required')
+    require(decision.get('packet_sha256') == packet_digest(packet)
+            and decision.get('revision') == packet['revision']
+            and decision.get('claim_id') == packet['claim_id'], 'review belongs to another revision')
+    require(nonempty(decision.get('reviewer')) and
+            decision['reviewer'].strip().casefold() != packet['reviewer'].strip().casefold()
+            and nonempty(decision.get('reason')), 'separate reviewer and reason required')
+    timestamp(decision.get('reviewed_at'))
+    require(decision['decision'] == 'return' or decision.get('checked_originals') is True,
+            'confirm manual comparison of original claim and primary records')
+
+
+def require_final(packet, decision):
+    if needs_review(packet):
+        validate_review(packet, decision)
+        require(decision['decision'] == 'approve', 'returned for revision')
+
+
+def read_review(run, packet):
+    path = review_path(run, packet)
+    if not path.exists():
+        return None
+    raw = path.read_bytes()
+    require(digest(raw) == path.with_suffix('.sha256').read_text(), 'changed human review')
+    decision = json.loads(raw)
+    validate_review(packet, decision)
+    return decision
+
+
+def review(run, claim_id, revision, reviewer, decision, reason, checked_originals=False):
+    with lock(run):
+        plan = load(run)
+        packet = results(run, plan).get(claim_id)
+        require(packet and packet['revision'] == revision, 'review must target latest revision')
+        require('required_search_stages' in plan and needs_review(packet), 'no review requested')
+        path = review_path(run, packet)
+        require(not path.exists(), 'revision already reviewed')
+        record = {'claim_id': claim_id, 'revision': revision, 'packet_sha256': packet_digest(packet),
+                  'reviewer': reviewer, 'decision': decision, 'reason': reason,
+                  'checked_originals': checked_originals, 'reviewed_at': datetime.now(timezone.utc).isoformat()}
+        validate_review(packet, record)
+        raw = encoded(record)
+        atomic(path.with_suffix('.sha256'), digest(raw).encode())
+        atomic(path, raw)
+        return record
+
+
+def disposition(run, plan, packet):
+    if not packet:
+        return 'not_researched', None
+    if 'required_search_stages' not in plan or not needs_review(packet):
+        return packet['research_status'], None
+    decision = read_review(run, packet)
+    if decision is None:
+        return 'pending_review', None
+    return ('complete' if decision['decision'] == 'approve' else 'returned'), decision
+
+
+def queue(run, manual=False):
+    plan = load(run)
+    done = results(run, plan)
+    rows = []
+    for c in plan['claims']:
+        packet = done.get(c['id'])
+        state, decision = disposition(run, plan, packet)
+        if state == 'complete' or (state == 'pending_review') != manual:
+            continue
+        row = {'claim_id': c['id'], 'quote': c['quote'], 'original': c['original'], 'research_status': state}
+        if manual:
+            row.update(revision=packet['revision'], candidate=packet)
+        else:
+            row['next_revision'] = (packet or {}).get('revision', 0) + 1
+            if decision:
+                row['return_reason'] = decision['reason']
+        rows.append(row)
+    return rows
+
+
+def export_row(run, plan, claim, packet):
+    state, decision = disposition(run, plan, packet)
+    row = {**claim, 'assessment': packet, 'research_status': state}
+    if decision:
+        row['human_review'] = decision
+    if state in {'pending_review', 'returned'}:
+        row.update(assessment=None, candidate=packet)
+    if state == 'complete' and 'required_search_stages' in plan:
+        row['reliability'] = evaluate(packet, plan)
+    return row
 
 
 def export(run, output, allow_partial=False):
     with lock(run):
         plan = load(run); done = results(run, plan)
-        pending = [c['id'] for c in plan['claims'] if done.get(c['id'], {}).get('research_status') != 'complete']
+        rows = [export_row(run, plan, c, done.get(c['id'])) for c in plan['claims']]
+        pending = [r for r in rows if r['research_status'] != 'complete']
         require(not pending or allow_partial, 'unresearched/unfinished rows; use --allow-partial for explicit draft')
         target = Path(str(output) + ('_draft' if pending else ''))
         require(not target.exists(), 'export output exists')
-        rows = [{**c, 'assessment': done.get(c['id']),
-                 'research_status': done.get(c['id'], {}).get('research_status', 'not_researched')}
-                for c in plan['claims']]
         summary = {'schema_version': SCHEMA, 'status': 'partial' if pending else 'research_complete',
                    'total': len(rows), 'unfinished': len(pending),
                    'report_id': plan.get('report_id'), 'md_sha256': plan.get('md_sha256'),
                    'extraction_coverage_complete': plan.get('extraction_coverage_complete', False),
-                   'verdict_counts': dict(Counter(r['assessment']['verdict'] if r['assessment'] else 'not_researched' for r in rows)),
+                   'verdict_counts': dict(Counter(r['assessment']['verdict'] if r['assessment'] else r['research_status'] for r in rows)),
                    'limitation': 'Structural/provenance checks only. Reviewer judgments of independence, alignment, aspect completeness and truth are not mechanically proven. Research completion is not factual certainty or proof of greenwashing.'}
+        strict = 'required_search_stages' in plan
+        if strict:
+            summary['pending_review'] = sum(r['research_status'] == 'pending_review' for r in pending)
         target.mkdir(parents=True)
         atomic(target / 'claims.json', encoded({'claims': rows}))
         atomic(target / 'summary.json', encoded(summary))
         with (target / 'claims.csv').open('w', encoding='utf-8-sig', newline='') as f:
-            w = csv.writer(f, delimiter=';'); w.writerow(['id','source_id','page','type','block','quote','research_status','verdict','reason','sources'])
+            w = csv.writer(f, delimiter=';')
+            extra = ['reliability', 'human_reviewer'] if strict else []
+            w.writerow(['id','source_id','page','type','block','quote','research_status','verdict','reason','sources', *extra])
             for r in rows:
                 a = r['assessment'] or {}; o = r['original']
-                srcs = a.get('sources') or []
+                srcs = (a or r.get('candidate', {})).get('sources') or []
+                note = {'pending_review': 'Нужна ручная сверка с оригиналами',
+                        'returned': 'Возвращено на доработку'}.get(r['research_status'], 'Поиск ещё не выполнен')
                 sources_cell = ' | '.join(f"{s.get('publisher','')}: {s.get('url','')}".strip(' :') for s in srcs)
-                w.writerow([r['id'],r['source_id'],o.get('page',o.get('pdf_page','')),o.get('type',o.get('claim_type','')),o.get('block',''),r['quote'],r['research_status'],a.get('verdict','not_researched'),a.get('reason','Поиск ещё не выполнен'),sources_cell])
+                quality = [r.get('reliability', {}).get('score'), r.get('human_review', {}).get('reviewer')]
+                w.writerow([r['id'],r['source_id'],o.get('page',o.get('pdf_page','')),o.get('type',o.get('claim_type','')),o.get('block',''),r['quote'],r['research_status'],a.get('verdict',r['research_status']),a.get('reason',note),sources_cell,
+                            *(quality if strict else [])])
         return {'output': str(target), **summary}
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__); sub = ap.add_subparsers(dest='command', required=True)
     p = sub.add_parser('prepare'); p.add_argument('source'); p.add_argument('run'); p.add_argument('--prompt')
-    for name in ('next','check'):
+    p = sub.add_parser('review')
+    p.add_argument('run')
+    p.add_argument('claim_id')
+    p.add_argument('--revision', type=int, required=True)
+    p.add_argument('--reviewer', required=True)
+    p.add_argument('--decision', choices=('approve', 'return'), required=True)
+    p.add_argument('--reason', required=True)
+    p.add_argument('--checked-originals', action='store_true')
+    for name in ('next','check','pending'):
         p = sub.add_parser(name); p.add_argument('run')
     p = sub.add_parser('ingest'); p.add_argument('run'); p.add_argument('response')
     p = sub.add_parser('export'); p.add_argument('run'); p.add_argument('output'); p.add_argument('--allow-partial',action='store_true')
     args = ap.parse_args()
     try:
         if args.command == 'prepare': result = prepare(args.source,args.run,args.prompt)
-        elif args.command == 'next': result = queue(args.run)
+        elif args.command in ('next', 'pending'): result = queue(args.run, args.command == 'pending')
+        elif args.command == 'review':
+            result = review(args.run, args.claim_id, args.revision, args.reviewer, args.decision,
+                            args.reason, args.checked_originals)
         elif args.command == 'check':
             plan = load(args.run); result = {'valid_checkpoints':len(results(args.run,plan)), 'total':len(plan['claims'])}
         elif args.command == 'ingest': result = ingest(args.run,args.response)

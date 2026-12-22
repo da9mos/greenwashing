@@ -35,7 +35,8 @@
       "source_ids": [
         "s1"
       ],
-      "outcome_note": "synthetic hit"
+      "outcome_note": "synthetic hit",
+      "stage": "disclosures"
     },
     {
       "id": "q2",
@@ -46,54 +47,59 @@
       "searched_at": "2026-11-19T08:01:00+05:00",
       "status": "completed",
       "source_ids": [],
-      "outcome_note": "synthetic zero hits"
+      "outcome_note": "synthetic zero hits",
+      "stage": "registry"
     },
     {
-      "id": "fixture-rosp_enforcement",
-      "query": "SYNTHETIC UNIT FIXTURE rosp_enforcement",
+      "id": "fixture-court_cases",
+      "query": "synthetic category query court_cases",
       "direction": "support",
       "tool": "fixture",
       "tool_ref": "fixture:q1",
-      "searched_at": "2026-11-19T08:00:00+05:00",
+      "searched_at": "2026-11-19T08:01:00+05:00",
       "status": "completed",
       "source_ids": [],
-      "outcome_note": "Synthetic zero results; not live research",
+      "outcome_note": "synthetic hit",
+      "stage": "courts",
+      "category": "court_cases"
+    },
+    {
+      "id": "fixture-rosp_enforcement",
+      "query": "synthetic category query rosp_enforcement",
+      "direction": "support",
+      "tool": "fixture",
+      "tool_ref": "fixture:q1",
+      "searched_at": "2026-11-19T08:01:00+05:00",
+      "status": "completed",
+      "source_ids": [],
+      "outcome_note": "synthetic hit",
+      "stage": "regulators",
       "category": "rosp_enforcement"
     },
     {
       "id": "fixture-rost_enforcement",
-      "query": "SYNTHETIC UNIT FIXTURE rost_enforcement",
+      "query": "synthetic category query rost_enforcement",
       "direction": "support",
       "tool": "fixture",
       "tool_ref": "fixture:q1",
-      "searched_at": "2026-11-19T08:00:00+05:00",
+      "searched_at": "2026-11-19T08:01:00+05:00",
       "status": "completed",
       "source_ids": [],
-      "outcome_note": "Synthetic zero results; not live research",
+      "outcome_note": "synthetic hit",
+      "stage": "regulators",
       "category": "rost_enforcement"
     },
     {
-      "id": "fixture-court_cases",
-      "query": "SYNTHETIC UNIT FIXTURE court_cases",
-      "direction": "support",
-      "tool": "fixture",
-      "tool_ref": "fixture:q1",
-      "searched_at": "2026-11-19T08:00:00+05:00",
-      "status": "completed",
-      "source_ids": [],
-      "outcome_note": "Synthetic zero results; not live research",
-      "category": "court_cases"
-    },
-    {
       "id": "fixture-media_incidents",
-      "query": "SYNTHETIC UNIT FIXTURE media_incidents",
+      "query": "synthetic category query media_incidents",
       "direction": "support",
       "tool": "fixture",
       "tool_ref": "fixture:q1",
-      "searched_at": "2026-11-19T08:00:00+05:00",
+      "searched_at": "2026-11-19T08:01:00+05:00",
       "status": "completed",
       "source_ids": [],
-      "outcome_note": "Synthetic zero results; not live research",
+      "outcome_note": "synthetic hit",
+      "stage": "media",
       "category": "media_incidents"
     }
   ],
@@ -143,6 +149,19 @@
           "status": "matched",
           "reason": "synthetic exact match"
         }
+      },
+      "evidence_basis": {
+        "kind": "authoritative_primary",
+        "claim_kind": "disclosed_quantity",
+        "record_type": "statistical_record",
+        "competence": "Synthetic lab measurement",
+        "why_sufficient": "Synthetic protocol records the metric directly",
+        "source_locator": "fixture paragraph1",
+        "statement_scope": "one plant in 2023",
+        "record_id": "synthetic lab protocol 1",
+        "source_url": "https://example.org/synthetic",
+        "reviewed_record": true,
+        "not_circular": true
       }
     }
   ],
@@ -159,29 +178,29 @@
   ],
   "risk_checks": [
     {
-      "category": "rosp_enforcement",
+      "category": "court_cases",
       "search_indexes": [
         2
       ],
-      "finding": "Synthetic unit fixture only",
+      "finding": "synthetic fixture only",
+      "entity_scope": "Test Co",
+      "period_scope": "2023"
+    },
+    {
+      "category": "rosp_enforcement",
+      "search_indexes": [
+        3
+      ],
+      "finding": "synthetic fixture only",
       "entity_scope": "Test Co",
       "period_scope": "2023"
     },
     {
       "category": "rost_enforcement",
       "search_indexes": [
-        3
-      ],
-      "finding": "Synthetic unit fixture only",
-      "entity_scope": "Test Co",
-      "period_scope": "2023"
-    },
-    {
-      "category": "court_cases",
-      "search_indexes": [
         4
       ],
-      "finding": "Synthetic unit fixture only",
+      "finding": "synthetic fixture only",
       "entity_scope": "Test Co",
       "period_scope": "2023"
     },
@@ -190,7 +209,7 @@
       "search_indexes": [
         5
       ],
-      "finding": "Synthetic unit fixture only",
+      "finding": "synthetic fixture only",
       "entity_scope": "Test Co",
       "period_scope": "2023"
     }

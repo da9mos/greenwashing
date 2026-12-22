@@ -32,12 +32,22 @@ def response(plan):
                          'alignment':{k:{'status':'matched','reason':'synthetic exact match'} for k in f.AXES}}],
             'aspects':[{'id':'a1','proposition':'10 tonnes','status':'supported','evidence_ids':['e1'],'reason':'fixture'}]}
 
+    packet['searches'][0]['stage'] = 'disclosures'
+    packet['searches'][1]['stage'] = 'registry'
+    packet['evidence'][0]['evidence_basis'] = {
+        'kind': 'authoritative_primary', 'claim_kind': 'disclosed_quantity',
+        'record_type': 'statistical_record', 'competence': 'Synthetic lab measurement',
+        'why_sufficient': 'Synthetic protocol records the metric directly',
+        'source_locator': 'fixture paragraph1', 'statement_scope': 'one plant in 2023',
+        'record_id': 'synthetic lab protocol 1', 'source_url': packet['sources'][0]['url'],
+        'reviewed_record': True, 'not_circular': True}
     packet['risk_checks'] = []
-    for category in f.RISK_CATEGORIES:
+    for category in f.CATEGORY_STAGE:
         i = len(packet['searches'])
         q = copy.deepcopy(packet['searches'][0])
         q.update(id='fixture-' + category, query='synthetic category query ' + category,
-                 category=category, source_ids=[], direction='support')
+                 category=category, stage=f.CATEGORY_STAGE[category], source_ids=[], direction='support',
+                 searched_at=packet['searches'][1]['searched_at'])
         packet['searches'].append(q)
         packet['risk_checks'].append({'category': category, 'search_indexes': [i],
                                      'finding': 'synthetic fixture only', 'entity_scope': 'Test Co', 'period_scope': '2023'})
@@ -73,7 +83,8 @@ class Tests(unittest.TestCase):
         source = self.p['sources'][0]
         self.plan['claims'][0]['original']['source_url'] = source['url'] + '#page=1'
         source['url'] += '#page=2'
-        with self.assertRaisesRegex(ValueError, 'decisive aspect'):
+        self.p['evidence'][0]['evidence_basis']['source_url'] = source['url']
+        with self.assertRaisesRegex(ValueError, 'distinct underlying|decisive aspect'):
             f.validate(self.p, self.plan)
 
     def test_partial_extraction_manifest_cannot_certify_complete_coverage(self):
@@ -96,7 +107,13 @@ class Tests(unittest.TestCase):
         p2=copy.deepcopy(self.p);p2.update(claim_id='C000002',quote='Pending second claim',verdict='not_verifiable')
         p2['target']['assessment_object']='principle'
         p2['aspects']=[{'id':'a1','proposition':'not operationalized','status':'unresolved','evidence_ids':['e1','e2'],'reason':'fixture'}]
+        for e in p2['evidence']:
+            e.pop('evidence_basis')
+            e['relation'] = 'context'
         self.ingest(p2)
+        with self.assertRaises(ValueError):
+            f.export(self.run, self.root/'complete')
+        f.review(self.run, 'C000001', 1, 'fixture reviewer', 'approve', 'synthetic comparison', True)
         result=f.export(self.run,self.root/'complete')
         self.assertEqual(result['status'],'research_complete')
         self.assertEqual(result['verdict_counts']['partial'],1)

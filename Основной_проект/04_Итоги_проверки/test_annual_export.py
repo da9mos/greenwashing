@@ -48,6 +48,15 @@ class AnnualExportTests(unittest.TestCase):
         self.record.pop('presentation')
         with self.assertRaises(ValueError):e.display(self.record,self.report,1,require_presentation=True)
 
+    def test_negative_verdict_without_review_cannot_enter_annual_report(self):
+        assessment = self.record['assessment']
+        assessment['verdict'] = 'false'
+        assessment['aspects'][0]['status'] = 'contradicted'
+        assessment['evidence'][0]['relation'] = 'contradicts'
+        self.record['presentation']['assessed_quote_complete'] = True
+        with self.assertRaisesRegex(ValueError, 'manual review'):
+            e.display(self.record, self.report, 1, require_presentation=True)
+
     def test_true_on_one_atom_cannot_label_a_larger_unchecked_context(self):
         self.record['assessment']['verdict']='true'
         self.record['assessment']['aspects'][0]['status']='supported'

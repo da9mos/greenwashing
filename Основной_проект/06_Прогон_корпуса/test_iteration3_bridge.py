@@ -277,6 +277,33 @@ class Iteration3BridgeTests(unittest.TestCase):
         self.assertEqual(practice_res["label"], "not_researched")
         self.assertTrue(practice_res["needs_web_search"])
 
+    def test_worker_pending_review_is_not_a_partial_verdict_or_another_search(self):
+        wf = {"status": "partial", "review_status": "pending_review", "candidate": {"verdict": "false"}}
+        result = iteration3_bridge.evaluate_claim_hybrid({"claim_id": "fixture"}, web_factcheck={"result": wf})
+        self.assertEqual(result["source_layer"], "manual_review")
+        self.assertFalse(result["needs_web_search"])
+        self.assertEqual(iteration3_bridge.to_acceptance_prediction(result)["raw_status"], "pending_review")
+        local = iteration3_bridge.evaluate_claim_hybrid({"claim_id": "fixture"}, web_factcheck=wf,
+                                                        dynamics={"fixture": {"status": "missed"}})
+        self.assertEqual(local["source_layer"], "manual_review")
+
+    def test_completed_worker_packet_requires_review_before_classification(self):
+        fixture = HERE.parent / "03_Фактчекинг/Агент/examples/synthetic_response.json"
+        packet = json.loads(fixture.read_text(encoding="utf-8"))
+        packet["verdict"] = "false"
+        packet["aspects"][0]["status"] = "contradicted"
+        packet["evidence"][0]["relation"] = "contradicts"
+        result = {"status": "complete", "packet": packet}
+        claim = {"claim_id": "demo", "statement": packet["quote"]}
+        with self.assertRaisesRegex(ValueError, "manual review"):
+            iteration3_bridge.evaluate_claim_hybrid(claim, web_factcheck=result)
+        result["human_review"] = {
+            "decision": "approve", "checked_originals": True, "reviewed_at": packet["checked_at"],
+            "reviewer": "fixture-human", "reason": "synthetic", "revision": 1,
+            "claim_id": packet["claim_id"], "packet_sha256": iteration3_bridge._fact_contract().packet_digest(packet)}
+        verified = iteration3_bridge.evaluate_claim_hybrid(claim, web_factcheck=result)
+        self.assertEqual(verified["label"], "contradicted")
+
     def test_web_factcheck_priority_and_mapping(self):
         decl = {"claim_id": "C-DECL", "type": "декларация", "quantitative": False}
         non_decl = {"claim_id": "C-RES", "type": "результат", "quantitative": True}

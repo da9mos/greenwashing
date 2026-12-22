@@ -1,0 +1,45 @@
+{
+  "reports": 92,
+  "pdfs_opened": 92,
+  "pages": 14731,
+  "companies": 30,
+  "claims": 974,
+  "claim_statuses": {
+    "Сверить цитату в PDF": 376,
+    "Внешняя проверка открыта": 807,
+    "Найдена в Markdown на указанной странице": 589,
+    "Общая декларация": 138,
+    "Найдена в текстовом слое PDF на указанной странице": 9,
+    "Подтверждено в архиве": 9,
+    "Недостаточно данных": 17,
+    "Срок впереди": 1,
+    "Расхождение в архиве — к ручной сверке": 2
+  },
+  "goals": {
+    "Требует проверки": 44,
+    "Порог достигнут": 1,
+    "Порог не достигнут — к сверке": 1,
+    "Цель или база изменены": 3
+  },
+  "interyear_comparisons": 6,
+  "event_candidates": 15,
+  "restatement_candidate_pages": 248,
+  "pilot_replay": {
+    "total_claims": 295,
+    "closed_locally": 12,
+    "closed_by_web_factcheck": 48,
+    "declarative_filtered": 38,
+    "needs_web_search": 197,
+    "pdf_raster_required": 3,
+    "by_label": {
+      "contradicted": 5,
+      "declarative": 38,
+      "insufficient_evidence": 24,
+      "not_due": 3,
+      "not_researched": 197,
+      "supported": 28
+    }
+  },
+  "benchmark_rows": 150,
+  "benchmark_method": "model_annotation"
+}

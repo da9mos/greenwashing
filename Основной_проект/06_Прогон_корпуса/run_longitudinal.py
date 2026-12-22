@@ -1,0 +1,377 @@
+"""Verify the registered corpus and build company books from recorded evidence."""
+import argparse
+from collections import Counter, defaultdict
+import csv
+import json
+from pathlib import Path
+import sys
+from urllib.parse import urldefrag, urlsplit
+
+from openpyxl import Workbook, load_workbook
+from openpyxl.styles import Alignment, Font, PatternFill
+from openpyxl.utils import get_column_letter
+
+PROJECT = Path(__file__).resolve().parents[1]
+HERE = Path(__file__).resolve().parent
+PILOT = HERE / 'Итерация_3/Пилот_9_компаний'
+GOLD = HERE / 'Итерация_3/Оценка_эталона_150/gold_150_v2.csv'
+sys.path.insert(0, str(PROJECT / '03_Фактчекинг/Агент'))
+from longitudinal import (attainment, compare_disclosures, normalized, page_numbers, page_match,
+                          report_structure, restatement_candidates, screen_event)
+
+STATUSES = {
+    'supported': 'Подтверждено в архиве',
+    'contradicted': 'Расхождение в архиве — к ручной сверке',
+    'partial': 'Частичное соответствие — к сверке',
+    'insufficient_evidence': 'Недостаточно данных',
+    'not_verifiable': 'Нужен проверяемый критерий',
+    'not_due': 'Срок впереди',
+    'not_researched': 'Внешняя проверка открыта',
+    'declarative': 'Общая декларация',
+}
+
+
+def read_json(path):
+    return json.loads(path.read_text(encoding='utf-8-sig'))
+
+
+def csv_rows(path):
+    with path.open(encoding='utf-8-sig', newline='') as file:
+        return list(csv.DictReader(file, delimiter=';'))
+
+
+def sheets(workbook):
+    return {sheet['name']: [dict(zip(sheet['headers'], row)) for row in sheet['rows']]
+            for sheet in read_json(workbook)['sheets']}
+
+
+def pdf_link(url, page):
+    return f'{urldefrag(url).url}#page={page}' if page else url
+
+
+def substantial_url(value):
+    scheme = urlsplit(value)
+    return scheme.scheme in ('https', 'http') and bool(scheme.netloc)
+
+
+class ReportBook:
+    def __init__(self):
+        self.book = Workbook()
+        self.book.remove(self.book.active)
+
+    def table(self, title, columns, widths, rows):
+        sheet = self.book.create_sheet(title)
+        sheet.append(columns)
+        for cell in sheet[1]:
+            cell.fill = PatternFill('solid', fgColor='244466')
+            cell.font = Font(name='Arial', bold=True, color='FFFFFF')
+            cell.alignment = Alignment(wrap_text=True, vertical='center')
+        for index, width in enumerate(widths, 1):
+            sheet.column_dimensions[get_column_letter(index)].width = width
+        sheet.row_dimensions[1].height = 32
+        for row in rows:
+            sheet.append([value[0] if isinstance(value, tuple) else value for value in row])
+            cells = sheet[sheet.max_row]
+            lines = 1
+            for index, (cell, value) in enumerate(zip(cells, row)):
+                if isinstance(cell.value, str):
+                    cell.data_type = 's'
+                cell.font = Font(name='Arial', size=10, color='17283A')
+                cell.alignment = Alignment(vertical='top', wrap_text=True)
+                if sheet.max_row % 2 == 0:
+                    cell.fill = PatternFill('solid', fgColor='F0F5FA')
+                if isinstance(value, tuple) and substantial_url(value[1]):
+                    cell.hyperlink = value[1]
+                    cell.font = Font(name='Arial', size=10, color='0563C1', underline='single')
+                if cell.value is not None:
+                    lines = max(lines, sum(1 + len(line) // max(6, int(widths[index] * 0.87))
+                                           for line in str(cell.value).splitlines()))
+            sheet.row_dimensions[sheet.max_row].height = min(400, max(22, lines * 15 + 6))
+        sheet.freeze_panes = 'A2'
+        sheet.auto_filter.ref = sheet.dimensions
+        sheet.sheet_view.showGridLines = False
+        return sheet
+
+    def save(self, path):
+        self.book.save(path)
+
+
+def audit_reports(reports, out, pdf_dir):
+    by_id, pages_by_id, diagnostics = {}, {}, []
+    for report in reports:
+        rid = report['report_id']
+        if rid in by_id:
+            raise ValueError(f'Duplicate report {rid}')
+        diag, pages = report_structure(report, PROJECT / report['repository_path'],
+                                       pdf_dir / f'{rid}.pdf' if pdf_dir else None)
+        by_id[rid], pages_by_id[rid] = report, pages
+        diagnostics.append(diag)
+    with (out / 'Структура_отчётов.csv').open('w', encoding='utf-8-sig', newline='') as file:
+        writer = csv.DictWriter(file, fieldnames=diagnostics[0], delimiter=';', lineterminator='\n')
+        writer.writeheader()
+        writer.writerows(diagnostics)
+    failed = [r['report_id'] for r in diagnostics if any(value is False for value in r.values())]
+    if failed:
+        raise ValueError(f'Failed report structure check: {failed}')
+    return by_id, pages_by_id, diagnostics
+
+
+def pilot_predictions():
+    from iteration3_bridge import (evaluate_claims_batch, load_claim_fact_links,
+                                   load_dynamics_verdicts, load_external_facts)
+    sys.path.insert(0, str(PILOT))
+    import build_scorecards as pilot
+    rows = pilot.load_claims()
+    verdicts, stats = evaluate_claims_batch(
+        rows, external_facts=load_external_facts(PILOT / 'external_facts.csv'),
+        claim_links=load_claim_fact_links(PILOT / 'claim_fact_links.csv'),
+        dynamics=load_dynamics_verdicts(PILOT / 'dynamics.csv'), web_factchecks=pilot.load_web_factchecks())
+    return {row['id']: (row, verdict) for row, verdict in zip(rows, verdicts)}, stats
+
+
+def claim_rows(claims, reports, pages, pilot, pdf_pages):
+    output = defaultdict(list)
+    counts = Counter()
+    seen = set()
+    for claim in claims:
+        cid = claim['Заявление ID']
+        if cid in seen:
+            raise ValueError(f'Duplicate claim {cid}')
+        seen.add(cid)
+        rid = claim['Отчёт']
+        report = reports[rid]
+        company, year = claim['Компания'], str(claim['Год'])
+        if company != report['company_id'] or year != report['year']:
+            raise ValueError(f'Report mismatch for {cid}')
+        quote = claim['Точная цитата']
+        page = page_match(pages[rid], claim['Страница'], quote)
+        source = 'Markdown'
+        if page is None:
+            page = page_match(pdf_pages.get(rid, {}), claim['Страница'], quote)
+            source = 'текстовом слое PDF'
+        quote_status = f'Найдена в {source} на указанной странице' if page else 'Сверить цитату в PDF'
+        counts[quote_status] += 1
+        status = 'Общая декларация' if claim['Проверка утверждения'] == 'нет операционального критерия' else STATUSES['not_researched']
+        reason, proof_link = 'Требуется проверка первичных сведений.', ('', '')
+        if status == 'Общая декларация':
+            reason = 'Исходный отбор не выделил измеримый критерий.'
+        if cid in pilot:
+            old, result = pilot[cid]
+            if page and old['report_id'] == rid and old['statement'].strip() == quote.strip():
+                status = STATUSES[result['label']]
+                if result['label'] != 'not_researched':
+                    reason = result['reason']
+                    source = next(iter(result.get('evidence', [])), {})
+                    proof_link = ('Открыть свидетельство', source['source']) if substantial_url(source.get('source', '')) else ('', '')
+        counts[status] += 1
+        output[company, year].append((quote, claim['Тип'], claim['Блок'], status, reason, quote_status,
+                                      (f"{rid}, с. {claim['Страница']}", pdf_link(report['pdf_source_url'], page)),
+                                      proof_link))
+    return output, counts
+
+
+def observations(data, reports, pages, pdf_pages):
+    observed = defaultdict(list)
+    for item in data['Новые доказательства']:
+        if item['Заменено проверкой'] or item['Сопоставимо'] != 'Да' or not item['Год']:
+            continue
+        rid = item['Отчёт']
+        if rid not in reports or item['Компания'] != reports[rid]['company_id']:
+            continue
+        page = page_match(pages[rid], item['Страница'], item['Точная цитата'])
+        if page is None:
+            page = page_match(pdf_pages.get(rid, {}), item['Страница'], item['Точная цитата'])
+        observed[item['Цель ID']].append({
+            'period': int(item['Год']), 'report_year': int(reports[rid]['year']),
+            'value': item['Найденное значение'], 'page': page, 'comparable': True,
+            'link': pdf_link(reports[rid]['pdf_source_url'], page), 'report': rid})
+    return observed
+
+
+def goal_rows(data, reports, pages, pdf_pages):
+    observed = observations(data, reports, pages, pdf_pages)
+    for sample in read_json(HERE / 'Итерация_3/Контроль_целей.json'):
+        rid, page = sample['report'], sample['page']
+        orig, original_page = sample['original_report'], sample['original_page']
+        if not (page_match(pages[rid], page, sample['excerpt'])
+                and page_match(pages[orig], original_page, sample['original_excerpt'])):
+            raise ValueError(f'Cannot locate goal and result for {sample["goal_id"]}')
+        observed[sample['goal_id']].append({
+            'period': sample['period'], 'report_year': int(reports[rid]['year']), 'value': sample['value'],
+            'page': page, 'comparable': True, 'link': pdf_link(reports[rid]['pdf_source_url'], page),
+            'report': rid})
+
+    revisions = {row['Цель ID']: row for row in data['Сопоставления']}
+    goals, differences = defaultdict(list), defaultdict(list)
+    counts = Counter()
+    for item in data['Динамика']:
+        gid, company = item['Цель ID'], item['Компания']
+        historical = revisions[gid]
+        scope, metric = historical['Периметр'], item['Показатель']
+        deadline = int(item['Срок'])
+        entries = observed[gid]
+        matches = [{**r, 'entity': company, 'metric': metric, 'unit': item['Единица'],
+                    'boundary': scope, 'method': historical['Правило'], 'baseline': historical['База']}
+                   for r in entries]
+        for first, second, status in compare_disclosures(matches):
+            differences[company].append((metric, str(first['period']), scope, first['value'], second['value'],
+                                         status, (first['report'], first['link']), (second['report'], second['link'])))
+        revised = historical['После проверки v3'] in {'изменена', 'несопоставимая база'}
+        goal = dict(deadline=deadline, revised=revised, unit=item['Единица'],
+                    target=item['Цель'], operator=item['Правило сравнения'])
+        status, hit, reason = attainment(goal, entries, 2025)
+        counts[status] += 1
+        goals[company].append((metric, f"{goal['operator']} {goal['target']} {goal['unit']}",
+                               str(deadline), scope, status, reason,
+                               (f"{hit['report']}, с. {hit['page']}", hit['link']) if hit else ('', ''),
+                               ('Отчёт цели', item['Отчёт цели']), historical['Вывод и исправления']))
+    reviewed = read_json(HERE / 'Итерация_3/Межгодовые_наблюдения.json')
+    for row in reviewed:
+        report = reports[row['report']]
+        row['link'] = pdf_link(report['pdf_source_url'], row['page'])
+        if not page_match(pages[row['report']], row['page'], row['row_excerpt']):
+            raise ValueError(f'Missing metric row {row["report"]} p.{row["page"]}')
+        if not page_match(pages[row['report']], row['page'], row['year_header']):
+            raise ValueError(f'Missing years header {row["report"]} p.{row["page"]}')
+    for first, second, status in compare_disclosures(reviewed):
+        differences[first['entity']].append((first['metric'], str(first['period']), first['boundary'],
+            first['value'], second['value'], status, (f"{first['report']}, с. {first['page']}", first['link']),
+            (f"{second['report']}, с. {second['page']}", second['link'])))
+    return goals, differences, counts
+
+
+def event_rows(events, data, reports, pages):
+    groups = defaultdict(list)
+    for report in reports.values():
+        groups[report['company_id'], report['year']].append((report['report_id'], pages[report['report_id']]))
+    rows = defaultdict(list)
+    for event in events:
+        company, year = event['company'], event['date'][:4]
+        status, hits = screen_event(event, groups[company, year])
+        refs = ', '.join(f'{rid}, с. {page}' for rid, page in hits)
+        rows[company].append((event['date'], event['event'], event['materiality'], status,
+                              refs, ('Документ ведомства', event['url'])))
+    for event in data['Внешние факты']:
+        company = event['Компания']
+        rows[company].append((event['Дата события'], event['Содержание'], event['Ограничения'],
+                              'Архивное свидетельство — требуется оценка раскрытия', '',
+                              ('Архивный источник', event['Источник'])))
+    return rows
+
+
+def emit_company(output, company, reports, claims, goals, differences, events, restatements):
+    book = ReportBook()
+    years = ('2023', '2024', '2025')
+    company_reports = [r for r in reports.values() if r['company_id'] == company]
+    book.table('Сводка', ('Показатель', 'Значение'), (35, 85),
+               [('Компания', company_reports[0]['company']),
+                ('Отчётов в реестре', len(company_reports)),
+                ('Заявлений', sum(len(claims[company, year]) for year in years)),
+                ('Целей с данными для разбора', len(goals[company])),
+                ('Границы проверки', 'Структура всех отчётов и цитаты проверены автоматически. '
+                 'По каждому заявлению указан отдельный статус внешней проверки. '
+                 'Данные по событиям отражают найденные свидетельства и открытые проверки.')])
+    for year in years:
+        book.table(year, ('№', 'Заявление', 'Тип заявления', 'E/S/G', 'Проверка', 'Причина (источник)',
+                          'Сверка цитаты', 'Страница отчёта', 'Внешний источник'),
+                   (6, 70, 17, 9, 29, 57, 28, 28, 23),
+                   [(number, *r) for number, r in enumerate(claims[company, year], 1)])
+    book.table('Динамика', ('Показатель', 'Год измерения', 'Периметр', 'Первое значение',
+                           'Следующее значение', 'Результат', 'Первый отчёт', 'Следующий отчёт'),
+               (54, 15, 34, 15, 15, 27, 26, 26), differences[company])
+    book.table('Пересчёты к сверке', ('Год выпуска', 'Более ранние годы рядом', 'Фрагмент поиска', 'Страница отчёта'),
+               (16, 22, 95, 31), restatements[company])
+    book.table('Обязательства', ('Цель', 'Порог', 'Срок', 'Периметр', 'Результат', 'Причина',
+                                 'Отчёт о результате', 'Первоначальная цель', 'Архивная оценка'),
+               (48, 19, 10, 27, 28, 44, 26, 23, 54), goals[company])
+    book.table('Внешние события', ('Дата', 'Событие', 'Существенность и ограничения', 'Раскрытие', 'Где найдено', 'Источник'),
+               (15, 61, 48, 50, 36, 26), events[company])
+    book.table('Источники', ('Отчёт', 'Год', 'Страниц', 'PDF'),
+               (28, 13, 13, 30), [(r['report_id'], r['year'], r['physical_pages'],
+                                    ('Открыть оригинал', r['pdf_source_url'])) for r in company_reports])
+    path = output / f'{company}.xlsx'
+    book.save(path)
+    loaded = load_workbook(path)
+    for year in years:
+        actual = list(loaded[year].values)[1:]
+        expected = claims[company, year]
+        if [row[1] for row in actual] != [row[0] for row in expected]:
+            raise ValueError(f'Export lost or changed claims: {company} {year}')
+    if any(cell.data_type in ('e', 'f') for sheet in loaded for row in sheet for cell in row):
+        raise ValueError(f'Unexpected Excel error or formula in {path.name}')
+
+
+def read_cited_pdf_pages(data, gold, diagnostics, pdf_dir):
+    if pdf_dir is None:
+        return {}
+    import pymupdf
+    requested = defaultdict(set)
+    for row in data['Заявления'] + data['Новые доказательства']:
+        requested[row['Отчёт']].update(page_numbers(row['Страница']))
+    for row in gold:
+        requested[row['отчёт']].update(page_numbers(row['страница отчёта']))
+    result = {}
+    for diag in diagnostics:
+        rid = diag['report_id']
+        if not requested[rid]:
+            continue
+        with pymupdf.open(pdf_dir / f'{rid}.pdf') as doc:
+            result[rid] = {n: normalized(doc[n-1].get_text(sort=True))
+                           for n in requested[rid] if 1 <= n <= len(doc)}
+    return result
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', required=True, type=Path)
+    parser.add_argument('--pdf-dir', type=Path)
+    parser.add_argument('--workbook-input', type=Path, default=next(PROJECT.glob(
+        '05_Дополнительные_материалы/Работы_Никиты_2026-11-15/03_*/outputs/review_v3/workbook_input.json'), None))
+    args = parser.parse_args()
+    data = sheets(args.workbook_input)
+    args.output.mkdir(parents=True)
+    reports, pages, diagnostics = audit_reports(read_json(PROJECT / '00_Отчёты/manifest.json'), args.output, args.pdf_dir)
+    pilot, pilot_stats = pilot_predictions()
+    gold = csv_rows(GOLD)
+    pdf_pages = read_cited_pdf_pages(data, gold, diagnostics, args.pdf_dir)
+    claims, counts = claim_rows(data['Заявления'], reports, pages, pilot, pdf_pages)
+    goals, differences, goal_counts = goal_rows(data, reports, pages, pdf_pages)
+    events = event_rows(read_json(HERE / 'Итерация_3/Первичные_события.json'), data, reports, pages)
+    restatements = defaultdict(list)
+    for rid, report in reports.items():
+        for page, years, clue in restatement_candidates(pages[rid], int(report['year'])):
+            restatements[report['company_id']].append(
+                (report['year'], ', '.join(map(str, years)), clue, (f'{rid}, с. {page}', pdf_link(report['pdf_source_url'], page))))
+    companies = {r['company_id']: r['company'] for r in reports.values()}
+    for company in companies:
+        emit_company(args.output, company, reports, claims, goals, differences, events, restatements)
+    book = ReportBook()
+    book.table('Компании', ('Код', 'Компания', 'Отчётов', 'Заявлений', 'Целей', 'Внешние свидетельства'),
+               (15, 35, 14, 16, 14, 24), [(cid, name, sum(r['company_id'] == cid for r in reports.values()),
+                                           sum(len(rows) for (c, _), rows in claims.items() if c == cid),
+                                           len(goals[cid]), len(events[cid])) for cid, name in companies.items()])
+    if len({r['claim_id'] for r in gold}) != len(gold) or len(gold) != 150:
+        raise ValueError('Benchmark must contain exactly 150 distinct claims')
+    book.table('Эталон 150', ('№', 'Компания', 'Год', 'Заявление', 'Класс эталона', 'Обоснование',
+                             'Сверка цитаты', 'Основание разметки', 'Оценка 1', 'Оценка 2', 'Решение команды'),
+               (6, 26, 10, 68, 21, 52, 29, 32, 19, 19, 23),
+               [(i, row['компания'], row['год'], row['текст заявления'], row['gold_label'], row['gold_reason'],
+                 'Найдена на странице' if any(page_match(book_pages.get(row['отчёт'], {}), row['страница отчёта'],
+                                                        row['текст заявления']) for book_pages in (pages, pdf_pages))
+                 else 'Сверить в PDF',
+                 'Слепая модельная разметка', None, None, None) for i, row in enumerate(gold, 1)])
+    book.save(args.output / 'Сводка.xlsx')
+    summary = {'reports': len(diagnostics), 'pdfs_opened': sum(r['pdf_pages'] is not None for r in diagnostics),
+               'pages': sum(r['pages'] for r in diagnostics), 'companies': len(companies),
+               'claims': sum(len(v) for v in claims.values()), 'claim_statuses': dict(counts),
+               'goals': dict(goal_counts), 'interyear_comparisons': sum(map(len, differences.values())),
+               'event_candidates': sum(map(len, events.values())),
+               'restatement_candidate_pages': sum(map(len, restatements.values())), 'pilot_replay': pilot_stats,
+               'benchmark_rows': len(gold), 'benchmark_method': 'model_annotation'}
+    out = json.dumps(summary, ensure_ascii=False, indent=2)
+    (args.output / 'Сводка.json').write_text(out + '\n', encoding='utf-8')
+    print(out)
+
+
+if __name__ == '__main__':
+    main()

@@ -20,8 +20,8 @@ def read(path):
     return json.loads(path.read_text(encoding='utf-8-sig'))
 
 
-def verify_risk_assessment(record):
-    """Apply the current mandatory-source policy even to an older accepted export."""
+def verify_risk_assessment(record, archive_run=None):
+    """Use the current policy except when explicitly replaying a frozen draft."""
     import importlib.util
     path = Path(__file__).resolve().parents[1] / '03_Фактчекинг/Агент/factcheck.py'
     spec = importlib.util.spec_from_file_location('annual_fact_contract', path)
@@ -30,11 +30,19 @@ def verify_risk_assessment(record):
     assessment = record.get('assessment') or {}
     plan = {'source_sha256': assessment.get('source_sha256'),
             'claims': [{'id': record['id'], 'quote': record['quote'], 'original': record.get('original', {})}],
-            'required_risk_categories': list(contract.RISK_CATEGORIES)}
+            **contract.research_policy()}
+    if archive_run is not None:
+        archived_plan = contract.load(archive_run)
+        if ('required_search_stages' in archived_plan
+                or contract.results(archive_run, archived_plan).get(record['id']) != assessment):
+            raise ValueError('Expected an exact legacy checkpoint for archive replay')
+        plan.pop('required_search_stages')
     contract.validate(assessment, plan)
+    if archive_run is None:
+        contract.require_final(assessment, record.get("human_review"))
 
 
-def display(record, report, number, presentation=None, require_presentation=False):
+def display(record, report, number, presentation=None, require_presentation=False, archive_run=None):
     item = record['original']
     assessment = record.get('assessment') or {}
     presentation = presentation or record.get('presentation') or {}
@@ -55,7 +63,7 @@ def display(record, report, number, presentation=None, require_presentation=Fals
         raise ValueError(f"{report['report_id']}: source pages missing or invalid for {record['id']}")
     status = record['research_status']
     if require_presentation and status == 'complete':
-        verify_risk_assessment(record)
+        verify_risk_assessment(record, archive_run)
     if (require_presentation and assessment.get('verdict') in {'true', 'false', 'partial'}
             and presentation.get('assessed_quote_complete') is not True):
         raise ValueError('Categorical verdict must cover every material assertion of the displayed quote')
@@ -117,7 +125,9 @@ def verify_presentation(record, report):
     return quote
 
 
-def prepare(company_id, exports, allow_draft):
+def prepare(company_id, exports, allow_draft, *, archive_runs=None):
+    if archive_runs and not allow_draft:
+        raise ValueError('Historical replay can only produce a draft')
     registry = read(Path(__file__).resolve().parents[1] / '00_Отчёты/manifest.json')
     reports = [r for r in registry if r['company_id'] == company_id]
     if not reports:
@@ -125,7 +135,7 @@ def prepare(company_id, exports, allow_draft):
     by_year = {str(r['year']): [] for r in reports}
     by_year_citations = {year: [] for year in by_year}
     report_ids = {year: [] for year in by_year}
-    draft = False
+    draft = bool(archive_runs)
     for report in reports:
         directory = exports / report['report_id']
         draft_directory = exports / (report['report_id'] + '_draft')
@@ -161,7 +171,8 @@ def prepare(company_id, exports, allow_draft):
             if verified_quote in displayed_quotes:
                 raise ValueError('Repeated full quote: assess all of its aspects together before exporting one row')
             displayed_quotes.add(verified_quote)
-            by_year[year].append(display(record, report, len(by_year[year]) + 1, require_presentation=True))
+            by_year[year].append(display(record, report, len(by_year[year]) + 1, require_presentation=True,
+                                         archive_run=(archive_runs or {}).get(report['report_id'])))
             presentation = record.get('presentation') or {}
             pages = presentation.get('pages') or [record['original'].get('pdf_page', record['original'].get('page'))]
             by_year_citations[year].append({'quote_url': report['pdf_source_url'], 'pages': pages,

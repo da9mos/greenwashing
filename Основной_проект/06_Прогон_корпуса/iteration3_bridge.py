@@ -5,6 +5,8 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 import csv
+from functools import lru_cache
+import importlib.util
 import json
 from pathlib import Path
 from typing import Any
@@ -271,6 +273,15 @@ def _join_reasons(*parts: str) -> str:
     return "; ".join(unique)
 
 
+@lru_cache(maxsize=1)
+def _fact_contract():
+    path = Path(__file__).resolve().parents[1] / "03_Фактчекинг/Агент/factcheck.py"
+    spec = importlib.util.spec_from_file_location("bridge_fact_contract", path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
 def evaluate_claim_hybrid(
     claim: dict[str, Any],
     *,
@@ -281,6 +292,33 @@ def evaluate_claim_hybrid(
 ) -> dict[str, Any]:
     """Evaluate a claim through local facts, dynamics, web factcheck, and pre-filtering."""
     cid = _claim_id(claim)
+    wf = None
+    if isinstance(web_factcheck, dict):
+        wf = (
+            web_factcheck["result"]
+            if isinstance(web_factcheck.get("result"), dict) and "verdict" not in web_factcheck
+            else web_factcheck
+        )
+        if wf.get("review_status") == "pending_review" or wf.get("research_status") in {"pending_review", "returned"}:
+            return {"claim_id": cid, "label": "not_researched", "raw_status": wf.get("review_status") or wf["research_status"],
+                    "tz_code": "open_not_researched", "reason": "Проверка противоречия ещё не завершена.",
+                    "source_layer": "manual_review", "pdf_raster_required": True,
+                    "needs_web_search": wf.get("research_status") == "returned", "evidence": []}
+        # Preserve the legacy flat CSV format, but require the review for native ledger packets.
+        packet = wf.get("packet") or wf.get("assessment")
+        if wf.get("schema_version") == "esg-factcheck-1.0":
+            packet = wf
+        if isinstance(packet, dict):
+            if (wf.get("status") or wf.get("research_status")) != "complete":
+                wf = None
+            else:
+                contract = _fact_contract()
+                plan = {"source_sha256": packet["source_sha256"], **contract.research_policy(),
+                        "claims": [{"id": packet["claim_id"], "original": claim,
+                                    "quote": claim.get("quote") or claim.get("statement") or packet["quote"]}]}
+                contract.validate(packet, plan)
+                contract.require_final(packet, wf.get("human_review"))
+                wf = packet
     facts_map = external_facts or {}
     links = (claim_links or {}).get(cid, [])
     dyn_rows = _normalize_dynamics_rows(dynamics, cid)
@@ -356,12 +394,7 @@ def evaluate_claim_hybrid(
         }
 
     # Priority 3: Existing web_factcheck verdict.
-    if isinstance(web_factcheck, dict):
-        wf = (
-            web_factcheck["result"]
-            if isinstance(web_factcheck.get("result"), dict) and "verdict" not in web_factcheck
-            else web_factcheck
-        )
+    if wf:
         raw_status = _clean(wf.get("verdict") or wf.get("raw_status") or wf.get("status"))
         if raw_status:
             label, tz_code = map_verdict_to_tz_class(raw_status, claim)

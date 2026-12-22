@@ -50,6 +50,9 @@ class ProjectResearchWorkerTests(unittest.TestCase):
                           revision=expected_revision if revision is None else revision,
                           research_status='complete' if complete else 'partial',
                           verdict=verdict, reason='UNIT FIXTURE: mocked subprocess, not actual research')
+            if verdict == 'false':
+                packet['aspects'][0]['status'] = 'contradicted'
+                packet['evidence'][0]['relation'] = 'contradicts'
             if verdict not in {'true', 'false', 'partial'}:
                 packet['aspects'][0]['status'] = 'unresolved'
             worker.base.write(root / 'response.json', packet)
@@ -69,6 +72,29 @@ class ProjectResearchWorkerTests(unittest.TestCase):
     def invoke(self, **options):
         with patch.object(worker.subprocess, 'run', side_effect=self.model(**options)):
             return worker.search_claim(self.job)
+
+    def test_contradiction_waits_for_review_then_uses_same_search(self):
+        self.job['source_review'] = {'status': 'verified', 'review_sha256': 'fixture'}
+        pending = self.invoke(verdict='false')
+        self.assertEqual(pending['review_status'], 'pending_review')
+        self.assertEqual(pending['status'], 'partial')
+        self.assertNotIn('packet', pending)
+        run = Path(pending['research_run'])
+        with patch.object(worker.subprocess, 'run', side_effect=AssertionError('model relaunched')):
+            self.assertEqual(worker.search_claim(self.job), pending)
+            worker.factcheck.review(run, 'C000001', 1, 'test-human', 'approve', 'unit fixture', True)
+            final = worker.search_claim(self.job)
+        self.assertEqual(final['status'], 'complete')
+        self.assertEqual(final['packet'], pending['candidate'])
+        self.assertEqual(final['reliability']['score'], 80)
+
+    def test_return_to_research_requires_new_revision(self):
+        self.job['source_review'] = {'status': 'verified'}
+        pending = self.invoke(verdict='false')
+        worker.factcheck.review(pending['research_run'], 'C000001', 1, 'test-human', 'return', 'wrong scope')
+        final = self.invoke(verdict='true')
+        self.assertEqual(final['packet']['revision'], 2)
+        self.assertIsNone(final['human_review'])
 
     def test_changed_review_invalidates_cache_but_unrelated_registry_edit_does_not(self):
         proof = {'status': 'verified', 'review_sha256': 'first review', 'proof_sha256': 'old registry'}
