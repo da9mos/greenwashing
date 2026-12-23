@@ -24,6 +24,71 @@ OPERATORS = {'<': operator.lt, '<=': operator.le, '>': operator.gt, '>=': operat
 ASSURANCE = {'yes': (1, '+'), 'no': (0, '-'), 'unknown': (None, 'Открыто')}
 THRESHOLD = re.compile(r'[+\-−]?(?:\d{1,3}(?:[ \u00a0\u202f]\d{3})+|\d+)(?:[.,]\d+)?')
 
+# Applied to the presentation only. Never remove an extracted record or infer a verdict.
+REGISTER_VERSION = 'company-register-v4'
+REGISTER_SECTION = '\n## Стандарт записи в реестр компании'
+YEAR_REFERENCE = re.compile(
+    r'\b(?:в|за|на|к|до|с|от)\s+((?:19|20)\d{2})\b|'
+    r'\b((?:19|20)\d{2})(?=\s*(?:г\.|год\w*\b|[–—-]\d{4}))', re.I)
+EVENT = re.compile(
+    r'\b(?:авари(?:и|й|ю|я|ей|ях|ям|ями|йность|йности)\b(?![-–])|порыв|разлив|разлит|разлил|утечк|пожар(?:а|ов|ы|е|у|ом|ах)?\b|'
+    r'инцидент|несчастн\w* случа|травм|пострада|погиб|гибел|смертельн|летальн|'
+    r'штраф|санкци|предписан|нарушени|нарушен[оы]\b|ущерб|возмещени\w* вреда|'
+    r'вред\w* окружающ|потер\w* (?:природного )?(?:газа|нефти|воды)|судебн\w* (?:дел|иск)|'
+    r'надзорн\w* орган\w* .{0,45}провер|загрязнен\w* (?:зем|почв|вод))', re.I)
+IMPACT = re.compile(r'выброс|сброс|загрязн|отход|водопотреб|водозабор|энергопотреб|'
+                    r'рекультив|утилизац|переработк\w* отход|текучест|травматизм|LTIFR|TRIR', re.I)
+CHANGE = re.compile(r'сниз|сниж|увелич|возрос|вырос|сокра|уменьш|превыс|рост\b|'
+                    r'больше|меньше|достиг|не выполн|не достиг|[↑↓]', re.I)
+EVENT_RESULT = re.compile(
+    r'\b(?:не было|отсутств|не выяв|не зафикс|не произош|не зарегистр|не допущ|никто|ни одн|'
+    r'произош|погиб(?:ли|ло|ла)?\b|пострада(?:л|ла|ли|ло)\b|выявлено|наложено|'
+    r'выплачен|разлил|зафиксирова(?:н|но|ны|на)\b|зарегистрирова(?:н|но|ны|на)\b)', re.I)
+DRILL = re.compile(r'\b(?:учени[яйеи]|тренировк|соревнован|страхован|учебн\w* тревог)', re.I)
+SCENARIO = re.compile(
+    r'\b(?:по сценарию|мо(?:жет|гут) (?:сократ|сниз|уменьш|предотврат)|позвол(?:ит|ят|я[ею]т|яющ)|'
+    r'в случае реализации|могло бы|потенциал снижени)', re.I)
+ACTIVITY = re.compile(
+    r'\b(?:мероприяти\w* по (?:сокращени|снижени)|для (?:снижения|уменьшения) риска|'
+    r'риск(?:ах|ов|и) (?:производственной безопасности|нарушения прав)|'
+    r'заверени\w* с ограниченной уверенностью|инвестиц\w* на .{0,80}(?:сокращение|снижение))', re.I)
+
+
+MEASURE = re.compile(
+    r'(?:\d(?:[.,]\d+)?\s*(?:%|п\.\s*п\.|тыс\b|млрд\b|млн\b|тонн|[кмг]?т\b|'
+    r'[кмг]?вт|[км]?м[³²32]?\b|га\b|руб|ед\.|чел|работник|сем[ьье]|объект|'
+    r'установ|предприяти|станци|скважин|регион|населенн|населённ|раз[а]?\b)|'
+    r'нулев\w* (?:уров|выброс|травматизм|смертност)|углеродн\w* нейтральност)', re.I)
+
+
+def register_decision(claim, report_year):
+    """Reproducible priority, separate from fact-check status and source coverage."""
+    statement = claim['statement']
+    event_text = re.sub(r'(?:без(?: уч[её]та)?|за исключением|исключая)\s+штраф\w*', '', statement, flags=re.I)
+    years = sorted({int(a or b) for a,b in YEAR_REFERENCE.findall(statement)}
+                   | {int(y) for y in re.findall(r'\b(?:19|20)\d{2}\s*[–—-]\s*((?:19|20)\d{2})\b', statement)})
+    measured = re.search(r'\d', re.sub(r'\b(?:19|20)\d{2}\b|[мm][23]\b', '', statement))
+    action, reason = 'review', None
+    if claim.get('repeat_of'):
+        action, reason = 'archive', 'exact_repeat'
+    elif claim['type'] == 'обязательство':
+        if years and measured and MEASURE.search(statement) and not SCENARIO.search(statement):
+            reason = 'commitment'
+        else:
+            action, reason = 'archive', 'no_measurable_target'
+    elif years and max(years) < int(report_year):
+        action, reason = 'archive', 'prior_period'
+    elif SCENARIO.search(statement) or ACTIVITY.search(statement):
+        action, reason = 'archive', 'activity_or_scenario'
+    elif EVENT.search(event_text) and (EVENT_RESULT.search(statement) or
+                                      (measured and not DRILL.search(statement))):
+        reason = 'incident_or_consequence'
+    elif IMPACT.search(statement) and CHANGE.search(statement) and measured and MEASURE.search(statement):
+        reason = 'impact_change'
+    else:
+        action, reason = 'archive', 'other_disclosure'
+    return {'version': REGISTER_VERSION, 'action': action, 'basis': reason, 'years': years}
+
 
 def check_target(claim, target, require):
     cid = claim['id']

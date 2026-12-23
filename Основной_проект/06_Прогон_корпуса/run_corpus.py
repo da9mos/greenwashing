@@ -500,14 +500,15 @@ def snapshot(control=None):
 
 
 @contextmanager
-def exclusive():
-    CONTROL.mkdir(parents=True, exist_ok=True)
-    with (CONTROL / 'runner.lock').open('a+b') as lock:
+def exclusive(directory=None, *, wait=False):
+    directory = CONTROL if directory is None else directory
+    directory.mkdir(parents=True, exist_ok=True)
+    with (directory / 'runner.lock').open('a+b') as lock:
         if os.name == 'nt':
             lock.seek(0)
-            msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+            msvcrt.locking(lock.fileno(), msvcrt.LK_LOCK if wait else msvcrt.LK_NBLCK, 1)
         else:
-            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            fcntl.flock(lock, fcntl.LOCK_EX if wait else fcntl.LOCK_EX | fcntl.LOCK_NB)
         yield
 
 

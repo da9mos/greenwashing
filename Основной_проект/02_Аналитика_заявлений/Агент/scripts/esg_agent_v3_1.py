@@ -5,6 +5,7 @@ Rule citations document a model's declared decision; they do not prove semantic 
 from __future__ import annotations
 import argparse
 import csv
+import re
 from pathlib import Path
 from shutil import copyfile
 from tempfile import TemporaryDirectory
@@ -124,6 +125,11 @@ def claim_identity(claim):
 def check_batch(work, response, manifest, taxonomy, policy):
     data, stats = base.check_batch(work, response, manifest, taxonomy)
     selection_profile = manifest.get('selection_profile')
+    # Older broad responses do not carry these fields. A supplied identity must match.
+    for key in ('prompt_sha256', 'selection_profile', 'taxonomy_sha256', 'decision_rules_sha256'):
+        if key in data:
+            base.require(data[key] == manifest.get(key),
+                         f'Профиль отбора или SHA промпта/правил в ответе не совпадает с партией ({key})')
     if selection_profile == iteration3.PROFILE:
         base.require(data.get('selection_profile') == selection_profile
                      and data.get('prompt_sha256') == manifest['prompt_sha256'],
@@ -136,6 +142,16 @@ def check_batch(work, response, manifest, taxonomy, policy):
     seen_claims = {}
     for claim in data['claims']:
         cid = claim['id']
+        if claim['quantitative'] and claim['value']:
+            # A true evidence span is insufficient if the model changed the number in prose.
+            value = ' '.join(claim['value'].split())
+            statement = ' '.join(claim['statement'].split())
+            if re.search(r'\d', value):
+                # Treat a punctuation dash preceding a number separately from a minus sign.
+                supported = base.evidence_supports('value', value, statement.replace(' — ', ' : '))
+            else:
+                supported = re.search(r'(?<!\w)' + re.escape(value) + r'(?!\w)', statement, re.I)
+            base.require(supported, f'{cid}: значение {value} отсутствует в тексте заявления')
         decision = claim.get('decision')
         base.require(isinstance(decision, dict), f'{cid}: нет decision')
         inclusion = decision.get('inclusion_rule')

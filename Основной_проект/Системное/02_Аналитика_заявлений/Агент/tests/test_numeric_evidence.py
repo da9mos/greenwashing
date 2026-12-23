@@ -111,6 +111,18 @@ class NumericEvidenceTests(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         profile.check(self.work, data)
 
+    def test_statement_must_retain_numeric_value(self):
+        for value in ('999', '1517', '517,2', '−517'):
+            data = copy.deepcopy(self.data)
+            data['claims'][0]['statement'] = f'Выбросы составили {value} тонн.'
+            with self.subTest(value=value), self.assertRaisesRegex(ValueError, 'в тексте заявления'):
+                profile.check(self.work, data)
+
+    def test_broad_profile_rejects_mismatched_response_identity(self):
+        for key in ('prompt_sha256', 'selection_profile', 'taxonomy_sha256', 'decision_rules_sha256'):
+            with self.subTest(key=key), self.assertRaisesRegex(ValueError, key):
+                profile.check(self.work, {**self.data, key: 'wrong'})
+
     def test_review_withholds_false_value_and_preserves_original(self):
         self.data['claims'][0]['value'] = '5'
         path = self.root / 'response.json'
