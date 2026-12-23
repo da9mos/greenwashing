@@ -95,24 +95,38 @@ def queue(archive, company, one_per_company, pdf_dir=None):
                 break
 
 
+def interleave(queues):
+    pending = deque(map(iter, queues))
+    while pending:
+        queue = pending.popleft()
+        item = next(queue, None)
+        if item is not None:
+            yield item
+            pending.append(queue)
+
+
 def next_jobs(jobs, out):
-    """Schedule untouched claims first and retain validated records on failed retries."""
-    by_attempts = defaultdict(lambda: defaultdict(deque))
+    """Schedule untouched claims first and spread searches across companies and reports."""
+    by_attempts = defaultdict(lambda: defaultdict(lambda: defaultdict(list)))
+    checked_reports = Counter()
     for job in jobs:
         path = out / f"{job['claim']['id']}.json"
         previous = read_json(path) if path.is_file() else {}
+        report = job['report']
+        rid = report['report_id']
+        if previous.get('status') in {'complete', 'partial'}:
+            checked_reports[rid] += 1
         if previous.get('status') == 'complete':
             continue
         attempts = previous.get('attempt_count', int(bool(previous)))
-        by_attempts[attempts][job['report']['company_id']].append((job, path, previous))
+        by_attempts[attempts][report['company_id']][rid].append((job, path, previous))
     todo = []
     for attempts in sorted(by_attempts):
-        company_queues = deque(by_attempts[attempts].values())
-        while company_queues:
-            company_queue = company_queues.popleft()
-            todo.append(company_queue.popleft())
-            if company_queue:
-                company_queues.append(company_queue)
+        company_queues = [
+            interleave([reports[rid] for rid in sorted(reports, key=checked_reports.__getitem__)])
+            for reports in by_attempts[attempts].values()
+        ]
+        todo.extend(interleave(company_queues))
     return todo
 
 
@@ -132,7 +146,9 @@ def main():
     parser.add_argument('--workspace', required=True, type=Path)
     parser.add_argument('--company', action='append')
     parser.add_argument('--pdf-dir', type=Path)
-    parser.add_argument('--one-per-company', action='store_true')
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument('--claim', action='append', help='Restrict the run to a selected claim ID')
+    selection.add_argument('--one-per-company', action='store_true')
     parser.add_argument('--limit', type=int, help='Limit on jobs started during this run')
     parser.add_argument('--parallel', type=int, default=2)
     parser.add_argument('--list', action='store_true')
@@ -140,6 +156,12 @@ def main():
     if args.parallel < 1 or args.limit is not None and args.limit < 1:
         parser.error('parallel and limit must be positive')
     jobs = list(queue(args.claims, args.company, args.one_per_company, args.pdf_dir))
+    if args.claim:
+        selected_ids = set(args.claim)
+        jobs = [job for job in jobs if job['claim']['id'] in selected_ids]
+        unavailable = selected_ids - {job['claim']['id'] for job in jobs}
+        if unavailable:
+            parser.error('Claims outside the eligible queue: ' + ', '.join(sorted(unavailable)))
     if args.list:
         print(f'Eligible claims: {len(jobs)}')
         return

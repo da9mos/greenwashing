@@ -375,7 +375,7 @@ def event_rows(events, data, reports, pages, pdf_dir):
             elif pdf_dir:
                 raise ValueError(f'Disclosure not found in PDF text layer: {rid}, {page}')
         rows[company].append((event['date'], event['event'], materiality, status,
-                              refs, ('Документ ведомства', event['url'])))
+                              refs, (event.get('source_label', 'Документ ведомства'), event['url'])))
     source_reviews = read_json(HERE / 'Итерация_3/Сверка_внешних_фактов.json')
     for event in data['Внешние факты']:
         company = event['Компания']
