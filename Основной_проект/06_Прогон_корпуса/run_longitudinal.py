@@ -34,6 +34,14 @@ STATUSES = {
     'declarative': 'Общая декларация',
 }
 
+SEARCH_REFERENCE = r'turn\d+(?:view|search|news|calculator|image|click)\d+'
+SEARCH_REFERENCE_LIST = re.compile(rf'\s*\({SEARCH_REFERENCE}(?:[\s,;и]+{SEARCH_REFERENCE})*\)')
+
+
+def evidence_description(text):
+    """Keep references to source documents and omit links to the local search transcript."""
+    return SEARCH_REFERENCE_LIST.sub('', text)
+
 
 def read_json(path):
     return json.loads(path.read_text(encoding='utf-8-sig'))
@@ -219,13 +227,13 @@ def claim_rows(claims, reports, pages, pilot, pdf_pages, live, pdf_matches=None)
             if state == 'complete':
                 status = {'true': 'Правда', 'false': 'Неправда', 'partial': 'Частично правда'}.get(
                     packet['verdict'], STATUSES.get(packet['verdict'], 'Проверка открыта'))
-                reason = packet['reason']
+                reason = evidence_description(packet['reason'])
             elif state in {'pending_review', 'returned'}:
                 status = 'Требуется ручная сверка'
                 reason = 'В исследовании есть противоречие. Итог зависит от сверки первичных документов.'
             else:
                 status = 'Внешняя проверка частичная'
-                reason = packet['reason']
+                reason = evidence_description(packet['reason'])
             sources = {src['id']: src['url'] for src in packet['sources']}
             primary = next((e['source_id'] for e in packet['evidence'] if 'evidence_basis' in e), None)
             fallback = next((e['source_id'] for e in packet['evidence']), None)
@@ -541,18 +549,19 @@ def export_evidence_register(output, originals, reports, live):
         packets_by_report[rid] += 1
         if status == 'complete':
             completed_by_report[rid] += 1
-        checks.append((cid, rid, states[status], packet['reason'],
+        checks.append((cid, rid, states[status], evidence_description(packet['reason']),
                        len(packet['searches']), len(packet['evidence'])))
         for source in packet['sources']:
             sources.append((cid, source['id'], source['publisher'], source.get('publication_date'),
                             source['locator'], origins[source['independence']], access[source['access']],
                             ('Открыть источник', source['url'])))
         for item in packet['evidence']:
-            evidence.append((cid, item['id'], item['source_id'], relations[item['relation']], item['reason']))
+            evidence.append((cid, item['id'], item['source_id'], relations[item['relation']],
+                             evidence_description(item['reason'])))
         for query in packet['searches']:
             searches.append((cid, query['id'], stages[query['stage']], directions[query['direction']],
                              query['query'], search_status[query['status']], query['searched_at'][:10],
-                             ', '.join(query['source_ids']), query['outcome_note']))
+                             ', '.join(query['source_ids']), evidence_description(query['outcome_note'])))
     book = ReportBook()
     book.table('Проверки', ('Заявление', 'Отчёт', 'Состояние', 'Основание', 'Записей поиска', 'Связей'),
                (24, 25, 18, 75, 20, 14), checks)
