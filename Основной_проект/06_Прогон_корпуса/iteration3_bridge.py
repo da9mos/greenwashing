@@ -17,7 +17,7 @@ VERIFIABLE_BASES = frozenset({"indicator", "target", "practice", "incident", "as
 REJECTED_FACT_STATUSES = frozenset({"rejected", "invalid", "not_confirmed", "false", "deleted"})
 
 ACCEPTANCE_CLASSES = ("supported", "declarative", "contradicted")
-ACCEPTANCE_RESEARCHED_OPEN = ("partial", "insufficient_evidence", "not_verifiable", "not_due")
+ACCEPTANCE_RESEARCHED_OPEN = ("partial", "insufficient_evidence", "not_due")
 
 RAW_VERDICT_MAP: dict[str, tuple[str, str]] = {
     "true": ("supported", "verified_true"),
@@ -152,12 +152,10 @@ def is_pure_declaration(claim: dict[str, Any]) -> bool:
 def map_verdict_to_tz_class(raw_status: str, claim: dict[str, Any] | None = None) -> tuple[str, str]:
     """Map detailed factcheck verdict to (acceptance_label, detailed_tz_reason_code)."""
     status = _clean(raw_status)
+    if status == "not_verifiable":
+        status = "insufficient_evidence"
     if status in RAW_VERDICT_MAP:
         return RAW_VERDICT_MAP[status]
-    if status == "not_verifiable":
-        if isinstance(claim, dict) and _claim_type(claim) == "декларация":
-            return ("declarative", "non_verifiable_declaration")
-        return ("not_verifiable", "open_not_verifiable")
     raise ValueError(f"Unsupported raw_status: {raw_status!r}")
 
 
@@ -308,6 +306,14 @@ def evaluate_claim_hybrid(
         packet = wf.get("packet") or wf.get("assessment")
         if wf.get("schema_version") == "esg-factcheck-1.0":
             packet = wf
+        detail = packet if isinstance(packet, dict) else wf
+        state = next((s for s in (wf.get("research_status"), detail.get("research_status"))
+                      if s in {"partial", "blocked", "not_researched"}), None)
+        if state:
+            return {"claim_id": cid, "label": "not_researched", "raw_status": state,
+                    "tz_code": "open_not_researched", "reason": detail.get("reason") or "Поиск не завершён.",
+                    "source_layer": "web_factcheck", "pdf_raster_required": False,
+                    "needs_web_search": True, "evidence": []}
         if isinstance(packet, dict):
             if (wf.get("status") or wf.get("research_status")) != "complete":
                 wf = None
@@ -473,6 +479,8 @@ def to_acceptance_prediction(eval_result: dict[str, Any]) -> dict[str, Any]:
     """Convert evaluate_claim_hybrid output to iteration3_acceptance.py prediction format."""
     claim_id = _clean(eval_result.get("claim_id"))
     label = _clean(eval_result.get("label"))
+    if label == "not_verifiable":
+        label, _ = map_verdict_to_tz_class(label)
     reason = _clean(eval_result.get("reason"))
     raw_status = _clean(eval_result.get("raw_status"))
     source_layer = _clean(eval_result.get("source_layer")) or "unknown"

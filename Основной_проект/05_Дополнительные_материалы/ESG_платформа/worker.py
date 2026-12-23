@@ -222,8 +222,7 @@ def process(report, limit, continue_jobs=False, batch_timeout=420, *, for_iterat
 def research_result(result, run, plan, packet):
     state, decision = factcheck.disposition(run, plan, packet)
     labels = {'true': 'Подтверждено', 'false': 'Опровергнуто', 'partial': 'Частично подтверждено',
-              'insufficient_evidence': 'Недостаточно сопоставимых данных',
-              'not_verifiable': 'Нет проверяемого критерия', 'not_due': 'Срок ещё не наступил'}
+              'insufficient_evidence': 'Недостаточно данных', 'not_due': 'Срок ещё не наступил'}
     links = [s["url"] for s in packet["sources"]]
     if state == 'pending_review':
         return {**result, 'status': 'partial', 'review_status': state,
@@ -234,7 +233,7 @@ def research_result(result, run, plan, packet):
     return {**result, 'status': 'complete' if complete else 'partial',
             'research_run': str(run), 'packet': packet, 'human_review': decision,
             'reliability': factcheck.evaluate(packet, plan) if complete else None,
-            'display': {'searched': True, 'status': labels[packet['verdict']] if complete
+            'display': {'searched': True, 'status': labels[factcheck.canonical_response(packet)['verdict']] if complete
                         else 'Поиск требует продолжения', 'reason': packet['reason'], 'links': links}}
 
 
@@ -323,8 +322,10 @@ def search_claim(job, *, state_root=None):
         "python3 -c \"import factcheck as f; f.validate(f.read('response.json'), f.load('run'))\". "
         "Меняй только response.json. Сохрани промежуточный открытый пакет по мере поиска, затем уточняй его. "
         "Принятие результата выполнит контроллер. "
-        "Если часть источников недоступна, сохрани частичный ответ. Ставь unresolved, если пригодной "
-        "первичной записи нет. Не копируй синтетические данные."
+        "При незавершённом поиске ставь research_status=partial или blocked и verdict=null. "
+        "Если поиск завершён, но нет проверяемого критерия или достаточных оснований, "
+        "ставь insufficient_evidence, укажи нерешённый аспект как unresolved и объясни причину. "
+        "Не копируй синтетические данные."
     )
     try:
         copy2(FACT / 'factcheck.py', root / 'factcheck.py')
@@ -362,6 +363,7 @@ def search_claim(job, *, state_root=None):
             raise ValueError("Событие внешнего веб-поиска не зафиксировано")
         packet = base.read(root / "response.json")
         base.write(attempt / 'response.json', packet)
+        packet = factcheck.canonical_response(packet)
         factcheck.validate(packet, plan)
         if timed_out and packet['research_status'] == 'complete':
             raise ValueError('Запуск прерван по времени; пакет заявляет завершённый поиск')

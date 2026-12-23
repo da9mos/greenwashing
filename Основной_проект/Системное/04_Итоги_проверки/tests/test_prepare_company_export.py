@@ -20,12 +20,23 @@ class AgentInteroperabilityTests(unittest.TestCase):
         row = exporter.display(self.record(14), report, 1)
         self.assertEqual(len(row), 6)
         self.assertIn('Страницы PDF 14', row[5])
-        self.assertEqual(row[4], 'Не установлено')
+        self.assertEqual(row[4], 'Недостаточно данных')
 
     def test_wrong_physical_page_is_not_silently_exported(self):
         report = {'report_id': 'UNIT', 'physical_pages': 84, 'pdf_source_url': 'https://example.org/unit-pdf'}
         with self.assertRaises(ValueError):
             exporter.display(self.record(85), report, 1)
+
+    def test_same_excel_label_keeps_the_reason_and_separates_unfinished_search(self):
+        report = {'report_id': 'UNIT', 'physical_pages': 84, 'pdf_source_url': 'https://example.org/unit-pdf'}
+        for code, reason in [('not_verifiable', 'Нет критерия.'), ('insufficient_evidence', 'Не указан период.')]:
+            record = self.record(14)
+            record['assessment'].update(verdict=code, reason=reason)
+            row = exporter.display(record, report, 1)
+            self.assertEqual(row[4], 'Недостаточно данных')
+            self.assertIn(reason, row[5])
+            record['research_status'] = 'blocked'
+            self.assertEqual(exporter.display(record, report, 1)[4], 'Проверка не завершена')
 
 
 if __name__ == '__main__':

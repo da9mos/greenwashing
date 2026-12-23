@@ -28,7 +28,6 @@ STATUSES = {
     'contradicted': 'Расхождение в архиве — к ручной сверке',
     'partial': 'Частичное соответствие — к сверке',
     'insufficient_evidence': 'Недостаточно данных',
-    'not_verifiable': 'Нужен проверяемый критерий',
     'not_due': 'Срок впереди',
     'not_researched': 'Внешняя проверка открыта',
     'declarative': 'Общая декларация',
@@ -225,8 +224,9 @@ def claim_rows(claims, reports, pages, pilot, pdf_pages, live, pdf_matches=None)
         if page and live_result:
             state, packet = live_result
             if state == 'complete':
+                verdict = factcheck.canonical_response(packet)['verdict']
                 status = {'true': 'Правда', 'false': 'Неправда', 'partial': 'Частично правда'}.get(
-                    packet['verdict'], STATUSES.get(packet['verdict'], 'Проверка открыта'))
+                    verdict, STATUSES.get(verdict, 'Проверка открыта'))
                 reason = evidence_description(packet['reason'])
             elif state in {'pending_review', 'returned'}:
                 status = 'Требуется ручная сверка'

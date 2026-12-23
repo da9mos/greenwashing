@@ -27,7 +27,7 @@ class AnnualExportTests(unittest.TestCase):
     def test_display_uses_whole_literal_quote_instead_of_analytical_statement(self):
         e.verify_presentation(self.record,self.report)
         row=e.display(self.record,self.report,1,require_presentation=True)
-        self.assertEqual(row[1],self.record['presentation']['exact_quote']);self.assertEqual(row[4],'Не установлено')
+        self.assertEqual(row[1],self.record['presentation']['exact_quote']);self.assertEqual(row[4],'Недостаточно данных')
         self.assertNotIn('Исследовано:',row[4]);self.assertNotIn('журнал',row[5])
 
     def test_fragment_beginning_inside_wrapped_word_is_rejected(self):

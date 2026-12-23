@@ -28,7 +28,7 @@ WEB_VERDICT_TO_RAW = {
     'contradicted': 'false',
     'partial': 'partial',
     'insufficient_evidence': 'insufficient_evidence',
-    'not_verifiable': 'not_verifiable',
+    'not_verifiable': 'insufficient_evidence',
     'not_due': 'not_due',
 }
 

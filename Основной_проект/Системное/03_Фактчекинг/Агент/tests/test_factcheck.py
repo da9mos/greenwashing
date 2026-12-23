@@ -1,4 +1,5 @@
 import copy
+import csv
 import json
 from pathlib import Path
 import tempfile
@@ -70,7 +71,6 @@ class Tests(unittest.TestCase):
         self.ingest();self.assertEqual(len(f.queue(self.run)),1)
         with self.assertRaises(ValueError):f.export(self.run,self.root/'out')
         r=f.export(self.run,self.root/'out',True);self.assertEqual(r['unfinished'],1)
-        import csv
         with (Path(r['output'])/'claims.csv').open(encoding='utf-8-sig') as file:
             rows=list(csv.DictReader(file,delimiter=';'))
         self.assertEqual(rows[1]['verdict'],'not_researched');self.assertEqual(rows[0]['quote'],'Emissions 10 tonnes')
@@ -141,6 +141,48 @@ class Tests(unittest.TestCase):
         for check in self.p['risk_checks']: check['search_indexes']=[]
         self.p['aspects'][0].update(status='unresolved',evidence_ids=[])
         self.ingest();self.assertEqual(len(f.queue(self.run)),2)
+    def test_legacy_and_current_uncertainty_share_verdict_but_keep_reasons(self):
+        reasons = ['Нет сопоставимого документа за 2023 год.', 'Не указана база сравнения.']
+        for claim, verdict, reason in zip(self.plan['claims'], ['insufficient_evidence', 'not_verifiable'], reasons):
+            packet = copy.deepcopy(self.p)
+            packet.update(claim_id=claim['id'], quote=claim['quote'], verdict=verdict, reason=reason)
+            packet['aspects'][0]['status'] = 'unresolved'
+            self.ingest(packet)
+        out = f.export(self.run, self.root/'out')
+        self.assertEqual(out['verdict_counts'], {'insufficient_evidence': 2})
+        rows = f.read(Path(out['output'])/'claims.json')['claims']
+        for row in rows:
+            self.assertEqual(row['verdict'], 'insufficient_evidence')
+            self.assertEqual(row['assessment']['verdict'], row['verdict'])
+            self.assertIsNone(row['reliability']['score'])
+        with (Path(out['output'])/'claims.csv').open(encoding='utf-8-sig') as file:
+            items = list(csv.DictReader(file, delimiter=';'))
+        self.assertEqual([x['reason'] for x in items], reasons)
+        self.assertEqual([x['verdict'] for x in items], ['insufficient_evidence'] * 2)
+        self.assertTrue(all(x['reliability'] == '' for x in items))
+
+    def test_no_final_verdict_for_unfinished_or_unstarted_search(self):
+        self.p['aspects'][0]['status'] = 'unresolved'
+        self.p.update(research_status='partial', verdict=None)
+        self.ingest()
+        self.assertEqual(len(f.queue(self.run)), 2)
+        with self.assertRaises(ValueError):
+            f.export(self.run, self.root/'out')
+        out = f.export(self.run, self.root/'out', True)
+        self.assertEqual(out['verdict_counts'], {'unfinished': 1, 'not_researched': 1})
+        rows = f.read(Path(out['output'])/'claims.json')['claims']
+        self.assertTrue(all(x['verdict'] is None and 'reliability' not in x for x in rows))
+
+    def test_uncertainty_needs_reason_unresolved_aspect_and_completed_search(self):
+        for change in ({'reason': ' '}, {'research_status': 'blocked'}, {'verdict': None}):
+            packet = copy.deepcopy(self.p)
+            packet['verdict'] = 'insufficient_evidence'
+            packet['aspects'][0]['status'] = 'unresolved'
+            packet.update(change)
+            with self.assertRaises(ValueError):
+                f.validate(packet, self.plan)
+        self.bad(lambda p: p.update(verdict='insufficient_evidence'))
+
     def test_future_promise(self):
         self.p['target'].update(assessment_object='promise_fulfillment',due_date='2030-01-01',deadline_basis='fixture')
         self.bad(lambda p:None)

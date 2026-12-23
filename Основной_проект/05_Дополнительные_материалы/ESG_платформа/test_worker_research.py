@@ -222,7 +222,7 @@ class ProjectResearchWorkerTests(unittest.TestCase):
 
     def test_model_self_ingest_is_accepted_once_without_overwriting_history(self):
         with patch.object(worker.factcheck, 'ingest', wraps=worker.factcheck.ingest) as ingest:
-            result = self.invoke(complete=False, verdict='not_verifiable', self_ingest=True)
+            result = self.invoke(complete=False, verdict=None, self_ingest=True)
         self.assertEqual(result['status'], 'partial')
         self.assertEqual(ingest.call_count, 1, 'Only the project agent should ingest the identical packet')
         run = Path(result['research_run'])
@@ -251,7 +251,9 @@ class ProjectResearchWorkerTests(unittest.TestCase):
         model.assert_called_once()
         self.assertEqual(corrected['research_run'], rejected['research_run'])
         self.assertEqual(corrected['status'], 'complete')
-        self.assertEqual(corrected['packet']['verdict'], 'not_verifiable')
+        self.assertEqual(corrected['packet']['verdict'], 'insufficient_evidence')
+        self.assertEqual(corrected['display']['status'], 'Недостаточно данных')
+        self.assertIsNone(corrected['reliability']['score'])
         self.assertEqual(corrected['packet']['revision'], 2)
         self.assertEqual(r1_path.read_bytes(), r1_bytes)
         self.assertEqual(len(list((run / 'results').glob('*.json'))), 2)
@@ -260,7 +262,8 @@ class ProjectResearchWorkerTests(unittest.TestCase):
         attempts = sorted((run.parent / 'attempts').iterdir())
         self.assertEqual(len(attempts), 2)
         self.assertTrue(all((attempt / 'native_events.jsonl').is_file() for attempt in attempts))
-        self.assertEqual(json.loads((attempts[1] / 'response.json').read_text()), latest)
+        original = json.loads((attempts[1] / 'response.json').read_text())
+        self.assertEqual(original, {**latest, 'verdict': 'not_verifiable'})
 
     def test_model_self_ingest_conflicting_same_revision_is_rejected(self):
         result = self.invoke(complete=False, verdict='not_verifiable',

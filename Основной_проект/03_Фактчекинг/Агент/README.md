@@ -49,7 +49,10 @@ python3 factcheck.py review run C000001 --revision 1 --reviewer "$REVIEWER" --de
 Исполняемый пример с искусственными данными находится в [Системном](../../Системное/03_Фактчекинг/Агент/examples/synthetic_response.json). Поля:
 
 - schema_version=`esg-factcheck-1.0`; source_sha256 из plan; claim_id; точная исходная quote; reviewer; checked_at (ISO8601 с часовым поясом); revision; reason.
-- research_status=`complete|partial|blocked`; verdict=`true|false|partial|insufficient_evidence|not_verifiable|not_due`. Непроверенные строки получают not_researched автоматически, без придуманного response.
+- При `research_status=complete` допустимы пять итогов — `true`, `false`, `partial`, `insufficient_evidence`, `not_due`.
+- «Недостаточно данных» (`insufficient_evidence`) означает, что после поиска остался нерешённый вопрос. В `reason` укажите, какого критерия, документа или сопоставимого показателя не хватает. В итоговой таблице причина попадает в комментарий. Балл надёжности не присваивается.
+- При `research_status=partial` или `blocked` передайте `verdict: null`. Строка останется в очереди. До первого поиска действует служебный статус `not_researched`.
+- Для старых записей `not_verifiable` учитывается как «Недостаточно данных» только при завершённом поиске. В выгрузке используйте поле `verdict` строки. Вложенное поле `assessment` хранит исходный ответ для сверки с архивом.
 - target: proposition, entity, period, boundary, assessment_object=`reported_fact|promise_made|promise_fulfillment|principle`; для исполнения — due_date YYYY-MM-DD и deadline_basis. Неустановленный срок требует открытого исхода.
 - searches: id, stage, direction=`support|contradiction`, query, tool, tool_ref, searched_at, status=`completed|blocked`, source_ids, outcome_note. Сохраняй только реально выполненные запросы, а не план как результат.
 - sources: id, url, publisher, origin_group, origin_basis, publication_date (YYYY-MM-DD либо null+publication_date_note), event_period, locator, content, content_sha256, tool_ref, retrieved_at, access=`full_text|excerpt|snippet`, independence=`independent|issuer|issuer_republication|unknown`.

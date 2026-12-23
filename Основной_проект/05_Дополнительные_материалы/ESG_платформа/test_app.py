@@ -43,7 +43,7 @@ class ReviewWorkflow(unittest.TestCase):
         app.finish("REPORT", {"status":"extracted", "queue_research":True, "rows":[{"id":"c","statement":"Заявление"}]})
         self.assertEqual(app.claim_review()["claim"]["id"], "c")
         app.finish_review({"report_id":"REPORT","claim_id":"c","status":"complete",
-                           "display":{"status":"Недостаточно сопоставимых данных","searched":True}})
+                           "display":{"status":"Недостаточно данных","searched":True}})
         self.assertTrue(app.rows_for("REPORT")[0]["searched"])
         self.assertIsNone(app.claim_review())
 

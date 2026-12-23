@@ -44,6 +44,15 @@ def prediction(item, label):
 
 
 class Iteration3AcceptanceTests(unittest.TestCase):
+    def test_legacy_uncertainty_is_not_a_class_or_a_finished_search_if_blocked(self):
+        rows = [gold_row(claim(i), label) for i, label in enumerate(CLASSES)]
+        preds = [prediction(rows[i], value) for i, value in enumerate(
+            ['insufficient_evidence', 'not_verifiable', 'not_verifiable'])]
+        preds[-1]['research_status'] = 'blocked'
+        report = evaluate({'annotation_protocol': PROTOCOL, 'gold': rows, 'predictions': preds}, REGISTRY)
+        self.assertEqual(report['gold_prediction_counts'], {'insufficient_evidence': 2, 'not_researched': 1})
+        self.assertEqual(preds[1]['label'], 'not_verifiable')
+
     def test_empty_submission_does_not_create_coverage_or_metrics(self):
         report = evaluate({}, REGISTRY)
         self.assertEqual(report["common_gold_rows"], 0)

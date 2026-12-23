@@ -304,6 +304,14 @@ class Iteration3BridgeTests(unittest.TestCase):
         verified = iteration3_bridge.evaluate_claim_hybrid(claim, web_factcheck=result)
         self.assertEqual(verified["label"], "contradicted")
 
+    def test_unfinished_search_does_not_turn_into_a_declaration_or_completed_check(self):
+        claim = {"claim_id": "C-DECL", "type": "декларация", "quantitative": False}
+        for state, verdict in [("blocked", "not_verifiable"), ("partial", None)]:
+            wf = {"research_status": state, "verdict": verdict, "reason": "Поиск прерван."}
+            result = iteration3_bridge.evaluate_claim_hybrid(claim, web_factcheck=wf)
+            self.assertEqual(result["label"], "not_researched")
+            self.assertTrue(result["needs_web_search"])
+
     def test_web_factcheck_priority_and_mapping(self):
         decl = {"claim_id": "C-DECL", "type": "декларация", "quantitative": False}
         non_decl = {"claim_id": "C-RES", "type": "результат", "quantitative": True}
@@ -317,11 +325,11 @@ class Iteration3BridgeTests(unittest.TestCase):
         )
         self.assertEqual(
             iteration3_bridge.map_verdict_to_tz_class("not_verifiable", decl),
-            ("declarative", "non_verifiable_declaration"),
+            ("insufficient_evidence", "open_insufficient_evidence"),
         )
         self.assertEqual(
             iteration3_bridge.map_verdict_to_tz_class("not_verifiable", non_decl),
-            ("not_verifiable", "open_not_verifiable"),
+            ("insufficient_evidence", "open_insufficient_evidence"),
         )
         self.assertEqual(iteration3_bridge.map_verdict_to_tz_class("not_due"), ("not_due", "open_not_due"))
         self.assertEqual(

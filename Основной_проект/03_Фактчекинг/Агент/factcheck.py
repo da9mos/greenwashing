@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 from urllib.parse import urldefrag
 
 SCHEMA = 'esg-factcheck-1.0'
-VERDICTS = {'true', 'false', 'partial', 'insufficient_evidence', 'not_verifiable', 'not_due'}
+VERDICTS = {'true', 'false', 'partial', 'insufficient_evidence', 'not_due'}
 AXES = ('entity', 'period', 'boundary', 'metric', 'unit')
 HERE = Path(__file__).resolve().parent
 
@@ -249,6 +249,13 @@ def load(run):
     return read(run / 'plan.json')
 
 
+def canonical_response(packet):
+    """Translate legacy responses without changing the bytes used for review and replay."""
+    if isinstance(packet, dict) and packet.get('verdict') == 'not_verifiable':
+        return {**packet, 'verdict': 'insufficient_evidence' if packet.get('research_status') == 'complete' else None}
+    return packet
+
+
 def validate(packet, plan):
     evaluate(packet, plan)
     return packet
@@ -389,8 +396,11 @@ def evaluate(packet, plan):
                 require(nonempty(a.get('conflict_resolution')), 'conflicting evidence requires adjudication rationale')
     used = {eid for a in aspects for eid in a['evidence_ids']}
     require(set(em) <= used, 'all evidence must be accounted for in aspects')
-    verdict = packet.get('verdict')
-    require(verdict in VERDICTS, 'invalid verdict')
+    verdict = canonical_response(packet).get('verdict')
+    if state == 'complete':
+        require(verdict in VERDICTS, 'invalid verdict')
+    else:
+        require('verdict' in packet and verdict is None, 'unfinished research requires verdict=null')
     statuses = {a['status'] for a in aspects}
     if verdict in {'true', 'false', 'partial'}:
         require(state == 'complete', 'decisive verdict requires completed research')
@@ -401,8 +411,6 @@ def evaluate(packet, plan):
         require(statuses == {'supported'} if verdict == 'true' else statuses == {'contradicted'} if verdict == 'false' else statuses == {'supported', 'contradicted'}, 'verdict inconsistent with aspect outcomes')
     if verdict == 'insufficient_evidence':
         require(state == 'complete' and 'unresolved' in statuses, 'insufficient means both directions searched and unresolved aspects')
-    if state in {'blocked', 'partial'}:
-        require(verdict == 'not_verifiable', 'unfinished research uses not_verifiable plus explicit research_status')
     if verdict == 'not_due':
         require(state == 'complete' and target['assessment_object'] == 'promise_fulfillment', 'not_due only for researched fulfillment target')
         due = datetime.fromisoformat(target.get('due_date', ''))
@@ -438,7 +446,7 @@ def results(run, plan):
 def ingest(run, response):
     with lock(run):
         plan = load(run); old = results(run, plan)
-        packet = validate(read(response), plan)
+        packet = validate(canonical_response(read(response)), plan)
         cid = packet['claim_id']
         require(packet['revision'] == old.get(cid, {}).get('revision', 0) + 1, 'revision must increment; checkpoints cannot overwrite')
         path = Path(run) / 'results' / f"{cid}.r{packet['revision']:06}.json"
@@ -543,7 +551,9 @@ def queue(run, manual=False):
 
 def export_row(run, plan, claim, packet):
     state, decision = disposition(run, plan, packet)
-    row = {**claim, 'assessment': packet, 'research_status': state}
+    # Keep the original assessment for exact checkpoint and human-review matching.
+    verdict = canonical_response(packet)['verdict'] if state == 'complete' else None
+    row = {**claim, 'assessment': packet, 'research_status': state, 'verdict': verdict}
     if decision:
         row['human_review'] = decision
     if state in {'pending_review', 'returned'}:
@@ -561,11 +571,15 @@ def export(run, output, allow_partial=False):
         require(not pending or allow_partial, 'unresearched/unfinished rows; use --allow-partial for explicit draft')
         target = Path(str(output) + ('_draft' if pending else ''))
         require(not target.exists(), 'export output exists')
+        # A partial search must never be counted as a partly true statement.
+        counts = Counter(r['verdict'] for r in rows if r['verdict'] is not None)
+        counts.update('unfinished' if r['research_status'] in {'partial', 'blocked'}
+                      else r['research_status'] for r in pending)
         summary = {'schema_version': SCHEMA, 'status': 'partial' if pending else 'research_complete',
                    'total': len(rows), 'unfinished': len(pending),
                    'report_id': plan.get('report_id'), 'md_sha256': plan.get('md_sha256'),
                    'extraction_coverage_complete': plan.get('extraction_coverage_complete', False),
-                   'verdict_counts': dict(Counter(r['assessment']['verdict'] if r['assessment'] else r['research_status'] for r in rows)),
+                   'verdict_counts': dict(counts),
                    'limitation': 'Structural/provenance checks only. Reviewer judgments of independence, alignment, aspect completeness and truth are not mechanically proven. Research completion is not factual certainty or proof of greenwashing.'}
         strict = 'required_search_stages' in plan
         if strict:
@@ -584,7 +598,7 @@ def export(run, output, allow_partial=False):
                         'returned': 'Возвращено на доработку'}.get(r['research_status'], 'Поиск ещё не выполнен')
                 sources_cell = ' | '.join(f"{s.get('publisher','')}: {s.get('url','')}".strip(' :') for s in srcs)
                 quality = [r.get('reliability', {}).get('score'), r.get('human_review', {}).get('reviewer')]
-                w.writerow([r['id'],r['source_id'],o.get('page',o.get('pdf_page','')),o.get('type',o.get('claim_type','')),o.get('block',''),r['quote'],r['research_status'],a.get('verdict',r['research_status']),a.get('reason',note),sources_cell,
+                w.writerow([r['id'],r['source_id'],o.get('page',o.get('pdf_page','')),o.get('type',o.get('claim_type','')),o.get('block',''),r['quote'],r['research_status'],r['verdict'] if a else r['research_status'],a.get('reason',note),sources_cell,
                             *(quality if strict else [])])
         return {'output': str(target), **summary}
 

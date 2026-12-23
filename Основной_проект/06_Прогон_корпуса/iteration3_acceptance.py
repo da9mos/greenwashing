@@ -10,7 +10,7 @@ from pathlib import Path
 from iteration3_scope import PILOT_COMPANIES
 
 CLASSES = ("supported", "declarative", "contradicted")
-RESEARCHED_OPEN = ("partial", "insufficient_evidence", "not_verifiable", "not_due")
+RESEARCHED_OPEN = ("partial", "insufficient_evidence", "not_due")
 ABSTENTIONS = (*RESEARCHED_OPEN, "not_researched", "abstain")
 DEFAULT_REGISTRY = Path(__file__).resolve().parents[1] / "00_Отчёты" / "Реестр_отчётов.csv"
 
@@ -225,6 +225,11 @@ def evaluate(submission, registry):
         if claims[key] != pilot_claims[key]:
             raise ValueError(f"{key}: claim provenance differs between gold and pilot")
     predictions = by_id(submission.get("predictions", []), "predictions")
+    for key, row in predictions.items():
+        if row.get("research_status") in {"partial", "blocked", "not_researched", "pending_review", "returned"}:
+            predictions[key] = {**row, "label": "not_researched"}
+        elif row.get("label") == "not_verifiable":
+            predictions[key] = {**row, "label": "insufficient_evidence"}
     collect_predictions(predictions, claims | pilot_claims)
     predicted_labels = [predictions.get(key, {}).get("label", "missing") for key in gold]
     compared = [(actual, predicted) for actual, predicted in zip(reference, predicted_labels)
