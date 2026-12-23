@@ -36,7 +36,7 @@ def pdf_candidates(report, items, md_locations, pdf_dir):
         return located
 
 
-def queue(archive, company, one_per_company, pdf_dir=None):
+def queue(archive, company, one_per_company, pdf_dir=None, *, selected_ids=None):
     claims_by_report = defaultdict(list)
     pilot, _ = pilot_predictions()
     seen = set()
@@ -45,6 +45,8 @@ def queue(archive, company, one_per_company, pdf_dir=None):
         if not re.fullmatch(r'[\w-]+', cid) or cid in seen:
             raise ValueError(f'Invalid or duplicate claim ID: {cid}')
         seen.add(cid)
+        if selected_ids is not None and cid not in selected_ids:
+            continue
         if claim['Проверка утверждения'] == 'нет операционального критерия':
             continue
         if cid in pilot:
@@ -155,10 +157,9 @@ def main():
     args = parser.parse_args()
     if args.parallel < 1 or args.limit is not None and args.limit < 1:
         parser.error('parallel and limit must be positive')
-    jobs = list(queue(args.claims, args.company, args.one_per_company, args.pdf_dir))
-    if args.claim:
-        selected_ids = set(args.claim)
-        jobs = [job for job in jobs if job['claim']['id'] in selected_ids]
+    selected_ids = set(args.claim) if args.claim else None
+    jobs = list(queue(args.claims, args.company, args.one_per_company, args.pdf_dir, selected_ids=selected_ids))
+    if selected_ids:
         unavailable = selected_ids - {job['claim']['id'] for job in jobs}
         if unavailable:
             parser.error('Claims outside the eligible queue: ' + ', '.join(sorted(unavailable)))

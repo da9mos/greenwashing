@@ -11,18 +11,22 @@
     "Найдена в Markdown на указанной странице": 589,
     "Общая декларация": 137,
     "Найдена на другой странице Markdown": 12,
-    "Сверить цитату в PDF": 41,
+    "Найдена в PDF после сверки переносов и пробелов": 12,
     "Подтверждено в архиве": 15,
     "Недостаточно данных": 22,
     "Найдена на другой странице PDF": 11,
+    "Сверить цитату в PDF": 28,
+    "Найдена на другой странице PDF после сверки форматирования": 1,
     "Срок впереди": 2,
     "Расхождение в архиве — к ручной сверке": 2
   },
   "full_pdf_quote_rescan": {
     "cited": 312,
-    "missing": 14,
+    "formatting": 12,
     "truncated": 27,
-    "other": 11
+    "other": 11,
+    "missing": 1,
+    "formatting_other": 1
   },
   "linked_live_packets": 76,
   "goals": {
@@ -31,8 +35,8 @@
     "Порог достигнут": 19,
     "Цель или база изменены": 3
   },
-  "interyear_comparisons": 81,
-  "event_candidates": 27,
+  "interyear_comparisons": 89,
+  "event_candidates": 28,
   "restatement_candidate_pages": 248,
   "pilot_replay": {
     "total_claims": 295,

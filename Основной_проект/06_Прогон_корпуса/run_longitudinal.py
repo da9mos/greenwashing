@@ -5,6 +5,7 @@ import csv
 import json
 from math import isclose
 from pathlib import Path
+import re
 import sys
 from urllib.parse import urldefrag, urlsplit
 
@@ -190,6 +191,11 @@ def claim_rows(claims, reports, pages, pilot, pdf_pages, live, pdf_matches=None)
             elif kind == 'other':
                 quote_status = f'В текстовом слое PDF найдена на другой странице. В выборке указана с. {claim["Страница"]}'
                 location_label = 'Найдена на другой странице PDF'
+            elif kind == 'formatting':
+                quote_status = location_label = 'Найдена в PDF после сверки переносов и пробелов'
+            elif kind == 'formatting_other':
+                quote_status = f'В текстовом слое PDF найдена на другой странице после сверки форматирования. В выборке указана с. {claim["Страница"]}'
+                location_label = 'Найдена на другой странице PDF после сверки форматирования'
             elif kind == 'ambiguous':
                 quote_status = 'Несколько совпадений в PDF. Уточнить физическую страницу'
             elif kind == 'truncated':
@@ -521,7 +527,11 @@ def export_evidence_register(output, originals, reports, live):
     access = {'full_text': 'Полный текст', 'excerpt': 'Фрагмент документа',
               'snippet': 'Фрагмент из выдачи'}
     relations = {'supports': 'Поддерживает', 'contradicts': 'Противоречит', 'context': 'Контекст'}
-    checks, sources, evidence = [], [], []
+    stages = {'disclosures': 'Раскрытия компании', 'registry': 'Реестры', 'courts': 'Суды',
+              'regulators': 'Надзорные органы', 'media': 'СМИ', 'primary': 'Первоисточник'}
+    directions = {'support': 'Подтверждение', 'contradiction': 'Опровержение'}
+    search_status = {'completed': 'Выполнен', 'blocked': 'Ограничен'}
+    checks, sources, evidence, searches = [], [], [], []
     claims_by_report = Counter(row['Отчёт'] for row in originals)
     packets_by_report = Counter()
     completed_by_report = Counter()
@@ -539,6 +549,10 @@ def export_evidence_register(output, originals, reports, live):
                             ('Открыть источник', source['url'])))
         for item in packet['evidence']:
             evidence.append((cid, item['id'], item['source_id'], relations[item['relation']], item['reason']))
+        for query in packet['searches']:
+            searches.append((cid, query['id'], stages[query['stage']], directions[query['direction']],
+                             query['query'], search_status[query['status']], query['searched_at'][:10],
+                             ', '.join(query['source_ids']), query['outcome_note']))
     book = ReportBook()
     book.table('Проверки', ('Заявление', 'Отчёт', 'Состояние', 'Основание', 'Записей поиска', 'Связей'),
                (24, 25, 18, 75, 20, 14), checks)
@@ -547,6 +561,9 @@ def export_evidence_register(output, originals, reports, live):
                (24, 15, 42, 20, 38, 23, 17, 24), sources)
     book.table('Связь с заявлением', ('Заявление', 'ID связи', 'ID источника', 'Отношение', 'Обоснование'),
                (24, 14, 15, 21, 75), evidence)
+    book.table('Поиск', ('Заявление', 'ID запроса', 'Где искали', 'Что проверяли',
+                         'Запрос', 'Статус', 'Дата поиска', 'ID источников', 'Результат и ограничения'),
+               (24, 14, 24, 20, 62, 17, 15, 25, 66), searches)
     book.table('Охват отчётов', ('Компания', 'Отчёт', 'Год', 'Заявления', 'Пакеты веб-проверки',
                                'Завершённые поиски', 'Оригинал PDF'),
                (35, 27, 11, 16, 23, 23, 23),
@@ -581,6 +598,11 @@ def scan_unmatched_pdf_quotes(claims, md_pages, cited_pdf_pages, pdf_dir):
     if pdf_dir is None:
         return {}
     import pymupdf
+    formatting = read_json(HERE / 'Итерация_3/Сверка_форматирования_цитат.json')
+
+    def without_layout(text):
+        return re.sub(r'[\s\-\uffff]', '', text)
+
     pending = defaultdict(list)
     for row in claims:
         rid = row['Отчёт']
@@ -601,8 +623,16 @@ def scan_unmatched_pdf_quotes(claims, md_pages, cited_pdf_pages, pdf_dir):
         for row in rows:
             quote, reference = row['Точная цитата'], row['Страница']
             page, kind = locate_pdf_quote(variants, reference, quote)
-            if kind == 'missing' and truncated_pdf_quote(variants, reference, quote):
-                kind = 'truncated'
+            if kind == 'missing':
+                review = formatting.get(row['Заявление ID'])
+                if review and review['report'] == rid and page_numbers(reference) == [review['page']]:
+                    source_page = review.get('source_page', review['page'])
+                    compact_quote = without_layout(normalized(quote))
+                    if compact_quote and any(compact_quote in without_layout(text) for text in variants.get(source_page, ())):
+                        page = source_page
+                        kind = 'formatting' if page == review['page'] else 'formatting_other'
+                if kind == 'missing' and truncated_pdf_quote(variants, reference, quote):
+                    kind = 'truncated'
             matches[row['Заявление ID']] = page, kind
     return matches
 
