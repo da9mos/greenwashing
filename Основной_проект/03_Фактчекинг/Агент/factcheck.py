@@ -261,7 +261,7 @@ def validate(packet, plan):
     return packet
 
 
-def evaluate(packet, plan):
+def evaluate(packet, plan, *, _claims_by_id=None):
     require(isinstance(packet, dict), 'packet object required')
     strict = 'required_search_stages' in plan
     if strict:
@@ -270,7 +270,10 @@ def evaluate(packet, plan):
                 'review and reliability are computed outside the researcher packet')
     require(packet.get('schema_version') == SCHEMA, 'schema mismatch')
     require(packet.get('source_sha256') == plan['source_sha256'], 'wrong input hash')
-    claim = next((c for c in plan['claims'] if c['id'] == packet.get('claim_id')), None)
+    cid = packet.get('claim_id')
+    require(isinstance(cid, str), 'unknown claim ID')
+    claim = (_claims_by_id.get(cid) if _claims_by_id is not None
+             else next((c for c in plan['claims'] if c['id'] == cid), None))
     require(claim is not None, 'unknown claim ID')
     require(packet.get('quote') == claim['quote'], 'claim quote changed')
     original_url = claim.get('original', {}).get('source_url')
@@ -428,10 +431,13 @@ def evaluate(packet, plan):
 
 def results(run, plan):
     latest = {}
+    claims_by_id = {c['id']: c for c in plan['claims']}
+    require(len(claims_by_id) == len(plan['claims']), 'duplicate claim ID')
     for path in sorted((Path(run) / 'results').glob('*.json')):
         raw = path.read_bytes()
         require(digest(raw) == path.with_suffix('.sha256').read_text(), f'changed checkpoint {path.name}')
-        p = validate(json.loads(raw), plan)
+        p = json.loads(raw)
+        evaluate(p, plan, _claims_by_id=claims_by_id)
         expected = f"{p['claim_id']}.r{p['revision']:06}.json"
         require(path.name == expected, 'checkpoint filename mismatch')
         latest.setdefault(p['claim_id'], []).append(p)

@@ -85,6 +85,7 @@ def process(report, limit, continue_jobs=False, batch_timeout=420, *, for_iterat
                                 if k not in ('presentation_quote', 'presentation_block_id')}
                                for claim in response['claims']]
         return projected
+    source_blocks = None
     for batch in manifest["batches"]:
         bid = batch["id"]
         validated = accepted / (bid + ".json")
@@ -159,7 +160,8 @@ def process(report, limit, continue_jobs=False, batch_timeout=420, *, for_iterat
                                 base.require(all(new.get(k) == old[k] for k in
                                                  ('presentation_quote', 'presentation_block_id') if k in old),
                                              'Доработка изменила ранее подготовленную цитату')
-                        source_blocks = {b['id']: b for b in base.read(work / 'blocks.json')}
+                        if source_blocks is None:
+                            source_blocks = {b['id']: b for b in base.read(work / 'blocks.json')}
                         if any(base.presentation_status(c, source_blocks) != 'ready' for c in data['claims']):
                             raise ValueError('Новый ответ обязан содержать presentation_quote и presentation_block_id для каждого заявления')
                     except (ValueError, KeyError, TypeError) as validation_error:

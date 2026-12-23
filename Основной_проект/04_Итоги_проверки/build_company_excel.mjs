@@ -11,11 +11,19 @@ const annual = data.layout === 'annual';
 const register = data.layout === 'annual' && data.mode === 'register';
 const headerRow = annual ? 1 : 3;
 const lastColumn = register ? 'I' : 'F';
-const widths = register ? [58, 555, 155, 141, 80, 156, 142, 194, 154] :
+const widths = register && data.sheets.some(s => s.evidenceLinks) ? [52, 555, 152, 145, 69, 184, 183, 368, 150] :
+  register ? [58, 555, 155, 141, 80, 156, 142, 194, 154] :
   annual ? [45, 520, 140, 60, 145, 530] : [57, 510, 153, 100, 185, 433];
 const endBySheet = new Map();
 const link = (url, label) => {
   if (!/^https?:$/.test(new URL(url).protocol)) throw new Error('Invalid source URL');
+  // Excel limits HYPERLINK addresses to 255 characters. Restore UTF-8 letters
+  // without decoding reserved URL syntax or changing the destination.
+  if (url.length > 255) {
+    const iri = url.replace(/(?:%[89a-f][0-9a-f])+/gi, part => decodeURIComponent(part));
+    if (new URL(iri).href !== new URL(url).href || iri.length > 255) throw new Error('URL too long for Excel');
+    url = iri;
+  }
   const escape = text => text.replaceAll('"', '""');
   return `=HYPERLINK("${escape(url)}","${escape(label)}")`;
 };
@@ -51,6 +59,16 @@ for (const [index, report] of data.sheets.entries()) {
       sheet.getRange(`A2:A${end}`).format.horizontalAlignment = 'center';
       sheet.getRange(`F2:I${end}`).format.font = { name: 'Arial', size: 10, color: '#536578' };
       sheet.getRange(`F2:I${end}`).format.fill = '#F2F6FA';
+      if (report.evidenceLinks) {
+        if (report.evidenceLinks.length !== report.rows.length) throw new Error('Missing evidence labels');
+        sheet.getRange(`H2:H${end}`).format.horizontalAlignment = 'left';
+        report.evidenceLinks.forEach((url, n) => {
+          if (!url) return;
+          const cell = sheet.getCell(n+1, 8);
+          cell.formulas = [[link(url, report.rows[n][8])]];
+          cell.format.font = { name: 'Arial', size: 10, color: '#1558AD', underline: 'single' };
+        });
+      }
     }
     report.rows.forEach((row, n) => {
       const lines = Math.max(...row.map((value, i) => String(value).split('\n')
@@ -88,7 +106,11 @@ for (const [index, report] of data.sheets.entries()) {
   const actual = sheet.getRange(`A${headerRow}:${lastColumn}${endBySheet.get(report.id)}`).values;
   if (register && report.rows.length) {
     const formulas = sheet.getRange(`C2:C${report.rows.length + 1}`).formulas;
+    const evidence = report.evidenceLinks && sheet.getRange(`I2:I${report.rows.length + 1}`).formulas;
     for (const [i, url] of report.links.entries()) {
+      if (evidence && report.evidenceLinks[i] && evidence[i][0] !== link(report.evidenceLinks[i], report.rows[i][8])) {
+        throw new Error('Evidence link changed on export');
+      }
       if (formulas[i][0] !== link(url, report.rows[i][2])) throw new Error('Source changed on export');
     }
   }

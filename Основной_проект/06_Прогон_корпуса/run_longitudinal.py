@@ -375,7 +375,7 @@ def goal_rows(data, reports, pages, pdf_pages):
     return goals, differences, counts
 
 
-def event_rows(events, data, reports, pages, pdf_dir):
+def event_rows(events, data, reports, pages, pdf_dir, *, indexed=None):
     groups = defaultdict(list)
     for report in reports.values():
         groups[report['company_id'], report['year']].append((report['report_id'], pages[report['report_id']]))
@@ -388,6 +388,8 @@ def event_rows(events, data, reports, pages, pdf_dir):
             return status, hits
         import pymupdf
         for rid, _ in group:
+            if rid not in pdf_event_pages and indexed:
+                pdf_event_pages[rid] = {n: v[1] for n, v in indexed(rid).items()}
             if rid not in pdf_event_pages:
                 with pymupdf.open(pdf_dir / f'{rid}.pdf') as pdf:
                     pdf_event_pages[rid] = {page.number + 1: normalized(page.get_text(sort=True)) for page in pdf}
@@ -602,7 +604,7 @@ def read_cited_pdf_pages(data, gold, diagnostics, pdf_dir, *, sort=True):
     return result
 
 
-def scan_unmatched_pdf_quotes(claims, md_pages, cited_pdf_pages, pdf_dir):
+def scan_unmatched_pdf_quotes(claims, md_pages, cited_pdf_pages, pdf_dir, *, indexed=None):
     """Search the full text layer for unresolved quotes with exact normalized matching."""
     if pdf_dir is None:
         return {}
@@ -624,11 +626,15 @@ def scan_unmatched_pdf_quotes(claims, md_pages, cited_pdf_pages, pdf_dir):
         pending[rid].append(row)
     matches = {}
     for rid, rows in pending.items():
-        with pymupdf.open(pdf_dir / f'{rid}.pdf') as doc:
-            variants = {
-                i: tuple(dict.fromkeys(normalized(page.get_text(sort=order)) for order in (False, True)))
-                for i, page in enumerate(doc, 1)
-            }
+        if indexed:
+            variants = indexed(rid)
+        else:
+            with pymupdf.open(pdf_dir / f'{rid}.pdf') as doc:
+                variants = {}
+                for i, page in enumerate(doc, 1):
+                    layer = page.get_textpage(flags=pymupdf.TEXTFLAGS_TEXT)
+                    variants[i] = tuple(dict.fromkeys(
+                        normalized(page.get_text(sort=order, textpage=layer)) for order in (False, True)))
         for row in rows:
             quote, reference = row['Точная цитата'], row['Страница']
             page, kind = locate_pdf_quote(variants, reference, quote)

@@ -10,6 +10,10 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
+import sys
+PLATFORM = Path(__file__).resolve().parents[4] / '05_Дополнительные_материалы/ESG_платформа'
+sys.path.insert(0, str(PLATFORM))
+
 import worker
 
 

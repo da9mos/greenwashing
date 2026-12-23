@@ -7,7 +7,11 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-spec = importlib.util.spec_from_file_location('extraction_worker_under_test', Path(__file__).with_name('worker.py'))
+import sys
+PLATFORM = Path(__file__).resolve().parents[4] / '05_Дополнительные_материалы/ESG_платформа'
+sys.path.insert(0, str(PLATFORM))
+
+spec = importlib.util.spec_from_file_location('extraction_worker_under_test', PLATFORM / 'worker.py')
 worker = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(worker)
 
