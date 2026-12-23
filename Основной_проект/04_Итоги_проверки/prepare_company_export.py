@@ -42,6 +42,16 @@ def verify_risk_assessment(record, archive_run=None):
         contract.require_final(assessment, record.get("human_review"))
 
 
+def source_pages(item, presentation):
+    pages = {int(m[1]) for evidence in item.get('evidence', [])
+             if (m := re.search(r':p(\d+):b\d+$', evidence['block_id']))}
+    pages.update(presentation.get('pages', []))
+    for key in ('page', 'pdf_page'):
+        if type(item.get(key)) is int:
+            pages.add(item[key])
+    return pages
+
+
 def display(record, report, number, presentation=None, require_presentation=False, archive_run=None):
     item = record['original']
     assessment = record.get('assessment') or {}
@@ -53,12 +63,7 @@ def display(record, report, number, presentation=None, require_presentation=Fals
     quote = quote or item.get('statement') or record['quote']
     if re.search(r'^\s*\|.*\|\s*$', quote, re.M):
         raise ValueError(f"{report['report_id']}: table is not a continuous prose quotation: {record['id']}")
-    pages = {int(m[1]) for e in item.get('evidence', [])
-             if (m := re.search(r':p(\d+):b\d+$', e['block_id']))}
-    pages.update(presentation.get('pages', []))
-    for page_key in ('page', 'pdf_page'):
-        if type(item.get(page_key)) is int:
-            pages.add(item[page_key])
+    pages = source_pages(item, presentation)
     if not pages or any(type(p) is not int for p in pages) or min(pages) < 1 or max(pages) > report['physical_pages']:
         raise ValueError(f"{report['report_id']}: source pages missing or invalid for {record['id']}")
     status = record['research_status']
@@ -70,7 +75,7 @@ def display(record, report, number, presentation=None, require_presentation=Fals
     verdict = (VERDICTS[assessment['verdict']] if status == 'complete' else
                'Не проверено' if status == 'not_researched' else 'Проверка не завершена')
     explanation = presentation.get('short_reason') or assessment.get('short_reason')
-    if require_presentation and not explanation:
+    if require_presentation and status == 'complete' and not explanation:
         raise ValueError(f"{report['report_id']}: concise source-based explanation missing for {record['id']}")
     explanation = explanation or assessment.get('reason') or 'Внешние источники ещё не проверены.'
     if require_presentation and (len(explanation) > 900 or re.search(
@@ -125,10 +130,11 @@ def verify_presentation(record, report):
     return quote
 
 
-def prepare(company_id, exports, allow_draft, *, archive_runs=None):
+def prepare(company_id, exports, allow_draft, *, archive_runs=None, registry_path=None,
+            presentations_dir=None):
     if archive_runs and not allow_draft:
         raise ValueError('Historical replay can only produce a draft')
-    registry = read(Path(__file__).resolve().parents[1] / '00_Отчёты/manifest.json')
+    registry = read(registry_path or Path(__file__).resolve().parents[1] / '00_Отчёты/manifest.json')
     reports = [r for r in registry if r['company_id'] == company_id]
     if not reports:
         raise ValueError(f'Unknown company: {company_id}')
@@ -149,6 +155,10 @@ def prepare(company_id, exports, allow_draft, *, archive_runs=None):
             continue
         summary = read(directory / 'summary.json')
         claims = read(directory / 'claims.json')['claims']
+        presentations_path = presentations_dir / f"{report['report_id']}.json" if presentations_dir else None
+        presentations = read(presentations_path) if presentations_path and presentations_path.is_file() else {}
+        if not isinstance(presentations, dict) or presentations.keys() - {row['id'] for row in claims}:
+            raise ValueError(f"{report['report_id']}: invalid presentation IDs")
         if summary['total'] != len(claims):
             raise ValueError(f"{report['report_id']}: count mismatch")
         if summary.get('report_id') not in (None, report['report_id']):
@@ -167,6 +177,8 @@ def prepare(company_id, exports, allow_draft, *, archive_runs=None):
         report_ids[year].append(report['report_id'])
         displayed_quotes = set()
         for record in claims:
+            if record['id'] in presentations:
+                record = {**record, 'presentation': presentations[record['id']]}
             verified_quote = verify_presentation(record, report)
             if verified_quote in displayed_quotes:
                 raise ValueError('Repeated full quote: assess all of its aspects together before exporting one row')
@@ -174,9 +186,11 @@ def prepare(company_id, exports, allow_draft, *, archive_runs=None):
             by_year[year].append(display(record, report, len(by_year[year]) + 1, require_presentation=True,
                                          archive_run=(archive_runs or {}).get(report['report_id'])))
             presentation = record.get('presentation') or {}
-            pages = presentation.get('pages') or [record['original'].get('pdf_page', record['original'].get('page'))]
-            by_year_citations[year].append({'quote_url': report['pdf_source_url'], 'pages': pages,
-                                          'external_sources': presentation.get('sources', [])})
+            by_year_citations[year].append({
+                'quote_url': report['pdf_source_url'],
+                'pages': sorted(source_pages(record['original'], presentation)),
+                'external_sources': presentation.get('sources', (record.get('assessment') or {}).get('sources', [])),
+            })
     sheets = [{'id': year, 'title': year, 'report_ids': report_ids[year], 'rows': by_year[year], 'citations': by_year_citations[year]} for year in sorted(by_year)]
     return {'company': reports[0]['company'], 'draft': draft, 'layout': 'annual', 'headers': HEADERS, 'sheets': sheets}
 
@@ -187,6 +201,10 @@ if __name__ == '__main__':
     parser.add_argument('exports', type=Path)
     parser.add_argument('output', type=Path)
     parser.add_argument('--allow-draft', action='store_true')
+    parser.add_argument('--registry', type=Path, help='Отдельный реестр отчётов новой компании')
+    parser.add_argument('--presentations', type=Path,
+                        help='Каталог сверенных цитат и кратких пояснений по отчётам')
     args = parser.parse_args()
-    args.output.write_text(json.dumps(prepare(args.company_id, args.exports, args.allow_draft),
+    args.output.write_text(json.dumps(prepare(args.company_id, args.exports, args.allow_draft,
+                                             registry_path=args.registry, presentations_dir=args.presentations),
                                       ensure_ascii=False, indent=2), encoding='utf-8')

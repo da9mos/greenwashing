@@ -18,7 +18,7 @@ class ProjectResearchWorkerTests(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory(prefix='esg-worker-unit-fixtures-')
         self.addCleanup(self.tmp.cleanup)
         self.enterContext(patch.object(worker.Path, 'home', return_value=Path(self.tmp.name)))
-        self.fixture = json.loads((worker.FACT / 'examples/synthetic_response.json').read_text())
+        self.fixture = json.loads((worker.REPO / 'Системное/03_Фактчекинг/Агент/examples/synthetic_response.json').read_text())
         self.job = {
             'report': {'report_id': 'UNIT-FIXTURE-REPORT', 'packaged_md_sha256': 'unit-fixture-md-hash'},
             'claim': {'id': 'unit-fixture-original-id', 'statement': 'Emissions 10 tonnes',

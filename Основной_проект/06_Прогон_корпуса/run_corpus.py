@@ -33,7 +33,7 @@ STATE = Path.home() / '.local/state/sber-esg-worker'
 CONTROL = Path.home() / '.local/state/sber-corpus-run-20261120'
 OUTPUT = PROJECT / '04_Итоги_проверки'
 SOURCE_REVIEWS = HERE / 'source_reviews.json'
-LEGACY_REVIEW = '08_Аудит_агентов_2026-11-20/01_PDF/patch_review.json'
+LEGACY_REVIEW = 'Системное/08_Аудит_агентов_2026-11-20/01_PDF/patch_review.json'
 SOURCE_REVIEW_PATH = None
 CATEGORICAL_VERDICTS = {'true', 'false', 'partial'}
 

@@ -46,7 +46,7 @@ python3 factcheck.py review run C000001 --revision 1 --reviewer "$REVIEWER" --de
 
 ## Контракт response
 
-Полный исполняемый пример — `examples/synthetic_response.json` (искусственные данные, не реальный поиск). Поля:
+Исполняемый пример с искусственными данными находится в [Системном](../../Системное/03_Фактчекинг/Агент/examples/synthetic_response.json). Поля:
 
 - schema_version=`esg-factcheck-1.0`; source_sha256 из plan; claim_id; точная исходная quote; reviewer; checked_at (ISO8601 с часовым поясом); revision; reason.
 - research_status=`complete|partial|blocked`; verdict=`true|false|partial|insufficient_evidence|not_verifiable|not_due`. Непроверенные строки получают not_researched автоматически, без придуманного response.

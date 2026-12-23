@@ -94,7 +94,7 @@ def write_model_inputs(output, manifest, policy):
         }
     base.write(paths['decision_rules'], model_rules)
     with Path(manifest['taxonomy_path']).open(encoding='utf-8-sig', newline='') as source:
-        reader = csv.DictReader(source, delimiter=';')
+        reader = base.taxonomy_reader(source)
         fields = [key for key in ('block', 'topic', 'что входит', 'слова-признаки (начала слов)')
                   if key in reader.fieldnames]
         rows = [{key: row[key] for key in fields} for row in reader]

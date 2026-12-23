@@ -9,7 +9,7 @@ import sys
 from zoneinfo import ZoneInfo
 D=Path(__file__).resolve().parent
 P=D.parent.parent
-OLD=P/'08_Аудит_агентов_2026-11-20/03_Фактчекинг'
+OLD=P/'Системное/08_Аудит_агентов_2026-11-20/03_Фактчекинг'
 FACT=P/'03_Фактчекинг/Агент'
 sys.path.insert(0,str(FACT))
 import factcheck

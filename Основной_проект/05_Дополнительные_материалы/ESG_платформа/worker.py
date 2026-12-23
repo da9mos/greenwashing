@@ -32,7 +32,16 @@ def extraction_cache(report, state_root, for_iteration3=False, pages_per_batch=4
         if pages_per_batch != 4:
             version.append(pages_per_batch)
         version.extend(base.sha(rules / name) for name in (
-            'esg_agent_v3_1.md', 'iteration3.md', 'decision_rules_v3_1.json', 'taxonomy_v3_1.csv'))
+            'esg_agent_v3_1.md', 'iteration3.md', 'decision_rules_v3_1.json'))
+        taxonomy = rules / 'taxonomy_v3_1.csv'
+        archived = base.ARCHIVED_INPUTS / taxonomy.name
+        if archived.is_file():
+            with taxonomy.open(encoding='utf-8-sig', newline='') as current, archived.open(
+                encoding='utf-8-sig', newline=''
+            ) as previous:
+                if list(base.taxonomy_reader(current)) == list(base.taxonomy_reader(previous)):
+                    taxonomy = archived
+        version.append(base.sha(taxonomy))
         revision = profile.iteration3.PROFILE + '-' + factcheck.digest(json.dumps(version).encode())[:16]
     return Path(state_root) / f"{report['report_id']}-{report['packaged_md_sha256'][:10]}-{revision}"
 
