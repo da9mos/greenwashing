@@ -253,20 +253,43 @@ def observations(data, reports, pages, pdf_pages):
 
 def goal_rows(data, reports, pages, pdf_pages):
     observed = observations(data, reports, pages, pdf_pages)
+    targets = list(data['Динамика'])
+    revisions = {row['Цель ID']: row for row in data['Сопоставления']}
+    supplements = read_json(HERE / 'Итерация_3/Дополнительные_источники.json')
+    additional_reports = supplements['reports']
+    if reports.keys() & additional_reports.keys():
+        raise ValueError('Supplemental sources must have distinct report IDs')
+    comparison_reports = reports | additional_reports
+    comparison_pages = pages | {
+        rid: {int(page): normalized(excerpt) for page, excerpt in report['pages'].items()}
+        for rid, report in additional_reports.items()
+    }
     checked_rules = {}
     checked_origins = {}
     for sample in read_json(HERE / 'Итерация_3/Контроль_целей.json'):
         rid, page = sample['report'], sample['page']
         orig, original_page = sample['original_report'], sample['original_page']
+        gid = sample['goal_id']
         if not (page_match(pages[rid], page, sample['excerpt'])
                 and page_match(pages[orig], original_page, sample['original_excerpt'])):
             raise ValueError(f'Cannot locate goal and result for {sample["goal_id"]}')
         if sample.get('original_anchor') and not page_match(pages[orig], original_page, sample['original_anchor']):
             raise ValueError(f'Cannot locate baseline for {sample["goal_id"]}')
-        checked_origins[sample['goal_id']] = (f'{orig}, с. {original_page}',
-                                              pdf_link(reports[orig]['pdf_source_url'], original_page))
+        checked_origins[gid] = (f'{orig}, с. {original_page}', pdf_link(reports[orig]['pdf_source_url'], original_page))
         if 'operator' in sample:
-            checked_rules[sample['goal_id']] = (sample['operator'], amount(sample['target']))
+            checked_rules[gid] = (sample['operator'], amount(sample['target']))
+        definition = sample.get('new_goal')
+        if definition:
+            company = reports[rid]['company_id']
+            if gid in revisions or reports[orig]['company_id'] != company:
+                raise ValueError(f'Invalid newly verified goal: {gid}')
+            targets.append({
+                'Цель ID': gid, 'Компания': company, 'Показатель': definition['metric'],
+                'Единица': definition['unit'], 'Срок': definition['deadline'], 'Цель': sample['target'],
+                'Правило сравнения': sample['operator'], 'Отчёт цели': checked_origins[gid][1],
+            })
+            revisions[gid] = {'Периметр': definition['boundary'], 'Правило': sample['operator'], 'База': None,
+                              'После проверки v3': None, 'Вывод и исправления': definition['note']}
         evidence = {
             'period': sample['period'], 'report_year': int(reports[rid]['year']), 'value': sample['value'],
             'page': page, 'comparable': True, 'link': pdf_link(reports[rid]['pdf_source_url'], page),
@@ -277,12 +300,11 @@ def goal_rows(data, reports, pages, pdf_pages):
                     or not page_match(pages[rid], page, sample['assessment_anchor'])):
                 raise ValueError(f'Cannot verify carried-forward measurement for {sample["goal_id"]}')
             evidence.update(assessment_period=period, assessment_basis=sample['assessment_basis'])
-        observed[sample['goal_id']].append(evidence)
+        observed[gid].append(evidence)
 
-    revisions = {row['Цель ID']: row for row in data['Сопоставления']}
     goals, differences = defaultdict(list), defaultdict(list)
     counts = Counter()
-    for item in data['Динамика']:
+    for item in targets:
         gid, company = item['Цель ID'], item['Компания']
         historical = revisions[gid]
         scope, metric = historical['Периметр'], item['Показатель']
@@ -305,20 +327,31 @@ def goal_rows(data, reports, pages, pdf_pages):
         counts[status] += 1
         op = goal_operator(goal['operator'], goal['target'])
         criterion = f"{op} {goal['target']} {goal['unit']}" if op else str(goal['operator'])
+        result_link = (f"{hit['report']}, с. {hit['page']}", hit['link']) if hit else ('', '')
+        context = supplements['goal_context'].get(gid)
+        if context and not hit:
+            rid, page = context['report'], context['page']
+            report = comparison_reports[rid]
+            if report['company_id'] != company or not page_match(comparison_pages[rid], page, context['anchor']):
+                raise ValueError(f'Cannot verify supplemental context for {gid}')
+            reason = context['note']
+            result_link = (f'{rid}, с. {page}', pdf_link(report['pdf_source_url'], page))
         goals[company].append((metric, criterion,
                                str(deadline), scope, status, reason,
-                               (f"{hit['report']}, с. {hit['page']}", hit['link']) if hit else ('', ''),
+                               result_link,
                                checked_origins.get(gid, ('Отчёт цели', item['Отчёт цели'])),
                                historical['Вывод и исправления']))
     reviewed = read_json(HERE / 'Итерация_3/Межгодовые_наблюдения.json')
     for row in reviewed:
-        report = reports[row['report']]
+        report = comparison_reports[row['report']]
+        if report['company_id'] != row['entity'] or int(report['year']) != row['report_year']:
+            raise ValueError(f'Mismatched metric source: {row["report"]}')
         row['link'] = pdf_link(report['pdf_source_url'], row['page'])
-        if not page_match(pages[row['report']], row['page'], row['row_excerpt']):
+        if not page_match(comparison_pages[row['report']], row['page'], row['row_excerpt']):
             raise ValueError(f'Missing metric row {row["report"]} p.{row["page"]}')
-        if not page_match(pages[row['report']], row['page'], row['year_header']):
+        if not page_match(comparison_pages[row['report']], row['page'], row['year_header']):
             raise ValueError(f'Missing years header {row["report"]} p.{row["page"]}')
-        if row.get('restatement') and not page_match(pages[row['report']],
+        if row.get('restatement') and not page_match(comparison_pages[row['report']],
                                                      row['restatement_page'], row['restatement']):
             raise ValueError(f'Missing restatement note {row["report"]} p.{row["restatement_page"]}')
     for first, second, status in compare_disclosures(reviewed):
