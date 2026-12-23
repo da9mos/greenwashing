@@ -489,9 +489,15 @@ def export_evidence_register(output, originals, reports, live):
               'snippet': 'Фрагмент из выдачи'}
     relations = {'supports': 'Поддерживает', 'contradicts': 'Противоречит', 'context': 'Контекст'}
     checks, sources, evidence = [], [], []
+    claims_by_report = Counter(row['Отчёт'] for row in originals)
+    packets_by_report = Counter()
+    completed_by_report = Counter()
     for key in sorted(keys.intersection(live)):
         cid, rid, _, _ = key
         status, packet = live[key]
+        packets_by_report[rid] += 1
+        if status == 'complete':
+            completed_by_report[rid] += 1
         checks.append((cid, rid, states[status], packet['reason'],
                        len(packet['searches']), len(packet['evidence'])))
         for source in packet['sources']:
@@ -508,6 +514,12 @@ def export_evidence_register(output, originals, reports, live):
                (24, 15, 42, 20, 38, 23, 17, 24), sources)
     book.table('Связь с заявлением', ('Заявление', 'ID связи', 'ID источника', 'Отношение', 'Обоснование'),
                (24, 14, 15, 21, 75), evidence)
+    book.table('Охват отчётов', ('Компания', 'Отчёт', 'Год', 'Заявления', 'Пакеты веб-проверки',
+                               'Завершённые поиски', 'Оригинал PDF'),
+               (35, 27, 11, 16, 23, 23, 23),
+               [(report['company'], rid, report['year'], claims_by_report[rid], packets_by_report[rid],
+                 completed_by_report[rid], ('Открыть отчёт', report['pdf_source_url']))
+                for rid, report in reports.items()])
     book.save(output)
 
 
