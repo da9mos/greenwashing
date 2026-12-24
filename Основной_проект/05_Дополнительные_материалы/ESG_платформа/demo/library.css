@@ -24,13 +24,18 @@ body[data-page=company] header{background:linear-gradient(106deg,#041125 20%,#00
 .booksHeading h2 span{font-size:.65em;vertical-align:.22em}
 .booksHeading>span{font-weight:500;font-size:1.12rem}
 .books{display:grid;grid-template-columns:repeat(var(--count),minmax(0,1fr));gap:20px}
-.bookCard{position:relative;display:flex;flex-direction:column;border-radius:24px;background:#fff;box-shadow:0 3px 10px #0a302d04;animation:rise .55s calc(.06s + var(--i)*.07s) both;transition:box-shadow .25s}
+.bookCard{position:relative;display:flex;flex-direction:column;border-radius:24px;background:#fff;box-shadow:0 3px 10px #0a302d04;transition:box-shadow .25s}
 .readBook{flex:1;display:flex;flex-direction:column;gap:19px;padding:12px 12px 23px;border-radius:inherit;text-decoration:none;color:var(--text)}
-.shelf{display:grid;place-items:center;height:clamp(165px,14.5vw,232px);border-radius:16px;background:radial-gradient(ellipse 80% 55% at 60% 90%,#ced8df66,transparent),linear-gradient(130deg,#eff4fb,#eef8f6);overflow:hidden;perspective:800px}
+.shelf{display:grid;grid-template:100% / 100%;place-items:center;--height:clamp(165px,14.5vw,232px);height:var(--height);border-radius:16px;background:radial-gradient(ellipse 80% 55% at 60% 90%,#ced8df66,transparent),linear-gradient(130deg,#eff4fb,#eef8f6);overflow:hidden;perspective:800px}
 .bookCard:nth-child(2) .shelf{background:linear-gradient(138deg,#eef9f0,#e3f4f3)}
 .bookCard:nth-child(3) .shelf{background:linear-gradient(135deg,#f1f1fb,#eaf1f8)}
-.shelf img{display:block;max-height:82%;max-width:84%;width:auto;height:auto;border-radius:2px 4px 4px 2px;transform:rotateY(-9deg) rotateZ(4deg);box-shadow:-2px 1px 0 #fdfdfd,-3px 2px 1px #bec3cc,-4px 2px 0 #fff,-7px 9px 15px #26353b34;transition:transform .43s cubic-bezier(.2,.75,.22,1)}
-.shelf{grid-template:100% / 100%}
+.bookCover{position:relative;width:min(84%,calc(var(--height)*.82*var(--ratio)));aspect-ratio:var(--ratio);overflow:hidden;border-radius:2px 4px 4px 2px;transform:rotateY(-9deg) rotateZ(4deg);box-shadow:-2px 1px 0 #fdfdfd,-3px 2px 1px #bec3cc,-4px 2px 0 #fff,-7px 9px 15px #26353b34;transition:transform .43s cubic-bezier(.2,.75,.22,1)}
+.binding,.bookCover img{position:absolute;inset:0;width:100%;height:100%}
+.binding{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;padding:10% 0 9% 14%;color:#fff;font:600 clamp(1rem,1.6vw,1.5rem)/1 var(--display);background:linear-gradient(90deg,#07213745,transparent 3%,#ffffff50 4%,#13364847 6%,transparent 8%),radial-gradient(ellipse 113% 81% at 100% 108%,#72d7bb 10%,#12887e 70%,transparent 71%),linear-gradient(150deg,#123751,#006959)}
+.binding b{font-size:.5em;letter-spacing:.08em}
+.binding strong{font-weight:600;letter-spacing:-.035em}
+.bookCover img{display:block;object-fit:cover;opacity:0;transition:opacity .14s}
+.bookCover img.ready{opacity:1}
 .bookMeta{display:flex;flex-direction:column;gap:5px;flex:1;padding:0 10px}
 .bookMeta strong{font:600 1.8rem/1.05 var(--display);letter-spacing:-.022em}
 .bookMeta span{font:500 1.07rem/1.28 var(--display);margin-bottom:12px;text-wrap:balance}
@@ -39,11 +44,9 @@ body[data-page=company] header{background:linear-gradient(106deg,#041125 20%,#00
 .original:hover{background:#ceefda}
 @media(hover:hover){
  .bookCard:has(.readBook:hover){box-shadow:0 10px 28px #0a302d12}
- .readBook:hover .shelf img{transform:translateY(-3px) rotateY(0) rotateZ(0) scale(1.04)}
+ .readBook:hover .bookCover{transform:translateY(-3px) rotateY(0) rotateZ(0) scale(1.04)}
  .readBook:hover .bookMeta strong{color:var(--green)}
 }
-.waitBooks{margin:auto;padding-top:20vh;min-height:40vh;text-align:center;font-size:1.2rem}
-.waitBooks button{margin:24px 12px}
 body[data-page=reader]{overflow:hidden}
 body[data-page=reader] header{display:none}
 #reader{height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;background:#e3e9ef;animation:rise .26s both}
@@ -82,7 +85,7 @@ body[data-page=reader] header{display:none}
  .profileAction{margin-top:18px}#checkCompany,#resetProfile{min-height:50px}
  .bizLogo>div{width:clamp(106px,16svh,150px)}
  .booksHeading{margin:clamp(20px,3.3svh,30px) 0 16px}.booksHeading h2{font-size:clamp(1.9rem,4.4svh,2.5rem)}
- .shelf{height:clamp(125px,20svh,196px)}.readBook{gap:14px;padding-bottom:18px}
+ .shelf{--height:clamp(125px,20svh,196px)}.readBook{gap:14px;padding-bottom:18px}
 }
 @media(max-width:1140px){.books{gap:14px}.books:has(.bookCard:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr))}.bookMeta small{font-size:.82rem}.bookMeta{padding-inline:4px}}
 @media(max-width:860px){
@@ -104,7 +107,7 @@ body[data-page=reader] header{display:none}
  .books,.books:has(.bookCard:nth-child(4)){grid-template-columns:minmax(0,1fr);gap:10px}
  .bookCard{border-radius:19px}
  .readBook{display:grid;grid-template-columns:32% 1fr;padding:10px;gap:14px}
- .shelf{height:118px;border-radius:13px}.shelf img{max-height:80%;max-width:88%}
+ .shelf{--height:118px;border-radius:13px}.bookCover{width:min(88%,calc(var(--height)*.8*var(--ratio)))}
  .bookMeta{padding:4px 0;gap:6px}.bookMeta strong{font-size:1.35rem}.bookMeta span{font-size:.98rem;max-width:94%;margin:0}.bookMeta small{font-size:.8rem}
  .original{width:44px;height:44px;bottom:3px;right:5px;background:none}
  .readerHead{padding:6px;gap:6px}#readerBack{min-width:40px}.readerHead #readTitle{font-size:.96rem;line-height:1.23}
@@ -112,5 +115,5 @@ body[data-page=reader] header{display:none}
  .readerBar{gap:7px;padding-inline:3px}.pageBar,.magBar{gap:0}.magBar{padding-left:7px}.readerBar button{min-width:42px}
  #jumpPage{gap:4px;font-size:.91rem}#pageNumber{width:43px;font-size:1rem}#zoomFit{width:48px;font-size:.85rem}
 }
-@media(max-width:370px){.readerBar{gap:2px}.magBar{padding-left:2px}.readerBar button{min-width:39px}.bookMeta small{font-size:.76rem;padding-right:28px;white-space:normal}.readBook{gap:9px}.business{padding:16px}.shelf{height:126px}.bookMeta span{font-size:.93rem}}
+@media(max-width:370px){.readerBar{gap:2px}.magBar{padding-left:2px}.readerBar button{min-width:39px}.bookMeta small{font-size:.76rem;padding-right:28px;white-space:normal}.readBook{gap:9px}.business{padding:16px}.shelf{--height:126px}.bookMeta span{font-size:.93rem}}
 @media(max-height:490px){.readerHead,.readerBar{padding-block:1px}}

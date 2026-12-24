@@ -3,7 +3,7 @@ const style=document.createElement('style')
 style.textContent=styles
 document.head.append(style)
 const $=id=>document.getElementById(id)
-const cover=d=>'./covers/'+d.key+'-'+d.version+'.webp'
+const cover=(d,hash=d.version)=>'./covers/'+d.key+'-'+hash+'.webp'
 const pdf=d=>'./reports/'+d.key+'.pdf'
 const pages=d=>d.pages+' стр.'
 const mb=d=>String(d.mb).replace('.',',')+' МБ'
@@ -15,6 +15,10 @@ function company(c,{back,check,open,checked,fromReport}){
  release()
  const {docs,about}=books[c.code]
  const out=$('company')
+ // Returning from the reader keeps the decoded covers, including any full-size retries.
+ const profile=[c.code,!!checked,!!fromReport].join('-')
+ if(out.dataset.profile===profile&&out.querySelectorAll('.bookCover img.ready').length===docs.length)return
+ out.dataset.profile=profile
  out.innerHTML=`<div class="profileNav"><button id="profileBack">${icon('arrow')}${fromReport?'К анализу':'Компании выборки'}</button></div>
  <section class="business">
   <div class="bizLogo" aria-hidden="true"><div><svg class="logo"><use href="#logo${c.code}"/></svg></div></div>
@@ -24,9 +28,14 @@ function company(c,{back,check,open,checked,fromReport}){
  <section aria-labelledby="booksTitle" class="editions">
   <div class="booksHeading"><h2 id="booksTitle">Отчёты <span>${docs.length}</span></h2><span>${docs.at(-1).year}–${docs[0].year}</span></div>
   <div class="books" style="--count:${docs.length}">
-   ${docs.map((d,i)=>`<article class="bookCard" style="--i:${i}">
+   ${docs.map(d=>`<article class="bookCard">
     <a class="readBook" href="#pdf/${d.key}/1" aria-label="Читать. ${d.title}, ${d.year} год">
-     <div class="shelf"><img width="${d.w}" height="${d.h}" alt="" src="${cover(d)}" decoding="async"></div>
+     <div class="shelf" aria-hidden="true">
+      <div class="bookCover" style="--ratio:${(d.w/d.h).toFixed(5)}">
+       <span class="binding"><b>PDF</b><strong>${d.year}</strong></span>
+       <img width="${d.w}" height="${d.h}" alt="" fetchpriority="high" decoding="async">
+      </div>
+     </div>
      <div class="bookMeta"><strong>${d.year}</strong><span>${d.title}</span><small>PDF · ${pages(d)} · ${mb(d)}</small></div>
     </a>
     <a class="original" href="${pdf(d)}" download aria-label="Скачать PDF. ${d.title}, ${d.year} год" title="Скачать PDF">${icon('getPdf')}</a>
@@ -38,7 +47,14 @@ function company(c,{back,check,open,checked,fromReport}){
  else $('resetProfile').onclick=()=>back(true)
  for(const [i,link] of out.querySelectorAll('.readBook').entries()){
    anchor(link,()=>open(docs[i].key))
-   link.querySelector('img').onerror=e=>{e.target.hidden=true;e.target.parentNode.innerHTML=icon('doc')}
+   const image=link.querySelector('img'),d=docs[i]
+   image.onload=()=>image.classList.add('ready')
+   image.onerror=()=>{
+     // A stale cache or missing thumbnail must not break the PDF link or collapse the book.
+     image.onerror=()=>image.remove()
+     image.src=cover(d)
+   }
+   image.src=cover(d,d.thumb)
  }
 }
 function reader(c,stem,n,back){
@@ -88,10 +104,15 @@ function reader(c,stem,n,back){
    if(!upgrade){
      waiting=true;hd=false
      $('pageError').hidden=true
-     $('paperWait').hidden=pos===1
-     sheet.hidden=pos!==1
+     $('paperWait').hidden=false
+     sheet.hidden=true
      sheet.alt=`${c.name}. ${d.title}, ${d.year}. Страница PDF ${pos} из ${d.pages}`
-     if(pos===1){sheet.src=cover(d);fit(true)}
+     if(pos===1){
+       // Reuse the card preview while the real page renders. Never wait for a full PDF.
+       const card=$('company').querySelector(`a[href="#pdf/${stem}/1"] img.ready`)
+       sheet.src=card?.currentSrc||cover(d,d.thumb)
+       fit(true)
+     }
      else sheet.removeAttribute('src')
    }
    big.onload=()=>{
@@ -139,8 +160,11 @@ function reader(c,stem,n,back){
  const apply=()=>go(/^\d+$/.test(field.value)?Number(field.value):pos)
  field.onblur=apply
  $('jumpPage').onsubmit=e=>{e.preventDefault();apply();field.blur()}
- sheet.onload=()=>fit()
- sheet.onerror=()=>{if(!signal.aborted&&waiting&&!sheet.naturalWidth)$('paperWait').hidden=false}
+ sheet.onload=()=>{
+   if(signal.aborted)return
+   if(waiting&&pos===1&&sheet.naturalWidth){sheet.hidden=false;$('paperWait').hidden=true}
+   fit()
+ }
  sheet.ondblclick=()=>magnify(level?0:2)
  window.addEventListener('keydown',e=>{
    if(e.key==='Escape'){e.preventDefault();back(stem);return}

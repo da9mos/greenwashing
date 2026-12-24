@@ -10,6 +10,7 @@ function loadBooks(){
  return fetching||=new Promise(resolve=>{
    const script=document.createElement('script')
    script.src=files.library
+   script.fetchPriority=document.body.dataset.page==='home'?'auto':'high'
    script.onload=script.onerror=()=>{
      if(!window.libraryUI){fetching=null;script.remove()}
      resolve(Boolean(window.libraryUI))
@@ -47,11 +48,16 @@ function prepare(){
  if(!lite)loadMarks()
  q.addEventListener('input',loadMarks,{once:true})
  $('down').addEventListener('click',loadMarks,{once:true})
+ $('companies').addEventListener('pointerdown',()=>loadBooks(),{once:true})
  const observer=new IntersectionObserver(entries=>{
    for(const entry of entries){
      if(!entry.isIntersecting)continue
      const t=entry.target
-     if(t.id==='companies'){loadMarks();if(!lite){loadGuide();loadBooks()}}
+     if(t.id==='companies'){
+       loadMarks()
+       if(!navigator.connection?.saveData)loadBooks()
+       if(!lite)loadGuide()
+     }
      else loadGuide()
      observer.unobserve(t)
    }

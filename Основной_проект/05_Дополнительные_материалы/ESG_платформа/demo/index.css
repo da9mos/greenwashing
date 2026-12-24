@@ -116,3 +116,5 @@ body:is([data-page=home],[data-page=pending]) header{position:absolute;top:0;lef
  .letter.e{width:26vw;left:-14%;top:16%}.letter.g{right:-13%;width:26vw;bottom:0}.letter.s{display:none}
  .entry{font-size:.96rem}
 }
+.waitBooks{margin:auto;padding-top:20vh;min-height:40vh;text-align:center;font-size:1.2rem}
+.waitBooks button{margin:24px 12px}

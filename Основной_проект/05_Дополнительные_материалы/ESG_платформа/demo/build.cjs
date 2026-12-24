@@ -55,13 +55,26 @@ const rows = source.map(r=>{
 assert.equal(new Set(rows.map(c=>c.code)).size,9)
 assert.deepEqual(['total','confirmed','conflicts','declarations','open'].map(k=>rows.reduce((n,r)=>n+r[k],0)),[295,28,5,38,224])
 const min = (str,loader='js')=>esbuild.transformSync(str,{loader,minify:true,target:'es2020',charset:'utf8',legalComments:'none'}).code.trim()
+const bytes=f=>fs.readFileSync(path.join(__dirname,f))
+const id=b=>createHash('sha256').update(b).digest('hex').slice(0,12)
+const pictures={},thumbs={}
+// Bind each thumbnail to the exact source cover. A changed report requires regeneration.
+for(const [stem,item] of Object.entries(library)){
+ const cover=bytes('catalogue/covers/'+stem+'.webp')
+ assert(cover.toString('ascii',8,12)==='WEBP'&&id(cover).startsWith(item.cover))
+ const thumb=bytes('catalogue/thumbs/'+stem+'-'+item.cover+'.webp')
+ assert(thumb.toString('ascii',8,12)==='WEBP'&&thumb.length<cover.length)
+ thumbs[stem]=id(thumb).slice(0,10)
+ pictures['covers/'+stem+'-'+item.cover+'.webp']=cover
+ pictures['covers/'+stem+'-'+thumbs[stem]+'.webp']=thumb
+}
 // Only resolve cover URLs here. The three thumbnails load when the chat opens.
 for(const row of rows){
  row.factors=factorsFor(row)
  row.books=[2023,2024,2025].map(year=>{
    const stem=Object.keys(library).find(k=>k.startsWith(`${row.code}-${year}-`))
    assert(stem,`Missing cover ${row.code} ${year}`)
-   return [stem,library[stem].cover]
+   return [stem,thumbs[stem]]
  })
 }
 const data=JSON.stringify(rows).replaceAll('<','\\u003c')
@@ -76,8 +89,6 @@ function compactMark(original,code){
  })
  return optimize(sampled,{floatPrecision:2,plugins:['preset-default',{name:'prefixIds',params:{prefix:code}}]}).data
 }
-const bytes=f=>fs.readFileSync(path.join(__dirname,f))
-const id=b=>createHash('sha256').update(b).digest('hex').slice(0,12)
 const registry=JSON.parse(read('../data/registry.json'))
 const groups=JSON.parse(read('catalogue/companies.json'))
 assert.equal(registry.length,92);assert.equal(groups.length,30)
@@ -99,7 +110,7 @@ function title(r){
  }
  return titles[t]
 }
-const documents={},pictures={}
+const documents={}
 assert.equal(Object.keys(profiles).length,30)
 assert.equal(Object.keys(library).length,92)
 const directory=groups.map(({code,name,aliases})=>{
@@ -110,16 +121,13 @@ const directory=groups.map(({code,name,aliases})=>{
    const stem=code+'-'+r.year+'-'+suffix[r.report_type]
    const item=library[stem]
    assert(item&&item.pages===r.physical_pages&&item.size>10000)
-   const cover=bytes('catalogue/covers/'+stem+'.webp')
-   assert(cover.toString('ascii',8,12)==='WEBP'&&id(cover).startsWith(item.cover))
-   pictures['covers/'+stem+'-'+item.cover+'.webp']=cover
-   return {key:stem,year:r.year,pages:item.pages,mb:Number((item.size/1048576).toFixed(1)),w:item.w,h:item.h,title:title(r),version:item.cover}
+   return {key:stem,year:r.year,pages:item.pages,mb:Number((item.size/1048576).toFixed(1)),w:item.w,h:item.h,title:title(r),version:item.cover,thumb:thumbs[stem]}
  }).sort((a,b)=>b.year-a.year||a.title.localeCompare(b.title,'ru'))
  documents[code]={about:profile.about,docs}
  assert(docs.length>=2&&docs.length<=4)
  return [code,name,aliases,rows.find(row=>row.code===code)?.score||null]
 })
-assert.equal(Object.keys(pictures).length,92)
+assert.equal(Object.keys(pictures).length,2*registry.length)
 const bookScript=min(`(()=>{const books=${JSON.stringify(documents).replaceAll('<','\\u003c')},styles=${JSON.stringify(min(read('library.css'),'css'))};\n${read('library.js')}\n})()`)
 const symbols=groups.map(({code,file})=>{
  const p='catalogue/'+file
@@ -171,6 +179,7 @@ const scenes=min(`(()=>{const overview=${publicJSON(dataset.overview)},samples=$
 const files={guide:`guide-${id(scenes)}.js`,report:`report-${id(js)}.js`,marks:`marks-${id(sprite)}.js`,library:`library-${id(bookScript)}.js`}
 const css=read('index.css')
 const html=read('index.html').replace('/* WELCOME_CSS */',()=>min(read('welcome.css'),'css'))
+ .replace('/* BOOK_SCRIPT */',JSON.stringify(files.library))
  .replace('/* FIRST_INPUT */',()=>min('(()=>{'+read('first-input.js')+'\n})()'))
  .replace('/* DETAIL_CSS */',()=>min(read('detail.css'),'css'))
  .replace('/* PENDING_CSS */',()=>min(read('progress.css')+'\n'+read('run.css'),'css'))
