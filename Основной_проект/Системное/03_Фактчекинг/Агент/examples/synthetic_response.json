@@ -1,0 +1,217 @@
+{
+  "schema_version": "esg-factcheck-1.0",
+  "source_sha256": "937dab73bfa7911faf1ed9c8b4c3f58491a3f6013e70c2c347d571454d5ec1bc",
+  "claim_id": "C000001",
+  "quote": "Emissions 10 tonnes",
+  "revision": 1,
+  "reviewer": "synthetic-test-reviewer",
+  "checked_at": "2026-11-19T09:00:00+05:00",
+  "research_status": "complete",
+  "verdict": "true",
+  "reason": "Synthetic fixture only",
+  "target": {
+    "proposition": "Emissions 10 tonnes",
+    "entity": "Test Co",
+    "period": "2023",
+    "boundary": "one plant",
+    "assessment_object": "reported_fact"
+  },
+  "source_review": {
+    "status": "verified",
+    "method": "synthetic fixture",
+    "locator": "fixture:1"
+  },
+  "aspect_coverage_confirmed": true,
+  "aspect_coverage_reason": "One numerical claim in fixture",
+  "searches": [
+    {
+      "id": "q1",
+      "query": "synthetic supporting query",
+      "direction": "support",
+      "tool": "fixture",
+      "tool_ref": "fixture:q1",
+      "searched_at": "2026-11-19T08:00:00+05:00",
+      "status": "completed",
+      "source_ids": [
+        "s1"
+      ],
+      "outcome_note": "synthetic hit",
+      "stage": "disclosures"
+    },
+    {
+      "id": "q2",
+      "query": "synthetic opposing query",
+      "direction": "contradiction",
+      "tool": "fixture",
+      "tool_ref": "fixture:q2",
+      "searched_at": "2026-11-19T08:01:00+05:00",
+      "status": "completed",
+      "source_ids": [],
+      "outcome_note": "synthetic zero hits",
+      "stage": "registry"
+    },
+    {
+      "id": "fixture-court_cases",
+      "query": "synthetic category query court_cases",
+      "direction": "support",
+      "tool": "fixture",
+      "tool_ref": "fixture:q1",
+      "searched_at": "2026-11-19T08:01:00+05:00",
+      "status": "completed",
+      "source_ids": [],
+      "outcome_note": "synthetic hit",
+      "stage": "courts",
+      "category": "court_cases"
+    },
+    {
+      "id": "fixture-rosp_enforcement",
+      "query": "synthetic category query rosp_enforcement",
+      "direction": "support",
+      "tool": "fixture",
+      "tool_ref": "fixture:q1",
+      "searched_at": "2026-11-19T08:01:00+05:00",
+      "status": "completed",
+      "source_ids": [],
+      "outcome_note": "synthetic hit",
+      "stage": "regulators",
+      "category": "rosp_enforcement"
+    },
+    {
+      "id": "fixture-rost_enforcement",
+      "query": "synthetic category query rost_enforcement",
+      "direction": "support",
+      "tool": "fixture",
+      "tool_ref": "fixture:q1",
+      "searched_at": "2026-11-19T08:01:00+05:00",
+      "status": "completed",
+      "source_ids": [],
+      "outcome_note": "synthetic hit",
+      "stage": "regulators",
+      "category": "rost_enforcement"
+    },
+    {
+      "id": "fixture-media_incidents",
+      "query": "synthetic category query media_incidents",
+      "direction": "support",
+      "tool": "fixture",
+      "tool_ref": "fixture:q1",
+      "searched_at": "2026-11-19T08:01:00+05:00",
+      "status": "completed",
+      "source_ids": [],
+      "outcome_note": "synthetic hit",
+      "stage": "media",
+      "category": "media_incidents"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://example.org/synthetic",
+      "publisher": "synthetic",
+      "origin_group": "independent lab",
+      "origin_basis": "synthetic independent measurement fixture",
+      "publication_date": "2024-01-01",
+      "event_period": "2023",
+      "locator": "fixture paragraph1",
+      "content": "Synthetic independent measurement: emissions were 10 tonnes in 2023.",
+      "content_sha256": "087f5ff659319e7c2a9c9cb204f3e29ef490c089944259773038b8bad47e4e76",
+      "tool_ref": "fixture:open1",
+      "retrieved_at": "2026-11-19T08:02:00+05:00",
+      "access": "excerpt",
+      "independence": "independent"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "e1",
+      "source_id": "s1",
+      "quote": "emissions were 10 tonnes in 2023.",
+      "relation": "supports",
+      "reason": "fixture measurement",
+      "alignment": {
+        "entity": {
+          "status": "matched",
+          "reason": "synthetic exact match"
+        },
+        "period": {
+          "status": "matched",
+          "reason": "synthetic exact match"
+        },
+        "boundary": {
+          "status": "matched",
+          "reason": "synthetic exact match"
+        },
+        "metric": {
+          "status": "matched",
+          "reason": "synthetic exact match"
+        },
+        "unit": {
+          "status": "matched",
+          "reason": "synthetic exact match"
+        }
+      },
+      "evidence_basis": {
+        "kind": "authoritative_primary",
+        "claim_kind": "disclosed_quantity",
+        "record_type": "statistical_record",
+        "competence": "Synthetic lab measurement",
+        "why_sufficient": "Synthetic protocol records the metric directly",
+        "source_locator": "fixture paragraph1",
+        "statement_scope": "one plant in 2023",
+        "record_id": "synthetic lab protocol 1",
+        "source_url": "https://example.org/synthetic",
+        "reviewed_record": true,
+        "not_circular": true
+      }
+    }
+  ],
+  "aspects": [
+    {
+      "id": "a1",
+      "proposition": "10 tonnes",
+      "status": "supported",
+      "evidence_ids": [
+        "e1"
+      ],
+      "reason": "fixture"
+    }
+  ],
+  "risk_checks": [
+    {
+      "category": "court_cases",
+      "search_indexes": [
+        2
+      ],
+      "finding": "synthetic fixture only",
+      "entity_scope": "Test Co",
+      "period_scope": "2023"
+    },
+    {
+      "category": "rosp_enforcement",
+      "search_indexes": [
+        3
+      ],
+      "finding": "synthetic fixture only",
+      "entity_scope": "Test Co",
+      "period_scope": "2023"
+    },
+    {
+      "category": "rost_enforcement",
+      "search_indexes": [
+        4
+      ],
+      "finding": "synthetic fixture only",
+      "entity_scope": "Test Co",
+      "period_scope": "2023"
+    },
+    {
+      "category": "media_incidents",
+      "search_indexes": [
+        5
+      ],
+      "finding": "synthetic fixture only",
+      "entity_scope": "Test Co",
+      "period_scope": "2023"
+    }
+  ]
+}

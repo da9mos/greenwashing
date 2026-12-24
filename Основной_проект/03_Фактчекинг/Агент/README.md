@@ -19,20 +19,46 @@ python3 factcheck.py export run export --allow-partial
 
 `export` без флага запрещён при непроверенных/незавершённых строках. С флагом добавляет `_draft` к имени папки, выводит `status=partial` и сохраняет каждую исходную строку, в том числе без оценки. Все завершённые поиски могут всё равно закончиться insufficient_evidence: `research_complete` не означает «все факты подтверждены». Существующие экспорты не перезаписываются.
 
-Выход: `claims.json` (исходные строки + полная доказательная база), `claims.csv` (UTF-8 BOM, `;`), `summary.json`. `assessment=null` означает отсутствие принятого исследовательского ответа.
+Выход: `claims.json` (исходные строки + полная доказательная база), `claims.csv` (UTF-8 BOM, `;`), `summary.json`. `assessment=null` означает отсутствие итоговой оценки.
+
+## Проверка внешних свидетельств
+
+Новые очереди содержат `required_search_stages` и справочник `primary_record_types`. По каждому заявлению последовательно проверь другие раскрытия и приложения (`disclosures`), госреестры (`registry`), суды (`courts`), надзорные органы (`regulators`) и СМИ (`media`). Подробный порядок описан в [инструкции агента](FACT_CHECK_AGENT.md). Оба направления поиска и четыре категории риска обязательны. Старые очереди читаются по сохранённым правилам. Для повторной проверки по новым правилам создай новую очередь.
+
+Если новость `s5` указывает на судебное решение `s6`, сохрани в журнале переход к нему, например `{"stage":"primary","media_id":"s5","source_ids":["s6"]}`. Это фрагмент записи поиска, остальные поля обязательны. Документ должен быть открыт, со своим URL, локатором и цитатой. Для решающего доказательства укажи `source_id=s6` и `evidence_basis`. Если переход не удался, зафиксируй попытку с пустым списком источников. Статья сама по себе не решает исход.
+
+### Ручная сверка противоречий
+
+Команда `pending` показывает кандидатов на ручную проверку. Человек сверяет исходную страницу PDF, первичные документы и **все** противоречия в данной ревизии. В заключении укажи, какие именно документы и обстоятельства проверены. Команды ниже предназначены для рецензента. Подставь его имя, фактическое обоснование и номер проверенной ревизии.
+
+```bash
+python3 factcheck.py pending run
+python3 factcheck.py review run C000001 --revision 1 --reviewer "$REVIEWER" --decision approve --checked-originals --reason "$REASON"
+# Если требуется доработка, вместо approve используй
+python3 factcheck.py review run C000001 --revision 1 --reviewer "$REVIEWER" --decision return --reason "$REASON"
+```
+
+До одобрения финальный экспорт заблокирован. В черновике результат находится в `candidate`, поле `assessment` пустое. После возврата `next` показывает причину и номер новой ревизии. Решение в `reviews/` привязано к содержимому пакета. Новая ревизия с противоречием требует новой сверки. В пакетном прогоне используй путь `result.research_run` и внутренний ID из `pending`, затем повтори запуск с теми же параметрами. Идентичность человека и факт чтения документов программа самостоятельно установить не может.
+
+### Как читать оценку надёжности
+
+`reliability` — отдельная шкала качества доказательств в баллах. Для принятого первичного источника базовая оценка составляет 80. Независимое заверение с подтверждённым охватом даёт 85 при неуказанном уровне, 90 при ограниченной и 100 при разумной уверенности. Правила и поля `evidence.assurance` приведены в инструкции. Для одного аспекта берётся максимум среди достаточных альтернатив, для заявления — минимум по обязательным аспектам. Дубликаты не суммируются. У открытых исходов итоговый балл отсутствует. Шкала не выражает вероятность истинности и не меняет индекс гринвошинга.
 
 ## Контракт response
 
-Полный исполняемый пример — `examples/synthetic_response.json` (искусственные данные, не реальный поиск). Поля:
+Исполняемый пример с искусственными данными находится в [Системном](../../Системное/03_Фактчекинг/Агент/examples/synthetic_response.json). Поля:
 
 - schema_version=`esg-factcheck-1.0`; source_sha256 из plan; claim_id; точная исходная quote; reviewer; checked_at (ISO8601 с часовым поясом); revision; reason.
-- research_status=`complete|partial|blocked`; verdict=`true|false|partial|insufficient_evidence|not_verifiable|not_due`. Непроверенные строки получают not_researched автоматически, без придуманного response.
+- При `research_status=complete` допустимы пять итогов — `true`, `false`, `partial`, `insufficient_evidence`, `not_due`.
+- «Недостаточно данных» (`insufficient_evidence`) означает, что после поиска остался нерешённый вопрос. В `reason` укажите, какого критерия, документа или сопоставимого показателя не хватает. В итоговой таблице причина попадает в комментарий. Балл надёжности не присваивается.
+- При `research_status=partial` или `blocked` передайте `verdict: null`. Строка останется в очереди. До первого поиска действует служебный статус `not_researched`.
+- Для старых записей `not_verifiable` учитывается как «Недостаточно данных» только при завершённом поиске. В выгрузке используйте поле `verdict` строки. Вложенное поле `assessment` хранит исходный ответ для сверки с архивом.
 - target: proposition, entity, period, boundary, assessment_object=`reported_fact|promise_made|promise_fulfillment|principle`; для исполнения — due_date YYYY-MM-DD и deadline_basis. Неустановленный срок требует открытого исхода.
-- searches: id, direction=`support|contradiction`, query, tool, tool_ref, searched_at, status=`completed|blocked`, source_ids, outcome_note. Сохраняй только реально выполненные запросы, а не план как результат.
+- searches: id, stage, direction=`support|contradiction`, query, tool, tool_ref, searched_at, status=`completed|blocked`, source_ids, outcome_note. Сохраняй только реально выполненные запросы, а не план как результат.
 - sources: id, url, publisher, origin_group, origin_basis, publication_date (YYYY-MM-DD либо null+publication_date_note), event_period, locator, content, content_sha256, tool_ref, retrieved_at, access=`full_text|excerpt|snippet`, independence=`independent|issuer|issuer_republication|unknown`.
 - evidence: id, source_id, quote (точная подстрока content), relation=`supports|contradicts|context`, reason; alignment содержит entity/period/boundary/metric/unit, каждая с status=`matched|not_applicable|mismatch|unknown` и reason.
 - aspects: id, proposition, status=`supported|contradicted|unresolved`, evidence_ids, reason; conflict_resolution при конфликте. Каждое evidence должно участвовать хотя бы в одном аспекте.
-- Для true/false/partial: source_review={status:verified,method,locator}; aspect_coverage_confirmed=true и aspect_coverage_reason. Нужны прочитанные сопоставимые независимые доказательства либо компетентные первичные записи с evidence.evidence_basis по каждому существенному аспекту. Корпоративное происхождение указывается честно; сниппет решающим доказательством не является.
+- Для true/false/partial: source_review={status:verified,method,locator}; aspect_coverage_confirmed=true и aspect_coverage_reason. Нужны прочитанные сопоставимые первичные документы с evidence.evidence_basis по каждому существенному аспекту. Корпоративное происхождение указывается честно; сниппет решающим доказательством не является.
 
 Хеш текста источника: `hashlib.sha256(content.encode('utf-8')).hexdigest()`. Пакет фиксирует полученный отрывок и проверяет цитату в нём; он не доказывает, что отрывок действительно скачан с указанного URL. Реальность tool_ref, независимость, смысловое соответствие и достаточность разбиения проверяются исследователем/ревьюером. Для полноценного аудита сохраняй нативный журнал поискового инструмента отдельно от ответа модели. Не заполняй tool_ref вымышленными значениями.
 

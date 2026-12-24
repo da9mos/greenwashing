@@ -7,7 +7,7 @@ from pathlib import Path
 from iteration3_scope import PILOT_COMPANIES
 from run_corpus import (
     PROJECT, atomic, auto_text_source_review_for, canonical_batch, current_research_complete,
-    load_review_file, now, registry, source_review_for, verification_policy_sha256, worker,
+    load_review_file, now, registry, source_review_for, verification_policy_sha256, waiting_for_review, worker,
 )
 
 
@@ -86,7 +86,8 @@ def case_path(root, claim):
 def _requires_pdf_raster(proof, case):
     if proof.get('review_level') != 'text_layer':
         return False
-    verdict = ((case.get('result') or {}).get('packet') or {}).get('verdict')
+    result = case.get('result') or {}
+    verdict = (result.get('packet') or result.get('candidate') or {}).get('verdict')
     return verdict in {'false', 'partial'}
 
 
@@ -111,6 +112,11 @@ def review_claims(report, summary, root, state, registry_path, claim_ids, limit,
             counts['auto_text_reviewed'] += 1
         if path.is_file():
             existing_case = worker.base.read(path)
+            if waiting_for_review(existing_case, proof):
+                counts['research_open'] += 1
+                if _requires_pdf_raster(proof, existing_case):
+                    counts['pdf_raster_required'] += 1
+                continue
             if current_research_complete(existing_case, proof):
                 counts['research_complete'] += 1
                 if _requires_pdf_raster(proof, existing_case):
@@ -125,6 +131,8 @@ def review_claims(report, summary, root, state, registry_path, claim_ids, limit,
                     'verification_policy_sha256': verification_policy_sha256(), 'result': result}
             atomic(path, case)
             started += 1
+            if result.get('review_status') == 'pending_review' and _requires_pdf_raster(proof, case):
+                counts['pdf_raster_required'] += 1
             if current_research_complete(case, proof):
                 counts['research_complete'] += 1
                 if _requires_pdf_raster(proof, case):

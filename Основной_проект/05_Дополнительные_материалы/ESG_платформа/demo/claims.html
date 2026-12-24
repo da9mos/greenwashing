@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Реестр заявлений · Детектор гринвошинга</title>
+<meta name="theme-color" content="#031923">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://cdn-app.sberdevices.ru" crossorigin>
+<style>/* FONTS *//* CLAIMS_CSS */</style>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><!-- BRAND --></svg>
+<header>
+ <div class="wrap">
+  <div class="top">
+   <a class="brand" href="./#home" aria-label="Сбер, к поиску"><svg aria-hidden="true"><use href="#wordmark"/></svg></a>
+   <a href="./#home" class="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>К поиску компаний</a>
+  </div>
+  <div class="intro">
+   <div><h1 id="title">Реестр заявлений</h1><p id="intro"></p></div>
+  </div>
+  <nav aria-label="Разделы реестра">
+   <a href="#corpus" id="corpusLink">Все заявления</a>
+   <a href="#benchmark" id="benchmarkLink">Эталон</a>
+  </nav>
+ </div>
+</header>
+<main class="wrap">
+<form class="filters" role="search">
+<label>Текст или ID заявления<input id="query" type="search" placeholder="Например, выбросы"></label>
+<label>Компания<select id="company"></select></label>
+<label>Год<select id="year"></select></label>
+<label id="statusLabel"><span id="statusTitle">Статус проверки</span><select id="status"></select></label>
+</form>
+<div class="resultHead"><p id="count" role="status" tabindex="-1"></p><button id="clear" type="button" hidden>Сбросить фильтры</button></div>
+<div id="items"></div>
+<div id="pager" aria-label="Страницы результатов">
+<button id="prev" type="button">Назад</button><span id="page"></span><button id="next" type="button">Дальше</button>
+</div>
+<noscript>Для просмотра реестра включите JavaScript.</noscript>
+</main>
+<script type="application/json" id="dataset">/* CLAIMS_DATA */</script>
+<script>/* CLAIMS_JS */</script>
+</body>
+</html>

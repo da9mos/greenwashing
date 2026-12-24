@@ -9,10 +9,11 @@ from iteration3 import PROFILE as ITERATION3_PROFILE
 
 
 PROJECT = Path(__file__).resolve().parents[3]
+CORPUS_REGISTRY = PROJECT / '00_Отчёты/manifest.json'
 
 
-def prepare_corpus(output, ids, pages_per_batch, for_iteration3=False):
-    registry = base.read(PROJECT / '00_Отчёты/manifest.json')
+def prepare_corpus(output, ids, pages_per_batch, for_iteration3=False, *, registry_path=CORPUS_REGISTRY):
+    registry = base.read(registry_path)
     known = {item['report_id'] for item in registry}
     if ids - known:
         raise ValueError(f'Unknown reports: {sorted(ids - known)}')
@@ -55,5 +56,8 @@ if __name__ == '__main__':
     parser.add_argument('--report-id', action='append', default=[])
     parser.add_argument('--pages-per-batch', type=int, default=4)
     parser.add_argument('--iteration-3', action='store_true', help='Применить отбор заявлений для итерации 3')
+    parser.add_argument('--registry', type=Path, default=CORPUS_REGISTRY,
+                        help='Отдельный реестр отчётов новой компании')
     args = parser.parse_args()
-    prepare_corpus(args.out, set(args.report_id), args.pages_per_batch, args.iteration_3)
+    prepare_corpus(args.out, set(args.report_id), args.pages_per_batch, args.iteration_3,
+                   registry_path=args.registry)

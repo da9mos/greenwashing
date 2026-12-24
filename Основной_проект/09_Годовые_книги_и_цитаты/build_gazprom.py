@@ -68,10 +68,13 @@ assert [s['title'] for s in data['sheets']]==['2023','2024','2025']
 input_path=HERE/'company.json';input_path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 (HERE/'provenance.json').write_text(json.dumps({'scope':f'{len(provenance)} complete selected quotes, not the complete company corpus','records':provenance},ensure_ascii=False,indent=2)+'\n')
 dependencies=Path.home()/'.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules'
-if not (HERE/'node_modules').exists():(HERE/'node_modules').symlink_to(dependencies,target_is_directory=True)
 output=Path(tempfile.mkdtemp(prefix='sber-annual-export-'))/'export'
 builder=PROJECT/'04_Итоги_проверки/build_company_excel.mjs'
-if not (builder.parent/'node_modules').exists():(builder.parent/'node_modules').symlink_to(dependencies,target_is_directory=True)
+if dependencies.exists():
+    for name in (builder.name, 'annotate_company_workbook.py'):
+        shutil.copy2(builder.parent/name, output.parent/name)
+    builder = output.parent/builder.name
+    (output.parent/'node_modules').symlink_to(dependencies,target_is_directory=True)
 subprocess.run(['node',str(builder),str(input_path),str(output)],text=True,cwd=HERE,check=True)
 destination=PROJECT/'04_Итоги_проверки/Газпром/Годовая_книга';destination.mkdir(exist_ok=True)
 shutil.copy2(output/'Газпром.xlsx',destination/'Газпром.xlsx')

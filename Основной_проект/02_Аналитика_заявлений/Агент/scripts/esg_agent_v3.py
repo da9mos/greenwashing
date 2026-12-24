@@ -8,6 +8,28 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+# The v3 command and workspaces created before the directory cleanup use frozen inputs.
+ARCHIVED_INPUTS = ROOT.parents[1] / 'Системное' / ROOT.parent.name / ROOT.name / 'agent'
+
+
+def taxonomy_reader(stream):
+    header = stream.readline()
+    stream.seek(0)
+    return csv.DictReader(stream, delimiter=',' if header.startswith('block,topic') else ';')
+
+
+def resolve_historical_input(path, digest):
+    path = Path(path)
+    if path.is_file() and sha(path) == digest:
+        return path
+    if path.parent.name == 'agent' and path.name in {
+        'esg_agent_v3.md', 'taxonomy.csv', 'taxonomy_v3_1.csv',
+    }:
+        archived = ARCHIVED_INPUTS / path.name
+        if archived.is_file() and sha(archived) == digest:
+            return archived
+    raise ValueError(f'Вход изменён или отсутствует: {path}')
+
 VERSION = 'esg-extraction-3.0'
 TYPES = ('обязательство', 'результат', 'декларация')
 TOPICS = ('E', 'S', 'G')
@@ -158,7 +180,7 @@ def blocks_for(pages, report_id):
     return blocks
 
 
-def prepare(source, output, report_id, prompt=ROOT/'agent/esg_agent_v3.md', taxonomy=ROOT/'agent/taxonomy.csv', pages_per_batch=4):
+def prepare(source, output, report_id, prompt=ARCHIVED_INPUTS/'esg_agent_v3.md', taxonomy=ARCHIVED_INPUTS/'taxonomy.csv', pages_per_batch=4):
     require(text(report_id) and re.fullmatch(r'[\w-]+', report_id), 'Неверный report_id')
     require(type(pages_per_batch) is int and pages_per_batch > 0, 'Размер партии должен быть положительным')
     source, prompt, taxonomy = map(lambda p: Path(p).resolve(), (source,prompt,taxonomy))
@@ -187,8 +209,9 @@ def workspace(work):
     work=Path(work)
     require(sha(work/'manifest.json') == (work/'manifest.sha256').read_text().strip(), 'Manifest изменён')
     m=read(work/'manifest.json'); require(m.get('schema_version')==VERSION,'Неверная версия')
-    for key in ('source','prompt','taxonomy'):
-        require(sha(m[key+'_path'])==m[key+'_sha256'], f'{key} изменён')
+    require(sha(m['source_path']) == m['source_sha256'], 'source изменён')
+    for key in ('prompt', 'taxonomy'):
+        m[key + '_path'] = str(resolve_historical_input(m[key + '_path'], m[key + '_sha256']))
     for name in ('pages','blocks'):
         require(sha(work/(name+'.json'))==m[name+'_sha256'], f'{name} изменён')
     require(sha(work/'preamble.txt')==m['preamble_sha256'] and (work/'preamble.txt').read_bytes().decode('utf-8')==preamble(m['source_path']), 'Preamble изменён')
@@ -198,7 +221,7 @@ def workspace(work):
     for b in m['batches']:
         require(sha(work/b['file'])==b['sha256'], 'Партия изменена')
     with Path(m['taxonomy_path']).open(encoding='utf-8-sig',newline='') as f:
-        taxonomy={(r['block'],r['topic']) for r in csv.DictReader(f,delimiter=';')}
+        taxonomy={(r['block'],r['topic']) for r in taxonomy_reader(f)}
     return m,taxonomy
 
 
@@ -272,7 +295,7 @@ def csv_write(path, rows, fields):
     with Path(path).open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.DictWriter(f,fieldnames=fields,delimiter=';'); w.writeheader(); w.writerows(rows)
     with Path(path).open(encoding='utf-8-sig',newline='') as f:
-        require(list(csv.DictReader(f,delimiter=';'))==[{k:str(r[k]) for k in fields} for r in rows],'CSV readback mismatch')
+        require(list(taxonomy_reader(f))==[{k:str(r[k]) for k in fields} for r in rows],'CSV readback mismatch')
 
 
 def export(work, responses, output, allow_partial=False):
@@ -312,7 +335,7 @@ def export_checked(work, checked, output, m, allow_partial):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__); sub=p.add_subparsers(dest='command',required=True)
-    a=sub.add_parser('prepare');a.add_argument('source');a.add_argument('--out',required=True);a.add_argument('--report-id',required=True);a.add_argument('--prompt',default=ROOT/'agent/esg_agent_v3.md');a.add_argument('--taxonomy',default=ROOT/'agent/taxonomy.csv');a.add_argument('--pages-per-batch',type=int,default=4)
+    a=sub.add_parser('prepare');a.add_argument('source');a.add_argument('--out',required=True);a.add_argument('--report-id',required=True);a.add_argument('--prompt',default=ARCHIVED_INPUTS/'esg_agent_v3.md');a.add_argument('--taxonomy',default=ARCHIVED_INPUTS/'taxonomy.csv');a.add_argument('--pages-per-batch',type=int,default=4)
     a=sub.add_parser('check');a.add_argument('--work',required=True);a.add_argument('response')
     a=sub.add_parser('export');a.add_argument('--work',required=True);a.add_argument('--responses',nargs='+',required=True);a.add_argument('--out',required=True);a.add_argument('--allow-partial',action='store_true')
     a=p.parse_args()

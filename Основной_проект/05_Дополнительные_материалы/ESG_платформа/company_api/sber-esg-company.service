@@ -1,0 +1,41 @@
+[Unit]
+Description=ESG company record lookup
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=sber-esg-company
+StateDirectoryMode=0700
+WorkingDirectory=/opt/sber-esg-company
+Environment=ESG_LOCAL_MODEL=1
+ExecStart=/usr/bin/python3 -B -u service.py
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=8
+MemoryMax=160M
+CPUQuota=60%
+TasksMax=36
+LimitNOFILE=128
+NoNewPrivileges=true
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+ProtectKernelLogs=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+RestrictRealtime=yes
+RestrictNamespaces=yes
+RestrictSUIDSGID=true
+LockPersonality=yes
+CapabilityBoundingSet=
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

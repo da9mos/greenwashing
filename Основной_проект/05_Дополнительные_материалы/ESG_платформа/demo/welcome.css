@@ -1,0 +1,23 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--system:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;--display:"SB Sans Display",var(--system);--pine:#031923;--green:#007337;--text:#121d2a;--muted:#526273;--tint:#edf6f2;--line:#dce4eb;--accent:#a5ff87;--top:100px;color:var(--text);font:100%/1.45 "SB Sans Text",var(--system);font-variant-numeric:tabular-nums;scrollbar-color:#9eafba transparent}
+[hidden]{display:none!important}
+body,p,h1,h2,h3,ol,dl,dd{margin:0}
+body{min-height:100svh}
+.defs{position:absolute;width:0;height:0;overflow:hidden}
+.brand{width:134px;height:auto;aspect-ratio:3.5625;display:block}
+
+#welcome{position:fixed;inset:0;width:100%;max-width:none;height:100%;max-height:none;margin:0;padding:0;border:0;border-radius:0;color:white;background:linear-gradient(160deg,#021722,#021b23 52%,#003e3b);isolation:isolate;overflow:hidden}
+#welcome::backdrop{background:transparent}
+#welcome[open]{display:grid;place-items:center;animation:depart 3.7s cubic-bezier(.4,0,.24,1) both}
+#welcome:before{content:"";position:absolute;z-index:-1;inset:-30%;background:radial-gradient(ellipse 40% 40% at 48% 94%,#45f7ae6b,transparent),radial-gradient(ellipse 22% 54% at 31% 88%,#04e6f04a,transparent);animation:lights 4s cubic-bezier(.14,.74,.48,1) both}
+.salute{text-align:center;width:96%;font-family:var(--display);display:flex;align-items:center;flex-direction:column}
+.salute .brand{width:clamp(162px,16vw,282px);margin:0 0 clamp(26px,5svh,61px);animation:openBrand 1.14s cubic-bezier(.26,.68,.17,1) both}
+.introName{font:600 clamp(2.6rem,5.8vw,7rem)/1.05 var(--display);letter-spacing:-.04em;animation:rise 1.15s .68s both}
+.introName span{color:#a0f887}
+.hello{font-size:clamp(1.15rem,1.85vw,1.9rem);margin-bottom:.63em;animation:rise 1s .33s both;color:#d1eee3}
+@keyframes depart{0%,78%{opacity:1}100%{opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(17px)}to{opacity:1;transform:none}}
+@keyframes openBrand{from{opacity:.2;clip-path:inset(0 99% 0 0);translate:0 10px}to{opacity:1;clip-path:inset(0);translate:0 0}}
+@keyframes lights{from{translate:-15% 13%}to{translate:14% -9%}}
+@media(max-width:760px){.introName{font-size:min(11.6vw,4rem)}.introName span{display:block}}
+@media(max-height:500px){.salute .brand{width:116px;margin-bottom:14px}.hello{font-size:1rem}.introName{font-size:min(6.5vw,2.4rem)}.introName span{display:inline}}

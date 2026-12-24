@@ -1,0 +1,45 @@
+{
+  "research": {
+    "complete": 6,
+    "partial": 117
+  },
+  "linked_live_packets": 123,
+  "goals": {
+    "Требует проверки": 21,
+    "Порог не достигнут — к сверке": 8,
+    "Порог достигнут": 19,
+    "Цель или база изменены": 3
+  },
+  "interyear_comparisons": 105,
+  "event_candidates": 28,
+  "benchmark_rows": 150,
+  "benchmark_metrics": {
+    "macro_f1_archive": 0.8868982956921162,
+    "kappa_archive": 0.8068565910188314,
+    "matches_before_adjudication": 134
+  },
+  "sample": "IRKN",
+  "companies": 30,
+  "reports": 92,
+  "pages": 14731,
+  "claims": 1874,
+  "origins": {
+    "archive": 974,
+    "local": 416,
+    "register": 484
+  },
+  "claim_statuses": {
+    "Внешняя проверка частичная": 117,
+    "Внешняя проверка открыта": 1577,
+    "Общая декларация": 137,
+    "Расхождение в архиве — к ручной сверке": 2,
+    "Подтверждено в архиве": 15,
+    "Недостаточно данных": 23,
+    "Срок впереди": 2,
+    "Правда": 1
+  },
+  "master_sha256": "9e0985b22239881aae69ea2cb94ce04b0172ae1cf3d8474207377734d10781cc",
+  "unresolved_quotes": 28,
+  "exact_repeats": 121,
+  "books": 30
+}

@@ -82,8 +82,10 @@ def replay_factcheck(factcheck, published, root, output):
         require(file_hash(original / "run" / "manifest.json") ==
                 (original / "run" / "manifest.sha256").read_text(encoding="utf-8").strip(), "manifest SHA")
         require(file_hash(original / "input.json") == manifest["files"]["input.json"], f"{year} input SHA")
-        require(cli("prepare", original / "input.json", run, "--prompt", original / "run" / "prompt.md")
-                == manifest, f"{year} new manifest diverges")
+        # Replay the frozen policy. New prepare runs require evidence absent from the archive.
+        (run / "results").mkdir(parents=True)
+        for name in ("input.json", "plan.json", "prompt.md", "manifest.json", "manifest.sha256"):
+            shutil.copyfile(original / "run" / name, run / name)
         cli("next", run)
         paths = sorted((original / "responses").glob("*.json"))
         for response in paths:
@@ -176,7 +178,8 @@ def prepare_company(project, annual, output, reports):
         target.mkdir(parents=True)
         write(target / "claims.json", claims)
         shutil.copyfile(original / "summary.json", target / "summary.json")
-    rebuilt = adapter.prepare("GAZP", stage, True)
+    runs = {rid: output / "factcheck" / year / "run" for year, rid in zip(YEARS, REPORT_IDS)}
+    rebuilt = adapter.prepare("GAZP", stage, True, archive_runs=runs)
     require(rebuilt == read(annual / "company.json"), "Rebuilt workbook data differs")
     datafile = output / "company.json"
     write(datafile, rebuilt)

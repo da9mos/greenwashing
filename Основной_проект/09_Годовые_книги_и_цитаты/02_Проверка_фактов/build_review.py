@@ -9,7 +9,7 @@ import sys
 from zoneinfo import ZoneInfo
 D=Path(__file__).resolve().parent
 P=D.parent.parent
-OLD=P/'08_Аудит_агентов_2026-11-20/03_Фактчекинг'
+OLD=P/'Системное/08_Аудит_агентов_2026-11-20/03_Фактчекинг'
 FACT=P/'03_Фактчекинг/Агент'
 sys.path.insert(0,str(FACT))
 import factcheck
@@ -93,14 +93,15 @@ for n,row in enumerate(rows,1):
  p['research_lineage']=dict(parent_packet=str(parentpath.relative_to(P)),parent_packet_sha256=sha(parentpath),parent_native_journal_base=str((OLD/'journal').relative_to(P)),new_native_journal_base='journal/',new_input_reason='Полная непрерывная проверенная цитата вместо старых склеенных фрагментов; аспект хранится отдельно.')
  p['derived_research']=dict(reassessment=True,parent_packet_sha256=sha(parentpath),new_searches=True,prior_search_times_preserved=True)
  p['aspect_coverage_reason']='Полная цитата сохранена отдельно; оценивается только указанный атом '+row['id']+'. Все существенные части этого атома сохранены; другие части полной цитаты имеют собственные строки.'
+ p=factcheck.canonical_response(p)
  factcheck.validate(p,plan); out=D/f'responses/C{n:06}.r000001.json';write(out,p)
  names={s['id']:s['publisher'] for s in p['sources']}
  assertions=[]
  for s in p['sources']:
   assertion={'N_KOM':'Сообщает о соглашении и планируемой установке САКВ; точный пункт данного атома не приведен.','N_SAL':'Описывает задачу оснащения труб и развитие мониторинга; точных двух обязанностей не содержит.','N_VIB':'Поисковый текст пересказывает слова пресс-службы предприятия; оригинал закрыт403, поэтому не решающее подтверждение.','N_FIN':'Корпоративная таблица:2022=89 138,75млнруб,2023=96 232,61млнруб; независимым аудитом не является.','N_PDF_FIN':'Исходный корпоративный отчет:96,23млрдруб и8,0%; сравнение раскрытий не подтверждает фактическую независимую сумму.','N_POL':'Собственная экологическая политика; не задает измеримый критерий статуса главного принципа.','N_STAT':'Корпоративный итог за2023:761проверка,517нарушений,563проверки безнарушений; разные единицы учета.'}[s['id']]
   assertions.append(dict(name=s['publisher'],url=s['url'],assertion=assertion,access=s['access'],independence=s['independence']))
- presentation.append(dict(atom_id=row['id'],claim_id=p['claim_id'],verdict=p['verdict'],check_label='Непроверяемая декларация' if p['verdict']=='not_verifiable' else 'Недостаточно данных',short_reason=shorts[n-1],sources=assertions,exact_quote=row['exact_quote'],quote_id=row['quote_id'],aspect=row['aspect'],aspect_is_direct_quote=False,pdf_page=row['pdf_page'],type=row['type'],block='E'))
+ presentation.append(dict(atom_id=row['id'],claim_id=p['claim_id'],verdict=p['verdict'],check_label='Недостаточно данных',short_reason=shorts[n-1],sources=assertions,exact_quote=row['exact_quote'],quote_id=row['quote_id'],aspect=row['aspect'],aspect_is_direct_quote=False,pdf_page=row['pdf_page'],type=row['type'],block='E'))
  provenance.append(dict(atom_id=row['id'],parent_packet=str(parentpath.relative_to(P)),parent_packet_sha256=sha(parentpath),response_sha256=sha(out),source_review_sha256=sha(reviewpath),old_searches=[{k:q[k] for k in ['id','query','direction','tool_ref','searched_at']} for q in parent['searches']],new_search_ids=[q['id'] for q in p['searches'] if q['id'] not in {q['id'] for q in parent['searches']}]))
-write(D/'presentation.json',dict(schema_version='esg-user-presentation-1.0',checked_at=now,label_mapping={'true':'Правда','false':'Неправда','partial':'Частично правда','insufficient_evidence':'Недостаточно данных','not_verifiable':'Непроверяемая декларация','not_due':'Срок не наступил'},rows=presentation))
+write(D/'presentation.json',dict(schema_version='esg-user-presentation-1.0',checked_at=now,label_mapping={'true':'Правда','false':'Неправда','partial':'Частично правда','insufficient_evidence':'Недостаточно данных','not_due':'Срок не наступил'},rows=presentation))
 write(D/'provenance.json',dict(schema_version='reassessment-lineage-1.0',input_sha256=sha(D/'input.json'),old_run_unchanged=True,new_input_immutable=True,new_revision=1,reason='Новая версия исходной цитаты: полный непрерывный абзац, проверенный в09. Исторические searched_at не обновлялись; новые запросы сохранены отдельно.',parent_input_sha256=sha(OLD/'atomic_input.json'),source_review_sha256=sha(reviewpath),mappings=provenance))
 print('Prepared eight reassessed packets and concise user presentation; no forced categorical verdicts.')
