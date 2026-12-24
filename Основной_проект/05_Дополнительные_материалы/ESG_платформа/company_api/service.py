@@ -17,8 +17,10 @@ ROUTE = '/esg/api/company'
 ORIGINS = {'https://synapt.tech', 'https://www.synapt.tech'}
 LOCAL = 'http://127.0.0.1:19875/v1/completions'
 CHAT_ROUTE = '/esg/api/chat'
-CHAT_SLOTS = threading.BoundedSemaphore(2)
-CHAT_WORKERS = futures.ThreadPoolExecutor(max_workers=2,thread_name_prefix='esg-report')
+CHAT_CAPACITY = 6
+CHAT_PER_MINUTE = 15
+CHAT_SLOTS = threading.BoundedSemaphore(CHAT_CAPACITY)
+CHAT_WORKERS = futures.ThreadPoolExecutor(max_workers=CHAT_CAPACITY,thread_name_prefix='esg-report')
 CHAT_WINDOW = collections.deque()
 CACHE = collections.OrderedDict()
 WINDOW = collections.deque()
@@ -33,14 +35,15 @@ def admit(ip, now, chat=False):
     with LOCK:
         while WINDOW and WINDOW[0][0]<=now-60:
             WINDOW.popleft()
-        if len(WINDOW)>=80 or sum(who==ip for _,who in WINDOW)>=15:
-            return False
         if chat:
             while CHAT_WINDOW and CHAT_WINDOW[0][0]<=now-60:
                 CHAT_WINDOW.popleft()
-            if sum(who==ip for _,who in CHAT_WINDOW)>=5:
+            if len(CHAT_WINDOW)>=90 or sum(who==ip for _,who in CHAT_WINDOW)>=CHAT_PER_MINUTE:
                 return False
             CHAT_WINDOW.append((now,ip))
+            return True
+        if len(WINDOW)>=80 or sum(who==ip for _,who in WINDOW)>=15:
+            return False
         WINDOW.append((now,ip))
         return True
 
@@ -147,7 +150,10 @@ class Handler(BaseHTTPRequestHandler):
         pass
 
     def send_result(self,code,out=None):
-        body=json.dumps(out or {'status':'unavailable','name':'','deepseek':False},
+        public=dict(out or {'status':'unavailable','name':''})
+        if 'deepseek' in public:
+            public['name_confirmed']=public.pop('deepseek')
+        body=json.dumps(public,
                         ensure_ascii=False,separators=(',',':')).encode()
         self.send_response(code)
         self.send_header('Content-Type','application/json; charset=utf-8')
@@ -167,6 +173,7 @@ class Handler(BaseHTTPRequestHandler):
     def ask(self,body):
         if not CHAT_SLOTS.acquire(blocking=False):
             return self.send_result(429)
+        started=time.monotonic()
         try:
             job=CHAT_WORKERS.submit(report_chat.respond,body)
         except RuntimeError:
@@ -178,6 +185,7 @@ class Handler(BaseHTTPRequestHandler):
         except Exception:
             result={'status':'unavailable'}
         try:
+            print('chat',result['status'],round(time.monotonic()-started,3),flush=True)
             self.send_result(200,result)
         except (ConnectionError,TimeoutError):
             pass
@@ -198,7 +206,6 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_result(413)
         try:
             ip=str(ipaddress.ip_address(self.headers.get('X-Real-IP',self.client_address[0])))
-            if not admit(ip,time.monotonic(),chat): return self.send_result(429)
             body=json.loads(self.rfile.read(int(length)).decode('utf8'))
             if chat:
                 if not report_chat.validate(body): raise ValueError
@@ -206,6 +213,7 @@ class Handler(BaseHTTPRequestHandler):
                 raise ValueError
         except (ValueError,TypeError,OSError,RecursionError):
             return self.send_result(400)
+        if not admit(ip,time.monotonic(),chat): return self.send_result(429)
         if chat:
             return self.ask(body)
         name=catalog.clean(body['name'])

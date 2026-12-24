@@ -15,14 +15,14 @@ def probe(query):
     with urllib.request.urlopen(req,timeout=13) as r:
         assert r.status==200 and r.headers['Cache-Control']=='no-store'
         item=json.load(r)
-    print(query,item.get('source'),item['status'],item['deepseek'],round(time.monotonic()-t,3),flush=True)
+    print(query,item.get('source'),item['status'],item['name_confirmed'],round(time.monotonic()-t,3),flush=True)
     return item
 
 if __name__=='__main__':
     for query,source in CASES:
         item=probe(query)
         if source:
-            assert item['status']=='verified' and item['source']==source and item['deepseek'] is True
+            assert item['status']=='verified' and item['source']==source and item['name_confirmed'] is True
             assert item['url'].startswith('https://')
         else:
-            assert item['status']=='unknown' and item['deepseek'] is False and 'url' not in item
+            assert item['status']=='unknown' and item['name_confirmed'] is False and 'url' not in item

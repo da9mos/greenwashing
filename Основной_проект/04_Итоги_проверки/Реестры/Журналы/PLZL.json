@@ -1,0 +1,2898 @@
+{
+  "claims": {
+    "PLZL-2023-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.346319+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 565,6.",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q3a367522f951f494e5",
+        "Q44c69cd0d7e575e106",
+        "Q9ba6ff3561161c876c",
+        "Q2bb228a8f1404f71d8",
+        "Qab5e6d2be4d6266278",
+        "Q9ffe62112efd6e0e67"
+      ],
+      "statement_sha256": "0afa6d68df98fed3735eee41e695a6d088db3d2860da6cc36a87c1bf0477f13a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=11",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2023-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.348762+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 1, 2.",
+      "related": [
+        "PLZL-2024-ОУР, PDF с. 70, блок 70.103",
+        "PLZL-2025-ОУР, PDF с. 330, блок 330.22"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q8fae9a523a97f47969",
+        "Q44c69cd0d7e575e106",
+        "Q9ba6ff3561161c876c",
+        "Q2bb228a8f1404f71d8",
+        "Qab5e6d2be4d6266278",
+        "Qe4a6bf3b4c7155d842"
+      ],
+      "statement_sha256": "47ccd9a6147fd326f462d61ccc241a1f4565cf81411218663188e39c1df3ccb6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=32",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2023-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.350571+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "PLZL-2024-ОУР, PDF с. 86, блок 86.78",
+        "PLZL-2024-ОУР, PDF с. 85, блок 85.83"
+      ],
+      "response": "C000003",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q82e93562a8d53eedd0",
+        "Q44c69cd0d7e575e106",
+        "Qf295f7c236e8c2ce4c",
+        "Q2bb228a8f1404f71d8",
+        "Qab5e6d2be4d6266278",
+        "Q9a1498ccd9f75990d7"
+      ],
+      "statement_sha256": "86c1e302784902386e5fdb4682f2a4d81b59933771ce89c4978fedc30d0846f0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=37",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2023-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.352123+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Qb470262c348d575a34",
+        "Q44c69cd0d7e575e106",
+        "Qf295f7c236e8c2ce4c",
+        "Q2bb228a8f1404f71d8",
+        "Qab5e6d2be4d6266278",
+        "Q0c94a820332c39b7bf"
+      ],
+      "statement_sha256": "67cb67b840d8d1be6a21a91eb9b6c766ba2eb34d407e783a71f36f24352d09ae",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=38",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2023-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.353842+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 1, 3.",
+      "related": [
+        "PLZL-2025-ОУР, PDF с. 300, блок 300.29",
+        "PLZL-2025-ОУР, PDF с. 285, блок 285.29"
+      ],
+      "response": "C000005",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q82e93562a8d53eedd0",
+        "Q44c69cd0d7e575e106",
+        "Qf295f7c236e8c2ce4c",
+        "Q2bb228a8f1404f71d8",
+        "Qab5e6d2be4d6266278",
+        "Q9a1498ccd9f75990d7"
+      ],
+      "statement_sha256": "efa851894da151e3b8796f251bac1425ede37c9053160cf43417402671524e40",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=62",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2023-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.355613+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "PLZL-2024-ОУР, PDF с. 69, блок 69.38",
+        "PLZL-2024-ОУР, PDF с. 18, блок 18.100"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Qa311ba091ef313f0be",
+        "Q44c69cd0d7e575e106",
+        "Q241d822505bcc75956",
+        "Q2bb228a8f1404f71d8",
+        "Qab5e6d2be4d6266278",
+        "Q6dcaf2d8232c4b33c0"
+      ],
+      "statement_sha256": "01ef173c5232086be429e589521e168543b581cf6ea9ecd4662d739622f35504",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=90",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2023-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.357439+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Qb470262c348d575a34",
+        "Q44c69cd0d7e575e106",
+        "Qf295f7c236e8c2ce4c",
+        "Q2bb228a8f1404f71d8",
+        "Qab5e6d2be4d6266278",
+        "Q0c94a820332c39b7bf"
+      ],
+      "statement_sha256": "d2b11d621be027854ec6d2cd18c93e1fa8c135e6e7d6d94d7648a1e81fa8535d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=95",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2023-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.360420+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «коррупция».",
+      "related": [
+        "PLZL-2024-ОУР, PDF с. 164, блок 164.93",
+        "PLZL-2024-ОУР, PDF с. 12, блок 12.129"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q6128d127b93ee2ff49",
+        "Q44c69cd0d7e575e106",
+        "Q241d822505bcc75956",
+        "Q2bb228a8f1404f71d8",
+        "Qab5e6d2be4d6266278",
+        "Qde60c33543237be9bc"
+      ],
+      "statement_sha256": "1c883d82fbafb5424a25db37ef1246a9561c4f85600597ae6c038e92a2890f3e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=110",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2023-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.363797+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Qa311ba091ef313f0be",
+        "Q44c69cd0d7e575e106",
+        "Q241d822505bcc75956",
+        "Q2bb228a8f1404f71d8",
+        "Qab5e6d2be4d6266278",
+        "Q6dcaf2d8232c4b33c0"
+      ],
+      "statement_sha256": "9fd6316dfcce725969d854f704ffab09635fe4652b0cf55f0952848d80f1cd57",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=120",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2023-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.366024+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 0,05.",
+      "related": [
+        "PLZL-2024-ОУР, PDF с. 164, блок 164.62",
+        "PLZL-2025-ОУР, PDF с. 223, блок 223.35"
+      ],
+      "response": "C000010",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q6128d127b93ee2ff49",
+        "Q44c69cd0d7e575e106",
+        "Q241d822505bcc75956",
+        "Q2bb228a8f1404f71d8",
+        "Qab5e6d2be4d6266278",
+        "Qde60c33543237be9bc"
+      ],
+      "statement_sha256": "a2863a65aabcb7f37ccf6e770dd3246fb161b386466815aba3e37db4dd0aa4cb",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=146",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2023-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.368177+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 1, 12, 6.",
+      "related": [
+        "PLZL-2024-ОУР, PDF с. 76, блок 76.135"
+      ],
+      "response": "C000011",
+      "searches": [
+        "CQ4cc09a109f9746a53a",
+        "CQ44c69cd0d7e575e106",
+        "CQc9b6a9588a4863baa8",
+        "CQ9ba6ff3561161c876c",
+        "CQ2bb228a8f1404f71d8",
+        "CQab5e6d2be4d6266278",
+        "CQfaec2d594d05a2d999"
+      ],
+      "statement_sha256": "90430127764b797d8f64976e461d702ef3e0c75981a2ec7e06c3682cfc782ffc",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=33",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "На текущий момент установлен \n1 подогреватель, проводится тестирование. В планах \nна 2024 год установить 12 подогревателей на машины \nКрасноярского филиала и 6 — на машины Иркутского филиала.\n6  Подробнее с информацией о выявленных физических и переходных рисках, а также оценкой последствий \nдля бизнеса можно ознакомиться в Климатической стратегии «Полюса». Оценки приведены по результатам \nкачественной оценки за временной горизонт 2022-2027 гг., отслежена тенденция к 2050 году.\nПри оценке рисков «Полюс» использует \nследующие сценарии:\n\t\n􀛷Sustainability (SSP1 — 2,6 oC) — сценарий в рамках \nПарижского соглашения, предполагающий сдерживание \nтемпов роста среднегодовой температуры воздуха \nв мир",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "PLZL-2023-ОУР, с. 33",
+        "pdf": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=33"
+      }
+    },
+    "PLZL-2023-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.370560+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 1, 12, 6.",
+      "related": [
+        "PLZL-2024-ОУР, PDF с. 76, блок 76.135"
+      ],
+      "response": "C000012",
+      "searches": [
+        "CQ4cc09a109f9746a53a",
+        "CQ44c69cd0d7e575e106",
+        "CQc9b6a9588a4863baa8",
+        "CQ9ba6ff3561161c876c",
+        "CQ2bb228a8f1404f71d8",
+        "CQab5e6d2be4d6266278",
+        "CQfaec2d594d05a2d999"
+      ],
+      "statement_sha256": "90430127764b797d8f64976e461d702ef3e0c75981a2ec7e06c3682cfc782ffc",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=33",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "На текущий момент установлен \n1 подогреватель, проводится тестирование. В планах \nна 2024 год установить 12 подогревателей на машины \nКрасноярского филиала и 6 — на машины Иркутского филиала.\n6  Подробнее с информацией о выявленных физических и переходных рисках, а также оценкой последствий \nдля бизнеса можно ознакомиться в Климатической стратегии «Полюса». Оценки приведены по результатам \nкачественной оценки за временной горизонт 2022-2027 гг., отслежена тенденция к 2050 году.\nПри оценке рисков «Полюс» использует \nследующие сценарии:\n\t\n􀛷Sustainability (SSP1 — 2,6 oC) — сценарий в рамках \nПарижского соглашения, предполагающий сдерживание \nтемпов роста среднегодовой температуры воздуха \nв мир",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "PLZL-2023-ОУР, с. 33",
+        "pdf": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=33"
+      }
+    },
+    "PLZL-2023-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.372972+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 16, 1, 12.",
+      "related": [],
+      "response": "C000013",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q8fae9a523a97f47969",
+        "Q44c69cd0d7e575e106",
+        "Q9ba6ff3561161c876c",
+        "Q2bb228a8f1404f71d8",
+        "Qab5e6d2be4d6266278",
+        "Qe4a6bf3b4c7155d842"
+      ],
+      "statement_sha256": "8bf316d41c4a7212eedb3928a52c9a755f9e46e5a0c57cde1b87671ce4f16a4a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=33",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2023-ОУР-1e2131e0949624": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.381978+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 109, 20,7.",
+      "related": [
+        "PLZL-2025-ОУР, PDF с. 140, блок 140.36",
+        "PLZL-2024-ОУР, PDF с. 80, блок 80.36"
+      ],
+      "response": "C000015",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q8fae9a523a97f47969",
+        "Q44c69cd0d7e575e106",
+        "Q9ba6ff3561161c876c",
+        "Q2bb228a8f1404f71d8",
+        "Qab5e6d2be4d6266278",
+        "Qe4a6bf3b4c7155d842"
+      ],
+      "statement_sha256": "af323ce60aabce28b0ee50da38217dd3029db2828238606e740336a746888783",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=16",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2023-ОУР-238c4762d06080": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.377329+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 23,58, 4.",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q3c7b994223b05e7fa3",
+        "Q44c69cd0d7e575e106",
+        "Q9ba6ff3561161c876c",
+        "Q2bb228a8f1404f71d8",
+        "Qab5e6d2be4d6266278",
+        "Qa9b5f790db4af1dcf5"
+      ],
+      "statement_sha256": "b4f024a6aac406b741ed95f1c9bf9572ed765466678bdc36bba6e1293eb81608",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=14",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2023-ОУР-5fedb759a89877": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.384770+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000016",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Qb470262c348d575a34",
+        "Q44c69cd0d7e575e106",
+        "Qf295f7c236e8c2ce4c",
+        "Q2bb228a8f1404f71d8",
+        "Qab5e6d2be4d6266278",
+        "Q0c94a820332c39b7bf"
+      ],
+      "statement_sha256": "9cf71a459c70f2fee82dd7bc4ca1a6363ed4940222e9c5d0d93f5b6ea1ac52b2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=29",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2023-ОУР-d4a659a0ccd6fb": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.387636+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 305, 3, 1 566.",
+      "related": [
+        "PLZL-2025-ОУР, PDF с. 28, блок 28.53",
+        "PLZL-2025-ОУР, PDF с. 118, блок 118.34"
+      ],
+      "response": "C000017",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q8fae9a523a97f47969",
+        "Q44c69cd0d7e575e106",
+        "Q9ba6ff3561161c876c",
+        "Q2bb228a8f1404f71d8",
+        "Qab5e6d2be4d6266278",
+        "Qe4a6bf3b4c7155d842"
+      ],
+      "statement_sha256": "d1baa58fd97b62100c53ac0407787cb5722c44bb0f1fd25fee7f1165a6507cb7",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2023-our.pdf#page=36",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.260664+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 7 867, 173,6, 92, 647.",
+      "related": [
+        "PLZL-2025-ОУР, PDF с. 296, блок 296.28",
+        "PLZL-2023-ОУР, PDF с. 129, блок 129.29"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q21b601b672462409b4",
+        "Q44c69cd0d7e575e106",
+        "Q1718dea9d4f896efdf",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Qfb50a4769e479a5306"
+      ],
+      "statement_sha256": "f245c73e27249a571c21772cb96e917e8d3501c80e6bb10cd9696a44b1e7c8ef",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=39",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.263135+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "PLZL-2025-ОУР, PDF с. 331, блок 331.51",
+        "PLZL-2025-ОУР, PDF с. 331, блок 331.41"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q5295427e2d4a327398",
+        "Q44c69cd0d7e575e106",
+        "Q278de4e7ea17938a14",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Q46132f9fdbd61879b0"
+      ],
+      "statement_sha256": "b5720b6d176fefea26ffb44480715c9ddc3e2651d5f5bf5a52df8035281908d8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=54",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.264790+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q21b601b672462409b4",
+        "Q44c69cd0d7e575e106",
+        "Q1718dea9d4f896efdf",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Qfb50a4769e479a5306"
+      ],
+      "statement_sha256": "aa7e700fe1b4fa0383cacaae693e8e5b3b659f854688e3d997cbea433a042f74",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=72",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.266625+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q21b601b672462409b4",
+        "Q44c69cd0d7e575e106",
+        "Q1718dea9d4f896efdf",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Qfb50a4769e479a5306"
+      ],
+      "statement_sha256": "dc1c7b9328c58ef9515a8c0c165336970681776854f3c2c4efa0be00474a482c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=77",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.268042+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 16 949, 23,3, 19 511, 1.",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q4f79715cb18eb5700f",
+        "Q44c69cd0d7e575e106",
+        "Q9b5d5ef9425f6e87f2",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Q5fb0f78c823da493bc"
+      ],
+      "statement_sha256": "9608886620a95bf384172501dbc4c7fff30bcd92be35e753c4d042f17332cb2d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=87",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.269885+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 2024 114.",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q4f79715cb18eb5700f",
+        "Q44c69cd0d7e575e106",
+        "Q9b5d5ef9425f6e87f2",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Q5fb0f78c823da493bc"
+      ],
+      "statement_sha256": "6e533786b00113cd46813b01db6ebeeacd0fe081aeb887695651b0d786744906",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=116",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.271502+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [
+        "PLZL-2023-ОУР, PDF с. 63, блок 63.175",
+        "PLZL-2023-ОУР, PDF с. 105, блок 105.146"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q3c116aa67f04186e24",
+        "Q44c69cd0d7e575e106",
+        "Q9b5d5ef9425f6e87f2",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Q51c9c7aa9314cdad6f"
+      ],
+      "statement_sha256": "5c2b9f856ac3c84f95980b6da4af117eabbf47b2c1ea977c3d94864cf46e5d68",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=123",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.273419+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 1 230.",
+      "related": [
+        "PLZL-2025-ОУР, PDF с. 223, блок 223.69",
+        "PLZL-2025-ОУР, PDF с. 223, блок 223.25"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Qc5bf9000d6fe3f2139",
+        "Q44c69cd0d7e575e106",
+        "Q278de4e7ea17938a14",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Qe9bc287cb64ef190e7"
+      ],
+      "statement_sha256": "7108bce31db480298d323f6ec192b44af59b33890c74459c3b00ada6c9db6d4c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=160",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.275804+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Qc5bf9000d6fe3f2139",
+        "Q44c69cd0d7e575e106",
+        "Q278de4e7ea17938a14",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Qe9bc287cb64ef190e7"
+      ],
+      "statement_sha256": "3e4aac96e987e38e41027689da39f9eb5324053664b0d7c038b03af2717b2b21",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=164",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.278934+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q5295427e2d4a327398",
+        "Q44c69cd0d7e575e106",
+        "Q278de4e7ea17938a14",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Q46132f9fdbd61879b0"
+      ],
+      "statement_sha256": "fb74c3f61ec220421b4efbad01334efe96e061f30e6e224ed61ab673f19b21f1",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=190",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.282152+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q5295427e2d4a327398",
+        "Q44c69cd0d7e575e106",
+        "Q278de4e7ea17938a14",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Q46132f9fdbd61879b0"
+      ],
+      "statement_sha256": "fceb06e16641272c8a40b3fc77f9b2e5e5f5c5dc189b84c7beed8734b018d0a6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=195",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-ОУР-1efc8d457b421d": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.332777+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000024",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q5295427e2d4a327398",
+        "Q44c69cd0d7e575e106",
+        "Q278de4e7ea17938a14",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Q46132f9fdbd61879b0"
+      ],
+      "statement_sha256": "12be241c83f3e8080c83c3f841a8662f5175485b65134d5d464502f1287f299d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=163",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-ОУР-24a4de5429c330": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.301699+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 151,6, 39.",
+      "related": [],
+      "response": "C000017",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q21b601b672462409b4",
+        "Q44c69cd0d7e575e106",
+        "Q1718dea9d4f896efdf",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Qfb50a4769e479a5306"
+      ],
+      "statement_sha256": "d3d48fec7f7641c6c51fa548a39593b4db5d861afe1cf8ce89095e44459ba53a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=60",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-ОУР-24c499cfbe2a53": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.294767+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 21.",
+      "related": [],
+      "response": "C000015",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q21b601b672462409b4",
+        "Q44c69cd0d7e575e106",
+        "Q1718dea9d4f896efdf",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Qfb50a4769e479a5306"
+      ],
+      "statement_sha256": "31cb75cefba44c83824a55f38ab06fc57054af73da1b157a372c5f8815c7eb3f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=60",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-ОУР-607f532a0c38e2": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.309442+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 19, 442.",
+      "related": [
+        "PLZL-2023-ОУР, PDF с. 30, блок 30.31"
+      ],
+      "response": "C000019",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q40642f943e8b838ea3",
+        "Q44c69cd0d7e575e106",
+        "Q1718dea9d4f896efdf",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Qc31294f72437125fa3"
+      ],
+      "statement_sha256": "dc559f681bb6c1fef97746db7924b36c943fecdee874b752d9ebcbd4e8908011",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=82",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-ОУР-7386c6939c6597": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.318338+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 16 949, 100.",
+      "related": [],
+      "response": "C000021",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q3c116aa67f04186e24",
+        "Q44c69cd0d7e575e106",
+        "Q9b5d5ef9425f6e87f2",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Q51c9c7aa9314cdad6f"
+      ],
+      "statement_sha256": "4bb9878256ffa4a904d8cc796c4a13fce297568d536e406dfec3dfb1393a5775",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=119",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-ОУР-833a0b6619b83c": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.314727+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 49.",
+      "related": [],
+      "response": "C000020",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q3c116aa67f04186e24",
+        "Q44c69cd0d7e575e106",
+        "Q9b5d5ef9425f6e87f2",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Q51c9c7aa9314cdad6f"
+      ],
+      "statement_sha256": "57572ec90cff05116d2b525d991ab27e6aa5adb808afcf849542109cc0ae8813",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=103",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-ОУР-88a3180337a3fe": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.290085+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 303, 5, 14.7, 6.",
+      "related": [
+        "PLZL-2023-ОУР, PDF с. 14, блок 14.10"
+      ],
+      "response": "C000014",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q3a348d8f0bb04aff63",
+        "Q44c69cd0d7e575e106",
+        "Q1718dea9d4f896efdf",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Qd2f6cfee14ea9f83aa"
+      ],
+      "statement_sha256": "3229fc89fe80e8dc4d8e1a299c7d0bf802d76fb65a8925103f47757a7d1a3b79",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=59",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-ОУР-95fa7b544d482a": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.327598+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [
+        "PLZL-2025-ОУР, PDF с. 177, блок 177.19"
+      ],
+      "response": "C000023",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q4f79715cb18eb5700f",
+        "Q44c69cd0d7e575e106",
+        "Q9b5d5ef9425f6e87f2",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Q5fb0f78c823da493bc"
+      ],
+      "statement_sha256": "30944d1844ebec1a1041033a8b96dfa528d845a5a855c8c4998be8dc356ff2d7",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=130",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-ОУР-b2438fd564b444": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.297849+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 0,66, 1, 18.",
+      "related": [
+        "PLZL-2025-ОУР, PDF с. 73, блок 73.34",
+        "PLZL-2025-ИО, PDF с. 88, блок 88.52"
+      ],
+      "response": "C000016",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q21b601b672462409b4",
+        "Q44c69cd0d7e575e106",
+        "Q1718dea9d4f896efdf",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Qfb50a4769e479a5306"
+      ],
+      "statement_sha256": "641f72a3f9c8e5ee0759b7bded56d13247d7b1afe79f785f75d8a23fd4f31701",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=60",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-ОУР-c5efa38543578d": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.284610+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «отходы».",
+      "related": [
+        "PLZL-2023-ОУР, PDF с. 17, блок 17.61",
+        "PLZL-2023-ОУР, PDF с. 17, блок 17.59"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q40642f943e8b838ea3",
+        "Q44c69cd0d7e575e106",
+        "Q1718dea9d4f896efdf",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Qc31294f72437125fa3"
+      ],
+      "statement_sha256": "e2458ed00c33a4934f61eff5a60a3e8a3976263972b32d4e1118a7c0d44e346b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=45",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-ОУР-d0fe2371249410": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.321765+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000022",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q74128b89d3b6a71614",
+        "Q44c69cd0d7e575e106",
+        "Q9b5d5ef9425f6e87f2",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Q9581c2ce30a89f908b"
+      ],
+      "statement_sha256": "6c62e336d86b485690e27d4a5d7db948ebb374a7475d40605c9e5f9eb16b89f4",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=121",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-ОУР-e047503b4a64bd": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.286944+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000013",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q3c116aa67f04186e24",
+        "Q44c69cd0d7e575e106",
+        "Q9b5d5ef9425f6e87f2",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Q51c9c7aa9314cdad6f"
+      ],
+      "statement_sha256": "50902a234891a1d1e6a4e10e865a01bf65747a3732db34ea809656640fbb6116",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=53",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2024-ОУР-f94224ce29c040": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.305370+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 50.",
+      "related": [
+        "PLZL-2025-ОУР, PDF с. 118, блок 118.77",
+        "PLZL-2025-ОУР, PDF с. 335, блок 335.12"
+      ],
+      "response": "C000018",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q21b601b672462409b4",
+        "Q44c69cd0d7e575e106",
+        "Q1718dea9d4f896efdf",
+        "Qf3180b95cbbc137486",
+        "Qb821ce47f704e1697a",
+        "Qfb50a4769e479a5306"
+      ],
+      "statement_sha256": "46411e92d1497a590da1e37bef82528e4d325ce48c546ff4a7f2f15b99ee999a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2024-our.pdf#page=79",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.434692+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q18b9d7edf7249620e3",
+        "Q44c69cd0d7e575e106",
+        "Qfcd307acd97570e0d8",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Qb6a6430d716252d100"
+      ],
+      "statement_sha256": "9e0f3784340fd70a9cea1f1871c1432de06c224fd9a777385302b33ba9daf833",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-io.pdf#page=25",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.435495+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q2cf7b0dfbd6c8cf0af",
+        "Q44c69cd0d7e575e106",
+        "Qf6ff60cc610c169c77",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Q3edcaa0339cfc166a3"
+      ],
+      "statement_sha256": "0027d53bcc2dcdcae6f15417be4fb5103a345bb79f36d2efaa050a71732f13f7",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-io.pdf#page=25",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.436392+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 100.",
+      "related": [
+        "PLZL-2025-ОУР, PDF с. 123, блок 123.55",
+        "PLZL-2023-ОУР, PDF с. 92, блок 92.99"
+      ],
+      "response": "C000003",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Qf7a8a773fcd70a935e",
+        "Q44c69cd0d7e575e106",
+        "Qc1bab9f9fd2313ba21",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Qa170b7cfef014e100a"
+      ],
+      "statement_sha256": "f479f8b520b3f452cb1dc8881c625d637ba86b1aef55ba0e97a9dbb8f795316b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-io.pdf#page=87",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.398318+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "PLZL-2025-ИО, PDF с. 85, блок 85.123",
+        "PLZL-2024-ОУР, PDF с. 66, блок 66.39"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q44f14f30506cb11d7a",
+        "Q44c69cd0d7e575e106",
+        "Qc1bab9f9fd2313ba21",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Q89528164922586988c"
+      ],
+      "statement_sha256": "3a0013bb25648956d3f2a42584d25c39082b7d73b2b959e635837912982ed9ee",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-our.pdf#page=65",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.399327+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 40, 50.",
+      "related": [
+        "PLZL-2023-ОУР, PDF с. 34, блок 34.33"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q5979d9828d6022d319",
+        "Q44c69cd0d7e575e106",
+        "Qc1bab9f9fd2313ba21",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Q78c6b0bf69095618df"
+      ],
+      "statement_sha256": "35382c6176f4670427019f59b0278fac4a7a550816e4609c4a257c2a74635207",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-our.pdf#page=103",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.400343+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q44f14f30506cb11d7a",
+        "Q44c69cd0d7e575e106",
+        "Qc1bab9f9fd2313ba21",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Q89528164922586988c"
+      ],
+      "statement_sha256": "02d788d138981e13bee79c46e975905fdecebc0de060974276164e450b3d34b2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-our.pdf#page=111",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.401393+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «коррупция».",
+      "related": [
+        "PLZL-2023-ОУР, PDF с. 106, блок 106.73",
+        "PLZL-2024-ОУР, PDF с. 162, блок 162.49"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q80106e64a8d1207743",
+        "Q44c69cd0d7e575e106",
+        "Qfcd307acd97570e0d8",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Qbc40691d05566fa196"
+      ],
+      "statement_sha256": "3876b0bf129a07b4d0f06bd7298bf44776b179ab22406ec01e8f6b8dd8e56f74",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-our.pdf#page=220",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.402915+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 7 620.",
+      "related": [
+        "PLZL-2023-ОУР, PDF с. 63, блок 63.175",
+        "PLZL-2025-ИО, PDF с. 91, блок 91.28"
+      ],
+      "response": "C000005",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q35968c826868d18849",
+        "Q44c69cd0d7e575e106",
+        "Qfcd307acd97570e0d8",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Q4827ab431bb062afe2"
+      ],
+      "statement_sha256": "cc39a4af7c0526ad925f184a0f2bdcc8ddcd5abd66903a78f60aa72e75938510",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-our.pdf#page=232",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.404633+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 1, 244.",
+      "related": [
+        "PLZL-2024-ОУР, PDF с. 27, блок 27.87",
+        "PLZL-2024-ОУР, PDF с. 253, блок 253.79"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q35968c826868d18849",
+        "Q44c69cd0d7e575e106",
+        "Qfcd307acd97570e0d8",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Q4827ab431bb062afe2"
+      ],
+      "statement_sha256": "30cbffc87dbddfc8996e4febf7d2a43122bdc62986e96568abe96a87d164b54d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-our.pdf#page=244",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-ИО-15091c08c058fc": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.438593+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 32.",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q4812f3b4937f67db8c",
+        "Q44c69cd0d7e575e106",
+        "Qf6ff60cc610c169c77",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Q2d5d2caffa11c8bb57"
+      ],
+      "statement_sha256": "17ecac6e22ae0c426ac5e3d9cc3572a19f9fdb72bb495e29497d1c8d0c8f466b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-io.pdf#page=26",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-ИО-59d43a88aab52d": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.437444+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 0,17.",
+      "related": [
+        "PLZL-2024-ОУР, PDF с. 129, блок 129.68",
+        "PLZL-2025-ОУР, PDF с. 168, блок 168.26"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q2b25e10738b3d6a1ef",
+        "Q44c69cd0d7e575e106",
+        "Qf6ff60cc610c169c77",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Qcfac6720a5c1dde54e"
+      ],
+      "statement_sha256": "a9f4b7be11c101a110d8e51bee921b4a44bf5e06afaad65da932ef870aa1c7bf",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-io.pdf#page=15",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-ИО-59e79dead5cc40": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.442062+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 31, 32.",
+      "related": [
+        "PLZL-2025-ОУР, PDF с. 167, блок 167.17"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q2b25e10738b3d6a1ef",
+        "Q44c69cd0d7e575e106",
+        "Qf6ff60cc610c169c77",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Qcfac6720a5c1dde54e"
+      ],
+      "statement_sha256": "2a3bdbaef778c270281d8c36caa3e1e4cb5e9817b3ed2a23ae81ff7187ffda07",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-io.pdf#page=94",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-ИО-79f43f515816ca": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.440008+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 1, 1,5, 14.",
+      "related": [
+        "PLZL-2025-ОУР, PDF с. 116, блок 116.39",
+        "PLZL-2023-ОУР, PDF с. 35, блок 35.44"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q5979d9828d6022d319",
+        "Q44c69cd0d7e575e106",
+        "Qc1bab9f9fd2313ba21",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Q78c6b0bf69095618df"
+      ],
+      "statement_sha256": "252bfc42a03ab846ef5bd4fc874af73553175d0c7894f5122c0c3cb97d62101e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-io.pdf#page=88",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-ИО-d467f34b3d0d87": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.445409+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q2b25e10738b3d6a1ef",
+        "Q44c69cd0d7e575e106",
+        "Qf6ff60cc610c169c77",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Qcfac6720a5c1dde54e"
+      ],
+      "statement_sha256": "15df60e69886ad70f6057fb5ca8c21586c75004bfa2a200cd0e8ccefe63c4729",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-io.pdf#page=95",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-ОУР-05c5248e6cd1c1": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.414264+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 470, 6.",
+      "related": [
+        "PLZL-2024-ОУР, PDF с. 82, блок 82.59",
+        "PLZL-2023-ОУР, PDF с. 30, блок 30.31"
+      ],
+      "response": "C000010",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Qd29bd5d6c42acb13d9",
+        "Q44c69cd0d7e575e106",
+        "Qc1bab9f9fd2313ba21",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Q8d3f297e1ee01b07d0"
+      ],
+      "statement_sha256": "6c82ba30eec2b2bb0d85a696a8e6ac9dda4df3d170d27300bb2d9fc00104beb6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-our.pdf#page=123",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-ОУР-1645cfa7e63a89": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.411502+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 84.",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Qd29bd5d6c42acb13d9",
+        "Q44c69cd0d7e575e106",
+        "Qc1bab9f9fd2313ba21",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Q8d3f297e1ee01b07d0"
+      ],
+      "statement_sha256": "33903f9c69edab368e0206382cf245ac9bf1c7f341a4f516d096f6aca4b4f37e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-our.pdf#page=77",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-ОУР-2cc5ed484f7cd0": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.420145+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 100.",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q44f14f30506cb11d7a",
+        "Q44c69cd0d7e575e106",
+        "Qc1bab9f9fd2313ba21",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Q89528164922586988c"
+      ],
+      "statement_sha256": "0a5582d3e1eb0d535275eda38e24c8d72ca43dd584c2bf0a959403f74e971d96",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-our.pdf#page=176",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-ОУР-704e121aeffa4c": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.424627+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q44f14f30506cb11d7a",
+        "Q44c69cd0d7e575e106",
+        "Qc1bab9f9fd2313ba21",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Q89528164922586988c"
+      ],
+      "statement_sha256": "d76a117157af284c38fd2cb5de9d9579a767a59ee7ca41b71225ff4678b6545c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-our.pdf#page=243",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-ОУР-a6e9997a482011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.417490+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 1, 0,028.",
+      "related": [
+        "PLZL-2025-ИО, PDF с. 94, блок 94.88",
+        "PLZL-2023-ОУР, PDF с. 66, блок 66.182"
+      ],
+      "response": "C000011",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q2b25e10738b3d6a1ef",
+        "Q44c69cd0d7e575e106",
+        "Qf6ff60cc610c169c77",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Qcfac6720a5c1dde54e"
+      ],
+      "statement_sha256": "60ed664beeb047c5cf6388d85c1ef7ea67ebb6d1a1cebf8d74652436bed80f54",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-our.pdf#page=167",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-ОУР-bcf03bbe7541b9": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.406404+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q44f14f30506cb11d7a",
+        "Q44c69cd0d7e575e106",
+        "Qc1bab9f9fd2313ba21",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Q89528164922586988c"
+      ],
+      "statement_sha256": "0d3610ccc72d97698d6c515ac741c58ba01ce5fd35a3a03d79e54e489f1b4c40",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-our.pdf#page=67",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-ОУР-f4a541d57c2abc": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.422315+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000013",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Q2cf7b0dfbd6c8cf0af",
+        "Q44c69cd0d7e575e106",
+        "Qf6ff60cc610c169c77",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Q3edcaa0339cfc166a3"
+      ],
+      "statement_sha256": "216e67c20d73240e34df9e0e1bba78751c28e6172ffd91d94f4b8b82378ac343",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-our.pdf#page=177",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "PLZL-2025-ОУР-fcf9c9bd99b0c2": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:19.408190+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 21.",
+      "related": [
+        "PLZL-2023-ОУР, PDF с. 18, блок 18.5",
+        "PLZL-2024-ОУР, PDF с. 61, блок 61.72"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Qc9b6a9588a4863baa8",
+        "Qd29bd5d6c42acb13d9",
+        "Q44c69cd0d7e575e106",
+        "Qc1bab9f9fd2313ba21",
+        "Q57617e825c02e174e6",
+        "Q4cd7245fbad05e9b60",
+        "Q8d3f297e1ee01b07d0"
+      ],
+      "statement_sha256": "15496a9df4523d4348c3e12e960dead5376f23b23446003e0f03de7c8f572523",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/PLZL-2025-our.pdf#page=75",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    }
+  },
+  "key": "66a91b6de81435ee168bf0b126b2d5a82fa3528448bf1b0b1a72795191a46f30",
+  "searches": {
+    "CQ2bb228a8f1404f71d8": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "CQ2bb228a8f1404f71d8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:49.838112+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2023",
+      "unavailable": []
+    },
+    "CQ44c69cd0d7e575e106": {
+      "candidates": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1070536000160",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1125074016902"
+      ],
+      "direction": "support",
+      "id": "CQ44c69cd0d7e575e106",
+      "opened": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1070536000160",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1125074016902"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:13:37.342774+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81",
+      "unavailable": []
+    },
+    "CQ4cc09a109f9746a53a": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQ4cc09a109f9746a53a",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2023 климат",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:13:33.505250+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2023+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82",
+      "unavailable": []
+    },
+    "CQ9ba6ff3561161c876c": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "CQ9ba6ff3561161c876c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:48.969373+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "CQab5e6d2be4d6266278": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "CQab5e6d2be4d6266278",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:51.319411+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "CQc9b6a9588a4863baa8": {
+      "direction": "support",
+      "id": "CQc9b6a9588a4863baa8",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "полюс",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:13:40.886301+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81"
+    },
+    "CQfaec2d594d05a2d999": {
+      "candidates": [
+        "https://www.interfax.ru/business/903955",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQfaec2d594d05a2d999",
+      "opened": [
+        "https://www.interfax.ru/business/903955",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс климат нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:51.625597+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q0c94a820332c39b7bf": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q0c94a820332c39b7bf",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:14.462891+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q1718dea9d4f896efdf": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q1718dea9d4f896efdf",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:02.393017+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q18b9d7edf7249620e3": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q18b9d7edf7249620e3",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс 2025 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:04.385408+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2025+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q21b601b672462409b4": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q21b601b672462409b4",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2024 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:29.802445+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2024+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q241d822505bcc75956": {
+      "candidates": [
+        "https://legalacts.ru/sud/apelliatsionnoe-opredelenie-sudebnoi-kollegii-po-ugolovnym-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-17062020-n-3-apu19-10_648453/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-18022025-n-74-kg24-6-k9-uid-14rs0030-01-2023-000042-85/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q241d822505bcc75956",
+      "opened": [
+        "https://legalacts.ru/sud/apelliatsionnoe-opredelenie-sudebnoi-kollegii-po-ugolovnym-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-17062020-n-3-apu19-10_648453/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-18022025-n-74-kg24-6-k9-uid-14rs0030-01-2023-000042-85/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:52.572332+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q278de4e7ea17938a14": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-18022025-n-74-kg24-6-k9-uid-14rs0030-01-2023-000042-85/",
+        "https://legalacts.ru/sud/obzor-sudebnoi-praktiki-verkhovnogo-suda-rossiiskoi-federatsii-n-3-2025/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q278de4e7ea17938a14",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-18022025-n-74-kg24-6-k9-uid-14rs0030-01-2023-000042-85/",
+        "https://legalacts.ru/sud/obzor-sudebnoi-praktiki-verkhovnogo-suda-rossiiskoi-federatsii-n-3-2025/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:49.463407+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q2b25e10738b3d6a1ef": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q2b25e10738b3d6a1ef",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2025 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:59.528908+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q2bb228a8f1404f71d8": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q2bb228a8f1404f71d8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:08.173228+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2023",
+      "unavailable": []
+    },
+    "Q2cf7b0dfbd6c8cf0af": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q2cf7b0dfbd6c8cf0af",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2025 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:01.518302+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2025+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q2d5d2caffa11c8bb57": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q2d5d2caffa11c8bb57",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:16.111705+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q35968c826868d18849": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q35968c826868d18849",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2025 защита данных",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:57.880460+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2025+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
+      "unavailable": []
+    },
+    "Q3a348d8f0bb04aff63": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q3a348d8f0bb04aff63",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2024 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:37.770091+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2024+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q3a367522f951f494e5": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q3a367522f951f494e5",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2023 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:41.283307+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2023+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q3c116aa67f04186e24": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q3c116aa67f04186e24",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:33.967955+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q3c7b994223b05e7fa3": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q3c7b994223b05e7fa3",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2023 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:49.968665+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2023+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q3edcaa0339cfc166a3": {
+      "candidates": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q3edcaa0339cfc166a3",
+      "opened": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:15.716082+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q40642f943e8b838ea3": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q40642f943e8b838ea3",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2024 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:36.268578+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2024+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q44c69cd0d7e575e106": {
+      "candidates": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1070536000160",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1125074016902"
+      ],
+      "direction": "support",
+      "id": "Q44c69cd0d7e575e106",
+      "opened": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1070536000160",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1125074016902"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:00:35.621977+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81",
+      "unavailable": []
+    },
+    "Q44f14f30506cb11d7a": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q44f14f30506cb11d7a",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2025 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:53.167545+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2025+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q46132f9fdbd61879b0": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q46132f9fdbd61879b0",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:13.706512+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q4812f3b4937f67db8c": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q4812f3b4937f67db8c",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс 2025 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:09.359723+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2025+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q4827ab431bb062afe2": {
+      "candidates": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q4827ab431bb062afe2",
+      "opened": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс защита данных нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:15.320539+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q4cc09a109f9746a53a": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q4cc09a109f9746a53a",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2023 климат",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:50.030753+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2023+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82",
+      "unavailable": []
+    },
+    "Q4cd7245fbad05e9b60": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q4cd7245fbad05e9b60",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:13.091472+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    },
+    "Q4f79715cb18eb5700f": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q4f79715cb18eb5700f",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2024 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:09.320651+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2024+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q51c9c7aa9314cdad6f": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q51c9c7aa9314cdad6f",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:13.875045+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q5295427e2d4a327398": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q5295427e2d4a327398",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс 2024 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:33.703075+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2024+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q57617e825c02e174e6": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q57617e825c02e174e6",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:08.218027+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2025",
+      "unavailable": []
+    },
+    "Q5979d9828d6022d319": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q5979d9828d6022d319",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2025 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:51.751727+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2025+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q5fb0f78c823da493bc": {
+      "candidates": [
+        "https://www.interfax.ru/world/983278",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q5fb0f78c823da493bc",
+      "opened": [
+        "https://www.interfax.ru/world/983278",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:13.702464+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q6128d127b93ee2ff49": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q6128d127b93ee2ff49",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2023 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:47.423185+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2023+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q6dcaf2d8232c4b33c0": {
+      "candidates": [
+        "https://www.interfax.ru/business/906821",
+        "https://www.interfax.ru/business/903955"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6dcaf2d8232c4b33c0",
+      "opened": [
+        "https://www.interfax.ru/business/906821",
+        "https://www.interfax.ru/business/903955"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:14.613123+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q74128b89d3b6a71614": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q74128b89d3b6a71614",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс 2024 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:41.386796+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2024+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q78c6b0bf69095618df": {
+      "candidates": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q78c6b0bf69095618df",
+      "opened": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:15.488916+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q80106e64a8d1207743": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q80106e64a8d1207743",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2025 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:54.140871+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2025+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q82e93562a8d53eedd0": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q82e93562a8d53eedd0",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:45.384323+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q89528164922586988c": {
+      "candidates": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q89528164922586988c",
+      "opened": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:15.056719+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q8d3f297e1ee01b07d0": {
+      "candidates": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/interview/1031764"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q8d3f297e1ee01b07d0",
+      "opened": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/interview/1031764"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:15.899203+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q8fae9a523a97f47969": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q8fae9a523a97f47969",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:42.757989+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q9581c2ce30a89f908b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q9581c2ce30a89f908b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:14.131198+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q9a1498ccd9f75990d7": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q9a1498ccd9f75990d7",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:14.361884+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q9b5d5ef9425f6e87f2": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q9b5d5ef9425f6e87f2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:50.453912+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q9ba6ff3561161c876c": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q9ba6ff3561161c876c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:50.536816+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q9ffe62112efd6e0e67": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q9ffe62112efd6e0e67",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:14.567998+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qa170b7cfef014e100a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa170b7cfef014e100a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс энергосбережение нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:15.974540+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qa311ba091ef313f0be": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qa311ba091ef313f0be",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:48.484937+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qa9b5f790db4af1dcf5": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa9b5f790db4af1dcf5",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:14.829658+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qab5e6d2be4d6266278": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Qab5e6d2be4d6266278",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:12.705619+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Qb470262c348d575a34": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qb470262c348d575a34",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2023 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:45.740095+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2023+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Qb6a6430d716252d100": {
+      "candidates": [
+        "https://www.interfax.ru/business/1052077",
+        "https://www.interfax.ru/business/1052049"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qb6a6430d716252d100",
+      "opened": [
+        "https://www.interfax.ru/business/1052077",
+        "https://www.interfax.ru/business/1052049"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:15.812615+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qb821ce47f704e1697a": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Qb821ce47f704e1697a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:13.009400+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Qbc40691d05566fa196": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qbc40691d05566fa196",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:15.282088+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qc1bab9f9fd2313ba21": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qc1bab9f9fd2313ba21",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс 2025 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:56.187632+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qc31294f72437125fa3": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc31294f72437125fa3",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:13.952869+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qc5bf9000d6fe3f2139": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qc5bf9000d6fe3f2139",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2024 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:36.541855+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2024+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qc9b6a9588a4863baa8": {
+      "direction": "support",
+      "id": "Qc9b6a9588a4863baa8",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "полюс",
+      "scope": "identity",
+      "searched_at": "2026-12-24T06:59:20.054142+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81"
+    },
+    "Qcfac6720a5c1dde54e": {
+      "candidates": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qcfac6720a5c1dde54e",
+      "opened": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:15.560397+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qd29bd5d6c42acb13d9": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qd29bd5d6c42acb13d9",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2025 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:56.168833+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2025+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Qd2f6cfee14ea9f83aa": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qd2f6cfee14ea9f83aa",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:13.970506+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qde60c33543237be9bc": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qde60c33543237be9bc",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:15.054680+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qe4a6bf3b4c7155d842": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe4a6bf3b4c7155d842",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:14.193364+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qe9bc287cb64ef190e7": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe9bc287cb64ef190e7",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:19.007443+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qf295f7c236e8c2ce4c": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qf295f7c236e8c2ce4c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:01.751751+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qf3180b95cbbc137486": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qf3180b95cbbc137486",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:08.222762+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2024",
+      "unavailable": []
+    },
+    "Qf6ff60cc610c169c77": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qf6ff60cc610c169c77",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс 2025 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:57.327030+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qf7a8a773fcd70a935e": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qf7a8a773fcd70a935e",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "полюс 2025 энергосбережение",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:04.347647+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2025+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qfaec2d594d05a2d999": {
+      "candidates": [
+        "https://www.interfax.ru/business/903955",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qfaec2d594d05a2d999",
+      "opened": [
+        "https://www.interfax.ru/business/903955",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс климат нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:14.861166+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qfb50a4769e479a5306": {
+      "candidates": [
+        "https://www.interfax.ru/world/983278",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qfb50a4769e479a5306",
+      "opened": [
+        "https://www.interfax.ru/world/983278",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "полюс выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:18.949065+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qfcd307acd97570e0d8": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qfcd307acd97570e0d8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "полюс 2025 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:56.372399+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BF%D0%BE%D0%BB%D1%8E%D1%81+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    }
+  }
+}

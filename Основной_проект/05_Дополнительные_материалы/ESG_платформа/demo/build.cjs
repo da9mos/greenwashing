@@ -9,7 +9,8 @@ const esbuild = require('esbuild')
 const factorsFor = require('./factors.cjs')
 const read = f => fs.readFileSync(path.join(__dirname, f),'utf8')
 const output = path.resolve(process.argv[2] || path.join(__dirname,'dist'))
-const dataset = JSON.parse(execFileSync('python3',[path.join(__dirname,'claims_data.py')],{encoding:'utf8',maxBuffer:8*1024*1024}))
+const retained=process.env.ESG_RETAIN_CLAIMS_PAGE&&fs.readFileSync(process.env.ESG_RETAIN_CLAIMS_PAGE,'utf8')
+const dataset=JSON.parse(retained?retained.match(/<script type="application\/json" id="dataset">([\s\S]*?)<\/script>/)[1]:execFileSync('python3',[path.join(__dirname,'claims_data.py')],{encoding:'utf8',maxBuffer:16*1024*1024}))
 const publicJSON = value => JSON.stringify(value).replaceAll('<','\\u003c')
 const notes = 'catalogue/'
 const source = read(notes+'Сводка_9_компаний.csv').trim().split(/\r?\n/).slice(1).map(row=>row.split(';'))
@@ -54,13 +55,26 @@ const rows = source.map(r=>{
 assert.equal(new Set(rows.map(c=>c.code)).size,9)
 assert.deepEqual(['total','confirmed','conflicts','declarations','open'].map(k=>rows.reduce((n,r)=>n+r[k],0)),[295,28,5,38,224])
 const min = (str,loader='js')=>esbuild.transformSync(str,{loader,minify:true,target:'es2020',charset:'utf8',legalComments:'none'}).code.trim()
+const bytes=f=>fs.readFileSync(path.join(__dirname,f))
+const id=b=>createHash('sha256').update(b).digest('hex').slice(0,12)
+const pictures={},thumbs={}
+// Bind each thumbnail to the exact source cover. A changed report requires regeneration.
+for(const [stem,item] of Object.entries(library)){
+ const cover=bytes('catalogue/covers/'+stem+'.webp')
+ assert(cover.toString('ascii',8,12)==='WEBP'&&id(cover).startsWith(item.cover))
+ const thumb=bytes('catalogue/thumbs/'+stem+'-'+item.cover+'.webp')
+ assert(thumb.toString('ascii',8,12)==='WEBP'&&thumb.length<cover.length)
+ thumbs[stem]=id(thumb).slice(0,10)
+ pictures['covers/'+stem+'-'+item.cover+'.webp']=cover
+ pictures['covers/'+stem+'-'+thumbs[stem]+'.webp']=thumb
+}
 // Only resolve cover URLs here. The three thumbnails load when the chat opens.
 for(const row of rows){
  row.factors=factorsFor(row)
  row.books=[2023,2024,2025].map(year=>{
    const stem=Object.keys(library).find(k=>k.startsWith(`${row.code}-${year}-`))
    assert(stem,`Missing cover ${row.code} ${year}`)
-   return [stem,library[stem].cover]
+   return [stem,thumbs[stem]]
  })
 }
 const data=JSON.stringify(rows).replaceAll('<','\\u003c')
@@ -75,8 +89,6 @@ function compactMark(original,code){
  })
  return optimize(sampled,{floatPrecision:2,plugins:['preset-default',{name:'prefixIds',params:{prefix:code}}]}).data
 }
-const bytes=f=>fs.readFileSync(path.join(__dirname,f))
-const id=b=>createHash('sha256').update(b).digest('hex').slice(0,12)
 const registry=JSON.parse(read('../data/registry.json'))
 const groups=JSON.parse(read('catalogue/companies.json'))
 assert.equal(registry.length,92);assert.equal(groups.length,30)
@@ -98,7 +110,7 @@ function title(r){
  }
  return titles[t]
 }
-const documents={},pictures={}
+const documents={}
 assert.equal(Object.keys(profiles).length,30)
 assert.equal(Object.keys(library).length,92)
 const directory=groups.map(({code,name,aliases})=>{
@@ -109,16 +121,13 @@ const directory=groups.map(({code,name,aliases})=>{
    const stem=code+'-'+r.year+'-'+suffix[r.report_type]
    const item=library[stem]
    assert(item&&item.pages===r.physical_pages&&item.size>10000)
-   const cover=bytes('catalogue/covers/'+stem+'.webp')
-   assert(cover.toString('ascii',8,12)==='WEBP'&&id(cover).startsWith(item.cover))
-   pictures['covers/'+stem+'-'+item.cover+'.webp']=cover
-   return {key:stem,year:r.year,pages:item.pages,mb:Number((item.size/1048576).toFixed(1)),w:item.w,h:item.h,title:title(r),version:item.cover}
+   return {key:stem,year:r.year,pages:item.pages,mb:Number((item.size/1048576).toFixed(1)),w:item.w,h:item.h,title:title(r),version:item.cover,thumb:thumbs[stem]}
  }).sort((a,b)=>b.year-a.year||a.title.localeCompare(b.title,'ru'))
  documents[code]={about:profile.about,docs}
  assert(docs.length>=2&&docs.length<=4)
  return [code,name,aliases,rows.find(row=>row.code===code)?.score||null]
 })
-assert.equal(Object.keys(pictures).length,92)
+assert.equal(Object.keys(pictures).length,2*registry.length)
 const bookScript=min(`(()=>{const books=${JSON.stringify(documents).replaceAll('<','\\u003c')},styles=${JSON.stringify(min(read('library.css'),'css'))};\n${read('library.js')}\n})()`)
 const symbols=groups.map(({code,file})=>{
  const p='catalogue/'+file
@@ -160,16 +169,26 @@ if(process.env.ESG_CHAT_INDEX){
    input:JSON.stringify({rows,claims,library}),stdio:['pipe','inherit','inherit']
  })
 }
+// A rect belongs to a specific quotation on a specific physical page.
+const highlights=JSON.parse(read('catalogue/highlights.json'))
+for(const row of [...dataset.claims,...dataset.benchmark]){
+ const digest=createHash('sha256').update(row.pdf+'\n'+row.quote).digest('hex').slice(0,16)
+ const ink=highlights[digest]
+ assert(ink&&[1,2,3,4].includes(ink[0])&&ink.length>1,'Regenerate highlights for '+row.id)
+ for(const [x,y,w,h] of ink.slice(1))assert([x,y,w,h].every(Number.isInteger)&&x>=0&&y>=0&&w>0&&h>0&&x+w<=10000&&y+h<=10000,row.id)
+ row.ink=ink
+}
 // Examples always use the public register's exact quotation and PDF location.
 const samples=['SVEZ-2023-016','KMAZ-2024-002','MTLR-2025-013'].map((id,i)=>{
  const row=dataset.claims.find(c=>c.id===id)
  assert(row?.quote && row.pdf.startsWith('./#pdf/') && row.kind===['обязательство','результат','декларация'][i],id)
- return {kind:row.kind,company:row.company,year:row.year,quote:row.quote,hash:row.pdf.slice(2),code:id.split('-')[0]}
+ return {kind:row.kind,company:row.company,year:row.year,quote:row.quote,ink:row.ink,hash:row.pdf.slice(2),code:id.split('-')[0]}
 })
 const scenes=min(`(()=>{const overview=${publicJSON(dataset.overview)},samples=${publicJSON(samples)},styles=${JSON.stringify(min(read('guide.css'),'css'))};\n${read('guide.js')}\n})()`)
 const files={guide:`guide-${id(scenes)}.js`,report:`report-${id(js)}.js`,marks:`marks-${id(sprite)}.js`,library:`library-${id(bookScript)}.js`}
 const css=read('index.css')
 const html=read('index.html').replace('/* WELCOME_CSS */',()=>min(read('welcome.css'),'css'))
+ .replace('/* BOOK_SCRIPT */',JSON.stringify(files.library))
  .replace('/* FIRST_INPUT */',()=>min('(()=>{'+read('first-input.js')+'\n})()'))
  .replace('/* DETAIL_CSS */',()=>min(read('detail.css'),'css'))
  .replace('/* PENDING_CSS */',()=>min(read('progress.css')+'\n'+read('run.css'),'css'))
@@ -181,12 +200,41 @@ const html=read('index.html').replace('/* WELCOME_CSS */',()=>min(read('welcome.
 fs.mkdirSync(output,{recursive:true})
 const release=id(html+read('sw.js'))
 const sw=min(`(()=>{const files=${JSON.stringify(files)},release="${release}";${read('sw.js')}\n})()`)
-const claimsPage=read('claims.html').replace('/* CLAIMS_DATA */',()=>publicJSON(dataset))
+if(!retained)for(const [code,info] of Object.entries(dataset.journals)){
+ assert(/^[A-Z]{4}$/.test(code))
+ const content=publicJSON(info)
+ const name='journal-'+code+'-'+id(content)+'.json'
+ fs.writeFileSync(path.join(output,name),content)
+ dataset.journals[code]=name
+}
+const readerSymbols=html.match(/<symbol id="(?:next|arrow|getPdf|goOut|plusSign|minusSign)"[^>]*>.*?<\/symbol>/g)
+assert.equal(readerSymbols.length,6)
+// Keep geometry out of the register's initial response. Fetch only the selected report.
+if(!retained){
+ const byBook=new Map()
+ for(const type of ['claims','benchmark'])for(const row of dataset[type]){
+   const key=row.pdf.split('/')[2]
+   if(!byBook.has(key))byBook.set(key,{})
+   byBook.get(key)[type+'/'+row.id]=row.ink
+   delete row.ink
+ }
+ dataset.lines={}
+ for(const [key,records] of byBook){
+   const json=publicJSON(records)
+   const name='lines-'+id(json)+'.json'
+   fs.writeFileSync(path.join(output,name),json)
+   dataset.lines[key]=name
+ }
+}
+const claimsPage=retained||read('claims.html').replace('/* CLAIMS_DATA */',()=>publicJSON(dataset))
  .replace('<!-- BRAND -->',()=>brand)
+ .replace('<!-- READER_SYMBOLS -->',()=>readerSymbols.join('').replaceAll('id="','id="book-'))
+ .replace('/* LIBRARY_JS */',files.library)
  .replace('/* FONTS */',()=>html.match(/<style id="sberFonts"[^>]*>([\s\S]*?)<\/style>/)[1])
  .replace('/* CLAIMS_CSS */',()=>min(read('claims.css'),'css'))
  .replace('/* CLAIMS_JS */',()=>min(read('claims.js')))
-for(const [name,value] of [['index.html',html],['chat.html',html.replace('<title>Сбер · Детектор гринвошинга</title>','<title>Сбер · Чат по отчёту</title>')],[files.report,js],[files.marks,sprite],[files.library,bookScript],[files.guide,scenes],['claims.html',claimsPage],['sw.js',sw]]){
+for(const [name,value] of [['index.html',html],['chat.html',html.replace('<title>Сбер · Детектор гринвошинга</title>',`<title>Сбер · Чат по отчёту</title><link rel="preload" as="script" href="${files.report}" fetchpriority="high">`)],[files.report,js],[files.marks,sprite],[files.library,bookScript],[files.guide,scenes],['claims.html',claimsPage],['sw.js',sw]]){
+ assert.doesNotMatch(value,/deep[ -]?seek|дип[ -]?с[ие]к/i,'Provider name in '+name)
  fs.writeFileSync(path.join(output,name),value)
  console.log(name,Buffer.byteLength(value),'bytes, gzip',gzipSync(value).length,'sha256',createHash('sha256').update(value).digest('hex'))
 }

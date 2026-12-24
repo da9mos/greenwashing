@@ -10,7 +10,7 @@ const result={
  timings:{0:7.45,1:18.1,2:20.33,3:46.53,4:.20,5:0,6:.39},
  reports:[{title:'Отчёт об устойчивом развитии',year:2025,pages:198,url}],
  warnings:['По части заявлений недостаточно данных.','Два источника недоступны.','Для индекса нужно минимум три однозначно проверенных заявления и три доступных показателя.','Сверка за 2023 год не завершена.'],
- summary:{claims:10,confirmed:2,conflicts:1,declarations:2,open:5,score:null,reviewed:4,searches:21,documents:12,
+ summary:{text_pages_reused:198,model_packets:2,model_ok:1,claims:10,confirmed:2,conflicts:1,declarations:2,open:5,score:null,reviewed:4,searches:21,documents:12,
   factors:[{name:'Доля противоречий',value:1/3},{name:'Сопоставимость данных',value:null}],
   items:[{year:2025,page:31,topic:'Экология',quote:'Выбросы снизились на 12% за год.',status:'Недостаточно данных',url}]}
 }
@@ -23,10 +23,11 @@ async function mockRun(page){
      if(endpoint===''){
        assert.equal(request.method(),'POST')
        const {name}=request.postDataJSON()
+       fixture.lastPayload=request.postDataJSON()
        fixture.names.push(name)
        fixture.name=name
        if(fixture.delay)await new Promise(r=>setTimeout(r,fixture.delay))
-       if(fixture.rejected)return route.fulfill({status:fixture.rejected,json:{error:'Уточните название компании.'}})
+       if(fixture.rejected)return route.fulfill({status:fixture.rejected,json:{message:fixture.rejected===429?'Слишком много запусков. Повторите позже.':'Уточните название компании.'}})
      }else if(endpoint==='/'+id+'/cancel'){
        assert.equal(request.method(),'POST')
        assert.deepEqual(request.postDataJSON(),{})
@@ -120,6 +121,8 @@ async function test(engine,width,height){
    assert.equal(mock.names.length,1)
    assert.match(await $('#runReport').innerText(),/Индекс не рассчитан/)
    assert.match(await $('#runReport').innerText(),/0,333/)
+   assert.match(await $('.runCoverage').innerText(),/198 стр. использован сверенный текст/)
+   assert.equal(await $('#runFresh').count(),1)
    assert.match(await $('#runReport').innerText(),/Время проверки — 1 мин 33 с/)
    await click('.runTimings summary')
    assert.equal(await $('.runTimings li:visible').count(),7)
@@ -148,6 +151,32 @@ async function test(engine,width,height){
    assert.match(await $('#runReport').innerText(),/Индекс риска · 0,000/)
    assert.equal(await $('.runItems a,.runItems b').count(),0)
    assert.equal(mock.names.length,1)
+   mock.data={...result,warnings:['Дневной лимит модели исчерпан.'],summary:{...result.summary,
+     claims:61,reviewed:50,confirmed:0,conflicts:0,declarations:0,open:61}}
+   await page.reload({waitUntil:'domcontentloaded'})
+   await $('#rerunLimited').waitFor()
+   const values=()=>$('.runColumns section:first-child dd').evaluateAll(els=>els.map(e=>+e.firstChild.nodeValue))
+   assert.deepEqual(await values(),[0,0,0,50,11])
+   assert.equal(mock.names.length,1)
+   await capture('limited',true)
+   mock.data={...result,reused_at:Date.now()/1000,summary:{...result.summary,score:.011,
+     model_packets:4,model_cached:4,model_ok:4,model_complete:true,confirmed_tables:2,
+     pending:1,unfinished:2,insufficient:2,items:[{...result.summary.items[0],statement:'Измерение за 2024 год',
+     status:'Подтверждено',support:url+'#page=123',reason:'Сверка по таблицам.'}]}}
+   await page.reload({waitUntil:'domcontentloaded'})
+   await $('.runCoverage').waitFor()
+   assert.deepEqual(await values(),[2,1,2,2,1,2])
+   assert.match(await $('.runCoverage').innerText(),/PDF не изменились.+4 из 4/)
+   assert.equal(await $('.runItems a').last().getAttribute('href'),url+'#page=123')
+   await click('.runItems summary')
+   assert.match(await $('.runItems details').innerText(),/Сверка по таблицам/)
+   await capture('cached',true)
+   const original=await $('#runTitle').innerText()
+   mock.data={...result,summary:{...result.summary,text_pages_reused:0}}
+   await click('#runFresh')
+   await $('#runFresh').waitFor({state:'hidden'})
+   await $('#runTitle').waitFor()
+   assert.deepEqual(mock.lastPayload,{name:original,refresh:true})
    await click('#runHome')
    await $('#home').waitFor()
    mock.data={status:'queued',message:'Ожидаем свободное место',progress:0}
@@ -164,7 +193,7 @@ async function test(engine,width,height){
    assert.equal(new URL(page.url()).hash,'#CHMF')
    await page.goBack()
    await $('#pending.liveRun #prior').waitFor()
-   assert.equal(mock.names.length,2)
+   assert.equal(mock.names.length,3)
    mock.failedCancel=true
    await click('#cancel')
    await $('#loadingNote:not(:empty)').waitFor()

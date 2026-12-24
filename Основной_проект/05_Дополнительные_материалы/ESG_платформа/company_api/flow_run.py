@@ -12,11 +12,13 @@ import flow_export
 import flow_local
 from flow_model import Reviewer
 import evidence
+import flow_cache
+import catalog
 
 STEPS=(1,14,30,58,81,88,96,100)
 
 
-def run(name, job, target, save):
+def run(name, job, target, save, refresh=False):
     since=time.monotonic()
     current=0
     phase=since
@@ -49,26 +51,42 @@ def run(name, job, target, save):
     company=re.sub(r'[/\\:*?"<>|\x00-\x1f]',' ',found[0]['company']).strip(' .')[:76].strip()
     if not company or not all(d['company']==found[0]['company'] for d in found):
         raise RunError('Нашли неоднозначное совпадение. Уточните полное название компании.')
+    form=catalog.RU_FORM.match(catalog.norm(name))
+    requested_form=form[0].strip() if form else ''
+    fingerprint=flow_cache.fingerprint(found,requested_form)
+    recent=None if refresh else flow_cache.recent(company,fingerprint,target,found)
+    if recent:
+        return recent
     advance('Сверяем страницы, текст и контрольные суммы PDF')
-    registry,proof,reviews=flow_pdf.process(found,company,job,note)
+    registry,proof,reviews=flow_pdf.process(found,company,job,note,refresh=refresh)
     advance('Разбиваем документы на страницы и абзацы')
     model=Reviewer()
-    records,requests=flow_extract.classify(registry,proof,reviews,job,model,note)
+    records,requests=flow_extract.classify(registry,proof,reviews,job,model,note,requested_form)
     del proof
     advance('Составляем реестр для проверки фактов')
     folder=flow_export.publish(registry,records,job)
     def factcheck(msg,fraction=0):
-        match=re.search(r'(\d+) из (\d+)',msg)
+        match=re.search(r'(\d+)(?: из |/)(\d+)',msg)
         if match and int(match[2]):
             fraction=(.76 if 'отчёт' in msg else 0)+(.20 if 'отчёт' in msg else .75)*int(match[1])/int(match[2])
         note(msg,fraction)
     with flow_local.index_during_research(job):
         summary=evidence.verify(registry,records,folder,factcheck,model.request)
     warnings=summary.pop('warnings')
-    if not all(q['model_ok'] for q in requests):
-        count=sum(q['model_ok'] for q in requests)
-        prefix='Дневной лимит DeepSeek исчерпан. ' if any(c['status']=='quota' for c in model.calls) else ''
-        warnings.insert(0,prefix+f'Пакетов с проверенным ответом модели — {count} из {len(requests)}. Остальные проверены по правилам.')
+    count=sum(q['model_ok'] for q in requests)
+    summary.update(text_pages_reused=sum(len(r["pages"]) for r in reviews.values() if r["reused_text"]),
+                   model_packets=len(requests),model_ok=count,
+                   model_cached=sum('cached_at' in q for q in requests),
+                   model_complete=bool(requests) and count==len(requests)
+                       and all(q['model_ids']==q['blocks'] and not q['rejected'] for q in requests)
+                       and all(c['status'] in ('ok','cached') for c in model.calls))
+    if count < len(requests):
+        warnings.insert(0,f'Разметка прошла проверку для {count} из {len(requests)} пакетов. '
+                        'Для остальных использованы правила отбора по PDF.')
+    if any(c['status']=='quota' for c in model.calls):
+        warnings.insert(0,'Суточный лимит разметки отчётов исчерпан. Он обновляется в 00:00 UTC (05:00 по Екатеринбургу).')
+    elif any(c['status']=='run_limit' for c in model.calls):
+        warnings.insert(0,'Достигнут предел запросов к модели для одной проверки.')
     unmatched=[r['report_id'] for r in registry if not records[r['report_id']]['claims']]
     if unmatched:
         warnings.append('Нет извлечённых заявлений в документах '+', '.join(unmatched)+'. Правила отбора рассчитаны на русский текст.')
@@ -99,12 +117,15 @@ def run(name, job, target, save):
     examples=[]
     for year in sorted({p['year'] for p in rows},reverse=True):
         candidates=[p for p in rows if p['year']==year]
-        candidates.sort(key=lambda p:(p['research_status']!='complete',not p['exact_quote'].endswith('.'),
+        candidates.sort(key=lambda p:(p['native_verdict'] not in ('true','false'),p['research_status']!='complete',not p['exact_quote'].endswith('.'),
                                      bool(re.search(r'[а-я]\.?\d\b',p['exact_quote'],re.I)),
                                      abs(155-len(p['exact_quote']))))
         for p in candidates[:2]:
             examples.append(dict(quote=p['exact_quote'],year=p['year'],page=p['page'],topic=p['block'],
+                                 header=(p.get('table') or {}).get('header'),
+                                 statement=p['statement'],reason=p['short_reason'],support=p.get('support_url'),
                                  status=p['verdict'],url=p['source_url']))
+    examples.sort(key=lambda x:x['status'] not in ('Подтверждено','Противоречит фактам'))
     write_json(job/'calls.json',dict(requests=sorted(requests,key=lambda q:q['packet']),usage=model.calls))
     advance('Проверяем условия расчёта индекса и контрольные суммы архива')
     card=json.loads((folder/'Проверка'/'scorecard.json').read_text())
@@ -113,5 +134,7 @@ def run(name, job, target, save):
                  discovery=[{k:v for k,v in d.items() if k!='path'} for d in found])
     flow_export.archive(registry,job,folder,book,summary,warnings,metrics,target)
     timing['6']=round(time.monotonic()-phase,2)
+    files={f:flow_cache.rc.base.sha(target/f) for f in ('result.zip','result.xlsx')}
     return dict(stage=6,progress=100,message='Готово',reports=reports,summary=dict(summary,items=examples),
+                fingerprint=fingerprint,files=files,
                 warnings=warnings,timings=timing)

@@ -8,13 +8,13 @@ body{min-height:100svh}
 
 #welcome{position:fixed;inset:0;width:100%;max-width:none;height:100%;max-height:none;margin:0;padding:0;border:0;border-radius:0;color:white;background:linear-gradient(160deg,#021722,#021b23 52%,#003e3b);isolation:isolate;overflow:hidden}
 #welcome::backdrop{background:transparent}
-#welcome[open]{display:grid;place-items:center;animation:depart 3.7s cubic-bezier(.4,0,.24,1) both}
-#welcome:before{content:"";position:absolute;z-index:-1;inset:-30%;background:radial-gradient(ellipse 40% 40% at 48% 94%,#45f7ae6b,transparent),radial-gradient(ellipse 22% 54% at 31% 88%,#04e6f04a,transparent);animation:lights 4s cubic-bezier(.14,.74,.48,1) both}
+#welcome[open]{display:grid;place-items:center;animation:depart 1.55s cubic-bezier(.4,0,.24,1) both}
+#welcome:before{content:"";position:absolute;z-index:-1;inset:-30%;background:radial-gradient(ellipse 40% 40% at 48% 94%,#45f7ae6b,transparent),radial-gradient(ellipse 22% 54% at 31% 88%,#04e6f04a,transparent);animation:lights 1.55s cubic-bezier(.14,.74,.48,1) both}
 .salute{text-align:center;width:96%;font-family:var(--display);display:flex;align-items:center;flex-direction:column}
-.salute .brand{width:clamp(162px,16vw,282px);margin:0 0 clamp(26px,5svh,61px);animation:openBrand 1.14s cubic-bezier(.26,.68,.17,1) both}
-.introName{font:600 clamp(2.6rem,5.8vw,7rem)/1.05 var(--display);letter-spacing:-.04em;animation:rise 1.15s .68s both}
+.salute .brand{width:clamp(162px,16vw,282px);margin:0 0 clamp(26px,5svh,61px);animation:openBrand .48s cubic-bezier(.26,.68,.17,1) both}
+.introName{font:600 clamp(2.6rem,5.8vw,7rem)/1.05 var(--display);letter-spacing:-.04em;animation:rise .48s .28s both}
 .introName span{color:#a0f887}
-.hello{font-size:clamp(1.15rem,1.85vw,1.9rem);margin-bottom:.63em;animation:rise 1s .33s both;color:#d1eee3}
+.hello{font-size:clamp(1.15rem,1.85vw,1.9rem);margin-bottom:.63em;animation:rise .42s .14s both;color:#d1eee3}
 @keyframes depart{0%,78%{opacity:1}100%{opacity:0}}
 @keyframes rise{from{opacity:0;transform:translateY(17px)}to{opacity:1;transform:none}}
 @keyframes openBrand{from{opacity:.2;clip-path:inset(0 99% 0 0);translate:0 10px}to{opacity:1;clip-path:inset(0);translate:0 0}}

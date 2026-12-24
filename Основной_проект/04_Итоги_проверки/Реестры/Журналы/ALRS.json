@@ -1,0 +1,3069 @@
+{
+  "claims": {
+    "ALRS-2023-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.659982+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q2c561cf5baa853d730",
+        "Q25c6bf668a567d0c4e",
+        "Q9577e9f84856a1bbec",
+        "Q50b4123686631540df",
+        "Q4b3950b0e5e7061a94"
+      ],
+      "statement_sha256": "d0a30e3b5af32558087146cc72338e267ff86ebee9421864a5d1ed4e773f5dbf",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=35",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2023-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.661608+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q2c561cf5baa853d730",
+        "Q25c6bf668a567d0c4e",
+        "Q9577e9f84856a1bbec",
+        "Q50b4123686631540df",
+        "Q4b3950b0e5e7061a94"
+      ],
+      "statement_sha256": "4a818e0045b27c7bb509e2068ab5e74bb9152cbcd6cb5ee0d4ae9e73efd507e3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=40",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2023-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.662911+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "ALRS-2024-ОУР, PDF с. 92, блок 92.42"
+      ],
+      "response": "C000003",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q8b480cee7ca75d74c2",
+        "Q25c6bf668a567d0c4e",
+        "Q9577e9f84856a1bbec",
+        "Q50b4123686631540df",
+        "Qca0e1b28b0d6595594"
+      ],
+      "statement_sha256": "fb66f0fe765b6d3c765ab6ff3fb114f59f14e419073f29db5d1a2fe62dc05122",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=85",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2023-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.665064+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qcc30929fe472212c86",
+        "Qec4c0d1154791a222c",
+        "Q9577e9f84856a1bbec",
+        "Q50b4123686631540df",
+        "Q13605eae8b6d88ddcc",
+        "Q2838efabca4cf1a52fS4a91e6e1636fc03f91"
+      ],
+      "statement_sha256": "d9f45a91a4f9c0c1dbef08b2b0bd06ebbeb307085cd1cbfa67a3e674b8384207",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=110",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2023-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.666515+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «водопотребление».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q0a1ce9a9b39132f48d",
+        "Qec4c0d1154791a222c",
+        "Q9577e9f84856a1bbec",
+        "Q50b4123686631540df",
+        "Q846505d2f51bdc64e7"
+      ],
+      "statement_sha256": "9b82a8c73ede1282aaf7a8fc93b31c8b793f2e79068b9d976a84777315dfd8a9",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=112",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2023-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.668550+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 9, 1.",
+      "related": [
+        "ALRS-2025-ОУР, PDF с. 112, блок 112.51"
+      ],
+      "response": "C000006",
+      "searches": [
+        "CQ7b29d699d44adf6da6",
+        "CQa703c4a9099d323ab3",
+        "CQ9fa2349163aa1360a0",
+        "CQbd124e2c9d214dcfb1",
+        "CQ9577e9f84856a1bbec",
+        "CQ50b4123686631540df",
+        "CQ1f842779d9caddf7aa"
+      ],
+      "statement_sha256": "9d1c4b3aeeab5753ab43d08c5d84a07ed0e1c6dfed4722e8788b84f2e833c5a5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=56",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "Достижение к 2025 году показателя текучести кадров не выше 9% (при ежегодном снижении показателя на 1%, начиная с 2020 года) ПЛАНЫ 2024 — Развивать системы преемств",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "ALRS-2023-ОУР, с. 56",
+        "pdf": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=56"
+      }
+    },
+    "ALRS-2023-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.670582+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 88, 2, 3.",
+      "related": [
+        "ALRS-2024-ОУР, PDF с. 59, блок 59.26",
+        "ALRS-2024-ОУР, PDF с. 59, блок 59.50"
+      ],
+      "response": "C000007",
+      "searches": [
+        "CQ7b29d699d44adf6da6",
+        "CQ9a23a4c63550a375d0",
+        "CQ9fa2349163aa1360a0",
+        "CQbd124e2c9d214dcfb1",
+        "CQ9577e9f84856a1bbec",
+        "CQ50b4123686631540df",
+        "CQd861171daa33692bba"
+      ],
+      "statement_sha256": "94c31ed57b3a2fe1655d94a7c4689bea77397ee0fb2a440c666bb13df3f889f2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=57",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "Достижение к 2025 году количества сотрудников, прошедших обучение, на уровне не менее 88% от общей численности сотрудников (при ежегодном повышении показателя на 2–3%) ПЛАНЫ 2024 — Продолжить реализацию обучающих корпоративных про",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "ALRS-2023-ОУР, с. 57",
+        "pdf": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=57"
+      }
+    },
+    "ALRS-2023-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.672669+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 60, 2.",
+      "related": [
+        "ALRS-2024-ОУР, PDF с. 59, блок 59.50",
+        "ALRS-2024-ОУР, PDF с. 59, блок 59.27"
+      ],
+      "response": "C000008",
+      "searches": [
+        "CQ7b29d699d44adf6da6",
+        "CQ9a23a4c63550a375d0",
+        "CQ9fa2349163aa1360a0",
+        "CQbd124e2c9d214dcfb1",
+        "CQ9577e9f84856a1bbec",
+        "CQ50b4123686631540df",
+        "CQd861171daa33692bba"
+      ],
+      "statement_sha256": "86d9a1b232fbc0d797c3cb20a19f375da49d8c4029d5f1814828ed05e44da335",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=57",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "Обеспечение к 2025 году вовлеченности и удовлетворенности сотрудников на уровне 60% (при ежегодном повышении показателя на 2%) ПЛАНЫ 2024 Провести оценку уровня вовлеченности и удовлетворенн",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "ALRS-2023-ОУР, с. 57",
+        "pdf": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=57"
+      }
+    },
+    "ALRS-2023-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.677796+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 0,16, 10.",
+      "related": [
+        "ALRS-2025-ОУР, PDF с. 94, блок 94.41",
+        "ALRS-2024-ОУР, PDF с. 123, блок 123.89"
+      ],
+      "response": "C000009",
+      "searches": [
+        "CQ7b29d699d44adf6da6",
+        "CQa703c4a9099d323ab3",
+        "CQ9fa2349163aa1360a0",
+        "CQbd124e2c9d214dcfb1",
+        "CQ9577e9f84856a1bbec",
+        "CQ50b4123686631540df",
+        "CQ1f842779d9caddf7aa"
+      ],
+      "statement_sha256": "76fe7649c8f6a1b8232eee6fbeeb4bf0463b33e812f3c9187197bc58f4656a21",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=73",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "Снижение коэффициента LTIFR до 0,16 к 2025 году (или на 10% ежегодно, начиная с 2022 года) по Группе АЛРОСА ПОКАЗАТЕЛЬ РЕЗУЛЬТАТИВНОСТИ Проведени",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "ALRS-2023-ОУР, с. 73",
+        "pdf": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=73"
+      }
+    },
+    "ALRS-2023-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.680414+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 0,5.",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "CQ7b29d699d44adf6da6",
+        "CQ14563542d126157985",
+        "CQ9fa2349163aa1360a0",
+        "CQbd124e2c9d214dcfb1",
+        "CQ9577e9f84856a1bbec",
+        "CQ50b4123686631540df",
+        "CQc6faccd2884903e441"
+      ],
+      "statement_sha256": "0b20ad324ccdc91207578972af4c2562a9e6de42faf8823174d6717bd4395227",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=73",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "Достижение коэффициента дорожно-транспортных происшествий (ДТП), не превышающего 0,5, к 2025 году по Группе АЛРОСА ПЛАНЫ 2024 Реализовать программу мероприятий по развитию производственной б",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "ALRS-2023-ОУР, с. 73",
+        "pdf": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=73"
+      }
+    },
+    "ALRS-2023-ОУР-2a825c971d41b9": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.688553+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [
+        "ALRS-2024-ОУР, PDF с. 86, блок 86.124",
+        "ALRS-2025-ОУР, PDF с. 94, блок 94.70"
+      ],
+      "response": "C000013",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q14563542d126157985",
+        "Qbd124e2c9d214dcfb1",
+        "Q9577e9f84856a1bbec",
+        "Q50b4123686631540df",
+        "Qc6faccd2884903e441"
+      ],
+      "statement_sha256": "56c2899a92106a60600fde707a6edb19311ea29ee940e5f62132607e50927bbb",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=82",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2023-ОУР-2f72d1fd5a95a3": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.691427+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qe7df6aa5512778539e",
+        "Qec4c0d1154791a222c",
+        "Q9577e9f84856a1bbec",
+        "Q50b4123686631540df",
+        "Q4837e4fbcecc699f48"
+      ],
+      "statement_sha256": "5968df0a35527e882f72f6b5a836ec9283e9adc56d15c4af49046e44db576a0a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=107",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2023-ОУР-40732abaf499c7": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.696417+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 153.",
+      "related": [
+        "ALRS-2025-ОУР, PDF с. 137, блок 137.156",
+        "ALRS-2024-ОУР, PDF с. 115, блок 115.154"
+      ],
+      "response": "C000015",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qe7df6aa5512778539e",
+        "Qec4c0d1154791a222c",
+        "Q9577e9f84856a1bbec",
+        "Q50b4123686631540df",
+        "Q4837e4fbcecc699f48"
+      ],
+      "statement_sha256": "739972e0b40a21bf4e9be356286a8f55ba75f416f4441a018da61eb024e7f12d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=107",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2023-ОУР-778ae0e1082b8e": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.683598+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «коррупция».",
+      "related": [
+        "ALRS-2024-ОУР, PDF с. 40, блок 40.107"
+      ],
+      "response": "C000011",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q2c561cf5baa853d730",
+        "Q25c6bf668a567d0c4e",
+        "Q9577e9f84856a1bbec",
+        "Q50b4123686631540df",
+        "Q4b3950b0e5e7061a94"
+      ],
+      "statement_sha256": "161e1687e2b43f6da13fab345efd341b4f2d65e01dded5d5f2bb1239fd4987a2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=39",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2023-ОУР-e49be587c54ff4": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.685882+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 418, 1.",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q4ecfe870955135ad6d",
+        "Q25c6bf668a567d0c4e",
+        "Q9577e9f84856a1bbec",
+        "Q50b4123686631540df",
+        "Q598a8a69c8940a0f70"
+      ],
+      "statement_sha256": "891b412f2498865cd89c152c2ed18419365c326dedaac01f5198bbd8065e5f68",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=54",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2023-ОУР-ef04f62b2d0e55": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.702408+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 470, 71.",
+      "related": [
+        "ALRS-2024-ОУР, PDF с. 130, блок 130.128",
+        "ALRS-2024-ОУР, PDF с. 130, блок 130.167"
+      ],
+      "response": "C000016",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qe7df6aa5512778539e",
+        "Qec4c0d1154791a222c",
+        "Q9577e9f84856a1bbec",
+        "Q50b4123686631540df",
+        "Q4837e4fbcecc699f48"
+      ],
+      "statement_sha256": "ed9478ab4c054685d2dbe2102538b25f90967315cd1d5a0f24b51db510ec8f65",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2023-our.pdf#page=120",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.529810+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «благотворительность».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q6456e340ebf77b0928",
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qa102ee5fefafe97be4",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Qcabefb79ccb255961c"
+      ],
+      "statement_sha256": "3550450dd3a2849faf958eff44c7bf3a97a5e8abd0dc7efcdd11a793e48918cf",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=25",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.531840+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [
+        "ALRS-2025-ОУР, PDF с. 41, блок 41.36",
+        "ALRS-2025-ОУР, PDF с. 41, блок 41.52"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Qe883f10a9ae3b199f6",
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qfcee606771b4623a08",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Qfa77f1d31d1cb4c8f3"
+      ],
+      "statement_sha256": "e8519d264724d594839ea03c0f9f2dfc3ba6510993b8120fdeaf6c1f3a839ba0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=36",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.533200+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 37301.",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qdc8803f543b335fffb",
+        "Qfcee606771b4623a08",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Q22b0ce3cbadce6a5e9"
+      ],
+      "statement_sha256": "eddf85196d7888a8c31435631582e7cc80da9b728e3d3b2f5df2861d7c6a5c8d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=43",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.534951+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q0c6bd5c674caeaad20",
+        "Qa102ee5fefafe97be4",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Qdc3183596905e06223"
+      ],
+      "statement_sha256": "5ea8eeb18340c27377f574090c96e99c0d1421f502d228aad2a2b06e09a7922b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=57",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.536249+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "ALRS-2025-ОУР, PDF с. 49, блок 49.48",
+        "ALRS-2025-ОУР, PDF с. 155, блок 155.107"
+      ],
+      "response": "C000005",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qdc8803f543b335fffb",
+        "Qfcee606771b4623a08",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Q22b0ce3cbadce6a5e9"
+      ],
+      "statement_sha256": "1fe7e07acdbdc8dd6a8426c6ae45edaae1ec8effb998b5a509b33c391a88f560",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=91",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.537974+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 1,2.",
+      "related": [
+        "ALRS-2025-ОУР, PDF с. 118, блок 118.149",
+        "ALRS-2025-ОУР, PDF с. 29, блок 29.67"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q9dafb65fa585568a90",
+        "Q0f4b06eb8faba5df75",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Qf483087ec9b9a9962d"
+      ],
+      "statement_sha256": "4c47ec5bd513cc44b1696a2676a50a1d95628ba72db5c87dad993840b4aeb3dc",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=98",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.540835+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Qcd7c58f876560c5434",
+        "Re8f4be28Qcd7c58f876560c5434",
+        "Re8f4be28Q7b29d699d44adf6da6",
+        "Re8f4be28Q9fa2349163aa1360a0",
+        "Re8f4be28Q0f4b06eb8faba5df75",
+        "Re8f4be28Q7fa7ae8dadf30cd764",
+        "Re8f4be28Qd304936b620d447383",
+        "Re8f4be28Q87790ac18d59f0dfdc"
+      ],
+      "statement_sha256": "581b8fb87edf97bb0aea17d9b00fd2fdb02abb0852e99cf8dd3bac848200684c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=118",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.542981+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «отходы».",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q2ad08982ec91c322ef",
+        "Q0f4b06eb8faba5df75",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Qbc201c4e61c0b1de0b"
+      ],
+      "statement_sha256": "b913e3f865fe7ece8da935d75b4faf0444713e727343ee139c0af506850e2475",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=124",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.547639+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qce4ceed7a7189fd44f",
+        "Qa102ee5fefafe97be4",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Q13448571d42135473a"
+      ],
+      "statement_sha256": "48d338bad7f62c897ca40ee5847092aa024d66d5fd98eb7d90343f8f1321f93e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=176",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-ОУР-05a3a8d0457e07": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.550780+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Qe883f10a9ae3b199f6",
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qfcee606771b4623a08",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Qfa77f1d31d1cb4c8f3"
+      ],
+      "statement_sha256": "a814aaf06776f459e167ff755141d2dd799ff41324b963930f24ec57ce2bcd40",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=40",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-ОУР-1af9f91a76244a": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.555350+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 418, 1.",
+      "related": [
+        "ALRS-2023-ОУР, PDF с. 54, блок 54.75"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q31fc27c29e7de3a20f",
+        "Q0f4b06eb8faba5df75",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Q81b105efc55b719939"
+      ],
+      "statement_sha256": "eeed6586a01431b536fae8114565ea7a1408c84bf36a8a0b76f816258db30c9d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=56",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-ОУР-22e7dfc1f60b16": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.573039+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 8.",
+      "related": [],
+      "response": "C000018",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q2ad08982ec91c322ef",
+        "Q0f4b06eb8faba5df75",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Qbc201c4e61c0b1de0b"
+      ],
+      "statement_sha256": "3d3206b9bb395cad1293f4d5ece0c0eed9a58f277d7c9a09146c2ee29201854a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=125",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-ОУР-25dcfceba52378": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.566819+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000016",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q31fc27c29e7de3a20f",
+        "Q0f4b06eb8faba5df75",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Q81b105efc55b719939"
+      ],
+      "statement_sha256": "b4ea84e8c5d0adf78705911a4576514fc20a43bdd9ac27afa481ecd52c155bdb",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=115",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-ОУР-64a310e4f55396": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.581302+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000020",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q31fc27c29e7de3a20f",
+        "Q0f4b06eb8faba5df75",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Q81b105efc55b719939"
+      ],
+      "statement_sha256": "591c62eae6343671577ed9ac23d912a0802499c115223491d4d7b7eb94adf355",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=128",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-ОУР-71197237483db7": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.553278+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Qe883f10a9ae3b199f6",
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qfcee606771b4623a08",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Qfa77f1d31d1cb4c8f3"
+      ],
+      "statement_sha256": "9c6e271b8e86a06cd43cadfbed02ca30ad3e47c1ddc8c8fe391d132d7c41787a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=42",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-ОУР-94ed840271df6b": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.564094+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 4, 0,39, 0,46.",
+      "related": [
+        "ALRS-2025-ОУР, PDF с. 8, блок 8.121",
+        "ALRS-2023-ОУР, PDF с. 168, блок 168.16"
+      ],
+      "response": "C000015",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qbac77e45cae964bfbc",
+        "Qa102ee5fefafe97be4",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Q271abc0766839180e2"
+      ],
+      "statement_sha256": "30c8f7255d91c53e962612e16d5e6217fc1f36164dfa55348f513b82849041de",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=86",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-ОУР-9c63bc2263d564": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.558287+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000013",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qbac77e45cae964bfbc",
+        "Qa102ee5fefafe97be4",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Q271abc0766839180e2"
+      ],
+      "statement_sha256": "81c00072c00f2ea8f66294b65b93fade0c88b961982f2d5b7e2aec51495b1074",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=86",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-ОУР-a80ee703d0e215": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.561368+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 3, 20, 0,24.",
+      "related": [
+        "ALRS-2023-ОУР, PDF с. 168, блок 168.12",
+        "ALRS-2025-ОУР, PDF с. 8, блок 8.121"
+      ],
+      "response": "C000014",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qbac77e45cae964bfbc",
+        "Qa102ee5fefafe97be4",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Q271abc0766839180e2"
+      ],
+      "statement_sha256": "c67faa3d33d53f506cd237b2fff0dc0b8dd1c49ac691420e93b995039548acfe",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=86",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-ОУР-dd38e4a3ebfe4b": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.569407+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 17, 20.",
+      "related": [
+        "ALRS-2023-ОУР, PDF с. 115, блок 115.168",
+        "ALRS-2025-ОУР, PDF с. 142, блок 142.32"
+      ],
+      "response": "C000017",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qe3a2b815708c497b7b",
+        "Q0f4b06eb8faba5df75",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Qf9e43852f1d8df8721"
+      ],
+      "statement_sha256": "7a67b603f7bf6aa5cecbf4109547b26b67fcc8c563e29b3f42a3092530abc527",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=122",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-ОУР-e9dd9b5053176e": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.588038+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 1 165, 2,5.",
+      "related": [],
+      "response": "C000021",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q31fc27c29e7de3a20f",
+        "Q0f4b06eb8faba5df75",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Q81b105efc55b719939"
+      ],
+      "statement_sha256": "59019478bb1dce5012c88a3392978fe8d35e5ccdcb300168cb1527e3518c2bd1",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=130",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2024-ОУР-fc27ed13728b83": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.577800+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 22, 0,22.",
+      "related": [
+        "ALRS-2023-ОУР, PDF с. 118, блок 118.62",
+        "ALRS-2023-ОУР, PDF с. 118, блок 118.53"
+      ],
+      "response": "C000019",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q2ad08982ec91c322ef",
+        "Q0f4b06eb8faba5df75",
+        "Q7fa7ae8dadf30cd764",
+        "Qd304936b620d447383",
+        "Qbc201c4e61c0b1de0b"
+      ],
+      "statement_sha256": "dbf96342769b3d671c23ef583236f85a003f25909bd2bf0c3aac6d9d9250957d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2024-our.pdf#page=125",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.602004+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qcc2f42034a847bf5a0",
+        "Qd0a333a348104e1b46",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Q203f8fc753c40cd391"
+      ],
+      "statement_sha256": "420490cf6c1a832ac89b4cef6c9f73ef9cfc24becc5eef56b52c8727866fb3c3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=42",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.603370+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 37301.",
+      "related": [
+        "ALRS-2023-ОУР, PDF с. 42, блок 42.93"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qed1f426094afd91597",
+        "Qd0a333a348104e1b46",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Q799744825f7740c04a"
+      ],
+      "statement_sha256": "25607c8f87ab135ede84dd163e5f583fe369d2df9aab438780c09ec67c86515f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=42",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.606573+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «коррупция».",
+      "related": [
+        "ALRS-2024-ОУР, PDF с. 39, блок 39.103"
+      ],
+      "response": "C000003",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q4358107947c178c756",
+        "Qd0a333a348104e1b46",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Qfdd651174a63be3b93"
+      ],
+      "statement_sha256": "5bedc1e6d0e5a31468d3d5c79de26fd6616f467ead7877b08a675d77baa5d159",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=43",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.608288+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qcc2f42034a847bf5a0",
+        "Qd0a333a348104e1b46",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Q203f8fc753c40cd391"
+      ],
+      "statement_sha256": "ebbb07eb266b26947b9118999bbe908d3549925cff0807c8f09d11cc4f0cf820",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=70",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.609661+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q90df56be6a6244bbc3",
+        "Q5e3fe83cbf23609abd",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Qf42913e1ce27692d14"
+      ],
+      "statement_sha256": "de1108762bfab36a70a478c8a22eef256a58a83e5fa2b5b8e14951d0ea373e51",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=104",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.611614+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «защита данных».",
+      "related": [
+        "ALRS-2023-ОУР, PDF с. 23, блок 23.36"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qeecab36e30cd7f0ed5",
+        "Qd0a333a348104e1b46",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Q5b1ca0f640dcc76a2e"
+      ],
+      "statement_sha256": "d0e3fc7c82f3da5f4a74b9b43f757b4c4caa8700904dde74add9970f759c5a42",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=112",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.614995+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «климат».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q4e57619cfd25a397d1",
+        "Q12e524b199c70db312",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Q8da2f0ffe2fdc828f5"
+      ],
+      "statement_sha256": "92ba253eb35daf2dd50a16709356d5390fbc456f33c2731bf9c0aba6a3784f49",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=116",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.617010+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 168.",
+      "related": [
+        "ALRS-2024-ОУР, PDF с. 146, блок 146.9",
+        "ALRS-2023-ОУР, PDF с. 124, блок 124.75"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q94ae1bce7ce4c6fd6c",
+        "Q12e524b199c70db312",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Qc9965989b3f3b577eb"
+      ],
+      "statement_sha256": "19c42ba716e7004a6c3d299ad8ea2b39e6dd2d7d4116eb9986e1f795a1f3524f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=140",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.619430+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qc2efea159f3136abf8",
+        "Q12e524b199c70db312",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Q1d1aadd0856c3c91f4"
+      ],
+      "statement_sha256": "a950363245b0430aba73a9742fdee4d35c99ec56ef128dfcad6c251ef1ca66dc",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=140",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.621552+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q94ae1bce7ce4c6fd6c",
+        "Q12e524b199c70db312",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Qc9965989b3f3b577eb"
+      ],
+      "statement_sha256": "b8708b10f2e8efc664f6b9f523d0f6c15c3ad0865d66a8f984b60d14e7bf0a61",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=161",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-ОУР-0c8e77315e0649": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.637137+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 10.",
+      "related": [],
+      "response": "C000015",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Qc2efea159f3136abf8",
+        "Q12e524b199c70db312",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Q1d1aadd0856c3c91f4"
+      ],
+      "statement_sha256": "e236b83643bcb96711f6bea3b5c60d7734be60e1995f660b288385f4c0b513c7",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=142",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-ОУР-1f2cda1c8dfb06": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.624448+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «коррупция».",
+      "related": [
+        "ALRS-2024-ОУР, PDF с. 40, блок 40.107"
+      ],
+      "response": "C000011",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q4358107947c178c756",
+        "Qd0a333a348104e1b46",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Qfdd651174a63be3b93"
+      ],
+      "statement_sha256": "0ae8897c903e79f3bf8f54cece75a67ce28ace504196277d2ca22b955dc8087e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=41",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-ОУР-4f5068484eb10e": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.630442+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000013",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q90df56be6a6244bbc3",
+        "Q5e3fe83cbf23609abd",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Qf42913e1ce27692d14"
+      ],
+      "statement_sha256": "166147ed61502b50e764689c1928e3d91ac70dd541cfc9da281b91d8cdb1d531",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=106",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-ОУР-72433b397cb432": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.627881+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 60, 26.",
+      "related": [
+        "ALRS-2023-ОУР, PDF с. 168, блок 168.12",
+        "ALRS-2023-ОУР, PDF с. 82, блок 82.38"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q90df56be6a6244bbc3",
+        "Q5e3fe83cbf23609abd",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Qf42913e1ce27692d14"
+      ],
+      "statement_sha256": "29384c07c60195ea48c6c7d4a16ac71af9fea8b07563aefae8f98fb2de921dcb",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=106",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-ОУР-79b2bdcf53d4d4": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.646668+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 1,9, 8,1.",
+      "related": [],
+      "response": "C000017",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q3f2769c7531fff9b61",
+        "Q12e524b199c70db312",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Q922d9e3a456ebd3e46"
+      ],
+      "statement_sha256": "34a84361a0b472cea114bb9414fff1489ed63dbf4f209e69034cf4cd0e3679a3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=150",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-ОУР-a97e69a05900e0": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.633123+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q94ae1bce7ce4c6fd6c",
+        "Q12e524b199c70db312",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Qc9965989b3f3b577eb"
+      ],
+      "statement_sha256": "a90d140f2cea4781eaa134a49add9d1cdea4f770b7f5e126c120922dc7e7a4fd",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=109",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "ALRS-2025-ОУР-e94249638ea486": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:55.640988+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 42, 180,4, 101.",
+      "related": [],
+      "response": "C000016",
+      "searches": [
+        "Q9fa2349163aa1360a0",
+        "Q7b29d699d44adf6da6",
+        "Q3f2769c7531fff9b61",
+        "Q12e524b199c70db312",
+        "Qb0176855e3d36b69a0",
+        "Qf0f9a5162f47e9c206",
+        "Q922d9e3a456ebd3e46"
+      ],
+      "statement_sha256": "36cb974a74bb4e08d3ec1d36ab7fd70329a58b2c045a03918c4c744aec0d8224",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=150",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    }
+  },
+  "key": "9a89e012415eff8a0a62d73924068f45e4266dcddbab7ead1cf1e1c7f57fcbc3",
+  "searches": {
+    "CQ14563542d126157985": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQ14563542d126157985",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:13:40.008103+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "CQ1f842779d9caddf7aa": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQ1f842779d9caddf7aa",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:59.208197+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "CQ50b4123686631540df": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "CQ50b4123686631540df",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:58.455121+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "CQ7b29d699d44adf6da6": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=33288",
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=30911"
+      ],
+      "direction": "support",
+      "id": "CQ7b29d699d44adf6da6",
+      "opened": [
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=33288",
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=30911"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:13:35.541569+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0",
+      "unavailable": []
+    },
+    "CQ9577e9f84856a1bbec": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/alrosa_i_rosprirodnadzor_obsudili_voprosy_pravoprimenitelnoy_praktiki/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "CQ9577e9f84856a1bbec",
+      "opened": [
+        "https://rpn.gov.ru/press/news/alrosa_i_rosprirodnadzor_obsudili_voprosy_pravoprimenitelnoy_praktiki/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:58.331727+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023",
+      "unavailable": []
+    },
+    "CQ9a23a4c63550a375d0": {
+      "candidates": [
+        "https://www.cbr.ru/statistics/accounting_reporting/clarifications_ko/",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQ9a23a4c63550a375d0",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:13:37.834366+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": [
+        {
+          "reason": "Нет доступа к читаемому документу или источник изменил формат.",
+          "url": "https://www.cbr.ru/statistics/accounting_reporting/clarifications_ko/"
+        }
+      ]
+    },
+    "CQ9fa2349163aa1360a0": {
+      "direction": "support",
+      "id": "CQ9fa2349163aa1360a0",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "алроса",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:13:52.885149+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0"
+    },
+    "CQa703c4a9099d323ab3": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQa703c4a9099d323ab3",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2023 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:13:37.860924+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "CQbd124e2c9d214dcfb1": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-14042025-n-18-kg25-37-k4-uid-23rs0053-01-2023-001205-02/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-19082024-n-74-kg24-3-k9-uid-14rs0016-05-2023-000028-87/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "CQbd124e2c9d214dcfb1",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-14042025-n-18-kg25-37-k4-uid-23rs0053-01-2023-001205-02/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-19082024-n-74-kg24-3-k9-uid-14rs0016-05-2023-000028-87/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:57.394401+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "CQc6faccd2884903e441": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQc6faccd2884903e441",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:59.324142+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "CQd861171daa33692bba": {
+      "candidates": [
+        "https://www.interfax.ru/business/898239",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQd861171daa33692bba",
+      "opened": [
+        "https://www.interfax.ru/business/898239",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:59.210317+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q0a1ce9a9b39132f48d": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q0a1ce9a9b39132f48d",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2023 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:38.176855+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q0c6bd5c674caeaad20": {
+      "candidates": [
+        "https://www.cbr.ru/statistics/accounting_reporting/clarifications_ko/",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q0c6bd5c674caeaad20",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2024 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:24.610372+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": [
+        {
+          "reason": "Нет доступа к читаемому документу или источник изменил формат.",
+          "url": "https://www.cbr.ru/statistics/accounting_reporting/clarifications_ko/"
+        }
+      ]
+    },
+    "Q0f4b06eb8faba5df75": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q0f4b06eb8faba5df75",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:00.828188+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q12e524b199c70db312": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q12e524b199c70db312",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса 2025 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:03.295534+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q13448571d42135473a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q13448571d42135473a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:19.210274+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q13605eae8b6d88ddcc": {
+      "candidates": [
+        "https://www.interfax.ru/russia/933620",
+        "https://www.interfax.ru/business/898239"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q13605eae8b6d88ddcc",
+      "opened": [
+        "https://www.interfax.ru/russia/933620",
+        "https://www.interfax.ru/business/898239"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 1.",
+      "query": "алроса выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:20.456609+00:00",
+      "source_ids": [
+        "S4a91e6e1636fc03f91"
+      ],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q14563542d126157985": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q14563542d126157985",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:43.206908+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q1d1aadd0856c3c91f4": {
+      "candidates": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q1d1aadd0856c3c91f4",
+      "opened": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:20.089608+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q1f842779d9caddf7aa": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q1f842779d9caddf7aa",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:20.686359+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q203f8fc753c40cd391": {
+      "candidates": [
+        "https://www.interfax.ru/business/1052077",
+        "https://www.interfax.ru/business/1052049"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q203f8fc753c40cd391",
+      "opened": [
+        "https://www.interfax.ru/business/1052077",
+        "https://www.interfax.ru/business/1052049"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:19.499707+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q22b0ce3cbadce6a5e9": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q22b0ce3cbadce6a5e9",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:21.110239+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q25c6bf668a567d0c4e": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-15062023-n-305-es23-157-po-delu-n-a40-2815042021/",
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-06102023-n-74-ad23-10-k9/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q25c6bf668a567d0c4e",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-15062023-n-305-es23-157-po-delu-n-a40-2815042021/",
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-06102023-n-74-ad23-10-k9/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:02.966713+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q271abc0766839180e2": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q271abc0766839180e2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:19.249380+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q2838efabca4cf1a52fS4a91e6e1636fc03f91": {
+      "candidates": [],
+      "direction": "contradiction",
+      "id": "Q2838efabca4cf1a52fS4a91e6e1636fc03f91",
+      "media_id": "S4a91e6e1636fc03f91",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса 2023 выбросы суд",
+      "searched_at": "2026-12-24T07:06:23.017883+00:00",
+      "source_ids": [],
+      "stage": "primary",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D1%81%D1%83%D0%B4",
+      "unavailable": []
+    },
+    "Q2ad08982ec91c322ef": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q2ad08982ec91c322ef",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2024 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:26.832704+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q2c561cf5baa853d730": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q2c561cf5baa853d730",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2023 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:35.426979+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q31fc27c29e7de3a20f": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q31fc27c29e7de3a20f",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2024 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:27.395929+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q3f2769c7531fff9b61": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q3f2769c7531fff9b61",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2025 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:35.407539+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2025+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q4358107947c178c756": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q4358107947c178c756",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2025 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:30.474737+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2025+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q4837e4fbcecc699f48": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q4837e4fbcecc699f48",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:20.977084+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q4b3950b0e5e7061a94": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q4b3950b0e5e7061a94",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:20.299037+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q4e57619cfd25a397d1": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q4e57619cfd25a397d1",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2025 климат",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:31.910802+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2025+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82",
+      "unavailable": []
+    },
+    "Q4ecfe870955135ad6d": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q4ecfe870955135ad6d",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2023 защита данных",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:41.324305+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
+      "unavailable": []
+    },
+    "Q50b4123686631540df": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q50b4123686631540df",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:16.896530+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Q598a8a69c8940a0f70": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q598a8a69c8940a0f70",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса защита данных нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:20.816852+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q5b1ca0f640dcc76a2e": {
+      "candidates": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/russia/1024779"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q5b1ca0f640dcc76a2e",
+      "opened": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/russia/1024779"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса защита данных нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:19.828736+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q5e3fe83cbf23609abd": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-14042025-n-18-kg25-37-k4-uid-23rs0053-01-2023-001205-02/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q5e3fe83cbf23609abd",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-14042025-n-18-kg25-37-k4-uid-23rs0053-01-2023-001205-02/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2025 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:09.280460+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q6456e340ebf77b0928": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q6456e340ebf77b0928",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2024 благотворительность",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:22.397694+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024+%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
+      "unavailable": []
+    },
+    "Q799744825f7740c04a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q799744825f7740c04a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса аудит нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:19.523664+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%B0%D1%83%D0%B4%D0%B8%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q7b29d699d44adf6da6": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=33288",
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=30911"
+      ],
+      "direction": "support",
+      "id": "Q7b29d699d44adf6da6",
+      "opened": [
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=33288",
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=30911"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:04:24.367414+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0",
+      "unavailable": []
+    },
+    "Q7fa7ae8dadf30cd764": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q7fa7ae8dadf30cd764",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:16.350474+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Q81b105efc55b719939": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q81b105efc55b719939",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:19.148947+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q846505d2f51bdc64e7": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q846505d2f51bdc64e7",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:20.523541+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q87790ac18d59f0dfdc": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q87790ac18d59f0dfdc",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:18.885339+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q8b480cee7ca75d74c2": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q8b480cee7ca75d74c2",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:37.508902+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q8da2f0ffe2fdc828f5": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q8da2f0ffe2fdc828f5",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса климат нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:19.909528+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q90df56be6a6244bbc3": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q90df56be6a6244bbc3",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2025 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:33.851141+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q922d9e3a456ebd3e46": {
+      "candidates": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q922d9e3a456ebd3e46",
+      "opened": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:20.202213+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q94ae1bce7ce4c6fd6c": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q94ae1bce7ce4c6fd6c",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2025 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:33.816906+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2025+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q9577e9f84856a1bbec": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/alrosa_i_rosprirodnadzor_obsudili_voprosy_pravoprimenitelnoy_praktiki/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q9577e9f84856a1bbec",
+      "opened": [
+        "https://rpn.gov.ru/press/news/alrosa_i_rosprirodnadzor_obsudili_voprosy_pravoprimenitelnoy_praktiki/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:16.412670+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023",
+      "unavailable": []
+    },
+    "Q9a23a4c63550a375d0": {
+      "candidates": [
+        "https://www.cbr.ru/statistics/accounting_reporting/clarifications_ko/",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q9a23a4c63550a375d0",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:39.731371+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": [
+        {
+          "reason": "Нет доступа к читаемому документу или источник изменил формат.",
+          "url": "https://www.cbr.ru/statistics/accounting_reporting/clarifications_ko/"
+        }
+      ]
+    },
+    "Q9dafb65fa585568a90": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q9dafb65fa585568a90",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2024 климат",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:26.166801+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82",
+      "unavailable": []
+    },
+    "Q9fa2349163aa1360a0": {
+      "direction": "support",
+      "id": "Q9fa2349163aa1360a0",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "алроса",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:04:23.719726+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0"
+    },
+    "Qa102ee5fefafe97be4": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-14042025-n-18-kg25-37-k4-uid-23rs0053-01-2023-001205-02/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-19082024-n-74-kg24-3-k9-uid-14rs0016-05-2023-000028-87/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qa102ee5fefafe97be4",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-14042025-n-18-kg25-37-k4-uid-23rs0053-01-2023-001205-02/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-19082024-n-74-kg24-3-k9-uid-14rs0016-05-2023-000028-87/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:07.846495+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qa703c4a9099d323ab3": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qa703c4a9099d323ab3",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2023 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:39.757358+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Qb0176855e3d36b69a0": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Qb0176855e3d36b69a0",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:16.344951+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    },
+    "Qbac77e45cae964bfbc": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qbac77e45cae964bfbc",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:48.326534+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Qbc201c4e61c0b1de0b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qbc201c4e61c0b1de0b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:18.973766+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qbd124e2c9d214dcfb1": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-14042025-n-18-kg25-37-k4-uid-23rs0053-01-2023-001205-02/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-19082024-n-74-kg24-3-k9-uid-14rs0016-05-2023-000028-87/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qbd124e2c9d214dcfb1",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-14042025-n-18-kg25-37-k4-uid-23rs0053-01-2023-001205-02/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-19082024-n-74-kg24-3-k9-uid-14rs0016-05-2023-000028-87/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:05.593857+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qc2efea159f3136abf8": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qc2efea159f3136abf8",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2025 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:35.240589+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2025+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Qc6faccd2884903e441": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc6faccd2884903e441",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:20.972450+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qc9965989b3f3b577eb": {
+      "candidates": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc9965989b3f3b577eb",
+      "opened": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:20.036236+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qca0e1b28b0d6595594": {
+      "candidates": [
+        "https://www.interfax.ru/business/906821",
+        "https://www.interfax.ru/business/903955"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qca0e1b28b0d6595594",
+      "opened": [
+        "https://www.interfax.ru/business/906821",
+        "https://www.interfax.ru/business/903955"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:20.394675+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qcabefb79ccb255961c": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qcabefb79ccb255961c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса благотворительность нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:18.629796+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qcc2f42034a847bf5a0": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qcc2f42034a847bf5a0",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса 2025 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:30.267008+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2025+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qcc30929fe472212c86": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qcc30929fe472212c86",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:37.188205+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Qcd7c58f876560c5434": {
+      "direction": "support",
+      "id": "Qcd7c58f876560c5434",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "алроса 2024 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:05:45.416453+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B"
+    },
+    "Qce4ceed7a7189fd44f": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qce4ceed7a7189fd44f",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса 2024 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:27.904124+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Qd0a333a348104e1b46": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qd0a333a348104e1b46",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса 2025 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:01.648714+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qd304936b620d447383": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qd304936b620d447383",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:16.552040+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024",
+      "unavailable": []
+    },
+    "Qd861171daa33692bba": {
+      "candidates": [
+        "https://www.interfax.ru/business/898239",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qd861171daa33692bba",
+      "opened": [
+        "https://www.interfax.ru/business/898239",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:20.709604+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qdc3183596905e06223": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qdc3183596905e06223",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:18.905976+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qdc8803f543b335fffb": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qdc8803f543b335fffb",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса 2024 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:24.411381+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qe3a2b815708c497b7b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qe3a2b815708c497b7b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2024 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:28.470914+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qe7df6aa5512778539e": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qe7df6aa5512778539e",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2023 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:41.333604+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qe883f10a9ae3b199f6": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qe883f10a9ae3b199f6",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2024 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:22.477767+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qec4c0d1154791a222c": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-06102023-n-74-ad23-10-k9/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qec4c0d1154791a222c",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-06102023-n-74-ad23-10-k9/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:03.754815+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qed1f426094afd91597": {
+      "candidates": [
+        "https://www.cbr.ru/statistics/accounting_reporting/clarifications_ko/",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qed1f426094afd91597",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2025 аудит",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:30.267293+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2025+%D0%B0%D1%83%D0%B4%D0%B8%D1%82",
+      "unavailable": [
+        {
+          "reason": "Нет доступа к читаемому документу или источник изменил формат.",
+          "url": "https://www.cbr.ru/statistics/accounting_reporting/clarifications_ko/"
+        }
+      ]
+    },
+    "Qeecab36e30cd7f0ed5": {
+      "candidates": [
+        "https://www.cbr.ru/statistics/accounting_reporting/clarifications_ko/",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qeecab36e30cd7f0ed5",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2025 защита данных",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:04:33.931826+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2025+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
+      "unavailable": [
+        {
+          "reason": "Нет доступа к читаемому документу или источник изменил формат.",
+          "url": "https://www.cbr.ru/statistics/accounting_reporting/clarifications_ko/"
+        }
+      ]
+    },
+    "Qf0f9a5162f47e9c206": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qf0f9a5162f47e9c206",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:16.587672+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2025",
+      "unavailable": []
+    },
+    "Qf42913e1ce27692d14": {
+      "candidates": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qf42913e1ce27692d14",
+      "opened": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:19.790222+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qf483087ec9b9a9962d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qf483087ec9b9a9962d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса климат нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:21.242175+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qf9e43852f1d8df8721": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qf9e43852f1d8df8721",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:19.403013+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qfa77f1d31d1cb4c8f3": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qfa77f1d31d1cb4c8f3",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:18.719773+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qfcee606771b4623a08": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-29012024-n-305-es23-27440-po-delu-n-a40-2426962022/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qfcee606771b4623a08",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-29012024-n-305-es23-27440-po-delu-n-a40-2426962022/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:01.043507+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qfdd651174a63be3b93": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qfdd651174a63be3b93",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:06:19.657440+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Re8f4be28Q0f4b06eb8faba5df75": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Re8f4be28Q0f4b06eb8faba5df75",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:41.397373+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Re8f4be28Q7b29d699d44adf6da6": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=33288",
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=30911"
+      ],
+      "direction": "support",
+      "id": "Re8f4be28Q7b29d699d44adf6da6",
+      "opened": [
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=33288",
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=30911"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "алроса",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:07:31.367077+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0",
+      "unavailable": []
+    },
+    "Re8f4be28Q7fa7ae8dadf30cd764": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Re8f4be28Q7fa7ae8dadf30cd764",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:41.884967+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Re8f4be28Q87790ac18d59f0dfdc": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Re8f4be28Q87790ac18d59f0dfdc",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:42.530485+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Re8f4be28Q9fa2349163aa1360a0": {
+      "direction": "support",
+      "id": "Re8f4be28Q9fa2349163aa1360a0",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "алроса",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:07:40.451083+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0"
+    },
+    "Re8f4be28Qcd7c58f876560c5434": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Re8f4be28Qcd7c58f876560c5434",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "алроса 2024 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:31.317893+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Re8f4be28Qd304936b620d447383": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Re8f4be28Qd304936b620d447383",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "алроса 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:42.055284+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%B0%D0%BB%D1%80%D0%BE%D1%81%D0%B0+2024",
+      "unavailable": []
+    }
+  }
+}

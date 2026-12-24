@@ -1,0 +1,2334 @@
+{
+  "claims": {
+    "MTLR-2023-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.646845+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "MTLR-2024-ОУР, PDF с. 4, блок 4.33"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q36b5925e2e927c89aa",
+        "Qcb7a009d0a97ff9dbc",
+        "Q94184517dbc0abe362",
+        "Q32ee70cdb6ad47ec35",
+        "Q992137bcf961b29096",
+        "Q5b934a657f0a087291"
+      ],
+      "statement_sha256": "8fed405d9cc2fbf44e5aacf8394adc01ff3ea483949a1984cc56f21ce1bd7878",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2023-our.pdf#page=4",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2023-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.649456+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [
+        "MTLR-2025-ОУР, PDF с. 15, блок 15.24"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q4776b881c107114972",
+        "Qcb7a009d0a97ff9dbc",
+        "Qae081102143f07b953",
+        "Q32ee70cdb6ad47ec35",
+        "Q992137bcf961b29096",
+        "Qd7affdfdf2903100bf"
+      ],
+      "statement_sha256": "6e85c3fb189dfb951bd34dc1ac321d014fdad8d8595c84a4eeca0c020864f361",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2023-our.pdf#page=9",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2023-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.652667+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 42, 20,4, 23,3.",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q80e48c4a6ffb20e743",
+        "Qcb7a009d0a97ff9dbc",
+        "Q163c5c54bbd88bb479",
+        "Q32ee70cdb6ad47ec35",
+        "Q992137bcf961b29096",
+        "Q1a00fa608c2b9a6c7d"
+      ],
+      "statement_sha256": "271bb9766fe2cbfe06567c455e26557b6a172e85785f2031ef3b33e360f45bde",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2023-our.pdf#page=11",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2023-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.655655+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 30, 24.",
+      "related": [
+        "MTLR-2024-ОУР, PDF с. 91, блок 91.13",
+        "MTLR-2025-ГО, PDF с. 32, блок 32.90"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q4776b881c107114972",
+        "Qcb7a009d0a97ff9dbc",
+        "Qae081102143f07b953",
+        "Q32ee70cdb6ad47ec35",
+        "Q992137bcf961b29096",
+        "Qd7affdfdf2903100bf"
+      ],
+      "statement_sha256": "9467e1fb11f73f94e6083fb34a579f0ad55ee2581d8639461a2949db767cacf3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2023-our.pdf#page=12",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2023-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.658515+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q66965d35658f8560e2",
+        "Qcb7a009d0a97ff9dbc",
+        "Q163c5c54bbd88bb479",
+        "Q32ee70cdb6ad47ec35",
+        "Q992137bcf961b29096",
+        "Qab4b6b4325858bcf53"
+      ],
+      "statement_sha256": "9ff3b723745b8b8a8bf70565469e162c659d91d763b63a947f83cb035a0ed7cc",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2023-our.pdf#page=20",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2023-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.661316+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «отходы».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Qceea507689f6a2fafe",
+        "Qcb7a009d0a97ff9dbc",
+        "Q163c5c54bbd88bb479",
+        "Q32ee70cdb6ad47ec35",
+        "Q992137bcf961b29096",
+        "Qef6a3b257f1a809060"
+      ],
+      "statement_sha256": "8d7d60ad793a3ab4d9126dc1bcc4abf78246d1cc25adc71e37aec6590e6ec68a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2023-our.pdf#page=22",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2023-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.665276+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q23302b13623820ddb4",
+        "Qcb7a009d0a97ff9dbc",
+        "Q94184517dbc0abe362",
+        "Q32ee70cdb6ad47ec35",
+        "Q992137bcf961b29096",
+        "Q01d5e69f93c982ec82"
+      ],
+      "statement_sha256": "5009054ef4a4e733aeedec853049d7308a458ec4951b5a6a32258eb1969fe9ac",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2023-our.pdf#page=47",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2023-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.668697+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q1fedac7095c9c7f717",
+        "Qcb7a009d0a97ff9dbc",
+        "Q94184517dbc0abe362",
+        "Q32ee70cdb6ad47ec35",
+        "Q992137bcf961b29096",
+        "Q5280e19c090e61c244"
+      ],
+      "statement_sha256": "548168edff0ab5f48ab5319ed2371af134def7bf10d5e7de9c871e502720c2b0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2023-our.pdf#page=50",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2023-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.672668+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q0069db02aa6e330ed2",
+        "Qcb7a009d0a97ff9dbc",
+        "Qae081102143f07b953",
+        "Q32ee70cdb6ad47ec35",
+        "Q992137bcf961b29096",
+        "Q6cecaef5ffdcdc10e2"
+      ],
+      "statement_sha256": "c06df61476a9a4d70f87918050693502e73db1fc7379d752dffcaa7e6c2d9813",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2023-our.pdf#page=94",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2023-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.675997+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q7cd51a81cf938c743c",
+        "Qcb7a009d0a97ff9dbc",
+        "Qae081102143f07b953",
+        "Q32ee70cdb6ad47ec35",
+        "Q992137bcf961b29096",
+        "Qafc2e324a5ae741c32"
+      ],
+      "statement_sha256": "9f587747467caa57b74506bda26999bb3340caa70b7a58c55b98010915101f3e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2023-our.pdf#page=95",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2023-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.680113+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 800.",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q66965d35658f8560e2",
+        "Qcb7a009d0a97ff9dbc",
+        "Q163c5c54bbd88bb479",
+        "Q32ee70cdb6ad47ec35",
+        "Q992137bcf961b29096",
+        "Qab4b6b4325858bcf53"
+      ],
+      "statement_sha256": "b5f1d115f7e019f29d140276543fb8a2c07894f4fea782052857864d60c52b31",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2023-our.pdf#page=3",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2023-ОУР-da9fd9b406a771": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.688116+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 4, 99.",
+      "related": [
+        "MTLR-2024-ОУР, PDF с. 21, блок 21.34",
+        "MTLR-2024-ОУР, PDF с. 28, блок 28.16"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q80e48c4a6ffb20e743",
+        "Qcb7a009d0a97ff9dbc",
+        "Q163c5c54bbd88bb479",
+        "Q32ee70cdb6ad47ec35",
+        "Q992137bcf961b29096",
+        "Q1a00fa608c2b9a6c7d"
+      ],
+      "statement_sha256": "867478307280f1f3785275704250cf550b446e70bd796be9c08ebc7477b818ee",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2023-our.pdf#page=18",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2024-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.710619+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q922e2941cecd325e30",
+        "Qcb7a009d0a97ff9dbc",
+        "Qc671c05f1267482f12",
+        "Qc5598c2b5c55964999",
+        "Q3b1fbab8607910d98a",
+        "Q8d313e42aa78ddde95"
+      ],
+      "statement_sha256": "c0034b8ab9e2d4587586078700c8643bd8a21e548b5157bebf3f21d2cfbc5001",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2024-our.pdf#page=10",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2024-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.712762+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Qbafb028ef07e2ade03",
+        "Qcb7a009d0a97ff9dbc",
+        "Qcf5e7ed87c2812d965",
+        "Qc5598c2b5c55964999",
+        "Q3b1fbab8607910d98a",
+        "Qa7a2e276cd7929e3a8"
+      ],
+      "statement_sha256": "8b3bbd891e26cb8534e3af38eb093c4bebf760652d24b7d3279b3fa37723cbb0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2024-our.pdf#page=20",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2024-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.715256+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q78922807306b2c3041",
+        "Qcb7a009d0a97ff9dbc",
+        "Qccd8f082da6931d054",
+        "Qc5598c2b5c55964999",
+        "Q3b1fbab8607910d98a",
+        "Q7212b22f40feaac3a8"
+      ],
+      "statement_sha256": "ccafc2025a4f1baaed80220be2b6660b79b84a2ac5a9d53473adcd48ff78720d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2024-our.pdf#page=21",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2024-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.718443+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Qa8c8e05ce3df6d499c",
+        "Qcb7a009d0a97ff9dbc",
+        "Qcf5e7ed87c2812d965",
+        "Qc5598c2b5c55964999",
+        "Q3b1fbab8607910d98a",
+        "Q1c6a33d20f09e46a3f"
+      ],
+      "statement_sha256": "3368ff29b2f3f34f0e1e008e85482f79c7177e68760ea21d8c687123aa07c8a6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2024-our.pdf#page=72",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2024-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.723300+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Qbafb028ef07e2ade03",
+        "Qcb7a009d0a97ff9dbc",
+        "Qcf5e7ed87c2812d965",
+        "Qc5598c2b5c55964999",
+        "Q3b1fbab8607910d98a",
+        "Qa7a2e276cd7929e3a8"
+      ],
+      "statement_sha256": "8908e04a87839e9010cbfda616c065911e4d3ae5d2c259e9449e2b8d523cd8ef",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2024-our.pdf#page=73",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2024-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.726101+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Qbafb028ef07e2ade03",
+        "Qcb7a009d0a97ff9dbc",
+        "Qcf5e7ed87c2812d965",
+        "Qc5598c2b5c55964999",
+        "Q3b1fbab8607910d98a",
+        "Qa7a2e276cd7929e3a8"
+      ],
+      "statement_sha256": "33e26b52fe89cc84b2dc897b89c7008f608945201ada07704b8a32a4784eb434",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2024-our.pdf#page=74",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2024-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.730157+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Qbafb028ef07e2ade03",
+        "Qcb7a009d0a97ff9dbc",
+        "Qcf5e7ed87c2812d965",
+        "Qc5598c2b5c55964999",
+        "Q3b1fbab8607910d98a",
+        "Qa7a2e276cd7929e3a8"
+      ],
+      "statement_sha256": "68e3e2057f1995482283ca0cf8fa1eb3d773fa5bc923f9fdba2f892d5aa2e16d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2024-our.pdf#page=75",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2024-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.733596+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "MTLR-2025-ОУР, PDF с. 56, блок 56.3",
+        "MTLR-2025-ОУР, PDF с. 54, блок 54.18"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Qbafb028ef07e2ade03",
+        "Qcb7a009d0a97ff9dbc",
+        "Qcf5e7ed87c2812d965",
+        "Qc5598c2b5c55964999",
+        "Q3b1fbab8607910d98a",
+        "Qa7a2e276cd7929e3a8"
+      ],
+      "statement_sha256": "397ef0fddb23d8a68f295e2747877cfe338bdf7f5e22dcd95129380be78e1561",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2024-our.pdf#page=79",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2024-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.737571+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q922e2941cecd325e30",
+        "Qcb7a009d0a97ff9dbc",
+        "Qc671c05f1267482f12",
+        "Qc5598c2b5c55964999",
+        "Q3b1fbab8607910d98a",
+        "Q8d313e42aa78ddde95"
+      ],
+      "statement_sha256": "da7499a72c2453283fae0b8202a118e0b35903f428faa423fe6eb0894c9ed38b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2024-our.pdf#page=130",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2024-ОУР-12599166f0677e": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.745938+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Qa8c8e05ce3df6d499c",
+        "Qcb7a009d0a97ff9dbc",
+        "Qcf5e7ed87c2812d965",
+        "Qc5598c2b5c55964999",
+        "Q3b1fbab8607910d98a",
+        "Q1c6a33d20f09e46a3f"
+      ],
+      "statement_sha256": "00c85d5321dd872e063e10a683192dd2154a2065bdb3ef9e96b053d6f3694e61",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2024-our.pdf#page=77",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2024-ОУР-8b781e762ab95a": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.741560+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 10.",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q7b1ca8a7786a8cdc74",
+        "Qcb7a009d0a97ff9dbc",
+        "Qcf5e7ed87c2812d965",
+        "Qc5598c2b5c55964999",
+        "Q3b1fbab8607910d98a",
+        "Q1b33ba2c6640727d2b"
+      ],
+      "statement_sha256": "cc327afa93f899ca25d6884e8762ca4e810b8f0c351cb830c1098e3399e05aeb",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2024-our.pdf#page=23",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.758674+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Qc3870b11f45f638daa",
+        "Qcb7a009d0a97ff9dbc",
+        "Qfcf3126a321548cb98",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q69c22c250b6da99880"
+      ],
+      "statement_sha256": "da8a623b42c6800e439a13cedb733197a1c240fdd188db5089fd81d176f459d1",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-go.pdf#page=18",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.760495+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q2a992afe6406e5be1b",
+        "Qcb7a009d0a97ff9dbc",
+        "Qb59c3145a621d10122",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Qf73c0ac344bf7618e8"
+      ],
+      "statement_sha256": "f02361f5a6c8ac0a8597e36f091c04170c41f91c4eb272ec8856f21ee09485ae",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-go.pdf#page=27",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.763345+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «совет директоров».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q2a992afe6406e5be1b",
+        "Qcb7a009d0a97ff9dbc",
+        "Qb59c3145a621d10122",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Qf73c0ac344bf7618e8"
+      ],
+      "statement_sha256": "0fde926d2f46ea47e872cd2697bdecb3bd6046e2abc02f42919d274a9c9de6c3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-go.pdf#page=32",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.765827+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [
+        "MTLR-2024-ОУР, PDF с. 42, блок 42.41",
+        "MTLR-2024-ОУР, PDF с. 92, блок 92.76"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q2a992afe6406e5be1b",
+        "Qcb7a009d0a97ff9dbc",
+        "Qb59c3145a621d10122",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Qf73c0ac344bf7618e8"
+      ],
+      "statement_sha256": "a7bad6f9ec216135247835c4c467a673e353bf463ecd2a47db901979c3d370a3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-go.pdf#page=33",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.768738+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «аудит».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q2813d44cd7e1d20c23",
+        "Qcb7a009d0a97ff9dbc",
+        "Qb59c3145a621d10122",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q135d8712bbfecc3058"
+      ],
+      "statement_sha256": "2d5fcdfd1178269438a79776e848358d80238aa3dbe0aca39de8f2ec72c77ddc",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-go.pdf#page=33",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.771768+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «аудит».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q2813d44cd7e1d20c23",
+        "Qcb7a009d0a97ff9dbc",
+        "Qb59c3145a621d10122",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q135d8712bbfecc3058"
+      ],
+      "statement_sha256": "728acd6ca5fdc620da9a1534bba26cf1fae0cabcdbcd9e7a6d98c253fc2aea59",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-go.pdf#page=34",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.775729+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q2a992afe6406e5be1b",
+        "Qcb7a009d0a97ff9dbc",
+        "Qb59c3145a621d10122",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Qf73c0ac344bf7618e8"
+      ],
+      "statement_sha256": "f6631d9c3b6141979e3d34e75a3140e99520447a6637253549a813382f5c1b0a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-go.pdf#page=35",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.779064+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q7ee533e39902d2172d",
+        "Qcb7a009d0a97ff9dbc",
+        "Qb59c3145a621d10122",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q150185a4c147034c56"
+      ],
+      "statement_sha256": "24c22e1c75c27e108332b3cc2547818a629c16ceb10ab979398d6b21e04649c2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-go.pdf#page=35",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.782794+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 28.04.",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q7ee533e39902d2172d",
+        "Qcb7a009d0a97ff9dbc",
+        "Qb59c3145a621d10122",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q150185a4c147034c56"
+      ],
+      "statement_sha256": "5d6a710fa8534d77b569b692f16522aefa02f9547e5f07b9d7647873bde057a4",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-go.pdf#page=37",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.786929+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 2.",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Qfd5ad7b373bac9500e",
+        "Qcb7a009d0a97ff9dbc",
+        "Qb59c3145a621d10122",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q18ae12847fe35203c4"
+      ],
+      "statement_sha256": "290bbb6f93e8e74e001b22965f68b00dd4085df569a65d5277914be7c9bdaa2c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-go.pdf#page=40",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.528398+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «отходы».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q9972a7162daaed7f7a",
+        "Qcb7a009d0a97ff9dbc",
+        "Q550b202ac314d809ef",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q7e7f8ea363958b8b09"
+      ],
+      "statement_sha256": "3816a8dd6104f618c96ec3f1a4ca976c23a9296a54fe410c68cbda5e71294a7a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-our.pdf#page=17",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.531848+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «выбросы».",
+      "related": [
+        "MTLR-2024-ОУР, PDF с. 12, блок 12.23",
+        "MTLR-2024-ОУР, PDF с. 12, блок 12.22"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q1dbaecb73e62da85ce",
+        "Qcb7a009d0a97ff9dbc",
+        "Q550b202ac314d809ef",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q9a04dbfd14efe5da2e"
+      ],
+      "statement_sha256": "2d4a64c6a7b01e588143c9d8a7898f2df253714836aca9dfe567ddc7d3b60e5c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-our.pdf#page=17",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.534687+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "MTLR-2024-ОУР, PDF с. 34, блок 34.17",
+        "MTLR-2024-ОУР, PDF с. 10, блок 10.20"
+      ],
+      "response": "C000003",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q9befa1d8a78ee72fb0",
+        "Qcb7a009d0a97ff9dbc",
+        "Q550b202ac314d809ef",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q6b1395c1bf1a29abc9"
+      ],
+      "statement_sha256": "388d2e69ad4c23423e6af7f39712030fee47f523a145908f613bc6785b4083b8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-our.pdf#page=49",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-014": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.538475+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Qc3870b11f45f638daa",
+        "Qcb7a009d0a97ff9dbc",
+        "Qfcf3126a321548cb98",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q69c22c250b6da99880"
+      ],
+      "statement_sha256": "efc99e230786f5656c4d87196e9204ae730b654b3b3c001fa2fa755a7953bc58",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-our.pdf#page=96",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-015": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.543175+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Qfd5ad7b373bac9500e",
+        "Qcb7a009d0a97ff9dbc",
+        "Qb59c3145a621d10122",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q18ae12847fe35203c4"
+      ],
+      "statement_sha256": "90065af778a8f748705d9dd20b1e2676b925ca8debb28f106e06f6b32c3bc085",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-our.pdf#page=125",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-016": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.548258+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q773ed1a5a36faa8da5",
+        "Qcb7a009d0a97ff9dbc",
+        "Qfcf3126a321548cb98",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q7d7c83f4253d0ddc2f"
+      ],
+      "statement_sha256": "0b70ff2fe6da8e70eca7c0b7bf7b70becc2912e582e7303a2fbe5956e542885c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-our.pdf#page=158",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-017": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.554462+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q7ee533e39902d2172d",
+        "Qcb7a009d0a97ff9dbc",
+        "Qb59c3145a621d10122",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q150185a4c147034c56"
+      ],
+      "statement_sha256": "5bfb5084f74031ad6606e4c2d778bf271c01aa335372e0e3d47fdc59d79e5b85",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-our.pdf#page=158",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-018": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.557755+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [
+        "MTLR-2024-ОУР, PDF с. 76, блок 76.11",
+        "MTLR-2025-ГО, PDF с. 40, блок 40.104"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q773ed1a5a36faa8da5",
+        "Qcb7a009d0a97ff9dbc",
+        "Qfcf3126a321548cb98",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q7d7c83f4253d0ddc2f"
+      ],
+      "statement_sha256": "4cf25ffc4272d349b4ec192cfd046c6707c1472c9b131c0bc59bbe6b1656e8fd",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-our.pdf#page=160",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-ОУР-24d06065d54e68": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.591864+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 1, 2, 13,55, 6,95.",
+      "related": [
+        "MTLR-2024-ОУР, PDF с. 37, блок 37.18",
+        "MTLR-2024-ОУР, PDF с. 36, блок 36.50"
+      ],
+      "response": "C000011",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q1dbaecb73e62da85ce",
+        "Qcb7a009d0a97ff9dbc",
+        "Q550b202ac314d809ef",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q9a04dbfd14efe5da2e"
+      ],
+      "statement_sha256": "341e1d1564254a336d5bad622c6a04add4e01b8ea37fffdf9392c7de39fbd310",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-our.pdf#page=45",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-ОУР-2c1ca16c9cd0d5": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.603903+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [
+        "MTLR-2024-ОУР, PDF с. 7, блок 7.117",
+        "MTLR-2024-ОУР, PDF с. 77, блок 77.80"
+      ],
+      "response": "C000013",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q44dfba4a516f15a82d",
+        "Qcb7a009d0a97ff9dbc",
+        "Qfcf3126a321548cb98",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q56be55557277ea510b"
+      ],
+      "statement_sha256": "3902e02e07434f4004c45c698ba880a76d5406f37495e9d1ceb18881b65888ce",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-our.pdf#page=59",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-ОУР-33d70d8ff1ef3d": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.625197+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000016",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q7ee533e39902d2172d",
+        "Qcb7a009d0a97ff9dbc",
+        "Qb59c3145a621d10122",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q150185a4c147034c56"
+      ],
+      "statement_sha256": "66443b261b0b8ac63a335de20d0c9234035d47ab25bf6549aa6876eb56e4b86f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-our.pdf#page=143",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-ОУР-45ee8638e54f26": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.598172+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 86, 71.",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q44dfba4a516f15a82d",
+        "Qcb7a009d0a97ff9dbc",
+        "Qfcf3126a321548cb98",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q56be55557277ea510b"
+      ],
+      "statement_sha256": "c379b7984f4f9dbd5359b51d0470773b0d6469ae7542a4b78ebeaaa55271e554",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-our.pdf#page=59",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-ОУР-a18170c86f3278": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.618606+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 2, 25,7, 23,7.",
+      "related": [],
+      "response": "C000015",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q773ed1a5a36faa8da5",
+        "Qcb7a009d0a97ff9dbc",
+        "Qfcf3126a321548cb98",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q7d7c83f4253d0ddc2f"
+      ],
+      "statement_sha256": "b47dd55415696a6211f214af521ca3c5997d3f6aeb385206797fd81544fcc545",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-our.pdf#page=71",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-ОУР-c3c3afc71c78a3": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.574504+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 64, 374,8.",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q1dbaecb73e62da85ce",
+        "Qcb7a009d0a97ff9dbc",
+        "Q550b202ac314d809ef",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q9a04dbfd14efe5da2e"
+      ],
+      "statement_sha256": "8b65b686de7ff883510ee27dcc129acd151f019697b1479e39fc1de7475ffd1d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-our.pdf#page=31",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-ОУР-f21e59d18836c3": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.585421+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 63,5, 19,43.",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Q3a4c85fa04da207dc2",
+        "Qcb7a009d0a97ff9dbc",
+        "Q550b202ac314d809ef",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Qd0b8cc849ce28a3931"
+      ],
+      "statement_sha256": "90488af66def14b07f8b3d4b792343f7be3cc11a0a4f841e46435d525fd6e3c4",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-our.pdf#page=33",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MTLR-2025-ОУР-f61adb59f9bef1": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:11.609275+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [
+        "MTLR-2024-ОУР, PDF с. 77, блок 77.106"
+      ],
+      "response": "C000014",
+      "searches": [
+        "Q15cf97e015dfc74956",
+        "Qc3870b11f45f638daa",
+        "Qcb7a009d0a97ff9dbc",
+        "Qfcf3126a321548cb98",
+        "Q0efee4a171ab7aed94",
+        "Q70964d80d83da12729",
+        "Q69c22c250b6da99880"
+      ],
+      "statement_sha256": "75b81fafd8d1f2cca83201428a5137cdba8603d89f3781f3b68a02243e2bd23d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MTLR-2025-our.pdf#page=59",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    }
+  },
+  "key": "c154c2b77c109a3af5e727a0bdd0c5b62bcea422df6ab9845d4c3bf8c2c8ce7d",
+  "searches": {
+    "Q0069db02aa6e330ed2": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q0069db02aa6e330ed2",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:42.048045+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q01d5e69f93c982ec82": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q01d5e69f93c982ec82",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:22.019610+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q0efee4a171ab7aed94": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q0efee4a171ab7aed94",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:17.608650+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2025",
+      "unavailable": []
+    },
+    "Q135d8712bbfecc3058": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q135d8712bbfecc3058",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел аудит нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:23.232407+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%B0%D1%83%D0%B4%D0%B8%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q150185a4c147034c56": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q150185a4c147034c56",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:21.216246+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q15cf97e015dfc74956": {
+      "direction": "support",
+      "id": "Q15cf97e015dfc74956",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "мечел",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:03:06.528795+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB"
+    },
+    "Q163c5c54bbd88bb479": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q163c5c54bbd88bb479",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:10.491939+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q18ae12847fe35203c4": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q18ae12847fe35203c4",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:23.532046+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q1a00fa608c2b9a6c7d": {
+      "candidates": [
+        "https://www.interfax.ru/russia/889856",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q1a00fa608c2b9a6c7d",
+      "opened": [
+        "https://www.interfax.ru/russia/889856",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "мечел выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:21.717728+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q1b33ba2c6640727d2b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q1b33ba2c6640727d2b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:23.239349+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q1c6a33d20f09e46a3f": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q1c6a33d20f09e46a3f",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:22.985360+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q1dbaecb73e62da85ce": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1dbaecb73e62da85ce",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2025 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:52.215190+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2025+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q1fedac7095c9c7f717": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1fedac7095c9c7f717",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2023 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:39.874519+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2023+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q23302b13623820ddb4": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q23302b13623820ddb4",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:39.711260+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q2813d44cd7e1d20c23": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q2813d44cd7e1d20c23",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2025 аудит",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:50.610917+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2025+%D0%B0%D1%83%D0%B4%D0%B8%D1%82",
+      "unavailable": []
+    },
+    "Q2a992afe6406e5be1b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q2a992afe6406e5be1b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2025 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:50.031011+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2025+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Q32ee70cdb6ad47ec35": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q32ee70cdb6ad47ec35",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:17.593028+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2023",
+      "unavailable": []
+    },
+    "Q36b5925e2e927c89aa": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q36b5925e2e927c89aa",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:33.036758+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q3a4c85fa04da207dc2": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q3a4c85fa04da207dc2",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2025 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:30.679394+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2025+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q3b1fbab8607910d98a": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q3b1fbab8607910d98a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:19.826770+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Q44dfba4a516f15a82d": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q44dfba4a516f15a82d",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2025 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:32.686751+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q4776b881c107114972": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5047",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q4776b881c107114972",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5047",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "мечел 2023 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:34.666508+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2023+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Q5280e19c090e61c244": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q5280e19c090e61c244",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:22.323473+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q550b202ac314d809ef": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q550b202ac314d809ef",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел 2025 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:13.847186+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q56be55557277ea510b": {
+      "candidates": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q56be55557277ea510b",
+      "opened": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "мечел охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:21.470782+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q5b934a657f0a087291": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q5b934a657f0a087291",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:21.505392+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q66965d35658f8560e2": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q66965d35658f8560e2",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2023 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:36.352455+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2023+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q69c22c250b6da99880": {
+      "candidates": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/russia/1024546"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q69c22c250b6da99880",
+      "opened": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/russia/1024546"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "мечел сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:23.481894+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q6b1395c1bf1a29abc9": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6b1395c1bf1a29abc9",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел энергосбережение нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:21.123937+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q6cecaef5ffdcdc10e2": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6cecaef5ffdcdc10e2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:22.722068+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q70964d80d83da12729": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q70964d80d83da12729",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:18.764838+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    },
+    "Q7212b22f40feaac3a8": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q7212b22f40feaac3a8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:22.964451+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q773ed1a5a36faa8da5": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q773ed1a5a36faa8da5",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "мечел 2025 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:26.297339+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2025+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q78922807306b2c3041": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q78922807306b2c3041",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2024 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:44.934370+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2024+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q7b1ca8a7786a8cdc74": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q7b1ca8a7786a8cdc74",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "мечел 2024 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:47.823318+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2024+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q7cd51a81cf938c743c": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q7cd51a81cf938c743c",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2023 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:41.619001+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2023+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q7d7c83f4253d0ddc2f": {
+      "candidates": [
+        "https://www.interfax.ru/interview/1013277",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q7d7c83f4253d0ddc2f",
+      "opened": [
+        "https://www.interfax.ru/interview/1013277",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "мечел социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:21.181549+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q7e7f8ea363958b8b09": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q7e7f8ea363958b8b09",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:20.856389+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q7ee533e39902d2172d": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q7ee533e39902d2172d",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "мечел 2025 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:29.438980+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2025+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q80e48c4a6ffb20e743": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q80e48c4a6ffb20e743",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:35.038334+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q8d313e42aa78ddde95": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q8d313e42aa78ddde95",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:22.717200+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q922e2941cecd325e30": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q922e2941cecd325e30",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2024 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:43.275439+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2024+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q94184517dbc0abe362": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-22092025-n-5-kg25-113-k2-uid-77rs0023-02-2023-015331-09/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q94184517dbc0abe362",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-22092025-n-5-kg25-113-k2-uid-77rs0023-02-2023-015331-09/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:14.595651+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q992137bcf961b29096": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q992137bcf961b29096",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:19.030744+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Q9972a7162daaed7f7a": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q9972a7162daaed7f7a",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2025 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:29.138944+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2025+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q9a04dbfd14efe5da2e": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q9a04dbfd14efe5da2e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:20.861165+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q9befa1d8a78ee72fb0": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q9befa1d8a78ee72fb0",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2025 энергосбережение",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:52.901280+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2025+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qa7a2e276cd7929e3a8": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa7a2e276cd7929e3a8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:22.860236+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qa8c8e05ce3df6d499c": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qa8c8e05ce3df6d499c",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2024 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:48.595436+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2024+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Qab4b6b4325858bcf53": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qab4b6b4325858bcf53",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:21.737978+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qae081102143f07b953": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qae081102143f07b953",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:09.896039+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qafc2e324a5ae741c32": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qafc2e324a5ae741c32",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:22.561987+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qb59c3145a621d10122": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qb59c3145a621d10122",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел 2025 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:13.909424+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qbafb028ef07e2ade03": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qbafb028ef07e2ade03",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:45.556326+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Qc3870b11f45f638daa": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qc3870b11f45f638daa",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2025 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:21.260129+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2025+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Qc5598c2b5c55964999": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qc5598c2b5c55964999",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:17.633442+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2024",
+      "unavailable": []
+    },
+    "Qc671c05f1267482f12": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qc671c05f1267482f12",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:10.768923+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qcb7a009d0a97ff9dbc": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/adm_proc/doc?id=30973",
+        "https://www.cbr.ru/rbr/rbr_fr/doc?id=4264"
+      ],
+      "direction": "support",
+      "id": "Qcb7a009d0a97ff9dbc",
+      "opened": [
+        "https://www.cbr.ru/rbr/adm_proc/doc?id=30973",
+        "https://www.cbr.ru/rbr/rbr_fr/doc?id=4264"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "мечел",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:03:53.526331+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB",
+      "unavailable": []
+    },
+    "Qccd8f082da6931d054": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qccd8f082da6931d054",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:11.595182+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qceea507689f6a2fafe": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qceea507689f6a2fafe",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2023 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:37.396320+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2023+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Qcf5e7ed87c2812d965": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-22092025-n-5-kg25-113-k2-uid-77rs0023-02-2023-015331-09/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qcf5e7ed87c2812d965",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-22092025-n-5-kg25-113-k2-uid-77rs0023-02-2023-015331-09/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:11.559241+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qd0b8cc849ce28a3931": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qd0b8cc849ce28a3931",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:21.383816+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qd7affdfdf2903100bf": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qd7affdfdf2903100bf",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:22.032733+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qef6a3b257f1a809060": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qef6a3b257f1a809060",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "мечел отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:22.434027+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qf73c0ac344bf7618e8": {
+      "candidates": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/business/1029371"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qf73c0ac344bf7618e8",
+      "opened": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/business/1029371"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "мечел совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:23.253592+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qfcf3126a321548cb98": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-22092025-n-5-kg25-113-k2-uid-77rs0023-02-2023-015331-09/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qfcf3126a321548cb98",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-22092025-n-5-kg25-113-k2-uid-77rs0023-02-2023-015331-09/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2025 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:09.368269+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qfd5ad7b373bac9500e": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qfd5ad7b373bac9500e",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "мечел 2025 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:23.327353+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%87%D0%B5%D0%BB+2025+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    }
+  }
+}

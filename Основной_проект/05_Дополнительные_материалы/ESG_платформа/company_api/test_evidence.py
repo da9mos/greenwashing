@@ -15,7 +15,7 @@ import evidence
 if os.getenv('ESG_ENGINE') or (Path(__file__).parent / 'engine/sources.json').is_file():
     from flow_engine import rc
 else:
-    sys.path.insert(0, str(Path(__file__).resolve().parents[3] / '06_Прогон_корпуса'))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'greenwashing/Основной_проект/06_Прогон_корпуса'))
     import run_company as rc
 
 
@@ -124,6 +124,27 @@ class EvidenceTest(unittest.TestCase):
         self.assertEqual({s['id'] for s in packet['sources']},
                          {sid for q in packet['searches'] for sid in q['source_ids']})
 
+    def test_retry_only_interrupted_queries_keep_original_count(self):
+        for failures, reviewed in [(['Источник недоступен','Истекло время загрузки'],1),
+                                    (['Источник недоступен']*3,0),
+                                    (['Источник недоступен','Источник ответил HTTP 429'],0),
+                                    (['Источник ответил HTTP 403'],0)]:
+            calls=[]
+            def intermittent(url, **opts):
+                if 'выбросы' in parse_qs(urlsplit(url).query).get('text',[''])[0]:
+                    calls.append(url)
+                    if len(calls)<=len(failures):
+                        raise ValueError(failures[len(calls)-1])
+                return fetch(url, **opts)
+            row=claim('retry','В 2024 году выбросы ПАО Сбербанк составили 12 тонн.')
+            with patch.object(evidence.time,'sleep') as pause:
+                result,_=self.run_check({2024:[row]},source=intermittent)
+            self.assertEqual(result['reviewed'],reviewed)
+            self.assertEqual(len(calls),len(failures)+reviewed)
+            self.assertEqual(pause.call_count,len(calls)-1)
+            job,=[q for q in self.read('searches.json')['searches'] if q['tool_ref']==calls[0]]
+            self.assertEqual(job.get('transport_retries',0),len(calls)-1)
+
     def test_dispute_needs_review(self):
         row = claim('b','В 2024 году выбросы ПАО Сбербанк составили 11 тонн.')
         s,_=self.run_check({2024:[row]})
@@ -152,6 +173,27 @@ class EvidenceTest(unittest.TestCase):
         self.assertEqual((s['open'],s['confirmed'],s['reviewed']),(2,0,2))
         self.assertEqual(len(req),len({r.args[0] for r in req}))
         self.assertTrue(all('Реестр' in x['name'] for x in prior['sources']))
+
+    def test_doc_download_overlaps_search_but_stages_stay_chronological(self):
+        from threading import Event
+        registry_doc,courts=Event(),Event()
+        def simultaneous(url,**opts):
+            if url.startswith('https://www.cbr.ru/statistics/'):
+                registry_doc.set()
+                self.assertTrue(courts.wait(3))
+            if url.startswith('https://legalacts.ru/search/'):
+                courts.set()
+                self.assertTrue(registry_doc.wait(3))
+            return fetch(url, **opts)
+        row=claim('3','В 2024 году выбросы ПАО Сбербанк составили 12 тонн.')
+        result,_=self.run_check({2024:[row]},source=simultaneous)
+        self.assertTrue(registry_doc.is_set() and courts.is_set())
+        self.assertEqual(result['reviewed'],1)
+        jobs=self.read('searches.json')['searches']
+        self.assertEqual(list(dict.fromkeys(j['stage'] for j in jobs)),
+                         ['disclosures','registry','courts','regulators','media'])
+        stamps=[j['searched_at'] for j in jobs]
+        self.assertEqual(stamps,sorted(stamps))
 
     def test_media_requires_primary_followup(self):
         def media(url,**opts):

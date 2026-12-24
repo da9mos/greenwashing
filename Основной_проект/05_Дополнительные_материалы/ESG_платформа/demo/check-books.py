@@ -1,5 +1,6 @@
-"""Verify published reports with a 1 KiB range and the first preview of each document."""
+"""Verify published reports with a 1 KiB range and verify every thumbnail and first page."""
 import concurrent.futures
+import hashlib
 import http.client
 import json
 from pathlib import Path
@@ -29,6 +30,10 @@ def fetch(path, status, mime, size=None):
 
 
 def check(stem):
+    version = manifest[stem]["cover"]
+    thumb = (Path(__file__).parent / "catalogue/thumbs" / f"{stem}-{version}.webp").read_bytes()
+    digest = hashlib.sha256(thumb).hexdigest()[:10]
+    assert fetch(f"covers/{stem}-{digest}.webp", 200, "image/webp") == thumb, stem
     pdf = fetch(f"reports/{stem}.pdf", 206, "application/pdf", manifest[stem]["size"])
     assert len(pdf) == 1024 and b"%PDF-" in pdf, stem
     first = fetch(f"pages/{stem}/1.webp", 200, "image/webp")
@@ -40,4 +45,4 @@ if __name__ == "__main__":
     with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
         passed = set(pool.map(check, manifest))
     assert len(passed) == len(manifest) == 92
-    print("PASS", len(passed), "PDF ranges, document sizes and page 1 previews")
+    print("PASS", len(passed), "thumbnails, PDF ranges, document sizes and page 1 previews")

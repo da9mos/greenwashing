@@ -1,0 +1,2528 @@
+{
+  "claims": {
+    "NORN-2023-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.281292+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 184,1, 94, 51,3, 40,6.",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Qca904f32c91f7362c6",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q56101c40d10df47b98",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Qcbb6ccff0992395dce"
+      ],
+      "statement_sha256": "a15484562a980412df47b740623aa649ac0bef4633bac3d475e86d1d7cd23379",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=28",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2023-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.282663+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 100.",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Qb4ff146661a6463b76",
+        "Q900212920b98c02ba1",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q5206adcbed63d9876e",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Qef2d1f23c4469fdd33"
+      ],
+      "statement_sha256": "17d7195b4eb0f0df6e623ed19d7897d59a862c076e6709201d682efc9c44e055",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=30",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2023-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.283738+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 8,6.",
+      "related": [
+        "NORN-2024-ОУР, PDF с. 51, блок 51.50",
+        "NORN-2024-ОУР, PDF с. 27, блок 27.64"
+      ],
+      "response": "C000003",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Qca904f32c91f7362c6",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q56101c40d10df47b98",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Qcbb6ccff0992395dce"
+      ],
+      "statement_sha256": "538b814be878855031793257d553f421284cdfcaeb1a5d9c2a833f2ea8c27168",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=54",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2023-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.284932+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Qca904f32c91f7362c6",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q56101c40d10df47b98",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Qcbb6ccff0992395dce"
+      ],
+      "statement_sha256": "036c4226115f4c91cf54ffd6b39a00c0f233ea620b519b76a7a7c659a8184dec",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=58",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2023-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.286478+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q5f4071837abae01c9b",
+        "Q900212920b98c02ba1",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q2536f1a432c2041b8e",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Q90788b2c89e041e5b0"
+      ],
+      "statement_sha256": "4161495d20904a035a805d8442f48295dfd0822e24e617386fae239cc751ed4c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=111",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2023-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.288181+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q12daa224f1105dd7cc",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q2536f1a432c2041b8e",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Qee082c721cba74f904"
+      ],
+      "statement_sha256": "877d31de9b6bc50f99ea54a834b18c14667a24c2a5036fafedefa338659f1bd5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=114",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2023-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.289643+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «отходы».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q497b92dac3737143fe",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q2536f1a432c2041b8e",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Qc73314eb45e83f5e07"
+      ],
+      "statement_sha256": "09219e6b11cdd316da65cd160f4fba7c1a87307236ff405d62a70e2166941722",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=117",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2023-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.291312+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "NORN-2025-ОУР, PDF с. 18, блок 18.184",
+        "NORN-2025-ОУР, PDF с. 84, блок 84.137"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q284d4a43f33b6e051a",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q5206adcbed63d9876e",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Q796f85869a9df8cb12"
+      ],
+      "statement_sha256": "3c31cbfb5ae7384ce717e2045b426d397245e4307bf2eacf3548e5ce5be5c4ea",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=133",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2023-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.294404+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 90.",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q60717b9fe02db9d7a9",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q2536f1a432c2041b8e",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Qe16c7489f9fc09d58f"
+      ],
+      "statement_sha256": "5b44f4415eeaae1dd714f23bbfd2617e82d06448c504886eb0f910fb4fbb97ce",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=167",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2023-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.297582+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q6bb1999f6178cf81f4",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q56101c40d10df47b98",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Q610daa51120263bcce"
+      ],
+      "statement_sha256": "9d1854e0148f6c05210fd1189d2a3bb0a84922381fbf7ab570dd79b963778e62",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=168",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2023-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.299511+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Qb4ff146661a6463b76",
+        "Q900212920b98c02ba1",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q5206adcbed63d9876e",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Qef2d1f23c4469fdd33"
+      ],
+      "statement_sha256": "f1ee2381ead176964bb3733a3f4b6dda11eee47daf7851077038fa4ddf944a11",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=172",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2023-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.301741+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Qca904f32c91f7362c6",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q56101c40d10df47b98",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Qcbb6ccff0992395dce"
+      ],
+      "statement_sha256": "58b89d8ac00eba9195c0a5109affde5961eec5cafe192cc738b36eae100a6238",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=203",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2023-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.304440+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 36,7, 40,6, 1.",
+      "related": [
+        "NORN-2024-ОУР, PDF с. 98, блок 98.37",
+        "NORN-2024-ОУР, PDF с. 180, блок 180.19"
+      ],
+      "response": "C000013",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q497b92dac3737143fe",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q2536f1a432c2041b8e",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Qc73314eb45e83f5e07"
+      ],
+      "statement_sha256": "d02e3f876a8219fc4969635ea47c7efc514ff5ec504dd8df8c2a1e63361da272",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=225",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2023-014": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.307069+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q284d4a43f33b6e051a",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q5206adcbed63d9876e",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Q796f85869a9df8cb12"
+      ],
+      "statement_sha256": "054acb3742892987103289251c44d69906e9e28a01e4653cda1b193932a25bb1",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=199",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2023-015": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.310511+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 100.",
+      "related": [],
+      "response": "C000015",
+      "searches": [
+        "CQ497b92dac3737143fe",
+        "CQ900212920b98c02ba1",
+        "CQc6d1d3d1ecec5f66f2",
+        "CQ2536f1a432c2041b8e",
+        "CQ26c211d10697c873d3",
+        "CQ41547be271479943ca",
+        "CQc73314eb45e83f5e07"
+      ],
+      "statement_sha256": "c3174d6fe9785dbcb31909d108c920d3d26e86d85da3f2e78c314d9e96a58a8d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=24",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "Размещение 100% отходов от новых проектов на экологически безопасных объектах, оснащенных лучшими в своем классе технологиями, начиная с 2025 года За последние пять лет на гидротехнических с",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "NORN-2023-ОУР, с. 24",
+        "pdf": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=24"
+      }
+    },
+    "NORN-2023-ОУР-338eafd04fbdec": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.317053+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 157,3, 25.",
+      "related": [
+        "NORN-2024-ОУР, PDF с. 95, блок 95.169",
+        "NORN-2024-ОУР, PDF с. 167, блок 167.22"
+      ],
+      "response": "C000017",
+      "searches": [
+        "Q5f4071837abae01c9b",
+        "Q900212920b98c02ba1",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q2536f1a432c2041b8e",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Q90788b2c89e041e5b0"
+      ],
+      "statement_sha256": "1daef3258e048f7f2e1ec81916c361a2dc866ebdad86826dcfe00747a274e3c0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=115",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2023-ОУР-6af0aa8fa934d1": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.314281+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 1.",
+      "related": [],
+      "response": "C000016",
+      "searches": [
+        "Q5f4071837abae01c9b",
+        "Q900212920b98c02ba1",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q2536f1a432c2041b8e",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Q90788b2c89e041e5b0"
+      ],
+      "statement_sha256": "c857969fb8fe4b649e8b5a632cc006e10f6fcd7dfc22548a8eae2fd59029d6d2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=111",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2023-ОУР-c41f8f9b3bb017": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.321146+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 1, 2, 0,2, 9,7.",
+      "related": [
+        "NORN-2024-ОУР, PDF с. 113, блок 113.197",
+        "NORN-2024-ОУР, PDF с. 106, блок 106.77"
+      ],
+      "response": "C000018",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q60717b9fe02db9d7a9",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q2536f1a432c2041b8e",
+        "Q41547be271479943ca",
+        "Q26c211d10697c873d3",
+        "Qe16c7489f9fc09d58f"
+      ],
+      "statement_sha256": "16b581ecfa82fc0c769a2bec330ec06ef7596d950e9ee59668ef108c347a397e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2023-our.pdf#page=140",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.332545+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "NORN-2025-ОУР, PDF с. 32, блок 32.142"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q5b95821b7d9663ca13",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q3b5fdb458a37e3b055",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Q129ad6a0c03cb11ded"
+      ],
+      "statement_sha256": "e9bbecae8ef9a70f6e60a9625d1cccb3619ed24a81c6c72fe11d6ec5450730df",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=6",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.333475+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "NORN-2023-ОУР, PDF с. 177, блок 177.129"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q5b95821b7d9663ca13",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q3b5fdb458a37e3b055",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Q129ad6a0c03cb11ded"
+      ],
+      "statement_sha256": "5696bf07162da9187f09142ca11953a65a747aa6ac6fa4fd1f19e607f4ee08ad",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=17",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.334589+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q5b95821b7d9663ca13",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q3b5fdb458a37e3b055",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Q129ad6a0c03cb11ded"
+      ],
+      "statement_sha256": "db0ae52cbdb806c1207e169097e29fb31d45f892af1b1a7e3eed4f3fc856f441",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=22",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.336404+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q575f78e1baa4942ac4",
+        "Qc6d1d3d1ecec5f66f2",
+        "Qaacb3d33dc53bafa6c",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Q2eaf2dac1832defaba"
+      ],
+      "statement_sha256": "debc913ec681856d6fef7d7bdaf08a51b4290fdfec6bf5d97f086b9a4944ea5d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=44",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.337758+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [
+        "NORN-2023-ОУР, PDF с. 49, блок 49.18"
+      ],
+      "response": "C000005",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q575f78e1baa4942ac4",
+        "Qc6d1d3d1ecec5f66f2",
+        "Qaacb3d33dc53bafa6c",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Q2eaf2dac1832defaba"
+      ],
+      "statement_sha256": "4345e6b0d414956c2c523b7de893990c808fbf36c6ae077b99bb44acdd43dcc0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=46",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.339085+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q575f78e1baa4942ac4",
+        "Qc6d1d3d1ecec5f66f2",
+        "Qaacb3d33dc53bafa6c",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Q2eaf2dac1832defaba"
+      ],
+      "statement_sha256": "6e9f2ee30e67a15fca021476797501113ba899213a83e073401eb6b518135610",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=62",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.340502+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 23,5, 1,3.",
+      "related": [
+        "NORN-2025-ОУР, PDF с. 73, блок 73.18",
+        "NORN-2023-ОУР, PDF с. 18, блок 18.39"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q0631396baf4afa2180",
+        "Qc6d1d3d1ecec5f66f2",
+        "Qcd3984dca36427af7c",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Q5d6db8e4ce502aedf5"
+      ],
+      "statement_sha256": "3240ace653a18f0cbf4ebf5e9e1b506525d9664ffc9e7f5118d20e521b6800fe",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=90",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.343486+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 6, 68,7, 31,3, 37,4.",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Qfbd13c3dc758708377",
+        "Qc6d1d3d1ecec5f66f2",
+        "Qcd3984dca36427af7c",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Q94f983ce0a6259906f"
+      ],
+      "statement_sha256": "2bd5506e264d0b82b56a0e9d9e19a2c9dfaaee8680f3aea7cd6025db733b7d27",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=90",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.347923+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 1,3, 23,5.",
+      "related": [
+        "NORN-2025-ОУР, PDF с. 73, блок 73.52",
+        "NORN-2025-ОУР, PDF с. 73, блок 73.50"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q0631396baf4afa2180",
+        "Qc6d1d3d1ecec5f66f2",
+        "Qcd3984dca36427af7c",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Q5d6db8e4ce502aedf5"
+      ],
+      "statement_sha256": "e69ccd3a19cc8bdf68aeb9a15746dc0a747dae47d3c4337207129a343b20dad4",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=93",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.350332+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Qf7e4d78887478a7418",
+        "Qc6d1d3d1ecec5f66f2",
+        "Qcd3984dca36427af7c",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Q0302bbea5681da6d11"
+      ],
+      "statement_sha256": "400e0148c98b24ee55e20e08f9fcacca22b27b3d6feebead7100836a3cca2454",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=94",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.352758+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «отходы».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q7c7ccee8d2b0cc6f45",
+        "Qcd3984dca36427af7c",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Qdc788e5cd8c332dfa6"
+      ],
+      "statement_sha256": "027c2feab534c67d955b0db521bd37b02f0f7bef4344675d1be80308b66278c8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=96",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.354839+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q26c852337521785cbb",
+        "Q3b5fdb458a37e3b055",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Q729fe352e98db77c17"
+      ],
+      "statement_sha256": "0a0a617e154c5699bbea0f19d60ba37310e3eba703bd8f22339c20ee7e404433",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=129",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.356981+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 259,7, 79,2, 1, 180,5.",
+      "related": [
+        "NORN-2025-ОУР, PDF с. 103, блок 103.81",
+        "NORN-2025-ОУР, PDF с. 103, блок 103.79"
+      ],
+      "response": "C000013",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q0631396baf4afa2180",
+        "Qc6d1d3d1ecec5f66f2",
+        "Qcd3984dca36427af7c",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Q5d6db8e4ce502aedf5"
+      ],
+      "statement_sha256": "51f4044108ac43d7de02215bb3c42849649affdef09257695c0ae49a120e97ae",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=160",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-014": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.360188+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q575f78e1baa4942ac4",
+        "Qc6d1d3d1ecec5f66f2",
+        "Qaacb3d33dc53bafa6c",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Q2eaf2dac1832defaba"
+      ],
+      "statement_sha256": "58b89d8ac00eba9195c0a5109affde5961eec5cafe192cc738b36eae100a6238",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=160",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-015": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.364344+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 1, 11, 13.",
+      "related": [
+        "NORN-2025-ОУР, PDF с. 83, блок 83.19",
+        "NORN-2023-ОУР, PDF с. 140, блок 140.57"
+      ],
+      "response": "C000015",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q0631396baf4afa2180",
+        "Qc6d1d3d1ecec5f66f2",
+        "Qcd3984dca36427af7c",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Q5d6db8e4ce502aedf5"
+      ],
+      "statement_sha256": "6295323e71c4d156ff246de27bbae20472db28515cdf86495fdb99d0da0fb270",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=180",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-ОУР-28fc92895ea054": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.366825+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000016",
+      "searches": [
+        "Qc6d1d3d1ecec5f66f2",
+        "Q658b0f4114680d32d5",
+        "R5ad013aaQ900212920b98c02ba1",
+        "R5ad013aaQ658b0f4114680d32d5",
+        "R5ad013aaQc6d1d3d1ecec5f66f2",
+        "R5ad013aaQaacb3d33dc53bafa6c",
+        "R5ad013aaQ8a2fbdfabbf2c84b25",
+        "R5ad013aaQ8693b33c69d352d4da",
+        "R5ad013aaQ9a83ef21be7c77b963"
+      ],
+      "statement_sha256": "52a0fc30b33a9a2ea5761653d9ec19d8a1d469c44fe08ec6aa5571e4805cb81f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=58",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-ОУР-3e37c3ce287b45": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.373327+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 90, 43.",
+      "related": [
+        "NORN-2025-ОУР, PDF с. 74, блок 74.246",
+        "NORN-2023-ОУР, PDF с. 115, блок 115.236"
+      ],
+      "response": "C000018",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Qfbd13c3dc758708377",
+        "Qc6d1d3d1ecec5f66f2",
+        "Qcd3984dca36427af7c",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Q94f983ce0a6259906f"
+      ],
+      "statement_sha256": "a4330f53e60740d2c289002e09de255c715470f262ec94d3acfd79194b190ecb",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=95",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2024-ОУР-d506affced6626": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.369804+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 99,1.",
+      "related": [],
+      "response": "C000017",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Q0631396baf4afa2180",
+        "Qc6d1d3d1ecec5f66f2",
+        "Qcd3984dca36427af7c",
+        "Q8a2fbdfabbf2c84b25",
+        "Q8693b33c69d352d4da",
+        "Q5d6db8e4ce502aedf5"
+      ],
+      "statement_sha256": "0801fffd6735187125734a9f4eebaa9ce8f217ab52f9e6d2a64b00cbca3624d8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2024-our.pdf#page=93",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2025-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.384058+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Qc6d1d3d1ecec5f66f2",
+        "Q6dc54f7bf9990d0589",
+        "R5ad013aaQ900212920b98c02ba1",
+        "R5ad013aaQc6d1d3d1ecec5f66f2",
+        "R5ad013aaQ6dc54f7bf9990d0589",
+        "R5ad013aaQf128751a6978f95c7d",
+        "R5ad013aaQ51777c3bd4323dd5a2",
+        "R5ad013aaQf9ca8843445981fe9b",
+        "R5ad013aaQ663d28e3b5cbccc3a3"
+      ],
+      "statement_sha256": "4bdcde84998b4ebdf7bfbd1705d8f240b3c4b5a866e61ba5f4bbd8fb90945d7e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2025-our.pdf#page=11",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2025-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.386001+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [
+        "NORN-2023-ОУР, PDF с. 54, блок 54.105",
+        "NORN-2024-ОУР, PDF с. 50, блок 50.165"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q7c60b2dbfcdcffa7d0",
+        "Q0955655ad45e6b0ccd",
+        "Qf9ca8843445981fe9b",
+        "Q51777c3bd4323dd5a2",
+        "Q105b384fa83c56193d"
+      ],
+      "statement_sha256": "eec231086381600a12855dcf45b9fadc3a7d5583974f7cbd636edbda85bc9e58",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2025-our.pdf#page=14",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2025-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.387830+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «коррупция».",
+      "related": [
+        "NORN-2023-ОУР, PDF с. 174, блок 174.16"
+      ],
+      "response": "C000003",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q086fa3efb045c586f0",
+        "Qf128751a6978f95c7d",
+        "Qf9ca8843445981fe9b",
+        "Q51777c3bd4323dd5a2",
+        "Q5beec488a670812f32"
+      ],
+      "statement_sha256": "2783a184960bf468bab006d503fd6d50ea62c82d9a6ce63f5eca458e4e21d332",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2025-our.pdf#page=36",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2025-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.389575+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q086fa3efb045c586f0",
+        "Qf128751a6978f95c7d",
+        "Qf9ca8843445981fe9b",
+        "Q51777c3bd4323dd5a2",
+        "Q5beec488a670812f32"
+      ],
+      "statement_sha256": "74802945aee1b38ac94a1716941262b21d0d32f8e8467e54139266aa299874bb",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2025-our.pdf#page=37",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2025-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.391155+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q7c60b2dbfcdcffa7d0",
+        "Q0955655ad45e6b0ccd",
+        "Qf9ca8843445981fe9b",
+        "Q51777c3bd4323dd5a2",
+        "Q105b384fa83c56193d"
+      ],
+      "statement_sha256": "9d98dbc049a968410c5e44d62682b93a8ace4c0e4aa5f6bb8ab877832b518688",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2025-our.pdf#page=41",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2025-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.394565+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «водопотребление».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Qc6d1d3d1ecec5f66f2",
+        "Qaa8a6ee15ce78128e1",
+        "Q39583cd92e216468fa",
+        "Qf9ca8843445981fe9b",
+        "Q51777c3bd4323dd5a2",
+        "Q96c787265a5fe8b762"
+      ],
+      "statement_sha256": "7e2ac8829c16451353fe6accc8146842b8cfe07e08b6f95b2d44412b7b9c67eb",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2025-our.pdf#page=74",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2025-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.396404+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «отходы».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q36bc485a5fe2a36987",
+        "Q39583cd92e216468fa",
+        "Qf9ca8843445981fe9b",
+        "Q51777c3bd4323dd5a2",
+        "Qff815f5ca2c4c7ca5a"
+      ],
+      "statement_sha256": "f863d308c73ac9872d9b7f47fbc558fc933eb62488060e778f637f18d0b3adb0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2025-our.pdf#page=75",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2025-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.398037+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "NORN-2024-ОУР, PDF с. 107, блок 107.154",
+        "NORN-2024-ОУР, PDF с. 107, блок 107.152"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Qc6d1d3d1ecec5f66f2",
+        "Q6dc54f7bf9990d0589",
+        "R5ad013aaQ900212920b98c02ba1",
+        "R5ad013aaQc6d1d3d1ecec5f66f2",
+        "R5ad013aaQ6dc54f7bf9990d0589",
+        "R5ad013aaQf128751a6978f95c7d",
+        "R5ad013aaQ51777c3bd4323dd5a2",
+        "R5ad013aaQf9ca8843445981fe9b",
+        "R5ad013aaQ663d28e3b5cbccc3a3"
+      ],
+      "statement_sha256": "1e5d398f956062affea8d803e3b3cc9cdbaab3a236008b25ea8701a09c775b0d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2025-our.pdf#page=84",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "NORN-2025-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:14.399785+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Q900212920b98c02ba1",
+        "Qc6d1d3d1ecec5f66f2",
+        "Q34850d3c769dac7880",
+        "Q39583cd92e216468fa",
+        "Qf9ca8843445981fe9b",
+        "Q51777c3bd4323dd5a2",
+        "Q1308162825d2a9e7f4"
+      ],
+      "statement_sha256": "34473da124c8088dd06b3d9df845004512920ea1ac8bd6afdda48ff98f33a0cd",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/NORN-2025-our.pdf#page=84",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    }
+  },
+  "key": "2ca447688810d4ab12cde802ab350514fea714e5920644192913f2085fcb2ee6",
+  "searches": {
+    "CQ2536f1a432c2041b8e": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "CQ2536f1a432c2041b8e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:30.840132+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "CQ26c211d10697c873d3": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "CQ26c211d10697c873d3",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:31.259483+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "CQ41547be271479943ca": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "CQ41547be271479943ca",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:31.504408+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2023",
+      "unavailable": []
+    },
+    "CQ497b92dac3737143fe": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=14741",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQ497b92dac3737143fe",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=14741",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель 2023 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:14:24.969734+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2023+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "CQ900212920b98c02ba1": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=14741",
+        "https://www.cbr.ru/press/event/?id=14089"
+      ],
+      "direction": "support",
+      "id": "CQ900212920b98c02ba1",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=14741",
+        "https://www.cbr.ru/press/event/?id=14089"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:14:25.086490+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C",
+      "unavailable": []
+    },
+    "CQc6d1d3d1ecec5f66f2": {
+      "direction": "support",
+      "id": "CQc6d1d3d1ecec5f66f2",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "норникель",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:14:29.486201+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C"
+    },
+    "CQc73314eb45e83f5e07": {
+      "candidates": [
+        "https://www.interfax.ru/russia/901529",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQc73314eb45e83f5e07",
+      "opened": [
+        "https://www.interfax.ru/russia/901529",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:31.731888+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q0302bbea5681da6d11": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q0302bbea5681da6d11",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель климат нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:53.185943+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q0631396baf4afa2180": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q0631396baf4afa2180",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2024 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:19.069550+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2024+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q086fa3efb045c586f0": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q086fa3efb045c586f0",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2025 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:26.660468+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2025+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q0955655ad45e6b0ccd": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q0955655ad45e6b0ccd",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель 2025 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:43.780600+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q105b384fa83c56193d": {
+      "candidates": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q105b384fa83c56193d",
+      "opened": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:53.731656+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q129ad6a0c03cb11ded": {
+      "candidates": [
+        "https://www.interfax.ru/business/996071",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q129ad6a0c03cb11ded",
+      "opened": [
+        "https://www.interfax.ru/business/996071",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:52.942010+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q12daa224f1105dd7cc": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q12daa224f1105dd7cc",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2023 климат",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:14.883883+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2023+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82",
+      "unavailable": []
+    },
+    "Q1308162825d2a9e7f4": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q1308162825d2a9e7f4",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:53.998575+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q2536f1a432c2041b8e": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q2536f1a432c2041b8e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:49.612355+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q26c211d10697c873d3": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q26c211d10697c873d3",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:51.112273+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Q26c852337521785cbb": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q26c852337521785cbb",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2024 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:25.069133+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2024+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q284d4a43f33b6e051a": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=6512",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q284d4a43f33b6e051a",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=6512",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:17.043815+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q2eaf2dac1832defaba": {
+      "candidates": [
+        "https://www.interfax.ru/business/996071",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q2eaf2dac1832defaba",
+      "opened": [
+        "https://www.interfax.ru/business/996071",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:52.967165+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q34850d3c769dac7880": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q34850d3c769dac7880",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2025 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:38.221269+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2025+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q36bc485a5fe2a36987": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q36bc485a5fe2a36987",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2025 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:29.813473+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2025+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q39583cd92e216468fa": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q39583cd92e216468fa",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель 2025 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:44.180921+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q3b5fdb458a37e3b055": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q3b5fdb458a37e3b055",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:43.356600+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q41547be271479943ca": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q41547be271479943ca",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:50.333409+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2023",
+      "unavailable": []
+    },
+    "Q497b92dac3737143fe": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=14741",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q497b92dac3737143fe",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=14741",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель 2023 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:14.933582+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2023+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q51777c3bd4323dd5a2": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q51777c3bd4323dd5a2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:51.505403+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    },
+    "Q5206adcbed63d9876e": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q5206adcbed63d9876e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:43.361036+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q56101c40d10df47b98": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q56101c40d10df47b98",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:43.364742+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q575f78e1baa4942ac4": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=14741",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q575f78e1baa4942ac4",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=14741",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель 2024 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:19.004091+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2024+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q5b95821b7d9663ca13": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=6512",
+        "https://www.cbr.ru/press/event/?id=5020"
+      ],
+      "direction": "support",
+      "id": "Q5b95821b7d9663ca13",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=6512",
+        "https://www.cbr.ru/press/event/?id=5020"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель 2024 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:17.438350+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2024+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q5beec488a670812f32": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q5beec488a670812f32",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:53.755953+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q5d6db8e4ce502aedf5": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q5d6db8e4ce502aedf5",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:52.923270+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q5f4071837abae01c9b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q5f4071837abae01c9b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2023 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:13.257599+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2023+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q60717b9fe02db9d7a9": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q60717b9fe02db9d7a9",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:17.498287+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q610daa51120263bcce": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q610daa51120263bcce",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:52.682325+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q658b0f4114680d32d5": {
+      "direction": "support",
+      "id": "Q658b0f4114680d32d5",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "норникель 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:33.117916+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0"
+    },
+    "Q663d28e3b5cbccc3a3": {
+      "candidates": [
+        "https://www.interfax.ru/business/1052077",
+        "https://www.interfax.ru/business/1052049"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q663d28e3b5cbccc3a3",
+      "opened": [
+        "https://www.interfax.ru/business/1052077",
+        "https://www.interfax.ru/business/1052049"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:53.680035+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q6bb1999f6178cf81f4": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q6bb1999f6178cf81f4",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:17.574389+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q6dc54f7bf9990d0589": {
+      "direction": "support",
+      "id": "Q6dc54f7bf9990d0589",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "норникель 2025 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:33.131469+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2025+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5"
+    },
+    "Q729fe352e98db77c17": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q729fe352e98db77c17",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:53.422150+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q796f85869a9df8cb12": {
+      "candidates": [
+        "https://www.interfax.ru/business/906821",
+        "https://www.interfax.ru/business/903955"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q796f85869a9df8cb12",
+      "opened": [
+        "https://www.interfax.ru/business/906821",
+        "https://www.interfax.ru/business/903955"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:52.675902+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q7c60b2dbfcdcffa7d0": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q7c60b2dbfcdcffa7d0",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2025 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:26.600393+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2025+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q7c7ccee8d2b0cc6f45": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=14741",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q7c7ccee8d2b0cc6f45",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=14741",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель 2024 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:25.251083+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2024+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q8693b33c69d352d4da": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q8693b33c69d352d4da",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:51.410678+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Q8a2fbdfabbf2c84b25": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/svetlana_radionova_vysoko_otsenila_rol_biznesa_v_realizatsii_federalnogo_proekta_chistyy_vozdukh/",
+        "https://rpn.gov.ru/press/news/69/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q8a2fbdfabbf2c84b25",
+      "opened": [
+        "https://rpn.gov.ru/press/news/svetlana_radionova_vysoko_otsenila_rol_biznesa_v_realizatsii_federalnogo_proekta_chistyy_vozdukh/",
+        "https://rpn.gov.ru/press/news/69/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:50.115326+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2024",
+      "unavailable": []
+    },
+    "Q900212920b98c02ba1": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=14741",
+        "https://www.cbr.ru/press/event/?id=14089"
+      ],
+      "direction": "support",
+      "id": "Q900212920b98c02ba1",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=14741",
+        "https://www.cbr.ru/press/event/?id=14089"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:06:13.802106+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C",
+      "unavailable": []
+    },
+    "Q90788b2c89e041e5b0": {
+      "candidates": [
+        "https://www.interfax.ru/russia/885234",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q90788b2c89e041e5b0",
+      "opened": [
+        "https://www.interfax.ru/russia/885234",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:52.400537+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q94f983ce0a6259906f": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q94f983ce0a6259906f",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:53.528195+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q96c787265a5fe8b762": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q96c787265a5fe8b762",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:54.273853+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q9a83ef21be7c77b963": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q9a83ef21be7c77b963",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:53.464598+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qaa8a6ee15ce78128e1": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qaa8a6ee15ce78128e1",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2025 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:28.256258+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2025+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qaacb3d33dc53bafa6c": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qaacb3d33dc53bafa6c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:49.343973+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qb4ff146661a6463b76": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qb4ff146661a6463b76",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2023 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:13.418335+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2023+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qc6d1d3d1ecec5f66f2": {
+      "direction": "support",
+      "id": "Qc6d1d3d1ecec5f66f2",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "норникель",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:06:23.259718+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C"
+    },
+    "Qc73314eb45e83f5e07": {
+      "candidates": [
+        "https://www.interfax.ru/russia/901529",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc73314eb45e83f5e07",
+      "opened": [
+        "https://www.interfax.ru/russia/901529",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:52.434011+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qca904f32c91f7362c6": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=14741",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qca904f32c91f7362c6",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=14741",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:14.692372+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Qcbb6ccff0992395dce": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qcbb6ccff0992395dce",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:52.407157+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qcd3984dca36427af7c": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qcd3984dca36427af7c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:43.950361+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qdc788e5cd8c332dfa6": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qdc788e5cd8c332dfa6",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:54.260296+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qe16c7489f9fc09d58f": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe16c7489f9fc09d58f",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:52.698419+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qee082c721cba74f904": {
+      "candidates": [
+        "https://www.interfax.ru/business/903955",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qee082c721cba74f904",
+      "opened": [
+        "https://www.interfax.ru/business/903955",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель климат нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:53.232837+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qef2d1f23c4469fdd33": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qef2d1f23c4469fdd33",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:54.257826+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qf128751a6978f95c7d": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qf128751a6978f95c7d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель 2025 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:43.982009+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qf7e4d78887478a7418": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qf7e4d78887478a7418",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2024 климат",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:19.114110+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2024+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82",
+      "unavailable": []
+    },
+    "Qf9ca8843445981fe9b": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/svetlana_radionova_provela_soveshchanie_po_ispolneniyu_predpisaniy_vydannykh_rosprirodnadzorom_predp/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qf9ca8843445981fe9b",
+      "opened": [
+        "https://rpn.gov.ru/press/news/svetlana_radionova_provela_soveshchanie_po_ispolneniyu_predpisaniy_vydannykh_rosprirodnadzorom_predp/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:50.282646+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2025",
+      "unavailable": []
+    },
+    "Qfbd13c3dc758708377": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qfbd13c3dc758708377",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2024 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:19.129654+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2024+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qff815f5ca2c4c7ca5a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qff815f5ca2c4c7ca5a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:53.993274+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "R5ad013aaQ51777c3bd4323dd5a2": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "R5ad013aaQ51777c3bd4323dd5a2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:37.445364+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    },
+    "R5ad013aaQ658b0f4114680d32d5": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "R5ad013aaQ658b0f4114680d32d5",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:10:32.788807+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "R5ad013aaQ663d28e3b5cbccc3a3": {
+      "candidates": [
+        "https://www.interfax.ru/business/1052077",
+        "https://www.interfax.ru/business/1052049"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "R5ad013aaQ663d28e3b5cbccc3a3",
+      "opened": [
+        "https://www.interfax.ru/business/1052077",
+        "https://www.interfax.ru/business/1052049"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:39.061217+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "R5ad013aaQ6dc54f7bf9990d0589": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=6512",
+        "https://www.cbr.ru/press/event/?id=5044"
+      ],
+      "direction": "support",
+      "id": "R5ad013aaQ6dc54f7bf9990d0589",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=6512",
+        "https://www.cbr.ru/press/event/?id=5044"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель 2025 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:10:35.050456+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2025+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "R5ad013aaQ8693b33c69d352d4da": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "R5ad013aaQ8693b33c69d352d4da",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:36.996000+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "R5ad013aaQ8a2fbdfabbf2c84b25": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/svetlana_radionova_vysoko_otsenila_rol_biznesa_v_realizatsii_federalnogo_proekta_chistyy_vozdukh/",
+        "https://rpn.gov.ru/press/news/69/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "R5ad013aaQ8a2fbdfabbf2c84b25",
+      "opened": [
+        "https://rpn.gov.ru/press/news/svetlana_radionova_vysoko_otsenila_rol_biznesa_v_realizatsii_federalnogo_proekta_chistyy_vozdukh/",
+        "https://rpn.gov.ru/press/news/69/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:36.934365+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2024",
+      "unavailable": []
+    },
+    "R5ad013aaQ900212920b98c02ba1": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=14741",
+        "https://www.cbr.ru/press/event/?id=14089"
+      ],
+      "direction": "support",
+      "id": "R5ad013aaQ900212920b98c02ba1",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=14741",
+        "https://www.cbr.ru/press/event/?id=14089"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "норникель",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:10:30.188444+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C",
+      "unavailable": []
+    },
+    "R5ad013aaQ9a83ef21be7c77b963": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "R5ad013aaQ9a83ef21be7c77b963",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:39.971999+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "R5ad013aaQaacb3d33dc53bafa6c": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "R5ad013aaQaacb3d33dc53bafa6c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:36.439743+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "R5ad013aaQc6d1d3d1ecec5f66f2": {
+      "direction": "support",
+      "id": "R5ad013aaQc6d1d3d1ecec5f66f2",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "норникель",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:10:33.724556+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C"
+    },
+    "R5ad013aaQf128751a6978f95c7d": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "R5ad013aaQf128751a6978f95c7d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "норникель 2025 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:36.457771+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "R5ad013aaQf9ca8843445981fe9b": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/svetlana_radionova_provela_soveshchanie_po_ispolneniyu_predpisaniy_vydannykh_rosprirodnadzorom_predp/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "R5ad013aaQf9ca8843445981fe9b",
+      "opened": [
+        "https://rpn.gov.ru/press/news/svetlana_radionova_provela_soveshchanie_po_ispolneniyu_predpisaniy_vydannykh_rosprirodnadzorom_predp/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "норникель 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:37.723599+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BD%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%D0%B5%D0%BB%D1%8C+2025",
+      "unavailable": []
+    }
+  }
+}

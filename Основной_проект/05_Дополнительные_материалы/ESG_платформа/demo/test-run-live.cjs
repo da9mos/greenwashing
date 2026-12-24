@@ -87,7 +87,16 @@ async function verify(engine,width,height){
        assert(text.includes(Number.isFinite(value)?value.toFixed(3).replace('.',','):'Индекс не рассчитан'))
        assert.equal(await $('.runItems article').count(),summary.items.length)
        const counts=await $('.runColumns section:first-child dd').evaluateAll(els=>els.map(e=>+e.firstChild.nodeValue))
-       assert.deepEqual(counts,[summary.confirmed,summary.conflicts,summary.declarations,summary.open])
+       assert.deepEqual(counts.slice(0,3),[summary.confirmed,summary.conflicts,summary.declarations])
+       assert.equal(counts.slice(3).reduce((a,b)=>a+b,0),summary.open)
+       assert.equal(counts.reduce((a,b)=>a+b,0),summary.claims)
+       if(summary.confirmed_tables){
+         assert(text.includes('Независимого подтверждения'))
+         assert(await $('.runItems a').filter({hasText:'Источник проверки'}).count()>0)
+         await $('.runItems details summary').first().click()
+         await capture('evidence')
+         await $('.runItems details summary').first().click()
+       }
        const complete=await $('#runReport').textContent()
        for(const warning of latest.warnings||[])assert(complete.includes(warning))
        if(Number.isFinite(latest.elapsed))assert(text.includes('Время проверки'))

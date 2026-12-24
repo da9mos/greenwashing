@@ -27,10 +27,10 @@ http.createServer((req,res)=>{
    if(req.method==='HEAD')return res.end()
    return fs.createReadStream(file,{start,end}).pipe(res)
  }
- if(!/^(sw\.js|(?:index|claims|chat)\.html|(?:report|marks|library|guide)-[a-f0-9]{12}\.js|(?:art|covers)\/[\w-]+\.webp)$/.test(name)||!fs.existsSync(path.join(root,name)))return reject()
+ if(!/^((?:journal-[A-Z]{4}|lines)-[a-f0-9]{12}\.json|sw\.js|(?:index|claims|chat)\.html|(?:report|marks|library|guide)-[a-f0-9]{12}\.js|(?:art|covers)\/[\w-]+\.webp)$/.test(name)||!fs.existsSync(path.join(root,name)))return reject()
  const bytes=fs.readFileSync(path.join(root,name))
  const gzip=!name.endsWith('.webp')&&/\bgzip\b/.test(req.headers['accept-encoding']||'')
  const data=gzip?gzipSync(bytes):bytes
- res.writeHead(200,{'Content-Type':({html:'text/html; charset=utf-8',js:'application/javascript; charset=utf-8',webp:'image/webp'}[name.split('.').pop()]),'Content-Encoding':gzip?'gzip':'identity','Content-Length':data.length,'Cache-Control':'no-cache','Vary':'Accept-Encoding'})
+ res.writeHead(200,{'Content-Type':({json:'application/json; charset=utf-8',html:'text/html; charset=utf-8',js:'application/javascript; charset=utf-8',webp:'image/webp'}[name.split('.').pop()]),'Content-Encoding':gzip?'gzip':'identity','Content-Length':data.length,'Cache-Control':'no-cache','Vary':'Accept-Encoding'})
  res.end(data)
 }).listen(Number(process.env.ESG_PREVIEW_PORT||19686),'127.0.0.1',()=>console.log('Preview on 127.0.0.1'))

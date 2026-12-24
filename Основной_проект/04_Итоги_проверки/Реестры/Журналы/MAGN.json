@@ -1,0 +1,2730 @@
+{
+  "claims": {
+    "MAGN-2023-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.184805+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Q94b61f6b82731d3687",
+        "Qabdb167fc40c9286be",
+        "Qb6498309c00bf65465",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Qf2f5443c9ddbe9dd20"
+      ],
+      "statement_sha256": "aa5b86e33b8b15d670853144edfd1a86234c3f12f69d09a834a4bae1084bbd83",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=46",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.187144+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «климат».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Q78300b50a4c4a6a0ba",
+        "Qabdb167fc40c9286be",
+        "Qb95eed2a725a429ced",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Qc3e05fd77f5c5b78f4"
+      ],
+      "statement_sha256": "5893d3fb9c618e054af07bb88264ea7d05b2c35c734a0b8f9920f94b8d1fd244",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=57",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.189981+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «выбросы».",
+      "related": [
+        "MAGN-2024-ИО, PDF с. 96, блок 96.56"
+      ],
+      "response": "C000003",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qd54c5c58375ba24b89",
+        "Qabdb167fc40c9286be",
+        "Qb95eed2a725a429ced",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Qa1a99bf737b29dbcc0"
+      ],
+      "statement_sha256": "abc485a6838dca3cf686b2e510a03dabab51c2d07bfb3bdb996189c53b1cbce8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=60",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.192341+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 14001.",
+      "related": [
+        "MAGN-2024-ИО, PDF с. 95, блок 95.56"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qda1c04a409023f99cd",
+        "Qb95eed2a725a429ced",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Q73a82fc1de192f7603"
+      ],
+      "statement_sha256": "dc44fad88cffdfa5bc1334b8e1297e2efb925c840ee80458e9fd44e00fd77c0c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=70",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.194285+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 14001.",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qfd801160155a5c7e1f",
+        "Qb6498309c00bf65465",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Q511cecc340415da2d9"
+      ],
+      "statement_sha256": "db7ec67772e1c83279c7809f38d90c6c5fb951ee315971e41f0cb9b28e9f1571",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=73",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.197662+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «выбросы».",
+      "related": [
+        "MAGN-2025-ИО, PDF с. 146, блок 146.61",
+        "MAGN-2024-ИО, PDF с. 130, блок 130.34"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qd54c5c58375ba24b89",
+        "Qabdb167fc40c9286be",
+        "Qb95eed2a725a429ced",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Qa1a99bf737b29dbcc0"
+      ],
+      "statement_sha256": "ceac61da507a278b3628f97997ac3c1d5eeb18ef287f5c965f3ef59ed81bbeab",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=77",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.200413+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «водопотребление».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q2a1334166c02c22ec2",
+        "Qb95eed2a725a429ced",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Q2df61d497de3c35ff2"
+      ],
+      "statement_sha256": "1556b8bd1d341520a1cad8cc4b39e83d0ef9b46010828cecbb167eda76663a84",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=79",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.204077+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "MAGN-2025-ИО, PDF с. 153, блок 153.12",
+        "MAGN-2024-ИО, PDF с. 135, блок 135.15"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q5d9e4f3f85bda40c6f",
+        "Q905b1e5bfc42fbaf67",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Q3d447ea3c59cc8f4b5"
+      ],
+      "statement_sha256": "6398a732d14db2af3c4c45785272ca27d35f4568fef3b7fc93fec462e60eb862",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=97",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.206327+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q1195039af26d6d65ae",
+        "Q905b1e5bfc42fbaf67",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Q1dbe33dcc3ce7ae0eb"
+      ],
+      "statement_sha256": "e602862235c9ff00cfe28964d8ed7555ae3173a2826a515ffa5e86db2bdc52cb",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=113",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.210777+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [
+        "MAGN-2025-ИО, PDF с. 235, блок 235.3"
+      ],
+      "response": "C000010",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q7a4bc1775adeaa5bab",
+        "Qb6498309c00bf65465",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Qa23de5864fde184614"
+      ],
+      "statement_sha256": "b6f913cd53a9b93452a107605a0718a585b0136427475b0fcd9c71af52e20f17",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=147",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.216095+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [
+        "MAGN-2024-ИО, PDF с. 200, блок 200.13",
+        "MAGN-2024-ИО, PDF с. 200, блок 200.11"
+      ],
+      "response": "C000011",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q7a4bc1775adeaa5bab",
+        "Qb6498309c00bf65465",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Qa23de5864fde184614"
+      ],
+      "statement_sha256": "6fe8da48cb820c4a18a2deeeaa086071a39917fc3206b23ef994719cce300414",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=148",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.225074+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 413, 309.",
+      "related": [
+        "MAGN-2024-ИО, PDF с. 216, блок 216.65"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q994a2b57718e1ea68f",
+        "Qb6498309c00bf65465",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Q5f0cc5aeecbe3f9d30"
+      ],
+      "statement_sha256": "9498bdfb9c2f699f6f5549fcbb6644338215c1825a7625d3bb628003772da156",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=160",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.233179+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 20, 40,4.",
+      "related": [
+        "MAGN-2025-ИО, PDF с. 112, блок 112.89",
+        "MAGN-2025-ИО, PDF с. 112, блок 112.84"
+      ],
+      "response": "C000013",
+      "searches": [
+        "CQd54c5c58375ba24b89",
+        "CQabdb167fc40c9286be",
+        "CQcdbb9a3fb123b8ad58",
+        "CQb95eed2a725a429ced",
+        "CQ544f0183de1c0aac61",
+        "CQ8cd1b547d25bf55879",
+        "CQa1a99bf737b29dbcc0"
+      ],
+      "statement_sha256": "1b3ab31a182caed1d192940c41ec37235ac0daba370b5c7c621a9d9132c3f794",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=71",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "Сокращение выбросов загрязняющих веществ не менее чем на 20% (или на 40,4 тыс. тонн) Сокращение выбр",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "MAGN-2023-ИО, с. 71",
+        "pdf": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=71"
+      }
+    },
+    "MAGN-2023-014": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.239592+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 37,5, 46,4.",
+      "related": [
+        "MAGN-2025-ИО, PDF с. 105, блок 105.55",
+        "MAGN-2025-ИО, PDF с. 112, блок 112.36"
+      ],
+      "response": "C000014",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q2a1334166c02c22ec2",
+        "Qb95eed2a725a429ced",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Q2df61d497de3c35ff2"
+      ],
+      "statement_sha256": "e33f95064fddd68581258239af1aa691a8998c15e6301e2a7916b1f5d3c6cb18",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=71",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-015": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.244632+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 10, 90.",
+      "related": [
+        "MAGN-2025-ИО, PDF с. 112, блок 112.89",
+        "MAGN-2025-ИО, PDF с. 112, блок 112.84"
+      ],
+      "response": "C000015",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qd54c5c58375ba24b89",
+        "Qabdb167fc40c9286be",
+        "Qb95eed2a725a429ced",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Qa1a99bf737b29dbcc0"
+      ],
+      "statement_sha256": "9d89703d33099697551e80fcc83d86c79095c415178c67f4c20f900c2dcb109a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=71",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-ИО-3692cdf247899c": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.253228+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 6,8.",
+      "related": [
+        "MAGN-2025-ИО, PDF с. 88, блок 88.17",
+        "MAGN-2024-ИО, PDF с. 84, блок 84.31"
+      ],
+      "response": "C000016",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qd54c5c58375ba24b89",
+        "Qabdb167fc40c9286be",
+        "Qb95eed2a725a429ced",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Qa1a99bf737b29dbcc0"
+      ],
+      "statement_sha256": "09e9e48ebbac524f3642411d25f5112c64fbf0832714837154f541728e1f0c48",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=60",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-ИО-481548f0112db9": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.265975+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [
+        "MAGN-2024-ИО, PDF с. 142, блок 142.61",
+        "MAGN-2024-ИО, PDF с. 142, блок 142.58"
+      ],
+      "response": "C000018",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qb45e74c9947eaa313d",
+        "Q905b1e5bfc42fbaf67",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Q05b9de39968912d4eb"
+      ],
+      "statement_sha256": "580e6c7469f4d9ce8707ba52fe007f6950ebeac21cba40c8b721cfc524fc3edf",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=105",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-ИО-59760790f34dee": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.272655+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000019",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q5d9e4f3f85bda40c6f",
+        "Q905b1e5bfc42fbaf67",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Q3d447ea3c59cc8f4b5"
+      ],
+      "statement_sha256": "770f802946e0d13059b298372fcae33203832bc11ffa89588377d965a0f6a966",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=116",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2023-ИО-c988b725f6bad7": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.259733+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "MAGN-2024-ИО, PDF с. 95, блок 95.106"
+      ],
+      "response": "C000017",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qb5b825f01e026b92f7",
+        "Qb95eed2a725a429ced",
+        "Q544f0183de1c0aac61",
+        "Q8cd1b547d25bf55879",
+        "Q9e391a2b107801388b"
+      ],
+      "statement_sha256": "72e847e34f278a1169a4c774fcfb6bbdcb053c38d2f2cd8a7e8c60f445e72e5d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2023-io.pdf#page=69",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.291446+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "MAGN-2025-ИО, PDF с. 231, блок 231.22",
+        "MAGN-2025-ИО, PDF с. 39, блок 39.23"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q6de4d0964df1d39e74",
+        "Q560b81abc19e3fec49",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Q994446f5637fafe2f6"
+      ],
+      "statement_sha256": "48a8bd57bf0c4299b6fa360f64e78a2ea966fef47c6a264816c39dfed79fa195",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=52",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.293253+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 0,45.",
+      "related": [
+        "MAGN-2025-ИО, PDF с. 151, блок 151.3",
+        "MAGN-2025-ИО, PDF с. 34, блок 34.6"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qe86ff366d85fd04a76",
+        "Qbd8c7cae02f5ab4239",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Q8db37f8ffada0b1cfb"
+      ],
+      "statement_sha256": "0e8722a3cdbaef2e2b94124aef95646be16b08f23eb65cba9dbe75e0af39572b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=52",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.297144+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «выбросы».",
+      "related": [
+        "MAGN-2025-ИО, PDF с. 89, блок 89.10",
+        "MAGN-2025-ИО, PDF с. 87, блок 87.30"
+      ],
+      "response": "C000003",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qa1bbd346c58a4abaa8",
+        "Q832fd6d67afe0f1232",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Qef77ccf266a7d3f1de"
+      ],
+      "statement_sha256": "d9127ffc0d0a89a8b2ad75d9da379d600a4b1869cf076cf7bc06333e2f809c05",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=83",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.299569+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "MAGN-2025-ИО, PDF с. 104, блок 104.5",
+        "MAGN-2023-ИО, PDF с. 73, блок 73.35"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qe698457fbde5f85ee5",
+        "Q832fd6d67afe0f1232",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Q0bc262a08594916d35"
+      ],
+      "statement_sha256": "a99660c952f2d6887709292d79e1d557857ee3cf7fd40bbac8f03a07f86075d3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=97",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.305474+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 14001, 20, 60.",
+      "related": [
+        "MAGN-2023-ИО, PDF с. 70, блок 70.59"
+      ],
+      "response": "C000005",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q66c41dd5d93b6386e0",
+        "Q832fd6d67afe0f1232",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Q33baf26e989d42a023"
+      ],
+      "statement_sha256": "b1e9d03dcbc8de17af3290d602c16d40d77e878954a1922e1e8a69f3683b7bf5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=97",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.309827+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qe698457fbde5f85ee5",
+        "Q832fd6d67afe0f1232",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Q0bc262a08594916d35"
+      ],
+      "statement_sha256": "d79e99566c38d6f3fb36637cac93e072bcc4e50ff73f908fcda4d6cc5a0da93e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=104",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.312487+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "MAGN-2025-ИО, PDF с. 110, блок 110.11",
+        "MAGN-2023-ИО, PDF с. 95, блок 95.66"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qe698457fbde5f85ee5",
+        "Q832fd6d67afe0f1232",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Q0bc262a08594916d35"
+      ],
+      "statement_sha256": "55da47cf480f0fe2ed441b27bea94945fe99e4341ca153fdcf5d599de30f139e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=107",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.315899+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qe86ff366d85fd04a76",
+        "Qbd8c7cae02f5ab4239",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Q8db37f8ffada0b1cfb"
+      ],
+      "statement_sha256": "b9741eb8604a819cfa4c0d3653d631288f9541b2cf7dc7652a0af861e469cf04",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=139",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.319582+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «образование».",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qbcfa1838b7714de370",
+        "Qbd8c7cae02f5ab4239",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Q5cf60a2ba9232fef41"
+      ],
+      "statement_sha256": "30727813afab49129ad73e9ecfbc3fef4f871c67a5a7b44683df7ac47c14dd1d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=140",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.323623+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [
+        "MAGN-2025-ИО, PDF с. 235, блок 235.3"
+      ],
+      "response": "C000010",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qe7e5a9eb40c945fa72",
+        "Q560b81abc19e3fec49",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Q6c4c46293f45588c57"
+      ],
+      "statement_sha256": "b6f913cd53a9b93452a107605a0718a585b0136427475b0fcd9c71af52e20f17",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=198",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.327552+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qe7e5a9eb40c945fa72",
+        "Q560b81abc19e3fec49",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Q6c4c46293f45588c57"
+      ],
+      "statement_sha256": "c489f98bfc11e11b59b7ea6dba3c60e473c04daa6dd4dd82a473e7d4d5095533",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=200",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-ИО-1df9cb8e417a29": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.354331+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 33, 4,6.",
+      "related": [
+        "MAGN-2025-ИО, PDF с. 132, блок 132.13",
+        "MAGN-2025-ИО, PDF с. 97, блок 97.187"
+      ],
+      "response": "C000013",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q66c41dd5d93b6386e0",
+        "Q832fd6d67afe0f1232",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Q33baf26e989d42a023"
+      ],
+      "statement_sha256": "f24634138b4279bb04f301a1c5cde17eea3eb75a7cb0dbb09923c2396428fa13",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=120",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-ИО-746266e9563a68": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.361846+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 13, 1.",
+      "related": [
+        "MAGN-2025-ИО, PDF с. 329, блок 329.44",
+        "MAGN-2025-ИО, PDF с. 304, блок 304.21"
+      ],
+      "response": "C000014",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q66c41dd5d93b6386e0",
+        "Q832fd6d67afe0f1232",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Q33baf26e989d42a023"
+      ],
+      "statement_sha256": "84c28f5231c3b6e37bcfe8ff2a51a9029004988b26301f043cb9f38328f9a703",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=120",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-ИО-8a2faf3486d763": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.378110+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000016",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q25d2806ef37e8d70af",
+        "Qbd8c7cae02f5ab4239",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Qa9f51e54dbd359a952"
+      ],
+      "statement_sha256": "732948eab1de5da55f8ec6455f0a9b1a63a29042d58afa204989b4ce65271c93",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=142",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-ИО-c20c108526abce": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.370739+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 14.",
+      "related": [
+        "MAGN-2025-ИО, PDF с. 97, блок 97.187"
+      ],
+      "response": "C000015",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q66c41dd5d93b6386e0",
+        "Q832fd6d67afe0f1232",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Q33baf26e989d42a023"
+      ],
+      "statement_sha256": "643057d1e9567bf8984199146ce24eca4f7a50342cdec3579542d95d2c065a97",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=120",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-ИО-c858a868aa9600": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.342745+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q25d2806ef37e8d70af",
+        "Qbd8c7cae02f5ab4239",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Qa9f51e54dbd359a952"
+      ],
+      "statement_sha256": "cfac26c01f09d010fce1fba5f964a6d1b363500109140a98ceb9c0530a733c9e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=18",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2024-ИО-eda7b55c3ee9a9": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.385569+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000017",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q6de4d0964df1d39e74",
+        "Q560b81abc19e3fec49",
+        "Q311c86219b64d0cf0d",
+        "Q7b59a2e2fdf2e03f94",
+        "Q994446f5637fafe2f6"
+      ],
+      "statement_sha256": "0357e392882af605db49f4c9e91aa96f9eeedfaf6de66ebea77a7ba505d0b6bf",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=162",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2025-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.420646+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "MAGN-2023-ИО, PDF с. 42, блок 42.7",
+        "MAGN-2023-ИО, PDF с. 41, блок 41.7"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qa3cf8dd505344d9995",
+        "Q6a33d6cc567f9ad805",
+        "Q0c746d2fadc6f8da7a",
+        "Q6fef4e86d9ad598feb",
+        "Q1519b8532c5c987980"
+      ],
+      "statement_sha256": "a932f9641df0d28818f67e9228d61047a5274ac9d441b3f4a7901cb676b1fce2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=44",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2025-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.424665+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 494.",
+      "related": [
+        "MAGN-2023-ИО, PDF с. 48, блок 48.62",
+        "MAGN-2023-ИО, PDF с. 164, блок 164.98"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qc76f32c24fa70b6cf8",
+        "Q591126b1ab36b1f84e",
+        "Q0c746d2fadc6f8da7a",
+        "Q6fef4e86d9ad598feb",
+        "Q90593cf644f877d809"
+      ],
+      "statement_sha256": "ccdc25365a0a02cebc3e2c76fcbc179088a3cef63c853f0ba5bc6a91abf945b6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=63",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2025-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.427155+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qd803e3cebdff11d452",
+        "Q591126b1ab36b1f84e",
+        "Q0c746d2fadc6f8da7a",
+        "Q6fef4e86d9ad598feb",
+        "Q554db97908c1a7ee31"
+      ],
+      "statement_sha256": "5c0227d8988c702a53e48a6efc41c7eb83c3a063ed8ec7eaa84b5f6241eef3ac",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=84",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2025-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.429755+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qd803e3cebdff11d452",
+        "Q591126b1ab36b1f84e",
+        "Q0c746d2fadc6f8da7a",
+        "Q6fef4e86d9ad598feb",
+        "Q554db97908c1a7ee31"
+      ],
+      "statement_sha256": "b64b58ba79442d4c904db954c713f18ce05d054ebac03af39cccab9fb253dd80",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=85",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2025-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.432692+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qd803e3cebdff11d452",
+        "Q591126b1ab36b1f84e",
+        "Q0c746d2fadc6f8da7a",
+        "Q6fef4e86d9ad598feb",
+        "Q554db97908c1a7ee31"
+      ],
+      "statement_sha256": "4eae368e6cdd62f09906398fc48c0257cdaf19c7119079c19e8946e9c30ac978",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=110",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2025-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.435098+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «водопотребление».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qd3603efc9bd2304600",
+        "Q591126b1ab36b1f84e",
+        "Q0c746d2fadc6f8da7a",
+        "Q6fef4e86d9ad598feb",
+        "Qb4e7f621d460ee5b20"
+      ],
+      "statement_sha256": "41ef1397589ea7870ac2e438f64e8436177b23fe0af53744dc102089909c01d1",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=128",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2025-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.437972+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "MAGN-2024-ИО, PDF с. 125, блок 125.4",
+        "MAGN-2024-ИО, PDF с. 127, блок 127.6"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q1503a9f6d0d43a8a20",
+        "Q591126b1ab36b1f84e",
+        "Q0c746d2fadc6f8da7a",
+        "Q6fef4e86d9ad598feb",
+        "Qd3c2ab9442a7d4fa17"
+      ],
+      "statement_sha256": "787e5b12547c3889bfb612b0856df2b6a2135b69daa9c0e04b1188c57a4be672",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=140",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2025-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.443276+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 100.",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q1dc72813326456a1a7",
+        "Qee68014fcc938d4bc6",
+        "Q0c746d2fadc6f8da7a",
+        "Q6fef4e86d9ad598feb",
+        "Q70fb0f62acac23ebf2"
+      ],
+      "statement_sha256": "85d0a97a4458431f334a2ad9f1464b958ae3daac1616b2284786712f76c593a3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=153",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2025-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.446534+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "MAGN-2024-ИО, PDF с. 144, блок 144.7"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q9d6624e81f4aa16f95",
+        "Qee68014fcc938d4bc6",
+        "Q0c746d2fadc6f8da7a",
+        "Q6fef4e86d9ad598feb",
+        "Qe83c5ecf74e57d94fe"
+      ],
+      "statement_sha256": "ff48601a273051be31359f7eed902ce2395ae2f1d6c73a8e188d2f9251f26492",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=164",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2025-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.448918+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 605, 5.",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q1dc72813326456a1a7",
+        "Qee68014fcc938d4bc6",
+        "Q0c746d2fadc6f8da7a",
+        "Q6fef4e86d9ad598feb",
+        "Q70fb0f62acac23ebf2"
+      ],
+      "statement_sha256": "583ce43e1ab10c6e7f7885535410c042895eb819a0273aa18d49d3aa74550e73",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=172",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2025-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.451438+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 30, 130, 1,6, 16.",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q1dc72813326456a1a7",
+        "Qee68014fcc938d4bc6",
+        "Q0c746d2fadc6f8da7a",
+        "Q6fef4e86d9ad598feb",
+        "Q70fb0f62acac23ebf2"
+      ],
+      "statement_sha256": "ba94c0c4d1f4eb13fac52f44498c554b14919a3e357ff80375ec3cd624430030",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=182",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2025-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.458019+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "MAGN-2024-ИО, PDF с. 200, блок 200.13",
+        "MAGN-2024-ИО, PDF с. 96, блок 96.79"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qa3cf8dd505344d9995",
+        "Q6a33d6cc567f9ad805",
+        "Q0c746d2fadc6f8da7a",
+        "Q6fef4e86d9ad598feb",
+        "Q1519b8532c5c987980"
+      ],
+      "statement_sha256": "087a6535e68ae474bac5165bff3aabec49ede6224776bd3f02c4ad07623c31b9",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=237",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2025-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.463375+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 2, 26.",
+      "related": [],
+      "response": "C000013",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q46fa7e12977820ba3d",
+        "Q6a33d6cc567f9ad805",
+        "Q0c746d2fadc6f8da7a",
+        "Q6fef4e86d9ad598feb",
+        "Qc71c70c39ecdece5e4"
+      ],
+      "statement_sha256": "550aa26b1b67dea957cc2882c16a5412cac9c49ac52bc0809a1ccd011145eb4e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=252",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2025-ИО-9ca8713147ec98": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.468757+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 8, 133 509.",
+      "related": [
+        "MAGN-2024-ИО, PDF с. 108, блок 108.5",
+        "MAGN-2024-ИО, PDF с. 234, блок 234.42"
+      ],
+      "response": "C000014",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Qd803e3cebdff11d452",
+        "Q591126b1ab36b1f84e",
+        "Q0c746d2fadc6f8da7a",
+        "Q6fef4e86d9ad598feb",
+        "Q554db97908c1a7ee31"
+      ],
+      "statement_sha256": "25abb43372fa2d558d095c259f49dac4a70b64b48dbeff8f04e7333ef83e2240",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=117",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2025-ИО-ace54522fdb86d": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.476643+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 16 849, 5.",
+      "related": [
+        "MAGN-2024-ИО, PDF с. 120, блок 120.10",
+        "MAGN-2024-ИО, PDF с. 120, блок 120.37"
+      ],
+      "response": "C000015",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q1503a9f6d0d43a8a20",
+        "Q591126b1ab36b1f84e",
+        "Q0c746d2fadc6f8da7a",
+        "Q6fef4e86d9ad598feb",
+        "Qd3c2ab9442a7d4fa17"
+      ],
+      "statement_sha256": "ccd956751bf675589347d24a32a0d65784a968a311afa572b98423c268893cd1",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=124",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MAGN-2025-ИО-c3d65c483c3a8a": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:09.485094+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 1,8, 7,8.",
+      "related": [
+        "MAGN-2024-ИО, PDF с. 147, блок 147.94",
+        "MAGN-2024-ИО, PDF с. 147, блок 147.43"
+      ],
+      "response": "C000016",
+      "searches": [
+        "Qcdbb9a3fb123b8ad58",
+        "Qabdb167fc40c9286be",
+        "Q9d6624e81f4aa16f95",
+        "Qee68014fcc938d4bc6",
+        "Q0c746d2fadc6f8da7a",
+        "Q6fef4e86d9ad598feb",
+        "Qe83c5ecf74e57d94fe"
+      ],
+      "statement_sha256": "32da123da2e528d894d6d3308029753971dc39da103ce89adf36a1b10872faa8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=169",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    }
+  },
+  "key": "0add95302a55137e376a0f6c0bf2d544b1611fc693e139a271b28a8e5ec7e3fd",
+  "searches": {
+    "CQ544f0183de1c0aac61": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "CQ544f0183de1c0aac61",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:48.328968+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BC%D0%BC%D0%BA+2023",
+      "unavailable": []
+    },
+    "CQ8cd1b547d25bf55879": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "CQ8cd1b547d25bf55879",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:48.623422+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%BC%D0%BA+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "CQa1a99bf737b29dbcc0": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQa1a99bf737b29dbcc0",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:48.865197+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "CQabdb167fc40c9286be": {
+      "candidates": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1127746102175",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1057421016047"
+      ],
+      "direction": "support",
+      "id": "CQabdb167fc40c9286be",
+      "opened": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1127746102175",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1057421016047"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 1.",
+      "query": "ммк",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:14:34.842255+00:00",
+      "source_ids": [
+        "Scc10bf0b6432b76bff"
+      ],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA",
+      "unavailable": []
+    },
+    "CQb95eed2a725a429ced": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-01082023-n-301-es23-12606-po-delu-n-a29-126512021/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "CQb95eed2a725a429ced",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-01082023-n-301-es23-12606-po-delu-n-a29-126512021/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:46.858558+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%BC%D0%BA+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "CQcdbb9a3fb123b8ad58": {
+      "direction": "support",
+      "id": "CQcdbb9a3fb123b8ad58",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "ммк",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:14:43.060010+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%BC%D0%BC%D0%BA"
+    },
+    "CQd54c5c58375ba24b89": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQd54c5c58375ba24b89",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:14:32.664953+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q05b9de39968912d4eb": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q05b9de39968912d4eb",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:58.019295+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q0bc262a08594916d35": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q0bc262a08594916d35",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:58.356929+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q0c746d2fadc6f8da7a": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/30_kvotiruemykh_obektov_v_gorodakh_proekta_chistyy_vozdukh_vveli_v_ekspluatatsiyu_sistemy_avtomatich/",
+        "https://rpn.gov.ru/press/news/torzhestvennuyu_tseremoniyu_nagrazhdeniya_pobediteley_i_prizerov_iv_sezona_mezhdunarodnoy_detsko_yun/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q0c746d2fadc6f8da7a",
+      "opened": [
+        "https://rpn.gov.ru/press/news/30_kvotiruemykh_obektov_v_gorodakh_proekta_chistyy_vozdukh_vveli_v_ekspluatatsiyu_sistemy_avtomatich/",
+        "https://rpn.gov.ru/press/news/torzhestvennuyu_tseremoniyu_nagrazhdeniya_pobediteley_i_prizerov_iv_sezona_mezhdunarodnoy_detsko_yun/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "ммк 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:51.054797+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BC%D0%BC%D0%BA+2025",
+      "unavailable": []
+    },
+    "Q1195039af26d6d65ae": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1195039af26d6d65ae",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:00.149598+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q1503a9f6d0d43a8a20": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1503a9f6d0d43a8a20",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2025 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:13.937920+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2025+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q1519b8532c5c987980": {
+      "candidates": [
+        "https://www.interfax.ru/business/1052077",
+        "https://www.interfax.ru/business/1052049"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q1519b8532c5c987980",
+      "opened": [
+        "https://www.interfax.ru/business/1052077",
+        "https://www.interfax.ru/business/1052049"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "ммк корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:58.819806+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q1dbe33dcc3ce7ae0eb": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q1dbe33dcc3ce7ae0eb",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:57.484348+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q1dc72813326456a1a7": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1dc72813326456a1a7",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2025 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:13.865214+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2025+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q25d2806ef37e8d70af": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q25d2806ef37e8d70af",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "ммк 2024 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:10.142335+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2024+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q2a1334166c02c22ec2": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q2a1334166c02c22ec2",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2023 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:58.888852+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2023+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q2df61d497de3c35ff2": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q2df61d497de3c35ff2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:57.520285+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q311c86219b64d0cf0d": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/torzhestvennuyu_tseremoniyu_nagrazhdeniya_pobediteley_i_prizerov_iv_sezona_mezhdunarodnoy_detsko_yun/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q311c86219b64d0cf0d",
+      "opened": [
+        "https://rpn.gov.ru/press/news/torzhestvennuyu_tseremoniyu_nagrazhdeniya_pobediteley_i_prizerov_iv_sezona_mezhdunarodnoy_detsko_yun/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:51.042662+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BC%D0%BC%D0%BA+2024",
+      "unavailable": []
+    },
+    "Q33baf26e989d42a023": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q33baf26e989d42a023",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:58.419175+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q3d447ea3c59cc8f4b5": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q3d447ea3c59cc8f4b5",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:57.486322+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q46fa7e12977820ba3d": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q46fa7e12977820ba3d",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2025 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:13.770943+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2025+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q511cecc340415da2d9": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q511cecc340415da2d9",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк аудит нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:57.104421+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%B0%D1%83%D0%B4%D0%B8%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q544f0183de1c0aac61": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q544f0183de1c0aac61",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:51.206174+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BC%D0%BC%D0%BA+2023",
+      "unavailable": []
+    },
+    "Q554db97908c1a7ee31": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q554db97908c1a7ee31",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:59.032946+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q560b81abc19e3fec49": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-27052024-n-309-es24-6656-po-delu-n-a76-507462020/",
+        "https://legalacts.ru/sud/kassatsionnoe-opredelenie-sudebnoi-kollegii-po-ugolovnym-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-05112024-n-4-ud24-39-k1/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q560b81abc19e3fec49",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-27052024-n-309-es24-6656-po-delu-n-a76-507462020/",
+        "https://legalacts.ru/sud/kassatsionnoe-opredelenie-sudebnoi-kollegii-po-ugolovnym-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-05112024-n-4-ud24-39-k1/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "ммк 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:37.741909+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%BC%D0%BA+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q591126b1ab36b1f84e": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q591126b1ab36b1f84e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк 2025 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:36.624808+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%BC%D0%BA+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q5cf60a2ba9232fef41": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q5cf60a2ba9232fef41",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк образование нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:58.480222+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q5d9e4f3f85bda40c6f": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q5d9e4f3f85bda40c6f",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:00.787978+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q5f0cc5aeecbe3f9d30": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q5f0cc5aeecbe3f9d30",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк защита данных нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:57.857558+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q66c41dd5d93b6386e0": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q66c41dd5d93b6386e0",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2024 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:06.409902+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2024+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q6a33d6cc567f9ad805": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-06052025-n-309-es25-3365-po-delu-n-a50-72962023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q6a33d6cc567f9ad805",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-06052025-n-309-es25-3365-po-delu-n-a50-72962023/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2025 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:33.766054+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%BC%D0%BA+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q6c4c46293f45588c57": {
+      "candidates": [
+        "https://www.interfax.ru/business/957609",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6c4c46293f45588c57",
+      "opened": [
+        "https://www.interfax.ru/business/957609",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "ммк совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:58.657932+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q6de4d0964df1d39e74": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q6de4d0964df1d39e74",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "ммк 2024 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:03.965702+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2024+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q6fef4e86d9ad598feb": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q6fef4e86d9ad598feb",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:55.941149+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%BC%D0%BA+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    },
+    "Q70fb0f62acac23ebf2": {
+      "candidates": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q70fb0f62acac23ebf2",
+      "opened": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "ммк сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:59.320840+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q73a82fc1de192f7603": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q73a82fc1de192f7603",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:03.988065+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q78300b50a4c4a6a0ba": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q78300b50a4c4a6a0ba",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2023 климат",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:57.481483+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2023+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82",
+      "unavailable": []
+    },
+    "Q7a4bc1775adeaa5bab": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5047",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q7a4bc1775adeaa5bab",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5047",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "ммк 2023 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:01.022729+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2023+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Q7b59a2e2fdf2e03f94": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q7b59a2e2fdf2e03f94",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:55.267571+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%BC%D0%BA+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Q832fd6d67afe0f1232": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q832fd6d67afe0f1232",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:34.417275+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%BC%D0%BA+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q8cd1b547d25bf55879": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q8cd1b547d25bf55879",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:54.755144+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%BC%D0%BA+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Q8db37f8ffada0b1cfb": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q8db37f8ffada0b1cfb",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:58.103422+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q90593cf644f877d809": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q90593cf644f877d809",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк энергосбережение нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:58.911298+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q905b1e5bfc42fbaf67": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q905b1e5bfc42fbaf67",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:48.195575+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%BC%D0%BA+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q94b61f6b82731d3687": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q94b61f6b82731d3687",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:56.902970+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q994446f5637fafe2f6": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q994446f5637fafe2f6",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:58.180705+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q994a2b57718e1ea68f": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q994a2b57718e1ea68f",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2023 защита данных",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:04.728971+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2023+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
+      "unavailable": []
+    },
+    "Q9d6624e81f4aa16f95": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q9d6624e81f4aa16f95",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "ммк 2025 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:14.659068+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2025+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q9e391a2b107801388b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q9e391a2b107801388b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:57.759300+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qa1a99bf737b29dbcc0": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa1a99bf737b29dbcc0",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:59.688078+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qa1bbd346c58a4abaa8": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qa1bbd346c58a4abaa8",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2024 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:05.628059+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2024+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Qa23de5864fde184614": {
+      "candidates": [
+        "https://www.interfax.ru/business/921370",
+        "https://www.interfax.ru/business/903955"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa23de5864fde184614",
+      "opened": [
+        "https://www.interfax.ru/business/921370",
+        "https://www.interfax.ru/business/903955"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "ммк совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:57.862347+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qa3cf8dd505344d9995": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qa3cf8dd505344d9995",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "ммк 2025 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:10.200045+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2025+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qa9f51e54dbd359a952": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa9f51e54dbd359a952",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:58.767368+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qabdb167fc40c9286be": {
+      "candidates": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1127746102175",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1057421016047"
+      ],
+      "direction": "support",
+      "id": "Qabdb167fc40c9286be",
+      "opened": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1127746102175",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1057421016047"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 1.",
+      "query": "ммк",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:01:58.066683+00:00",
+      "source_ids": [
+        "Scc10bf0b6432b76bff"
+      ],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA",
+      "unavailable": []
+    },
+    "Qb45e74c9947eaa313d": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qb45e74c9947eaa313d",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2023 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:03.672400+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2023+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Qb4e7f621d460ee5b20": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qb4e7f621d460ee5b20",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:59.029098+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qb5b825f01e026b92f7": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qb5b825f01e026b92f7",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2023 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:03.221568+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2023+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qb6498309c00bf65465": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-18052023-n-307-es23-697-po-delu-n-a13-169222021/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-28092023-n-309-es23-8978-po-delu-n-a07-278272021/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qb6498309c00bf65465",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-18052023-n-307-es23-697-po-delu-n-a13-169222021/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-28092023-n-309-es23-8978-po-delu-n-a07-278272021/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "ммк 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:32.119697+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%BC%D0%BA+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qb95eed2a725a429ced": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-01082023-n-301-es23-12606-po-delu-n-a29-126512021/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qb95eed2a725a429ced",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-01082023-n-301-es23-12606-po-delu-n-a29-126512021/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:33.532037+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%BC%D0%BA+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qbcfa1838b7714de370": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qbcfa1838b7714de370",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2024 образование",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:09.764604+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2024+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qbd8c7cae02f5ab4239": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qbd8c7cae02f5ab4239",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:32.987336+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%BC%D0%BA+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qc3e05fd77f5c5b78f4": {
+      "candidates": [
+        "https://www.interfax.ru/business/903955",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc3e05fd77f5c5b78f4",
+      "opened": [
+        "https://www.interfax.ru/business/903955",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "ммк климат нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:57.133606+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qc71c70c39ecdece5e4": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc71c70c39ecdece5e4",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:59.365363+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qc76f32c24fa70b6cf8": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qc76f32c24fa70b6cf8",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2025 энергосбережение",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:11.304057+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2025+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qcdbb9a3fb123b8ad58": {
+      "direction": "support",
+      "id": "Qcdbb9a3fb123b8ad58",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "ммк",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:01:41.413300+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%BC%D0%BC%D0%BA"
+    },
+    "Qd3603efc9bd2304600": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qd3603efc9bd2304600",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2025 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:11.688347+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2025+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qd3c2ab9442a7d4fa17": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qd3c2ab9442a7d4fa17",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:59.134436+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qd54c5c58375ba24b89": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qd54c5c58375ba24b89",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:57.897391+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Qd803e3cebdff11d452": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qd803e3cebdff11d452",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2025 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:11.639802+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2025+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Qda1c04a409023f99cd": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qda1c04a409023f99cd",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2023 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:21.827066+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2023+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Qe698457fbde5f85ee5": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qe698457fbde5f85ee5",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2024 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:07.063299+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2024+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qe7e5a9eb40c945fa72": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=6528",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qe7e5a9eb40c945fa72",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=6528",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "ммк 2024 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:10.037615+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2024+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Qe83c5ecf74e57d94fe": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe83c5ecf74e57d94fe",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:59.423764+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qe86ff366d85fd04a76": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qe86ff366d85fd04a76",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:06.422225+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Qee68014fcc938d4bc6": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qee68014fcc938d4bc6",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "ммк 2025 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:36.386511+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%BC%D0%BA+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qef77ccf266a7d3f1de": {
+      "candidates": [
+        "https://www.interfax.ru/business/957704",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qef77ccf266a7d3f1de",
+      "opened": [
+        "https://www.interfax.ru/business/957704",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "ммк выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:58.243481+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qf2f5443c9ddbe9dd20": {
+      "candidates": [
+        "https://www.interfax.ru/business/906821",
+        "https://www.interfax.ru/business/903955"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qf2f5443c9ddbe9dd20",
+      "opened": [
+        "https://www.interfax.ru/business/906821",
+        "https://www.interfax.ru/business/903955"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "ммк корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:57.175515+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%BC%D0%BA+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qfd801160155a5c7e1f": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qfd801160155a5c7e1f",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "ммк 2023 аудит",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:58.929563+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%BC%D0%BA+2023+%D0%B0%D1%83%D0%B4%D0%B8%D1%82",
+      "unavailable": []
+    }
+  }
+}

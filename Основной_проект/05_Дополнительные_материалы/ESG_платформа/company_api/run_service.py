@@ -1,10 +1,10 @@
-"""Loopback HTTP interface to an isolated, bounded, single-worker queue."""
+"""Loopback HTTP interface to an isolated, bounded, multi-user queue."""
 from collections import deque
 from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 import json
 import os
 from pathlib import Path
-import queue
+import discovery
 import re
 import shutil
 import signal
@@ -20,7 +20,14 @@ import catalog
 
 ROOT=Path(os.environ['STATE_DIRECTORY'])/'runs'
 LOCK=threading.RLock()
-WAIT=queue.Queue(maxsize=3)
+JOBS=threading.Condition(LOCK)
+WORKERS=2
+LIMIT=12
+WAIT=deque()
+GROUPS={}   # validated company key -> running or queued work
+MEMBER={}   # private ticket folder -> group, removed on completion/cancellation
+MIN_FREE=700_000_000
+RESERVE=550_000_000
 RATE=deque()
 BASE='/esg/api/run'
 ORIGIN='https://synapt.tech'
@@ -42,12 +49,20 @@ def store(path,value):
 
 
 def status(folder):
-    state=read(folder/'state.json')
-    if state['status']=='running' and (folder/'progress.json').is_file():
-        state.update(read(folder/'progress.json'))
-    if state['status'] in ACTIVE:
-        state['elapsed']=round(time.time()-state['started'],1)
-    return state
+    with LOCK:
+        state=read(folder/'state.json')
+        group=MEMBER.get(folder)
+        if group:
+            if group['running']:
+                state.update(status='running',message='Начинаем поиск')
+                progress=group['owner']/'progress.json'
+                if progress.is_file(): state.update(read(progress))
+            else:
+                state['position']=WAIT.index(group)+1
+                state['message']=f"Место в очереди — {state['position']}. Можно вернуться по ссылке."
+        if state['status'] in ACTIVE:
+            state['elapsed']=round(max(0,time.time()-state['started']),1)
+        return state
 
 
 def finish(folder,result,**extra):
@@ -55,8 +70,24 @@ def finish(folder,result,**extra):
         state=status(folder)
         if state['status'] in ACTIVE:
             state.update(status=result,**extra)
+            state.pop('position',None)
             store(folder/'state.json',state)
+            group=MEMBER.pop(folder,None)
+            if group:
+                group['members'].remove(folder)
+                if not group['members']:
+                    if not group['running']: WAIT.remove(group)
+                    GROUPS.pop(group['key'],None)
         return state
+
+
+def deliver(group,result,**fields):
+    with LOCK:
+        for folder in list(group['members']):
+            if result=='done' and folder!=group['owner']:
+                for filename,_ in FILES.values():
+                    os.link(group['owner']/filename,folder/filename)
+            finish(folder,result,**fields)
 
 
 def worker(folder,job):
@@ -65,7 +96,8 @@ def worker(folder,job):
     def save(**fields):
         store(folder/'progress.json',fields)
     try:
-        result=run(read(folder/'state.json')['name'],job,folder,save)
+        initial=read(folder/'state.json')
+        result=run(initial['name'],job,folder,save,refresh=initial.get('refresh',False))
         store(folder/'completed.json',dict(result,status='done'))
     except RunError as error:
         store(folder/'completed.json',dict(status='error',message=str(error)))
@@ -75,26 +107,26 @@ def worker(folder,job):
         raise SystemExit(1)
 
 
-def execute(folder):
-    with LOCK:
-        state=status(folder)
-        if state['status']!='queued': return
-        store(folder/'state.json',dict(state,status='running',message='Начинаем поиск'))
+def execute(group):
+    folder=group['owner']
+    if shutil.disk_usage(ROOT).free<MIN_FREE+RESERVE:
+        deliver(group,'error',message='Временно недостаточно места для проверки. Повторите позже.')
+        return
     with tempfile.TemporaryDirectory(prefix='esg-') as tmp:
         proc=subprocess.Popen([sys.executable,'-B','-u',__file__,'worker',folder.name,tmp],
                               start_new_session=True)
         try:
             until=time.monotonic()+1200
             while proc.poll() is None:
-                if status(folder)['status']=='cancelled':return
+                if not group['members']:return
                 if time.monotonic()>=until:
-                    finish(folder,'error',message='Истекло время обработки. Проверка не завершена.')
+                    deliver(group,'error',message='Истекло время обработки. Проверка не завершена.')
                     return
                 time.sleep(.25)
             if proc.returncode or not (folder/'completed.json').is_file():
                 raise RuntimeError('Worker failed')
             result=read(folder/'completed.json')
-            finish(folder,result.pop('status'),**result)
+            deliver(group,result.pop('status'),**result)
         finally:
             if proc.poll() is None:
                 try: os.killpg(proc.pid,signal.SIGKILL)
@@ -115,35 +147,51 @@ def cleanup(start=False):
 
 def consume():
     while True:
-        try: folder=WAIT.get(timeout=600)
-        except queue.Empty:
-            with LOCK: cleanup()
-            continue
+        with JOBS:
+            while not WAIT:
+                if not JOBS.wait(timeout=600): cleanup()
+            group=WAIT.popleft()
+            group['running']=True
         try:
-            execute(folder)
+            execute(group)
         except Exception as e:
             print('Queue failure',type(e).__name__)
-            finish(folder,'error',message='Ошибка обработки отчётов. Попробуйте позже.')
-        finally:
-            WAIT.task_done()
+            deliver(group,'error',message='Ошибка обработки отчётов. Попробуйте позже.')
 
 
-def start(name,ip):
-    with LOCK:
+def start(name,ip,refresh=False):
+    # Equal jobs share expensive work, never a ticket or a cancellation capability.
+    form=catalog.RU_FORM.match(catalog.norm(name))
+    key=(discovery._key(discovery._company(name)),refresh,form[0].strip() if form else '')
+    if not key[0] or re.search(r'[:/@\?#]',name):
+        return 422,dict(message='Введите название компании.')
+    with JOBS:
         now=time.time()
         while RATE and now-RATE[0][0]>3600: RATE.popleft()
-        if WAIT.full() or len(RATE)>=20 or sum(x[1]==ip for x in RATE)>=6:
-            return 429,dict(message='Очередь заполнена. Повторите позже.')
-        if shutil.disk_usage(ROOT).free<1_500_000_000:
-            return 503,dict(message='Временно недостаточно места для проверки.')
-        RATE.append((now,ip))
+        group=GROUPS.get(key)
+        if sum(addr==ip for _,addr,_ in RATE)>=36 or len(RATE)>=160:
+            return 429,dict(message='Слишком много запусков. Повторите позже.')
+        if not group:
+            if len(WAIT)>=LIMIT:
+                return 429,dict(message='Все места в очереди заняты. Повторите через минуту.')
+            if sum(fresh for _,_,fresh in RATE)>=40 or sum(fresh and addr==ip for _,addr,fresh in RATE)>=16:
+                return 429,dict(message='Достигнут часовой лимит новых проверок. Повторите позже.')
+            if shutil.disk_usage(ROOT).free<MIN_FREE+RESERVE:
+                return 503,dict(message='Временно недостаточно места для проверки.')
         folder=ROOT/uuid.uuid4().hex
         folder.mkdir(mode=0o700)
         state=dict(id=folder.name,name=name,status='queued',stage=0,progress=0,started=now,
-                   elapsed=0,reports=[],warnings=[],summary=None,message='Ожидаем начала обработки')
+                   elapsed=0,reports=[],warnings=[],summary=None,message='Ожидаем начала обработки',
+                   refresh=refresh)
         store(folder/'state.json',state)
-        WAIT.put_nowait(folder)
-        return 202,state
+        RATE.append((now,ip,group is None))
+        if not group:
+            group=GROUPS[key]=dict(owner=folder,key=key,running=False,members=set())
+            WAIT.append(group)
+        group['members'].add(folder)
+        MEMBER[folder]=group
+        JOBS.notify()
+        return 202,status(folder)
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -158,13 +206,23 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header('Cross-Origin-Resource-Policy','same-origin')
 
     def reply(self,code,payload=None):
+        # Existing links can still refer to runs produced with older UI messages.
+        if payload:
+            payload=dict(payload)
+            if payload.get('message'):
+                payload['message']=payload['message'].replace('DeepSeek','модели')
+            if payload.get('warnings'):
+                payload['warnings']=[w.replace('к DeepSeek','к модели').replace('DeepSeek','модели')
+                                     for w in payload['warnings']]
         data=json.dumps(payload or {},ensure_ascii=False,allow_nan=False).encode()
         self.headers_for(code,'application/json; charset=utf-8',len(data))
         self.end_headers()
         self.wfile.write(data)
 
     def do_GET(self):
-        if self.path=='/ready': return self.reply(200,{'ready':True})
+        if self.path=='/ready':
+            with LOCK:
+                return self.reply(200,dict(ready=True,workers=WORKERS,queued=len(WAIT),running=len(GROUPS)-len(WAIT)))
         hit=ROUTE.fullmatch(self.path)
         if not hit or hit[2]=='cancel': return self.reply(404)
         folder=ROOT/hit[1]
@@ -198,9 +256,9 @@ class Handler(BaseHTTPRequestHandler):
             except FileNotFoundError:return self.reply(404)
         if self.path!=BASE: return self.reply(404)
         name=catalog.clean(data.get('name'))
-        if not name or set(data)!={'name'} or name.isdigit():
+        if not name or set(data)-{'name','refresh'} or type(data.get('refresh',False)) is not bool or name.isdigit():
             return self.reply(422,dict(message='Введите название компании, например «Сбербанк».'))
-        self.reply(*start(name,self.headers.get('X-Real-IP',self.client_address[0])))
+        self.reply(*start(name,self.headers.get('X-Real-IP',self.client_address[0]),data.get('refresh',False)))
 
 
 if __name__=='__main__':
@@ -209,5 +267,6 @@ if __name__=='__main__':
     elif len(sys.argv)==1:
         ROOT.mkdir(mode=0o700,exist_ok=True)
         cleanup(start=True)
-        threading.Thread(target=consume,daemon=True).start()
+        for _ in range(WORKERS):
+            threading.Thread(target=consume,daemon=True).start()
         ThreadingHTTPServer(('127.0.0.1',19877),Handler).serve_forever()

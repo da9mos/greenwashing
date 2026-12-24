@@ -30,6 +30,11 @@
 .runDownloads a.action{min-height:50px;padding:12px 20px}
 .runWarnings{background:var(--tint);padding:16px 20px;border-radius:12px;margin:22px 0}
 .runWarnings p+p{margin-top:.6em}
+.runCoverage{line-height:1.55;max-width:75ch}
+.runWarnings .link,.runItems summary{color:#00643c;min-height:44px;font:600 1rem/1.35 var(--display)}
+.runItems summary{padding-block:12px}
+.runItems summary:hover{text-decoration:underline}
+.runItems details p{color:var(--muted);font-size:1rem;line-height:1.55;margin-bottom:10px}
 .runWarnings summary,.runTimings summary{color:#00643c;padding-block:12px;min-height:44px;font:600 1rem/1.35 var(--display)}
 .runWarnings details:not([open]){margin-bottom:-10px}
 .runWarnings summary:hover,.runTimings summary:hover{text-decoration:underline;text-underline-offset:.2em}
@@ -41,7 +46,8 @@
 #runReport dl span{display:inline-block;width:5.25em;text-align:right;font-size:.94rem;font-weight:400}
 .runColumns .swatch{flex:none;width:10px;height:10px;border-radius:50%}
 .swatch.confirmed{background:#17855d}.swatch.conflicts{background:#c75638}
-.swatch.declarations{background:#d19a2b}.swatch.open{background:#c3d3cd}
+.swatch.declarations{background:#d19a2b}.swatch.open,.swatch.insufficient{background:#c3d3cd}
+.swatch.pending,.swatch.unfinished{background:#71818e}
 .runColumns p,#runReport dl span,.runReports span,.runItems article div{color:var(--muted)}
 .runColumns p{margin-top:14px;max-width:67ch}
 .runColumns p+p{margin-top:4px}
@@ -80,3 +86,5 @@
  .runDownloads{gap:6px 10px}
  #runReport .runDownloads a{font-size:.94rem;gap:5px}
 }
+.runItems article:is(:focus-within,:has(details[open])){background:#edf9f3;box-shadow:10px 0 #edf9f3,-10px 0 #edf9f3,-13px 0 #04794b}
+@media(hover:hover){.runItems article:hover{background:#f3f8f6}}

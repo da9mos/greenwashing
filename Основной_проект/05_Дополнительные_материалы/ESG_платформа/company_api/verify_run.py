@@ -36,7 +36,8 @@ def check(archive,excel,node=False,pdf=None):
         assert load(orig/'engine.json')==sources
         registry=load(orig/'reports.json')
         ledger=load(orig/'pages.json')
-        pages=0
+        pages=reused=0
+        assert set(ledger)=={r['report_id'] for r in registry}
         for r in registry:
             dep=folder/r['repository_path']
             rid=r['report_id']
@@ -45,7 +46,17 @@ def check(archive,excel,node=False,pdf=None):
             r['repository_path']=str(dep)
             assert ledger[rid]['pdf_sha256']==r['pdf_source_sha256']
             assert [x['page'] for x in ledger[rid]['pages']]==list(range(1,r['physical_pages']+1))
+            sections=dep.read_text(encoding='utf8').split('<!-- pdf_page: ')
+            assert len(sections)==r['physical_pages']+1
+            for n,entry in enumerate(ledger[rid]['pages'],1):
+                marker=f'{n} -->\n<a id="pdf-page-{n}"></a>\n\n'
+                assert sections[n].startswith(marker) and sections[n].endswith('\n\n')
+                text=sections[n][len(marker):-2]
+                assert len(text)==entry['chars'] and rc.digest(text)==entry['text_sha256']
+            if ledger[rid].get('reused_text'):
+                reused+=r['physical_pages']
             pages+=r['physical_pages']
+        assert reused==load(audit/'summary.json').get('text_pages_reused',0)
         records=rc.load_results(registry,directory)
         data=rc.workbook_input(registry,records)
         rows=[c for r in records.values() for c in r['claims'] if c['row_number']]
@@ -67,6 +78,7 @@ def check(archive,excel,node=False,pdf=None):
             import pymupdf
             import pypdfium2 as pdfium
             from flow_pdf import folded
+            import flow_tables
             from collections import Counter
             counters=Counter()
             for r in registry:
@@ -75,13 +87,22 @@ def check(archive,excel,node=False,pdf=None):
                 assert rc.base.sha(path)==r['pdf_source_sha256']
                 with pymupdf.open(path) as a, pdfium.PdfDocument(path) as b:
                     assert len(a)==len(b)==r['physical_pages']
+                    lines={n:items for batch in rc.batches(r) for n,items in batch.items()}
                     for c in records[rid]['claims']:
                         if not c['row_number']: continue
                         n=c['page']-1
                         q=folded(c['exact_quote'])
                         text=folded(a[n].get_text())
                         with closing(b[n]) as p, closing(p.get_textpage()) as layer:
-                            seen=q in folded(layer.get_text_bounded())
+                            proof=folded(layer.get_text_bounded())
+                            seen=q in proof
+                        if c.get('table'):
+                            cells=flow_tables.scan(a[n],r,lines[n+1],proof)
+                            cell=cells[rid,c['refs'][0]]
+                            for key in ('metric','boundary','unit','standard','columns','statement','header','pdf'):
+                                assert cell[key]==c['table'][key]
+                            assert c['statement']==cell['statement']
+                            counters['table_cells']+=1
                         assert seen==c['review']['literal_pdfium']
                         counters['PDFium']+=int(seen)
                         counters['MuPDF']+=int(q in text)

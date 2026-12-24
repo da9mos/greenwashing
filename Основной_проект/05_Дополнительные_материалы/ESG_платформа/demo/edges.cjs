@@ -4,6 +4,7 @@ const assert=require('node:assert/strict'), fs=require('node:fs'), path=require(
 const {openGuide,jumpToScene,checkProgress,simulateChatOutage,answered}=require('./verify.cjs')
 const base=process.argv[2]||'http://127.0.0.1:19687/'
 const expected={GAZP:'0,181',CHMF:'0,271',SIBR:'0,239',LKOH:'0,196',NORN:'0,063',PHOR:'0,209',ROSN:'0,460',RUAL:'0,157',TATN:'0,303'}
+const {createHash}=require('node:crypto')
 const library=require('./catalogue/library.json')
 const profiles=require('./catalogue/profiles.json')
 const registry=require('../data/registry.json')
@@ -207,7 +208,9 @@ async function profileChecks(browser){
        const file=new URL(original).pathname.split('/').pop().replace(/\.pdf$/,'')
        assert.equal(original,new URL('reports/'+file+'.pdf',base).href)
        assert.equal(reader,new URL('#pdf/'+file+'/1',base).href)
-       assert.equal(cover,new URL('covers/'+file+'-'+library[file].cover+'.webp',base).href)
+       const thumb=fs.readFileSync(path.join(__dirname,'catalogue/thumbs',file+'-'+library[file].cover+'.webp'))
+       const version=createHash('sha256').update(thumb).digest('hex').slice(0,10)
+       assert.equal(cover,new URL('covers/'+file+'-'+version+'.webp',base).href)
        assert(meta.includes(file.split('-')[1])&&meta.replace(/\s+/g,' ').includes(library[file].pages+' стр.'),meta)
        assert(!results.has(file),'Duplicate report '+file)
        pdfs.push(file)

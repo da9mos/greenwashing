@@ -1,6 +1,6 @@
 const {chromium}=require('playwright')
 const assert=require('node:assert/strict')
-const {checkProgress,openGuide,jumpToScene}=require('./verify.cjs')
+const {checkProgress,openGuide,jumpToScene,checkCoverage}=require('./verify.cjs')
 const base=process.argv[2]||'https://synapt.tech/esg/'
 async function catalogueCheck(page,code,name,score){
  const $=s=>page.locator(s)
@@ -93,8 +93,7 @@ async function catalogueCheck(page,code,name,score){
   await off.locator('#welcome').waitFor({state:'hidden'})
   await openGuide(off,true)
   const last=await jumpToScene(off,7,true)
-  assert.match(await last.textContent(),/1\s?874/)
-  assert.match(await last.textContent(),/123/)
+  checkCoverage(await last.textContent())
   assert(releases.includes(new URL(bundles.find(f=>f.startsWith('guide-')),base).href),'The offline guide was not served by the active worker')
   await off.locator('#topSearch').tap()
   await off.waitForFunction(()=>scrollY<2)

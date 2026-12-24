@@ -43,6 +43,7 @@ async function run(engine,width){
   async function ready(){
     await $('#chatWindow:not([aria-busy])').waitFor()
     assert.equal(await $('.thinking').count(),0)
+    assert.doesNotMatch(await $('body').innerText(),/deep[ -]?seek|дип[ -]?с[ие]к/i)
     for(const sel of ['#chatWindow','#messages','#askForm']){
       assert(await $(sel).evaluate(e=>e.scrollWidth<=e.clientWidth+1),sel)
     }
@@ -51,7 +52,7 @@ async function run(engine,width){
   await p.goto(base+'chat.html#CHMF')
   await $('#chatPage:not([hidden]) #chatWindow').waitFor()
   assert.equal(await $('#useAI,[role=switch],.cloudExplain,.cloudControl').count(),0)
-  assert.match(await $('.chatHead').innerText(),/DeepSeek/)
+  assert.match(await $('.chatHead').innerText(),/Чат по отчёту/)
   if(out){
     await p.waitForTimeout(720)
     await p.screenshot({path:path.join(out,'start-'+width+'.png')})
@@ -70,7 +71,7 @@ async function run(engine,width){
   assert.equal(calls[0].code,'CHMF')
   assert.deepEqual(calls[0].context,[])
   const answer=await last.innerText()
-  assert.match(answer,/DeepSeek · по материалам/)
+  assert.match(answer,/По материалам отчёта/)
   assert.match(answer,/0[.,]48/)
   assert.match(answer,/0[.,]59/)
   await p.waitForTimeout(500)
@@ -133,7 +134,7 @@ async function run(engine,width){
    await ready()
    assert.equal(calls.length,12)
    assert.deepEqual(calls[11].context,['C1'])
-   assert.match(await last.innerText(),/DeepSeek · по материалам/)
+   assert.match(await last.innerText(),/По материалам отчёта/)
   }
   assert.deepEqual(errors,[])
   console.log('PASS',engine.name(),width,live?'DeepSeek + PDF return':'all prompts, repeat, context, fallback, isolation, PDF return')

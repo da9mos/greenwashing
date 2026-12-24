@@ -10,6 +10,7 @@ function loadBooks(){
  return fetching||=new Promise(resolve=>{
    const script=document.createElement('script')
    script.src=files.library
+   script.fetchPriority=document.body.dataset.page==='home'?'auto':'high'
    script.onload=script.onerror=()=>{
      if(!window.libraryUI){fetching=null;script.remove()}
      resolve(Boolean(window.libraryUI))
@@ -44,13 +45,19 @@ function loadMarks(){
  document.head.append(sprite)
 }
 function prepare(){
- if(!lite||!location.hash||location.hash==='#home')loadMarks()
+ if(!lite)loadMarks()
  q.addEventListener('input',loadMarks,{once:true})
+ $('down').addEventListener('click',loadMarks,{once:true})
+ $('companies').addEventListener('pointerdown',()=>loadBooks(),{once:true})
  const observer=new IntersectionObserver(entries=>{
    for(const entry of entries){
      if(!entry.isIntersecting)continue
      const t=entry.target
-     if(t.id==='companies'){loadMarks();loadGuide();if(!lite)loadBooks()}
+     if(t.id==='companies'){
+       loadMarks()
+       if(!navigator.connection?.saveData)loadBooks()
+       if(!lite)loadGuide()
+     }
      else loadGuide()
      observer.unobserve(t)
    }
@@ -242,7 +249,7 @@ document.addEventListener('click',e=>{
  }else if(link.hash.startsWith('#pdf/')){
    e.preventDefault()
    const fromChat=!!link.closest('#chatWindow')
-   push((fromChat?'./':'')+link.hash,{fromChat})
+   push((fromChat?'./':'')+link.hash,{fromChat,citation:link.citation})
    route()
  }else if(link.closest('#guide')&&link.hash==='#CHMF'){
    e.preventDefault();start(catalogue.find(c=>c.code==='CHMF'))
@@ -279,7 +286,7 @@ async function lookup(s){
  const abort=controller=new AbortController()
  const timeout=setTimeout(()=>abort.abort(),12500)
  try{
-  const response=await fetch('./api/company',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:s.name}),signal:abort.signal,credentials:'omit',cache:'no-store'})
+  const response=await fetch('./api/company',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:s.name}),signal:abort.signal,credentials:'same-origin',redirect:'error',cache:'no-store'})
   if(response.status===400)return {status:'unknown'}
   if(!response.ok)throw Error()
   const result=await response.json()
@@ -381,7 +388,7 @@ function start(choice,pop=false,chat=false){
  }
  s.file=loadReport()
  if(pop&&chat){s.chat=true;finish(s);return}
- const t0=Date.now(),duration=8000
+ const t0=Date.now(),duration=3850
  let last=-1
  function tick(){
   const elapsed=Math.min(duration,Math.max(0,Date.now()-t0))

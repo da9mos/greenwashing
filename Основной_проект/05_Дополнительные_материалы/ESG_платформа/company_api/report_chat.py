@@ -23,7 +23,7 @@ S — рассчитанный индекс и данные пилота. F — 
 При вопросе об отдельном заявлении используй C из прошлых источников. Уточнения связывай
 с прошлыми источниками только если они относятся к вопросу. Избегай повторов и общих итогов
 пилота в ответе про конкретную цель. Не называй коды источников в тексте.
-Не выдумывай цифры, ссылки и страницы. Пиши обычный текст без разметки и ссылок.
+Не упоминай модель и поставщика. Не выдумывай цифры, ссылки и страницы. Пиши обычный текст без разметки и ссылок.
 Строгий ответ JSON {"answer":"ответ","refs":["C0","S"]}. Используй до трёх точных ID только
 тех источников, которые подтверждают ответ. Ссылки добавит приложение. Если данных для ответа нет, верни {"answer":"","refs":[]}.
 На посторонний вопрос верни {"answer":"","refs":[],"unrelated":true}."""
@@ -135,14 +135,14 @@ def checked(response,pool):
     answer,refs = response.get('answer'),response.get('refs')
     if answer == '' and refs == []:
         return {'status':'unrelated' if response.get('unrelated') is True else 'insufficient'}
-    if not isinstance(answer,str) or not 8<=len(answer.strip())<=1400 or BLOCK.search(answer):
+    if not isinstance(answer,str) or not 8<=len(answer.strip())<=1400 or BLOCK.search(answer) or re.search(r"deep[ -]?seek|дип[ -]?с[ие]к",answer,re.I):
         return None
     if not isinstance(refs,list) or not 1<=len(refs)<=3 or not all(isinstance(k,str) and k in pool for k in refs):
         return None
     if not numbers(answer) <= numbers(' '.join(pool[k][0] for k in refs)):
         return None
     keys = list(dict.fromkeys(refs))
-    return {'status':'answered','answer':answer.strip(),'engine':'deepseek',
+    return {'status':'answered','answer':answer.strip(),
             'sources':[{'id':k,'pages':pool[k][1]} for k in keys]}
 
 
@@ -153,9 +153,15 @@ def respond(spec):
     company,pool = found
     previous = [k for k in spec['context'] if k in pool]
     q = spec['question'].strip()
-    length = '3–5 предложений с обоснованием' if spec['mode']=='detail' else '1–2 коротких предложения'
-    prompt = json.dumps({'компания':company,'вопрос':q,'объём':length,'прошлые источники':previous,
-                         'источники':{k:v[0] for k,v in pool.items()}},ensure_ascii=False)
+    length = 'до 4 предложений с обоснованием, без вступления' if spec['mode']=='detail' else '1–2 коротких предложения, максимум 40 слов'
+    # Keep the stable evidence first. The API sees each question, including repeats.
+    body={'компания':company,'источники':{},'прошлые источники':previous,'объём':length,'вопрос':q}
+    for key in dict.fromkeys([*previous,*pool]):
+        body['источники'][key]=pool[key][0]
+        if len(json.dumps(body,ensure_ascii=False,separators=(',',':')))>9900:
+            del body['источники'][key]
+    prompt=json.dumps(body,ensure_ascii=False,separators=(',',':'))
+    pool={k:pool[k] for k in body['источники']}
     response = checked(deepseek_api.complete('report',SYSTEM,prompt),pool)
     if response:
         return response

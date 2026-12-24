@@ -7,6 +7,7 @@ import re
 import unicodedata
 from urllib.parse import urldefrag
 
+import flow_pages
 import pymupdf
 import pypdfium2 as pdfium
 
@@ -72,8 +73,8 @@ def recognise(image,language):
             env={'LD_LIBRARY_PATH':str(OCR.parent),'OMP_THREAD_LIMIT':'1',
                  'TESSDATA_PREFIX':os.environ['TESSDATA_PREFIX']})
         return result.stdout.decode('utf-8').strip().split('\n\n')
-    except (OSError,ValueError,subprocess.SubprocessError):
-        return []
+    except (OSError,ValueError,subprocess.SubprocessError,KeyError):
+        return None
 
 
 def page_blocks(doc,notify,pool):
@@ -83,6 +84,8 @@ def page_blocks(doc,notify,pool):
         n,blocks,method,future=item
         if future:
             found=future.result()
+            if found is None:
+                return n,blocks,'ocr_failed'
             if len(''.join(found))>len(''.join(blocks)):
                 # Preserve native headings, particularly where a signed scan omits a page header.
                 return n,blocks+found,'ocr'
@@ -110,7 +113,7 @@ def page_blocks(doc,notify,pool):
                         blocks=blocks+detected
                         method='ocr'
             except (ValueError,RuntimeError,FileNotFoundError):
-                method='weak'
+                method='ocr_failed'
         waiting.append((n,blocks,method,future))
         while waiting and (not waiting[0][-1] or waiting[0][-1].done() or len(waiting)>=6):
             yield resolve(waiting.pop(0))
@@ -150,7 +153,7 @@ def convert(doc, source, md, notify):
         check.close()
 
 
-def process(found, name, job, progress):
+def process(found, name, job, progress, refresh=False):
     pdfdir=job/'pdf'
     pdfdir.mkdir(exist_ok=True)
     texts=job/'md'
@@ -184,11 +187,21 @@ def process(found, name, job, progress):
         with pymupdf.open(canonical) as doc:
             if len(doc)!=d['pages'] or doc.needs_pass or not doc.is_pdf:
                 raise RunError('Не удалось открыть оригинал отчёта.')
-            ledger,proof[rid]=convert(doc,canonical,path,update)
+            key=flow_pages.identity(__file__,OCR,sha,rid,len(doc))
+            hit=None if refresh else flow_pages.read(key,len(doc))
+            if hit:
+                markdown,ledger,proof[rid]=hit
+                path.write_text(markdown,encoding='utf8')
+                progress(f'{year} год · PDF не изменился, сверены все страницы ({len(doc)})',
+                         (done+len(doc))/total_pages)
+            else:
+                ledger,proof[rid]=convert(doc,canonical,path,update)
+                if not any(p['method']=='ocr_failed' for p in ledger):
+                    flow_pages.save(key,path,ledger,proof[rid])
         pymupdf.TOOLS.store_shrink(100)
         if register(job/'reports.json',path,code,name,year,kind,urldefrag(d['url'])[0])!=rid:
             raise RunError('Идентификаторы отчёта не совпали.')
-        reviews[rid]={'pdf_sha256':sha,'pages':ledger,'source':d['url']}
+        reviews[rid]={'pdf_sha256':sha,'pages':ledger,'source':d['url'],'reused_text':bool(hit)}
         done+=len(ledger)
     reports=rc.select(job/'reports.json',code)
     for r in reports:

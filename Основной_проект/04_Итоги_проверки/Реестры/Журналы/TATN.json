@@ -1,0 +1,2034 @@
+{
+  "claims": {
+    "TATN-2023-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.374320+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Q4bb00d38cd0b774ec8",
+        "Q91af6aeaafd5e79d89",
+        "Qcfd1620510ed31d46c",
+        "Qdfbb49967b7ce01b43",
+        "Qfd9444198b4613e443",
+        "Qa1b3fb4dc12c71098e"
+      ],
+      "statement_sha256": "684c6ffd4ee7c2ceacc254978d5112b0db920eddf69b9f8ec5a3e3ab1608db15",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2023-io.pdf#page=21",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2023-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.376325+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «аудит».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Q4a18ce91bfd86f3bf6",
+        "Q91af6aeaafd5e79d89",
+        "Qa72a3a4327c2584413",
+        "Qdfbb49967b7ce01b43",
+        "Qfd9444198b4613e443",
+        "Q1e34d36634d6faf5c9"
+      ],
+      "statement_sha256": "31323b1a0b22367bd1091cfb2d3b992ca99c994f1a2c55007c99614b7e55516a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2023-io.pdf#page=67",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2023-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.378715+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "TATN-2024-ИО, PDF с. 127, блок 127.53",
+        "TATN-2024-ИО, PDF с. 127, блок 127.52"
+      ],
+      "response": "C000003",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Qea79a2c2487008457e",
+        "Q91af6aeaafd5e79d89",
+        "Qa72a3a4327c2584413",
+        "Qdfbb49967b7ce01b43",
+        "Qfd9444198b4613e443",
+        "Q521316b3f8cab9bcb5"
+      ],
+      "statement_sha256": "90909031f469a67e42ececf61f8db692f4e07ffc045905524c4347082ef82b5a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2023-io.pdf#page=68",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2023-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.381937+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Qfd8a8705a5a6106695",
+        "Q91af6aeaafd5e79d89",
+        "Q98a2f113070a2e63eb",
+        "Qdfbb49967b7ce01b43",
+        "Qfd9444198b4613e443",
+        "Q6cccf859171e36f6ad"
+      ],
+      "statement_sha256": "a90d372f8cf4748a50b2eb47c0d27a04d971d263cc20cc3cf9f7f9e174234164",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2023-io.pdf#page=79",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2023-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.385897+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "TATN-2024-ИО, PDF с. 52, блок 52.19",
+        "TATN-2024-ИО, PDF с. 52, блок 52.17"
+      ],
+      "response": "C000005",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Qb7670b8e5a092c2055",
+        "Q91af6aeaafd5e79d89",
+        "Q98a2f113070a2e63eb",
+        "Qdfbb49967b7ce01b43",
+        "Qfd9444198b4613e443",
+        "Qa56fb842fada78c16d"
+      ],
+      "statement_sha256": "736a032956acbd1e24e2d18a889c8cfb0a19985e57cc3e81597be5bb02593138",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2023-io.pdf#page=92",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2023-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.388066+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Qf67e3f4a5133ce7831",
+        "Q91af6aeaafd5e79d89",
+        "Qcfd1620510ed31d46c",
+        "Qdfbb49967b7ce01b43",
+        "Qfd9444198b4613e443",
+        "Q724b47b1e0d30358fe"
+      ],
+      "statement_sha256": "4e9a3dafbd2de66a1a6acbc9718a7b3e1d1e34fd2e6147be72ad18317b181d3b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2023-io.pdf#page=95",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2023-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.390010+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 1, 2.",
+      "related": [
+        "TATN-2024-ИО, PDF с. 143, блок 143.21",
+        "TATN-2024-ИО, PDF с. 65, блок 65.188"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Qf67e3f4a5133ce7831",
+        "Q91af6aeaafd5e79d89",
+        "Qcfd1620510ed31d46c",
+        "Qdfbb49967b7ce01b43",
+        "Qfd9444198b4613e443",
+        "Q724b47b1e0d30358fe"
+      ],
+      "statement_sha256": "01ce7b1fcac3e9b18ae1f15890ad1c6fbc6799f523e0865fd4e3a5aff24613ce",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2023-io.pdf#page=96",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2023-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.391976+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Qf67e3f4a5133ce7831",
+        "Q91af6aeaafd5e79d89",
+        "Qcfd1620510ed31d46c",
+        "Qdfbb49967b7ce01b43",
+        "Qfd9444198b4613e443",
+        "Q724b47b1e0d30358fe"
+      ],
+      "statement_sha256": "d65a2dd916de4db9a593774279f7d2aebffddc553a407616c33107ce07b8bd46",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2023-io.pdf#page=96",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2023-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.394316+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 9,4, 6,9.",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Qc3b9b7f854a10eb76f",
+        "Q91af6aeaafd5e79d89",
+        "Qa72a3a4327c2584413",
+        "Qdfbb49967b7ce01b43",
+        "Qfd9444198b4613e443",
+        "Qa4032a4316e0387154"
+      ],
+      "statement_sha256": "cfb49ce9cf6254a77756671fc1902ce258b4e32224acc3f0c78cd854d05e9144",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2023-io.pdf#page=123",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2023-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.396574+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Qea79a2c2487008457e",
+        "Q91af6aeaafd5e79d89",
+        "Qa72a3a4327c2584413",
+        "Qdfbb49967b7ce01b43",
+        "Qfd9444198b4613e443",
+        "Q521316b3f8cab9bcb5"
+      ],
+      "statement_sha256": "b6cc3005fa785770ae1c124126bd8ea66a49dac884d1cc435381faff3a819069",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2023-io.pdf#page=137",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2023-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.400749+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "TATN-2024-ИО, PDF с. 113, блок 113.14",
+        "TATN-2025-ИО, PDF с. 139, блок 139.4"
+      ],
+      "response": "C000011",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Qea79a2c2487008457e",
+        "Q91af6aeaafd5e79d89",
+        "Qa72a3a4327c2584413",
+        "Qdfbb49967b7ce01b43",
+        "Qfd9444198b4613e443",
+        "Q521316b3f8cab9bcb5"
+      ],
+      "statement_sha256": "e096fa6d3e2259dbab49401b9a5f117c3fd4e26e82c363b3abb1febc52bdf4f6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2023-io.pdf#page=148",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2023-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.403708+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 25, 50, 1 000, 14 970.",
+      "related": [
+        "TATN-2024-ИО, PDF с. 89, блок 89.37",
+        "TATN-2025-ИО, PDF с. 59, блок 59.90"
+      ],
+      "response": "C000012",
+      "searches": [
+        "CQ91af6aeaafd5e79d89",
+        "CQb7670b8e5a092c2055",
+        "CQ0a5de9f935040fb532",
+        "CQ98a2f113070a2e63eb",
+        "CQdfbb49967b7ce01b43",
+        "CQfd9444198b4613e443",
+        "CQa56fb842fada78c16d"
+      ],
+      "statement_sha256": "ab78031986c369e20d005eeb66c6544824f1f426f1daefb8d1ad47d734d15993",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2023-io.pdf#page=135",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "Снижение количества дней временной нетрудоспособности на 25% к 2025 году и на 50% к 2050 году\nУдельный показатель \nвременной нетрудоспособности на 1 000 сотрудников, \nдней\n14 970\n14 069 \n-6%\n2021\n14 970\n14 045 \n-6,2%\n2022\n14 970\n11 777\n-21%\n2023\nСнижение частоты и тяжести производственного травматизма на 30% к 2025 году*\nКоэффициент частоты \nтравматизма на 1 000 \nработников \nКоэффициент тяжести \nтравматизма \n0,34\n0,32 \n-5,8%\n2021\n0,34\n0,39 \n+14,7%\n2022\n0,34\n0,38 \n+11,8%\n2023\n85,12\n91,6 \n+7,61%\n2021\n85,12\n92,7 \n+8,91%\n2022\n85,12\n102,9 \n+20,89%\n2023\nКоэффициент LTIFR \n0,20\n0,22 \n+10%\n2021\n0,20\n0,22 \n+10%\n2022\n0,20\n0,21 \n+5%\n2023\n*  Рост количе",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "TATN-2023-ИО, с. 135",
+        "pdf": "https://synapt.tech/esg/reports/TATN-2023-io.pdf#page=135"
+      }
+    },
+    "TATN-2023-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.406756+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 30, 1 000, 0,34, 0,32.",
+      "related": [
+        "TATN-2025-ИО, PDF с. 59, блок 59.90",
+        "TATN-2024-ИО, PDF с. 53, блок 53.19"
+      ],
+      "response": "C000013",
+      "searches": [
+        "CQ91af6aeaafd5e79d89",
+        "CQb7670b8e5a092c2055",
+        "CQ0a5de9f935040fb532",
+        "CQ98a2f113070a2e63eb",
+        "CQdfbb49967b7ce01b43",
+        "CQfd9444198b4613e443",
+        "CQa56fb842fada78c16d"
+      ],
+      "statement_sha256": "41bf1ee1c4559dfc6a7a2fde248d682beb3a13804bf06c5f2c3057fd7cc13784",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2023-io.pdf#page=135",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "Снижение частоты и тяжести производственного травматизма на 30% к 2025 году*\nКоэффициент частоты \nтравматизма на 1 000 \nработников \nКоэффициент тяжести \nтравматизма \n0,34\n0,32 \n-5,8%\n2021\n0,34\n0,39 \n+14,7%\n2022\n0,34\n0,38 \n+11,8%\n2023\n85,12\n91,6 \n+7,61%\n2021\n85,12\n92,7 \n+8,91%\n2022\n85,12\n102,9 \n+20,89%\n2023\nКоэффициент LTIFR \n0,20\n0,22 \n+10%\n2021\n0,20\n0,22 \n+10%\n2022\n0,20\n0,21 \n+5%\n2023\n*  Рост количества несчастных случаев обусловлен вхождением в состав Группы «Татнефть» сервисных активов, производственная деятельность \nкоторых связана с высок",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "TATN-2023-ИО, с. 135",
+        "pdf": "https://synapt.tech/esg/reports/TATN-2023-io.pdf#page=135"
+      }
+    },
+    "TATN-2023-ИО-a7504234594e91": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.410499+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 66,6.",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Qdd8756710e967b5611",
+        "Q91af6aeaafd5e79d89",
+        "Qcfd1620510ed31d46c",
+        "Qdfbb49967b7ce01b43",
+        "Qfd9444198b4613e443",
+        "Q0dc978b18a7492ebc0"
+      ],
+      "statement_sha256": "28838b04cde7aa577ebdb83469668220da6f105552116d7db48aeb84eb4864e1",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2023-io.pdf#page=112",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2024-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.458657+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 8.",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Qd2914c89ede6c86fdd",
+        "Q91af6aeaafd5e79d89",
+        "Qefdf2b8daf2101ccd6",
+        "Q11761c9dc6c0b7fbb8",
+        "Q3bfc693b15b3ba1f2e",
+        "Q0bc9ac2a717a5338f1"
+      ],
+      "statement_sha256": "059ba8c009776cd2d2ef99fe639143ab349cd325413aca814568993e10ebc779",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2024-io.pdf#page=31",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2024-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.459609+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Qd2914c89ede6c86fdd",
+        "Q91af6aeaafd5e79d89",
+        "Qefdf2b8daf2101ccd6",
+        "Q11761c9dc6c0b7fbb8",
+        "Q3bfc693b15b3ba1f2e",
+        "Q0bc9ac2a717a5338f1"
+      ],
+      "statement_sha256": "c81ca33a9ed957493934e8519e8cd67b6a6d8a9bd907fc48b2269b7e574e5867",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2024-io.pdf#page=40",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2024-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.460765+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Q1842d93681c6c39d45",
+        "Q91af6aeaafd5e79d89",
+        "Q238358a0f21a037483",
+        "Q11761c9dc6c0b7fbb8",
+        "Q3bfc693b15b3ba1f2e",
+        "Qb4764dfb9a263acc0d"
+      ],
+      "statement_sha256": "7d18db597780da57be69e8a6c0776790bbfe1a25fa6c1621b27023ca47958051",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2024-io.pdf#page=57",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2024-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.462175+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 8.",
+      "related": [
+        "TATN-2025-ИО, PDF с. 137, блок 137.32"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Q20ad5c04890a1a30f4",
+        "Q91af6aeaafd5e79d89",
+        "Q3be39c70deadc09fac",
+        "Q11761c9dc6c0b7fbb8",
+        "Q3bfc693b15b3ba1f2e",
+        "Qf99562c5ae2098145b"
+      ],
+      "statement_sha256": "7cf05a262f58b1c6e90df03bb2e1524dc6e493b6b249eaacc1d15a9e445d2792",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2024-io.pdf#page=58",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2024-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.463803+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «энергосбережение».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Qccfe921433f838dc08",
+        "Q91af6aeaafd5e79d89",
+        "Q238358a0f21a037483",
+        "Q11761c9dc6c0b7fbb8",
+        "Q3bfc693b15b3ba1f2e",
+        "Q0a01d01a4ad671ee8e"
+      ],
+      "statement_sha256": "1db61e1b9d697a0688f34ed8a9e398313823135489dcdf89081e6bde0f511958",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2024-io.pdf#page=62",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2024-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.469057+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "TATN-2023-ИО, PDF с. 55, блок 55.32",
+        "TATN-2023-ИО, PDF с. 55, блок 55.29"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Q9484c432cbb0345a8f",
+        "Q91af6aeaafd5e79d89",
+        "Q3be39c70deadc09fac",
+        "Q11761c9dc6c0b7fbb8",
+        "Q3bfc693b15b3ba1f2e",
+        "Q19099ea28bc9c2d410"
+      ],
+      "statement_sha256": "c0999d73cbff1e828f0dbb94a1bb49f38833cb0c45a37fe7f2df50bcbeec270a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2024-io.pdf#page=174",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2024-ИО-04b6cc3e800c71": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.473086+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 18, 4 236 006.",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Q1842d93681c6c39d45",
+        "Q91af6aeaafd5e79d89",
+        "Q238358a0f21a037483",
+        "Q11761c9dc6c0b7fbb8",
+        "Q3bfc693b15b3ba1f2e",
+        "Qb4764dfb9a263acc0d"
+      ],
+      "statement_sha256": "3efaf5a26516a9d5dcbc1033bb29e692a51cc997001845cba5450252bde47ec4",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2024-io.pdf#page=67",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2024-ИО-7d7798bcd617ce": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.476238+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Q79ef0f55f30362fb70",
+        "Q91af6aeaafd5e79d89",
+        "Q238358a0f21a037483",
+        "Q11761c9dc6c0b7fbb8",
+        "Q3bfc693b15b3ba1f2e",
+        "Qed980cfce9428e6d07"
+      ],
+      "statement_sha256": "546316fcbe4caf5d95fb86f8c184c45aaa63a64140f65ffae104ee3db833939c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2024-io.pdf#page=121",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2025-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.422095+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 136, 143, 1, 2.",
+      "related": [
+        "TATN-2024-ИО, PDF с. 28, блок 28.14",
+        "TATN-2024-ИО, PDF с. 67, блок 67.25"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Q2d5e2032001fc2dccd",
+        "Q91af6aeaafd5e79d89",
+        "Qcebbbf1ab398555e35",
+        "Qad3c85a7c0aa1e965d",
+        "Q5ad0b7cb70795f51e5",
+        "Q32af5d902bb941afaa"
+      ],
+      "statement_sha256": "12cd37407bf4e7c0aac4522a256a3d18b2b26b3633c486c69860e575fd23661d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2025-io.pdf#page=24",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2025-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.423311+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 70 599, 505.",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Qada526aef41374775b",
+        "Q91af6aeaafd5e79d89",
+        "Q6d34071cb93c40299d",
+        "Qad3c85a7c0aa1e965d",
+        "Q5ad0b7cb70795f51e5",
+        "Q97b637806b3dd01dc4"
+      ],
+      "statement_sha256": "bd3ef7aab98f78a023509e547744af61102573c199ae0a02ce17a62def714bef",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2025-io.pdf#page=40",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2025-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.424427+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Q149945d5571e299eff",
+        "Q91af6aeaafd5e79d89",
+        "Q6d34071cb93c40299d",
+        "Qad3c85a7c0aa1e965d",
+        "Q5ad0b7cb70795f51e5",
+        "Qfc21eb3aac3dfd923e"
+      ],
+      "statement_sha256": "2ee0cdbd4a2ecaaf972a4b9edf1bb93112f98031ca6c758f6219645914a9b5e9",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2025-io.pdf#page=56",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2025-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.427094+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 6.",
+      "related": [
+        "TATN-2024-ИО, PDF с. 113, блок 113.128"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Q2d5e2032001fc2dccd",
+        "Q91af6aeaafd5e79d89",
+        "Qcebbbf1ab398555e35",
+        "Qad3c85a7c0aa1e965d",
+        "Q5ad0b7cb70795f51e5",
+        "Q32af5d902bb941afaa"
+      ],
+      "statement_sha256": "1702e475e29c18b73def05cdc63f2b73f1a18da575bc5e1d51d811995d7d6f9a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2025-io.pdf#page=73",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2025-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.431028+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Qada526aef41374775b",
+        "Q91af6aeaafd5e79d89",
+        "Q6d34071cb93c40299d",
+        "Qad3c85a7c0aa1e965d",
+        "Q5ad0b7cb70795f51e5",
+        "Q97b637806b3dd01dc4"
+      ],
+      "statement_sha256": "02b9930681d74d0f69e61705ce24023842569f47cfea05ee0496dd69181b3099",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2025-io.pdf#page=116",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2025-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.433182+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 5, 2, 3, 15.",
+      "related": [
+        "TATN-2024-ИО, PDF с. 113, блок 113.128",
+        "TATN-2024-ИО, PDF с. 111, блок 111.32"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Q43a8b3532d079625f7",
+        "Q91af6aeaafd5e79d89",
+        "Q32bed4a04532b8b080",
+        "Qad3c85a7c0aa1e965d",
+        "Q5ad0b7cb70795f51e5",
+        "Qc9ff0740519e46b231"
+      ],
+      "statement_sha256": "c6ecbf1f5d919e314c0b0ffecacca1f6f8d5352162a9c9291b0058c93310eef9",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2025-io.pdf#page=140",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2025-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.435639+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [
+        "TATN-2023-ИО, PDF с. 70, блок 70.120"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Q43a8b3532d079625f7",
+        "Q91af6aeaafd5e79d89",
+        "Q32bed4a04532b8b080",
+        "Qad3c85a7c0aa1e965d",
+        "Q5ad0b7cb70795f51e5",
+        "Qc9ff0740519e46b231"
+      ],
+      "statement_sha256": "3be2f9fcc52c6b4fd9e8d610688b251c7367e29951c67f9703e8ae45901282c0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2025-io.pdf#page=155",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2025-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.439280+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Qa0e6ed2a3f862d8b47",
+        "Q91af6aeaafd5e79d89",
+        "Q32bed4a04532b8b080",
+        "Qad3c85a7c0aa1e965d",
+        "Q5ad0b7cb70795f51e5",
+        "Qed7268c67f1b591652"
+      ],
+      "statement_sha256": "00af7377e45d43e77cbc3ff7623b2e7bfa5f64eb9cc856d661e184aff754ec6e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2025-io.pdf#page=157",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2025-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.441478+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Q6b8d2fda5282ad4fa6",
+        "Q91af6aeaafd5e79d89",
+        "Q32bed4a04532b8b080",
+        "Qad3c85a7c0aa1e965d",
+        "Q5ad0b7cb70795f51e5",
+        "Qa23145791b3f2c4826"
+      ],
+      "statement_sha256": "26c4141191b0aa0ab29b6b6a4b1be4204615f1117ff6c495d1ff3ba14e0fb3e6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2025-io.pdf#page=167",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2025-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.444993+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Q2d5e2032001fc2dccd",
+        "Q91af6aeaafd5e79d89",
+        "Qcebbbf1ab398555e35",
+        "Qad3c85a7c0aa1e965d",
+        "Q5ad0b7cb70795f51e5",
+        "Q32af5d902bb941afaa"
+      ],
+      "statement_sha256": "5f2f3fa8905c3fead29b34a3d166ff47d1d4ee9c21a41426e308774d971c81dc",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2025-io.pdf#page=193",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2025-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.447369+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Q6b8d2fda5282ad4fa6",
+        "Q91af6aeaafd5e79d89",
+        "Q32bed4a04532b8b080",
+        "Qad3c85a7c0aa1e965d",
+        "Q5ad0b7cb70795f51e5",
+        "Qa23145791b3f2c4826"
+      ],
+      "statement_sha256": "b6cc3005fa785770ae1c124126bd8ea66a49dac884d1cc435381faff3a819069",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2025-io.pdf#page=193",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TATN-2025-ИО-f9b6f0d73748fa": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:26.450026+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 90,3, 0,11.",
+      "related": [
+        "TATN-2024-ИО, PDF с. 68, блок 68.7",
+        "TATN-2024-ИО, PDF с. 68, блок 68.63"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Q0a5de9f935040fb532",
+        "Q2d5e2032001fc2dccd",
+        "Q91af6aeaafd5e79d89",
+        "Qcebbbf1ab398555e35",
+        "Qad3c85a7c0aa1e965d",
+        "Q5ad0b7cb70795f51e5",
+        "Q32af5d902bb941afaa"
+      ],
+      "statement_sha256": "684d1ee078a7dacef65d61b84549dd6f7517b9f790d43ec38584e25ec8a9ceb6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TATN-2025-io.pdf#page=77",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    }
+  },
+  "key": "a9127a0663568442f48e69947b407e002cee303ffda94350ac7293890d289197",
+  "searches": {
+    "CQ0a5de9f935040fb532": {
+      "direction": "support",
+      "id": "CQ0a5de9f935040fb532",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "татнефть",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:13:40.881487+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C"
+    },
+    "CQ91af6aeaafd5e79d89": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/adm_proc/doc?id=5341",
+        "https://www.cbr.ru/rbr/adm_proc/doc?id=2425"
+      ],
+      "direction": "support",
+      "id": "CQ91af6aeaafd5e79d89",
+      "opened": [
+        "https://www.cbr.ru/rbr/adm_proc/doc?id=5341",
+        "https://www.cbr.ru/rbr/adm_proc/doc?id=2425"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:13:35.539353+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C",
+      "unavailable": []
+    },
+    "CQ98a2f113070a2e63eb": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "CQ98a2f113070a2e63eb",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:42.838532+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "CQa56fb842fada78c16d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQa56fb842fada78c16d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:48.347619+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "CQb7670b8e5a092c2055": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQb7670b8e5a092c2055",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:13:37.378015+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "CQdfbb49967b7ce01b43": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "CQdfbb49967b7ce01b43",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:43.466823+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023",
+      "unavailable": []
+    },
+    "CQfd9444198b4613e443": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-02092024-n-11-ad24-30-k6/"
+      ],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "CQfd9444198b4613e443",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-02092024-n-11-ad24-30-k6/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:46.877600+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Q0a01d01a4ad671ee8e": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q0a01d01a4ad671ee8e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть энергосбережение нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:10.147583+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q0a5de9f935040fb532": {
+      "direction": "support",
+      "id": "Q0a5de9f935040fb532",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "татнефть",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:06:28.801909+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C"
+    },
+    "Q0bc9ac2a717a5338f1": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q0bc9ac2a717a5338f1",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:09.913824+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q0dc978b18a7492ebc0": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q0dc978b18a7492ebc0",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:09.311268+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q11761c9dc6c0b7fbb8": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q11761c9dc6c0b7fbb8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:07.190684+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024",
+      "unavailable": []
+    },
+    "Q149945d5571e299eff": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q149945d5571e299eff",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2025 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:34.276767+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q1842d93681c6c39d45": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1842d93681c6c39d45",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2024 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:39.258224+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q19099ea28bc9c2d410": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q19099ea28bc9c2d410",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:10.251964+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q1e34d36634d6faf5c9": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q1e34d36634d6faf5c9",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть аудит нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:08.975930+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%B0%D1%83%D0%B4%D0%B8%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q20ad5c04890a1a30f4": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=6528",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q20ad5c04890a1a30f4",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=6528",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть 2024 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:39.837305+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Q238358a0f21a037483": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-02092024-n-11-ad24-30-k6/",
+        "https://legalacts.ru/sud/reshenie-verkhovnogo-suda-rf-ot-06122023-n-akpi23-953/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q238358a0f21a037483",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-02092024-n-11-ad24-30-k6/",
+        "https://legalacts.ru/sud/reshenie-verkhovnogo-suda-rf-ot-06122023-n-akpi23-953/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:00.137655+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q2d5e2032001fc2dccd": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q2d5e2032001fc2dccd",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2025 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:28.142999+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q32af5d902bb941afaa": {
+      "candidates": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q32af5d902bb941afaa",
+      "opened": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:09.369920+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q32bed4a04532b8b080": {
+      "candidates": [
+        "https://legalacts.ru/sud/reshenie-verkhovnogo-suda-rf-ot-06122023-n-akpi23-953/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q32bed4a04532b8b080",
+      "opened": [
+        "https://legalacts.ru/sud/reshenie-verkhovnogo-suda-rf-ot-06122023-n-akpi23-953/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2025 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:58.509447+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q3be39c70deadc09fac": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-02092024-n-11-ad24-30-k6/",
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-20062024-n-12-ad24-2-k6-uid-12rs0003-01-2023-000344-78/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q3be39c70deadc09fac",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-02092024-n-11-ad24-30-k6/",
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-20062024-n-12-ad24-2-k6-uid-12rs0003-01-2023-000344-78/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:00.120377+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q3bfc693b15b3ba1f2e": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-02092024-n-11-ad24-30-k6/"
+      ],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q3bfc693b15b3ba1f2e",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-02092024-n-11-ad24-30-k6/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:08.652998+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Q43a8b3532d079625f7": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q43a8b3532d079625f7",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2025 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:34.005847+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Q4a18ce91bfd86f3bf6": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q4a18ce91bfd86f3bf6",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2023 аудит",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:47.021636+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%B0%D1%83%D0%B4%D0%B8%D1%82",
+      "unavailable": []
+    },
+    "Q4bb00d38cd0b774ec8": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q4bb00d38cd0b774ec8",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2023 климат",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:42.530531+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82",
+      "unavailable": []
+    },
+    "Q521316b3f8cab9bcb5": {
+      "candidates": [
+        "https://www.interfax.ru/russia/902062",
+        "https://www.interfax.ru/business/906821"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q521316b3f8cab9bcb5",
+      "opened": [
+        "https://www.interfax.ru/russia/902062",
+        "https://www.interfax.ru/business/906821"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:13.983170+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q5ad0b7cb70795f51e5": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q5ad0b7cb70795f51e5",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:08.546488+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    },
+    "Q6b8d2fda5282ad4fa6": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q6b8d2fda5282ad4fa6",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть 2025 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:37.123230+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q6cccf859171e36f6ad": {
+      "candidates": [
+        "https://www.interfax.ru/russia/902062",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6cccf859171e36f6ad",
+      "opened": [
+        "https://www.interfax.ru/russia/902062",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:08.886423+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q6d34071cb93c40299d": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q6d34071cb93c40299d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть 2025 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:59.069325+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q724b47b1e0d30358fe": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q724b47b1e0d30358fe",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:09.126844+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q79ef0f55f30362fb70": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q79ef0f55f30362fb70",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2024 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:46.593043+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q91af6aeaafd5e79d89": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/adm_proc/doc?id=5341",
+        "https://www.cbr.ru/rbr/adm_proc/doc?id=2425"
+      ],
+      "direction": "support",
+      "id": "Q91af6aeaafd5e79d89",
+      "opened": [
+        "https://www.cbr.ru/rbr/adm_proc/doc?id=5341",
+        "https://www.cbr.ru/rbr/adm_proc/doc?id=2425"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:07:49.510925+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C",
+      "unavailable": []
+    },
+    "Q9484c432cbb0345a8f": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q9484c432cbb0345a8f",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть 2024 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:42.549018+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q97b637806b3dd01dc4": {
+      "candidates": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q97b637806b3dd01dc4",
+      "opened": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:09.515430+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q98a2f113070a2e63eb": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q98a2f113070a2e63eb",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:57.737615+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qa0e6ed2a3f862d8b47": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qa0e6ed2a3f862d8b47",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2025 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:35.540170+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qa1b3fb4dc12c71098e": {
+      "candidates": [
+        "https://www.interfax.ru/business/903955",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa1b3fb4dc12c71098e",
+      "opened": [
+        "https://www.interfax.ru/business/903955",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть климат нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:08.920504+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qa23145791b3f2c4826": {
+      "candidates": [
+        "https://www.interfax.ru/business/1052077",
+        "https://www.interfax.ru/business/1052049"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa23145791b3f2c4826",
+      "opened": [
+        "https://www.interfax.ru/business/1052077",
+        "https://www.interfax.ru/business/1052049"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:09.853996+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qa4032a4316e0387154": {
+      "candidates": [
+        "https://www.interfax.ru/russia/902062",
+        "https://www.interfax.ru/business/921370"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa4032a4316e0387154",
+      "opened": [
+        "https://www.interfax.ru/russia/902062",
+        "https://www.interfax.ru/business/921370"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:09.224754+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qa56fb842fada78c16d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa56fb842fada78c16d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:14.492280+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qa72a3a4327c2584413": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-02092024-n-11-ad24-30-k6/",
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-20062024-n-12-ad24-2-k6-uid-12rs0003-01-2023-000344-78/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qa72a3a4327c2584413",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-02092024-n-11-ad24-30-k6/",
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-20062024-n-12-ad24-2-k6-uid-12rs0003-01-2023-000344-78/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:03.719021+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qad3c85a7c0aa1e965d": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qad3c85a7c0aa1e965d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:06.982984+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025",
+      "unavailable": []
+    },
+    "Qada526aef41374775b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qada526aef41374775b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2025 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:30.997311+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Qb4764dfb9a263acc0d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qb4764dfb9a263acc0d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:09.989758+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qb7670b8e5a092c2055": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qb7670b8e5a092c2055",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:16.625463+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Qc3b9b7f854a10eb76f": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5047",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qc3b9b7f854a10eb76f",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5047",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть 2023 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:24.089070+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Qc9ff0740519e46b231": {
+      "candidates": [
+        "https://www.interfax.ru/business/1054382",
+        "https://www.interfax.ru/business/1052871"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc9ff0740519e46b231",
+      "opened": [
+        "https://www.interfax.ru/business/1054382",
+        "https://www.interfax.ru/business/1052871"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:09.634641+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qccfe921433f838dc08": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qccfe921433f838dc08",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2024 энергосбережение",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:40.967972+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qcebbbf1ab398555e35": {
+      "candidates": [
+        "https://legalacts.ru/sud/reshenie-verkhovnogo-suda-rf-ot-06122023-n-akpi23-953/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qcebbbf1ab398555e35",
+      "opened": [
+        "https://legalacts.ru/sud/reshenie-verkhovnogo-suda-rf-ot-06122023-n-akpi23-953/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2025 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:58.277964+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qcfd1620510ed31d46c": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-02092024-n-11-ad24-30-k6/",
+        "https://legalacts.ru/sud/reshenie-verkhovnogo-suda-rf-ot-06122023-n-akpi23-953/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qcfd1620510ed31d46c",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-02092024-n-11-ad24-30-k6/",
+        "https://legalacts.ru/sud/reshenie-verkhovnogo-suda-rf-ot-06122023-n-akpi23-953/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:02.400602+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qd2914c89ede6c86fdd": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qd2914c89ede6c86fdd",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2024 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:37.655521+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Qdd8756710e967b5611": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qdd8756710e967b5611",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2023 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:26.136650+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Qdfbb49967b7ce01b43": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qdfbb49967b7ce01b43",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:06.840240+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023",
+      "unavailable": []
+    },
+    "Qea79a2c2487008457e": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qea79a2c2487008457e",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:31.367352+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qed7268c67f1b591652": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qed7268c67f1b591652",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:09.738952+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qed980cfce9428e6d07": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qed980cfce9428e6d07",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:10.385495+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qefdf2b8daf2101ccd6": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qefdf2b8daf2101ccd6",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "татнефть 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:59.855035+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qf67e3f4a5133ce7831": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qf67e3f4a5133ce7831",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:18.560104+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Qf99562c5ae2098145b": {
+      "candidates": [
+        "https://www.interfax.ru/business/957609",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qf99562c5ae2098145b",
+      "opened": [
+        "https://www.interfax.ru/business/957609",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:10.218545+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qfc21eb3aac3dfd923e": {
+      "candidates": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qfc21eb3aac3dfd923e",
+      "opened": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "татнефть охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:09.565740+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qfd8a8705a5a6106695": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qfd8a8705a5a6106695",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:09.873477+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Qfd9444198b4613e443": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-02092024-n-11-ad24-30-k6/"
+      ],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Qfd9444198b4613e443",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-02092024-n-11-ad24-30-k6/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "татнефть Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:08.057199+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D0%B0%D1%82%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    }
+  }
+}

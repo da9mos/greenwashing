@@ -80,3 +80,27 @@ header :focus-visible{outline-color:#a1ee82}
  .resultHead{padding-block:8px;font-size:.88rem}.resultHead button{font-size:.88rem}
  #pager{gap:12px}#pager button{padding:0 15px}
 }
+
+.journal{margin:10px 0 26px calc((100% - 96px)/4.52 + 24px);max-width:72ch}
+.journal button{color:var(--green);background:#e9f8f1;border:0;border-radius:12px;padding:10px 16px;font-size:1rem}
+.journal>div{padding:18px 0}
+.journal p{margin:0 0 8px}
+.journal ol{padding-inline-start:24px}
+.journal li{padding:4px 0 14px;border-bottom:1px solid #dfebea}
+.journal small{color:var(--muted);display:block;font-size:.94rem}
+.journal li>a{margin-right:18px}
+.journal li>a+small{display:inline}
+@media(max-width:900px){.journal{margin-left:0}}
+
+.details[open]{background:#f0faf5;box-shadow:0 0 0 10px #f0faf5,inset 3px 0 #028354;padding-inline:16px;border-color:transparent;border-radius:8px;margin-block:12px}
+.details[open] .company{color:#035a37}
+.details mark{color:inherit;background:#ffe976;border-radius:3px}
+@media(hover:hover){.details:not([open]) summary:hover{background:#f4f9f8}}
+body[data-page=reader] main{display:none}
+#reader{--text:var(--ink)}
+#reader .icon{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
+#reader button{display:inline-flex;align-items:center;justify-content:center}
+#reader button:disabled{cursor:default}
+#reader input{padding:0;border:none}
+#reader #readTitle{outline:none;overflow-wrap:anywhere}
+#reader #pageError a{display:inline-flex}

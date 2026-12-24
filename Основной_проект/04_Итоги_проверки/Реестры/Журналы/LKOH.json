@@ -1,0 +1,3888 @@
+{
+  "claims": {
+    "LKOH-2023-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.389863+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q61af2e5ed046a14b37",
+        "Rb76816b7Q5c00885655f193683b",
+        "Rb76816b7Qbce6e18a7136d63120",
+        "Rb76816b7Q9faaa9a9e3691d8685",
+        "Rb76816b7Q84fe18b548b570b6e7"
+      ],
+      "statement_sha256": "610a122ba10ba1c1a873c7dd96c17fa23348e5f9be03ef6e22ada823cc46dfa6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2023-our.pdf#page=8",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2023-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.391005+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Qc26a16b3a099337a86",
+        "Re2dc464bQ63f29b5ab6f8ec10dd",
+        "Re2dc464bQc26a16b3a099337a86",
+        "Re2dc464bQ87563d7f465819226e",
+        "Re2dc464bQ18fa77d7bbfe47777e",
+        "Re2dc464bQbce6e18a7136d63120",
+        "Re2dc464bQ9faaa9a9e3691d8685",
+        "Re2dc464bQ433df23791b17c0f7f"
+      ],
+      "statement_sha256": "909a92e6e095007302512c380e3b51cc28cb15e9aafc25250661ee9d879a29d9",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2023-our.pdf#page=16",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2023-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.392140+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qbbc7d8e00697ee2d65",
+        "Rb76816b7Qcba5bc48da750d0b5f",
+        "Rb76816b7Qbce6e18a7136d63120",
+        "Rb76816b7Q9faaa9a9e3691d8685",
+        "Rb76816b7Q5d4e7933912cedb7e2"
+      ],
+      "statement_sha256": "77c87c7c7406ad18afd9b08394205fa86bc5ade19fdcd7b44459ae49a2e660d3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2023-our.pdf#page=21",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2023-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.393458+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 2.",
+      "related": [
+        "LKOH-2024-ОУР, PDF с. 20, блок 20.4",
+        "LKOH-2025-ОУР, PDF с. 35, блок 35.26"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qbbc7d8e00697ee2d65",
+        "Rb76816b7Qcba5bc48da750d0b5f",
+        "Rb76816b7Qbce6e18a7136d63120",
+        "Rb76816b7Q9faaa9a9e3691d8685",
+        "Rb76816b7Q5d4e7933912cedb7e2"
+      ],
+      "statement_sha256": "81ffbdf9566474d8147ed02ac36ba42644cd7f8e76065c0ec1999c53ea636a0e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2023-our.pdf#page=23",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2023-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.394906+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qbbc7d8e00697ee2d65",
+        "Rb76816b7Qcba5bc48da750d0b5f",
+        "Rb76816b7Qbce6e18a7136d63120",
+        "Rb76816b7Q9faaa9a9e3691d8685",
+        "Rb76816b7Q5d4e7933912cedb7e2"
+      ],
+      "statement_sha256": "685c7e57788eed484fb0c185e5811bd49c390c014dac456a6aa492261d72dda9",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2023-our.pdf#page=31",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2023-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.396526+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "LKOH-2024-ОУР, PDF с. 28, блок 28.4",
+        "LKOH-2025-ОУР, PDF с. 39, блок 39.22"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qbbc7d8e00697ee2d65",
+        "Rb76816b7Qcba5bc48da750d0b5f",
+        "Rb76816b7Qbce6e18a7136d63120",
+        "Rb76816b7Q9faaa9a9e3691d8685",
+        "Rb76816b7Q5d4e7933912cedb7e2"
+      ],
+      "statement_sha256": "120b365819c19ca2bb9156e5cc80202347c490d43d19f86e1694063da8dc1835",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2023-our.pdf#page=31",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2023-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.399637+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q532f14b0910d6098ee",
+        "Re2dc464bQ63f29b5ab6f8ec10dd",
+        "Re2dc464bQ532f14b0910d6098ee",
+        "Re2dc464bQ87563d7f465819226e",
+        "Re2dc464bQ5c00885655f193683b",
+        "Re2dc464bQbce6e18a7136d63120",
+        "Re2dc464bQ9faaa9a9e3691d8685",
+        "Re2dc464bQc6c8eda2d38fb97c1e"
+      ],
+      "statement_sha256": "0ba04a077fc62eeb1152e3c9a7effad74674dee0f1f50ffe22bbeaf2f2655523",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2023-our.pdf#page=36",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2023-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.402847+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «аудит».",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q88778232436200aa05",
+        "Rb76816b7Q18fa77d7bbfe47777e",
+        "Rb76816b7Qbce6e18a7136d63120",
+        "Rb76816b7Q9faaa9a9e3691d8685",
+        "Rb76816b7Q528845329aa49281c3"
+      ],
+      "statement_sha256": "166021826374741b8ca96dcc96b2edd5b68294b5e89dbeae555e847f95043d94",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2023-our.pdf#page=41",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2023-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.404940+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "LKOH-2024-ОУР, PDF с. 47, блок 47.18",
+        "LKOH-2025-ОУР, PDF с. 24, блок 24.13"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q61af2e5ed046a14b37",
+        "Rb76816b7Q5c00885655f193683b",
+        "Rb76816b7Qbce6e18a7136d63120",
+        "Rb76816b7Q9faaa9a9e3691d8685",
+        "Rb76816b7Q84fe18b548b570b6e7"
+      ],
+      "statement_sha256": "ab4aa9bc4420d6cac4f3d68ce2bcbaf921ec6c105d32382d4e2bf60dcbc09608",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2023-our.pdf#page=44",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2023-ОУР-6bb86171d643bf": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.411817+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 1, 3,5, 0,9.",
+      "related": [
+        "LKOH-2024-ОУР, PDF с. 20, блок 20.16",
+        "LKOH-2025-ОУР, PDF с. 36, блок 36.3"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qbbc7d8e00697ee2d65",
+        "Rb76816b7Qcba5bc48da750d0b5f",
+        "Rb76816b7Qbce6e18a7136d63120",
+        "Rb76816b7Q9faaa9a9e3691d8685",
+        "Rb76816b7Q5d4e7933912cedb7e2"
+      ],
+      "statement_sha256": "fc863a3e96bfe7b215fef3af46d7854a41e9fd7b794506b8db6034fb9bc4e03c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2023-our.pdf#page=23",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2023-ОУР-7930e258ffdd57": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.417245+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 34.",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q532f14b0910d6098ee",
+        "Re2dc464bQ63f29b5ab6f8ec10dd",
+        "Re2dc464bQ532f14b0910d6098ee",
+        "Re2dc464bQ87563d7f465819226e",
+        "Re2dc464bQ5c00885655f193683b",
+        "Re2dc464bQbce6e18a7136d63120",
+        "Re2dc464bQ9faaa9a9e3691d8685",
+        "Re2dc464bQc6c8eda2d38fb97c1e"
+      ],
+      "statement_sha256": "7529021a30ae2cf74859a896986198f8fde41905d412f3bffa788d9b1a9b5bcf",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2023-our.pdf#page=46",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2023-ОУР-7b6e87c19e44cd": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.409397+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 1, 2, 11,1.",
+      "related": [
+        "LKOH-2024-ОУР, PDF с. 20, блок 20.16",
+        "LKOH-2025-ОУР, PDF с. 36, блок 36.3"
+      ],
+      "response": "C000011",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qbbc7d8e00697ee2d65",
+        "Rb76816b7Qcba5bc48da750d0b5f",
+        "Rb76816b7Qbce6e18a7136d63120",
+        "Rb76816b7Q9faaa9a9e3691d8685",
+        "Rb76816b7Q5d4e7933912cedb7e2"
+      ],
+      "statement_sha256": "77657fe6458c254385d14d4b922c8e26261bdcece7bc4b0e60731dda60bd3bcd",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2023-our.pdf#page=23",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2023-ОУР-7b892b8c95276b": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.407066+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 1, 2, 10,8, 17,8.",
+      "related": [
+        "LKOH-2025-ОУР, PDF с. 36, блок 36.3",
+        "LKOH-2024-ОУР, PDF с. 20, блок 20.17"
+      ],
+      "response": "C000010",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qbbc7d8e00697ee2d65",
+        "Rb76816b7Qcba5bc48da750d0b5f",
+        "Rb76816b7Qbce6e18a7136d63120",
+        "Rb76816b7Q9faaa9a9e3691d8685",
+        "Rb76816b7Q5d4e7933912cedb7e2"
+      ],
+      "statement_sha256": "570f5f52ac9da13e29051fee7fe4ea827b9baa2987638a4a9170e86abeab8e87",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2023-our.pdf#page=23",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2023-ОУР-c4417321716ab5": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.419944+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [
+        "LKOH-2024-ОУР, PDF с. 49, блок 49.14"
+      ],
+      "response": "C000015",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q532f14b0910d6098ee",
+        "Re2dc464bQ63f29b5ab6f8ec10dd",
+        "Re2dc464bQ532f14b0910d6098ee",
+        "Re2dc464bQ87563d7f465819226e",
+        "Re2dc464bQ5c00885655f193683b",
+        "Re2dc464bQbce6e18a7136d63120",
+        "Re2dc464bQ9faaa9a9e3691d8685",
+        "Re2dc464bQc6c8eda2d38fb97c1e"
+      ],
+      "statement_sha256": "e76e3fdbaf94c0167555d9521752e1de4108de95705da3d89d008136d946820b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2023-our.pdf#page=46",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2023-ОУР-cf0d225aab2157": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.414194+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 1, 600, 2,3.",
+      "related": [
+        "LKOH-2025-ОУР, PDF с. 76, блок 76.19"
+      ],
+      "response": "C000013",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qbbc7d8e00697ee2d65",
+        "Rb76816b7Qcba5bc48da750d0b5f",
+        "Rb76816b7Qbce6e18a7136d63120",
+        "Rb76816b7Q9faaa9a9e3691d8685",
+        "Rb76816b7Q5d4e7933912cedb7e2"
+      ],
+      "statement_sha256": "26f42aaf23487494f7c4503d3b95e42b90c66eca3e3b81971d90a9193a7a0405",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2023-our.pdf#page=24",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.346319+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [
+        "LKOH-2025-ОУР, PDF с. 12, блок 12.35",
+        "LKOH-2023-ОУР, PDF с. 11, блок 11.22"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q8062d4ea606a7cb66e",
+        "Rb76816b7Q32455e636b39d99ccc",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Q615cc788708706fd31"
+      ],
+      "statement_sha256": "d55c703bcdda9b52e3a7fede9a1187cfc4bfa5f8ac04adfbd9b8eca6fad7909d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=10",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.347663+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Q44b8e467c4484117ee",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q44b8e467c4484117ee",
+        "Rb76816b7Q32455e636b39d99ccc",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Q96d928461958f1796a"
+      ],
+      "statement_sha256": "8a28c77c4073482debf99895c718c79575ebd421e922377e30fff94e4132db26",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=11",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.348905+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q90ef581cdfd286ae49",
+        "Rb76816b7Q2c791f2cdd0f9aa1c7",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Qb9909c8458137d3128"
+      ],
+      "statement_sha256": "4a5a372bb4ad6259cea113ee383741715ec1124dc7e5de33a8abacb80c96d177",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=43",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.350152+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q17f5359e19fc46b1cd",
+        "Rb76816b7Q2c791f2cdd0f9aa1c7",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Qe6a849bcdd46f5100d"
+      ],
+      "statement_sha256": "49851b8393696a8fad60637af6bac478c3fe24df91a4902d9ee80133025af452",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=44",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.351511+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "LKOH-2025-ОУР, PDF с. 24, блок 24.13",
+        "LKOH-2023-ОУР, PDF с. 44, блок 44.4"
+      ],
+      "response": "C000005",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q90ef581cdfd286ae49",
+        "Rb76816b7Q2c791f2cdd0f9aa1c7",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Qb9909c8458137d3128"
+      ],
+      "statement_sha256": "b1ebd9f75a54eaa53c56f1f5233c2c4dcc2edcff77d46bfe53df884a1afc66b8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=47",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.353231+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qf8c81141ebfc86319b",
+        "Rb76816b7Q2c791f2cdd0f9aa1c7",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Qbecd716e0fd9e78952"
+      ],
+      "statement_sha256": "05b24b786b05589ef670ef2d2e8dc9fc84594d31b3478d698ab768fe674cc055",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=49",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-ОУР-498134e42b067a": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.371651+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «водопотребление».",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q64742fac874625c29d",
+        "Rb76816b7Q4b2cbe2140bf3a6818",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Q0411c17cb04572c645"
+      ],
+      "statement_sha256": "52009d29f4ac8cd0016da5062ffeaedd0df1add0b48bcb741345e50dd490546e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=35",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-ОУР-5208bb8b2a3e85": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.354912+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "LKOH-2025-ОУР, PDF с. 91, блок 91.8"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qe56a5e0bb0455305f0",
+        "Rb76816b7Q4b2cbe2140bf3a6818",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Qd677a38699c5088f57"
+      ],
+      "statement_sha256": "04630f8c9dd66d1b4fca2c0b64f741ce8d27c0da466536c6a9e5573050a15ba1",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=10",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-ОУР-5466aad6c703bb": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.366540+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q17f5359e19fc46b1cd",
+        "Rb76816b7Q2c791f2cdd0f9aa1c7",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Qe6a849bcdd46f5100d"
+      ],
+      "statement_sha256": "02dd2d28382b12aacf1b9ca4538f6ac00f67a9ee0c2912d78699d02088814d93",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=33",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-ОУР-6052f323f9ee81": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.369060+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «водопотребление».",
+      "related": [],
+      "response": "C000013",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q64742fac874625c29d",
+        "Rb76816b7Q4b2cbe2140bf3a6818",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Q0411c17cb04572c645"
+      ],
+      "statement_sha256": "98b904f6fb75181d82aa9bd00f1a28f4a84879e14953ec7e170a1c70ee5e82ca",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=35",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-ОУР-7dec6f6c0e12ae": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.358739+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 2, 13,9.",
+      "related": [
+        "LKOH-2025-ОУР, PDF с. 36, блок 36.3",
+        "LKOH-2023-ОУР, PDF с. 23, блок 23.13"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q73ffb36df2650ef4b1",
+        "Rb76816b7Q4b2cbe2140bf3a6818",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Qd1ddba2f8f15031774"
+      ],
+      "statement_sha256": "8cfd5253edf5d9dc4395f7be634a7edc3fba10f54e6f1f80e8d41b4486612988",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=20",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-ОУР-81eddb077bc2cf": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.374664+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000015",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qe56a5e0bb0455305f0",
+        "Rb76816b7Q4b2cbe2140bf3a6818",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Qd677a38699c5088f57"
+      ],
+      "statement_sha256": "169a76072fd2cc172c0265577f524da85b696d087c4dbfb04b6207d1221939d1",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=35",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-ОУР-ba4b14041f6a45": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.364134+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qe56a5e0bb0455305f0",
+        "Rb76816b7Q4b2cbe2140bf3a6818",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Qd677a38699c5088f57"
+      ],
+      "statement_sha256": "290c4428ad60a4c52c8b886d8f648b182cc2be79d05afb90d38437f66d7dfefe",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=31",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-ОУР-ca1f13df31195f": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.377714+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [
+        "LKOH-2025-ОУР, PDF с. 14, блок 14.21"
+      ],
+      "response": "C000016",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q1030488cc066091cab",
+        "Rb76816b7Q32455e636b39d99ccc",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Q64dd281b787dfaddab"
+      ],
+      "statement_sha256": "357b6fc17e667ce904c185e0fca8e81578c38f117aac159abba6130f71abe9a2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=38",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-ОУР-d6ce07f26a2ab5": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.361856+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 5.",
+      "related": [
+        "LKOH-2023-ОУР, PDF с. 99, блок 99.17",
+        "LKOH-2023-ОУР, PDF с. 98, блок 98.7"
+      ],
+      "response": "C000010",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q73ffb36df2650ef4b1",
+        "Rb76816b7Q4b2cbe2140bf3a6818",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Qd1ddba2f8f15031774"
+      ],
+      "statement_sha256": "8c9b752240cdddf7fa2e95d1a5b0741ea354eedde15aeecc1c18f775aa34f0b2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=28",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-ОУР-df3fca3524881d": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.380617+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000017",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qf8c81141ebfc86319b",
+        "Rb76816b7Q2c791f2cdd0f9aa1c7",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Qbecd716e0fd9e78952"
+      ],
+      "statement_sha256": "ca420d29ec0a3b88d1b76870f1884ecacd24b17298d66faac6af7078b201fc5e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=49",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2024-ОУР-f6089e34df4696": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.356727+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 1, 2, 4,7, 17,7.",
+      "related": [
+        "LKOH-2025-ОУР, PDF с. 36, блок 36.3",
+        "LKOH-2023-ОУР, PDF с. 23, блок 23.21"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q73ffb36df2650ef4b1",
+        "Rb76816b7Q4b2cbe2140bf3a6818",
+        "Rb76816b7Q309c07f98454a3a54e",
+        "Rb76816b7Q21d4adf58e350ef9f4",
+        "Rb76816b7Qd1ddba2f8f15031774"
+      ],
+      "statement_sha256": "dd95d3fa3baa2ba6b300b44be96abd0b4d2b8f6b62a609d8ea010b9e0aaf6354",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2024-our.pdf#page=20",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2025-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.428930+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [
+        "LKOH-2024-ОУР, PDF с. 10, блок 10.12",
+        "LKOH-2023-ОУР, PDF с. 11, блок 11.22"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q95c339afc96838c3bc",
+        "Rb76816b7Q634f7b3d0311bd9f8c",
+        "Rb76816b7Q2493b7eb025f9d2f35",
+        "Rb76816b7Qd1b17c5994c694d20f",
+        "Rb76816b7Qba8d297d71ed9c3c1b"
+      ],
+      "statement_sha256": "35685e86b4fb2656177b8550fe7e7a6895144eaaab16598ac6c069a7d511b3b1",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2025-our.pdf#page=12",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2025-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.430022+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qf99164a42346980703",
+        "Rb76816b7Q8a66a15eb62e9aa6e4",
+        "Rb76816b7Q2493b7eb025f9d2f35",
+        "Rb76816b7Qd1b17c5994c694d20f",
+        "Rb76816b7Qa0f7f1e08ba39c84e8"
+      ],
+      "statement_sha256": "0a67d17616826ff673de654c475240cda7a0747c6f301324edd081ce5f3a80f0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2025-our.pdf#page=17",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2025-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.431247+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qf99164a42346980703",
+        "Rb76816b7Q8a66a15eb62e9aa6e4",
+        "Rb76816b7Q2493b7eb025f9d2f35",
+        "Rb76816b7Qd1b17c5994c694d20f",
+        "Rb76816b7Qa0f7f1e08ba39c84e8"
+      ],
+      "statement_sha256": "70ab29d5a437fdf5e0b3bebdc3a665cc09c644d8dc32798633805d36556d2c16",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2025-our.pdf#page=23",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2025-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.433782+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "LKOH-2024-ОУР, PDF с. 38, блок 38.7",
+        "LKOH-2024-ОУР, PDF с. 38, блок 38.8"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q80c75d13572d498806",
+        "Rb76816b7Q634f7b3d0311bd9f8c",
+        "Rb76816b7Q2493b7eb025f9d2f35",
+        "Rb76816b7Qd1b17c5994c694d20f",
+        "Rb76816b7Q6dbc5a97d76760b5f5"
+      ],
+      "statement_sha256": "2c7cf2425f578fa43f5ba59e0a676ec9454a79fa544bd60d389fcad0aa690ee3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2025-our.pdf#page=54",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2025-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.439328+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q1d10cee6063f90b501",
+        "Rb76816b7Q8a66a15eb62e9aa6e4",
+        "Rb76816b7Q2493b7eb025f9d2f35",
+        "Rb76816b7Qd1b17c5994c694d20f",
+        "Rb76816b7Q8a12314e118979c107"
+      ],
+      "statement_sha256": "9cb2139e4880aa4adfdacfc6a10be9a354d736796b114defdb53ff5a82ad1543",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2025-our.pdf#page=63",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2025-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.446079+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q1565f9d347523019e7",
+        "Rb76816b7Q8a66a15eb62e9aa6e4",
+        "Rb76816b7Q2493b7eb025f9d2f35",
+        "Rb76816b7Qd1b17c5994c694d20f",
+        "Rb76816b7Q36006acc8ddc45b46d"
+      ],
+      "statement_sha256": "b162c0cf92d60209a2755df46bd3baac27a8d084575ef30cf6bdf4e163421152",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2025-our.pdf#page=71",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2025-ОУР-12c7b16f61b704": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.461204+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 17, 1,04.",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q3f21bfe523525a535b",
+        "Rb76816b7Qad2bfde17a3140344e",
+        "Rb76816b7Q2493b7eb025f9d2f35",
+        "Rb76816b7Qd1b17c5994c694d20f",
+        "Rb76816b7Qa3652fca54ad0e7bdf"
+      ],
+      "statement_sha256": "6b9d750290304b245301f55076faa3ac7122096059fb014f0e019d9906e02b9a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2025-our.pdf#page=43",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2025-ОУР-2220a1826e4c7c": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.456674+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 15.",
+      "related": [
+        "LKOH-2023-ОУР, PDF с. 98, блок 98.7",
+        "LKOH-2023-ОУР, PDF с. 98, блок 98.12"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qdb3b0436f037fc9b94",
+        "Rb76816b7Qad2bfde17a3140344e",
+        "Rb76816b7Q2493b7eb025f9d2f35",
+        "Rb76816b7Qd1b17c5994c694d20f",
+        "Rb76816b7Q0a410b3f4a94af5517"
+      ],
+      "statement_sha256": "9c6918740caa331fa44e7a3cd3056498099cad4ecbf90a570a01b2c3acfdfdfb",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2025-our.pdf#page=40",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2025-ОУР-2a449790f2b630": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.451341+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «коррупция».",
+      "related": [
+        "LKOH-2024-ОУР, PDF с. 38, блок 38.17"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qc4e36a13bf6bc9357b",
+        "Rb76816b7Q634f7b3d0311bd9f8c",
+        "Rb76816b7Q2493b7eb025f9d2f35",
+        "Rb76816b7Qd1b17c5994c694d20f",
+        "Rb76816b7Q3bab883157e66fcc8b"
+      ],
+      "statement_sha256": "ce8ea9ac918095ffdcb08ac94285009fc5f95a444818684ad8be4e726a4e2e75",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2025-our.pdf#page=14",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2025-ОУР-3a07bdd7c8ecb4": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.463445+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 20.11.",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q0ad28d1c6f6f888c26",
+        "Rb76816b7Q8a66a15eb62e9aa6e4",
+        "Rb76816b7Q2493b7eb025f9d2f35",
+        "Rb76816b7Qd1b17c5994c694d20f",
+        "Rb76816b7Q315d18d72a48dd379f"
+      ],
+      "statement_sha256": "d594db5472d422619074792eb2653b14f9cc54ae3b07bd2c571dc6090cc2ef4a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2025-our.pdf#page=105",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2025-ОУР-96c632d0cca7f5": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.453483+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "LKOH-2024-ОУР, PDF с. 35, блок 35.30"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q7cdf29c29e7fc460ae",
+        "Rb76816b7Qad2bfde17a3140344e",
+        "Rb76816b7Q2493b7eb025f9d2f35",
+        "Rb76816b7Qd1b17c5994c694d20f",
+        "Rb76816b7Q5ea902b61757eec242"
+      ],
+      "statement_sha256": "55753441a4d92d0b4e636ff0312b73bb599a5ce6b4217f00fe1aee950e6a624e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2025-our.pdf#page=32",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "LKOH-2025-ОУР-c5c6efbb31edb1": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:08.458985+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 3, 4,3.",
+      "related": [
+        "LKOH-2024-ОУР, PDF с. 98, блок 98.4",
+        "LKOH-2023-ОУР, PDF с. 30, блок 30.18"
+      ],
+      "response": "C000010",
+      "searches": [
+        "Q87563d7f465819226e",
+        "Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Q87563d7f465819226e",
+        "Rb76816b7Q63f29b5ab6f8ec10dd",
+        "Rb76816b7Qe3cc506632d51a888c",
+        "Rb76816b7Qad2bfde17a3140344e",
+        "Rb76816b7Q2493b7eb025f9d2f35",
+        "Rb76816b7Qd1b17c5994c694d20f",
+        "Rb76816b7Q31c8521bf2a81eb630"
+      ],
+      "statement_sha256": "de595d876f804a1219e47cd399cd7fc68fc5fd9f81e77ecf4b03e72b3c834650",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/LKOH-2025-our.pdf#page=42",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    }
+  },
+  "key": "69b42445a78071ae299be8acb2c0900051a717355662a4a0f2764b8a0d01d8f9",
+  "searches": {
+    "Q0411c17cb04572c645": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q0411c17cb04572c645",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:11.336832+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q0a410b3f4a94af5517": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q0a410b3f4a94af5517",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:13.242204+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q0ad28d1c6f6f888c26": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q0ad28d1c6f6f888c26",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:09.870053+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q1030488cc066091cab": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1030488cc066091cab",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2024 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:52.514264+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q1565f9d347523019e7": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1565f9d347523019e7",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2025 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:05.264762+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q17f5359e19fc46b1cd": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q17f5359e19fc46b1cd",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2024 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:12.027606+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q18fa77d7bbfe47777e": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-24122025-n-5-ad25-116-k2/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-16112023-n-301-es23-8748-po-delu-n-a29-76282021/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q18fa77d7bbfe47777e",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-24122025-n-5-ad25-116-k2/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-16112023-n-301-es23-8748-po-delu-n-a29-76282021/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:45.761881+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q1d10cee6063f90b501": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1d10cee6063f90b501",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 образование",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:03.327639+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q21d4adf58e350ef9f4": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q21d4adf58e350ef9f4",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:06.557659+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024",
+      "unavailable": []
+    },
+    "Q2493b7eb025f9d2f35": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q2493b7eb025f9d2f35",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:08.373192+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    },
+    "Q2c791f2cdd0f9aa1c7": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q2c791f2cdd0f9aa1c7",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:46.249254+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q309c07f98454a3a54e": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q309c07f98454a3a54e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:07.488459+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Q315d18d72a48dd379f": {
+      "candidates": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q315d18d72a48dd379f",
+      "opened": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:13.719743+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q31c8521bf2a81eb630": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q31c8521bf2a81eb630",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:13.425406+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q32455e636b39d99ccc": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-24122025-n-5-ad25-116-k2/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q32455e636b39d99ccc",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-24122025-n-5-ad25-116-k2/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:50.663439+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q36006acc8ddc45b46d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q36006acc8ddc45b46d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:12.987984+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q3bab883157e66fcc8b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q3bab883157e66fcc8b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:12.616847+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q3f21bfe523525a535b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q3f21bfe523525a535b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:07.168938+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q433df23791b17c0f7f": {
+      "candidates": [
+        "https://www.interfax.ru/interview/938329",
+        "https://www.interfax.ru/business/906821"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q433df23791b17c0f7f",
+      "opened": [
+        "https://www.interfax.ru/interview/938329",
+        "https://www.interfax.ru/business/906821"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:11.613154+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q44b8e467c4484117ee": {
+      "direction": "support",
+      "id": "Q44b8e467c4484117ee",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "лукойл 2024 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:47.135555+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5"
+    },
+    "Q4b2cbe2140bf3a6818": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q4b2cbe2140bf3a6818",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:51.747650+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q528845329aa49281c3": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q528845329aa49281c3",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл аудит нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:11.839772+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%B0%D1%83%D0%B4%D0%B8%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q532f14b0910d6098ee": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q532f14b0910d6098ee",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:58.629854+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q5c00885655f193683b": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q5c00885655f193683b",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:46.257926+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q5d4e7933912cedb7e2": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q5d4e7933912cedb7e2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:11.599426+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q5ea902b61757eec242": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q5ea902b61757eec242",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:13.196010+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q615cc788708706fd31": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q615cc788708706fd31",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:14.652995+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q61af2e5ed046a14b37": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q61af2e5ed046a14b37",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:56.193161+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q634f7b3d0311bd9f8c": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-24122025-n-5-ad25-116-k2/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-03042025-n-308-es25-2361-po-delu-n-a32-439902023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q634f7b3d0311bd9f8c",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-24122025-n-5-ad25-116-k2/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-03042025-n-308-es25-2361-po-delu-n-a32-439902023/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2025 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:47.776105+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q63f29b5ab6f8ec10dd": {
+      "direction": "support",
+      "id": "Q63f29b5ab6f8ec10dd",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "лукойл",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:06:43.818266+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB"
+    },
+    "Q64742fac874625c29d": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q64742fac874625c29d",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2024 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:49.178112+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q64dd281b787dfaddab": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q64dd281b787dfaddab",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:11.063840+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q6dbc5a97d76760b5f5": {
+      "candidates": [
+        "https://www.interfax.ru/business/1052077",
+        "https://www.interfax.ru/business/1052049"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6dbc5a97d76760b5f5",
+      "opened": [
+        "https://www.interfax.ru/business/1052077",
+        "https://www.interfax.ru/business/1052049"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:12.396196+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q73ffb36df2650ef4b1": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q73ffb36df2650ef4b1",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2024 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:48.476852+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q7cdf29c29e7fc460ae": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q7cdf29c29e7fc460ae",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:06.759304+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q8062d4ea606a7cb66e": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=6528",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q8062d4ea606a7cb66e",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=6528",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2024 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:40.686077+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Q80c75d13572d498806": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q80c75d13572d498806",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2025 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:05.196639+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q84fe18b548b570b6e7": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q84fe18b548b570b6e7",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:11.320500+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q87563d7f465819226e": {
+      "direction": "support",
+      "id": "Q87563d7f465819226e",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "лукойл",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:06:34.515663+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB"
+    },
+    "Q88778232436200aa05": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q88778232436200aa05",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2023 аудит",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:58.387627+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%B0%D1%83%D0%B4%D0%B8%D1%82",
+      "unavailable": []
+    },
+    "Q8a12314e118979c107": {
+      "candidates": [
+        "https://www.interfax.ru/russia/1002899",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q8a12314e118979c107",
+      "opened": [
+        "https://www.interfax.ru/russia/1002899",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл образование нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:12.352712+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q8a66a15eb62e9aa6e4": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q8a66a15eb62e9aa6e4",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:48.895621+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q90ef581cdfd286ae49": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q90ef581cdfd286ae49",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2024 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:42.512475+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q95c339afc96838c3bc": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q95c339afc96838c3bc",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:00.715555+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Q96d928461958f1796a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q96d928461958f1796a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:14.725397+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q9faaa9a9e3691d8685": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q9faaa9a9e3691d8685",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:07.620236+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Qa0f7f1e08ba39c84e8": {
+      "candidates": [
+        "https://www.interfax.ru/business/1058856",
+        "https://www.interfax.ru/business/1043539"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa0f7f1e08ba39c84e8",
+      "opened": [
+        "https://www.interfax.ru/business/1058856",
+        "https://www.interfax.ru/business/1043539"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:12.112362+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qa3652fca54ad0e7bdf": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa3652fca54ad0e7bdf",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:13.495733+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qad2bfde17a3140344e": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qad2bfde17a3140344e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл 2025 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:50.959610+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qb9909c8458137d3128": {
+      "candidates": [
+        "https://www.interfax.ru/russia/964574",
+        "https://www.interfax.ru/russia/964570"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qb9909c8458137d3128",
+      "opened": [
+        "https://www.interfax.ru/russia/964574",
+        "https://www.interfax.ru/russia/964570"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:14.214786+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qba8d297d71ed9c3c1b": {
+      "candidates": [
+        "https://www.interfax.ru/business/1054382",
+        "https://www.interfax.ru/business/1052871"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qba8d297d71ed9c3c1b",
+      "opened": [
+        "https://www.interfax.ru/business/1054382",
+        "https://www.interfax.ru/business/1052871"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:12.105698+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qbbc7d8e00697ee2d65": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qbbc7d8e00697ee2d65",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:52.596376+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Qbce6e18a7136d63120": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/v_rosprirodnadzore_proydet_zasedanie_sektsii_po_voprosam_arktiki_i_sokhraneniya_bioraznoobraziya_pri/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qbce6e18a7136d63120",
+      "opened": [
+        "https://rpn.gov.ru/press/news/v_rosprirodnadzore_proydet_zasedanie_sektsii_po_voprosam_arktiki_i_sokhraneniya_bioraznoobraziya_pri/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:06.191291+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023",
+      "unavailable": []
+    },
+    "Qbecd716e0fd9e78952": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qbecd716e0fd9e78952",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:10.518949+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qc26a16b3a099337a86": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qc26a16b3a099337a86",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:56.312396+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qc4e36a13bf6bc9357b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qc4e36a13bf6bc9357b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:03.102430+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qc6c8eda2d38fb97c1e": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc6c8eda2d38fb97c1e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:11.840817+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qcba5bc48da750d0b5f": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-16112023-n-301-es23-8748-po-delu-n-a29-76282021/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-23032023-n-301-es22-22981-po-delu-n-a29-132062020/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qcba5bc48da750d0b5f",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-16112023-n-301-es23-8748-po-delu-n-a29-76282021/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-23032023-n-301-es22-22981-po-delu-n-a29-132062020/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:07:49.056323+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qd1b17c5994c694d20f": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/v_rosprirodnadzore_proydet_zasedanie_sektsii_po_voprosam_arktiki_i_sokhraneniya_bioraznoobraziya_pri/",
+        "https://rpn.gov.ru/press/news/1105/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qd1b17c5994c694d20f",
+      "opened": [
+        "https://rpn.gov.ru/press/news/v_rosprirodnadzore_proydet_zasedanie_sektsii_po_voprosam_arktiki_i_sokhraneniya_bioraznoobraziya_pri/",
+        "https://rpn.gov.ru/press/news/1105/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:06.366872+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025",
+      "unavailable": []
+    },
+    "Qd1ddba2f8f15031774": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qd1ddba2f8f15031774",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:10.816634+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qd677a38699c5088f57": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qd677a38699c5088f57",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:10.744368+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qdb3b0436f037fc9b94": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qdb3b0436f037fc9b94",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:05.254816+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Qe3cc506632d51a888c": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qe3cc506632d51a888c",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:06.886715+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qe56a5e0bb0455305f0": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qe56a5e0bb0455305f0",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2024 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:49.940103+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qe6a849bcdd46f5100d": {
+      "candidates": [
+        "https://www.interfax.ru/interview/996883",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe6a849bcdd46f5100d",
+      "opened": [
+        "https://www.interfax.ru/interview/996883",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:10.559694+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qf8c81141ebfc86319b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qf8c81141ebfc86319b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:06:48.407117+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Qf99164a42346980703": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qf99164a42346980703",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:00.757915+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Rb76816b7Q0411c17cb04572c645": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q0411c17cb04572c645",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:23.570604+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Q0a410b3f4a94af5517": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q0a410b3f4a94af5517",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:25.666665+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Q0ad28d1c6f6f888c26": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q0ad28d1c6f6f888c26",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:10:03.690584+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Rb76816b7Q1030488cc066091cab": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q1030488cc066091cab",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2024 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:21.197711+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Rb76816b7Q1565f9d347523019e7": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q1565f9d347523019e7",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2025 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:55.991130+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Rb76816b7Q17f5359e19fc46b1cd": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q17f5359e19fc46b1cd",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2024 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:15.944029+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Rb76816b7Q18fa77d7bbfe47777e": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-24122025-n-5-ad25-116-k2/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-16112023-n-301-es23-8748-po-delu-n-a29-76282021/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q18fa77d7bbfe47777e",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-24122025-n-5-ad25-116-k2/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-16112023-n-301-es23-8748-po-delu-n-a29-76282021/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:16.482708+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Rb76816b7Q1d10cee6063f90b501": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q1d10cee6063f90b501",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 образование",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:55.306764+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Rb76816b7Q21d4adf58e350ef9f4": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q21d4adf58e350ef9f4",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:20.709087+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024",
+      "unavailable": []
+    },
+    "Rb76816b7Q2493b7eb025f9d2f35": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q2493b7eb025f9d2f35",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:21.171909+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    },
+    "Rb76816b7Q2c791f2cdd0f9aa1c7": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q2c791f2cdd0f9aa1c7",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:10.185397+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Rb76816b7Q309c07f98454a3a54e": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q309c07f98454a3a54e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:20.193432+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Rb76816b7Q315d18d72a48dd379f": {
+      "candidates": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q315d18d72a48dd379f",
+      "opened": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:25.972120+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Q31c8521bf2a81eb630": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q31c8521bf2a81eb630",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:25.797364+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Q32455e636b39d99ccc": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-24122025-n-5-ad25-116-k2/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q32455e636b39d99ccc",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-24122025-n-5-ad25-116-k2/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:09.435332+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Rb76816b7Q36006acc8ddc45b46d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q36006acc8ddc45b46d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:25.371014+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Q3bab883157e66fcc8b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q3bab883157e66fcc8b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:25.395580+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Q3f21bfe523525a535b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q3f21bfe523525a535b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:10:00.874579+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Rb76816b7Q433df23791b17c0f7f": {
+      "candidates": [
+        "https://www.interfax.ru/interview/938329",
+        "https://www.interfax.ru/business/906821"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q433df23791b17c0f7f",
+      "opened": [
+        "https://www.interfax.ru/interview/938329",
+        "https://www.interfax.ru/business/906821"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:23.949137+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Q44b8e467c4484117ee": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q44b8e467c4484117ee",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2024 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:10:03.949836+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Rb76816b7Q4b2cbe2140bf3a6818": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q4b2cbe2140bf3a6818",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:18.055885+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Rb76816b7Q528845329aa49281c3": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q528845329aa49281c3",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл аудит нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:24.477709+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%B0%D1%83%D0%B4%D0%B8%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Q532f14b0910d6098ee": {
+      "direction": "support",
+      "id": "Rb76816b7Q532f14b0910d6098ee",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "лукойл 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:42.843803+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0"
+    },
+    "Rb76816b7Q5c00885655f193683b": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q5c00885655f193683b",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:15.846195+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Rb76816b7Q5d4e7933912cedb7e2": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q5d4e7933912cedb7e2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:23.908623+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Q5ea902b61757eec242": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q5ea902b61757eec242",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:25.546756+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Q615cc788708706fd31": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q615cc788708706fd31",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:23.241277+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Q61af2e5ed046a14b37": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q61af2e5ed046a14b37",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:25.040231+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Rb76816b7Q634f7b3d0311bd9f8c": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-24122025-n-5-ad25-116-k2/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-03042025-n-308-es25-2361-po-delu-n-a32-439902023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q634f7b3d0311bd9f8c",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-24122025-n-5-ad25-116-k2/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-03042025-n-308-es25-2361-po-delu-n-a32-439902023/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2025 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:11.323760+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Rb76816b7Q63f29b5ab6f8ec10dd": {
+      "candidates": [
+        "https://www.cbr.ru/finorg/foinfo/?id=1315037840190",
+        "https://www.cbr.ru/rbr/adm_proc/doc?id=27947"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q63f29b5ab6f8ec10dd",
+      "opened": [
+        "https://www.cbr.ru/finorg/foinfo/?id=1315037840190",
+        "https://www.cbr.ru/rbr/adm_proc/doc?id=27947"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:09:10.602800+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB",
+      "unavailable": []
+    },
+    "Rb76816b7Q64742fac874625c29d": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q64742fac874625c29d",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2024 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:19.607833+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Rb76816b7Q64dd281b787dfaddab": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q64dd281b787dfaddab",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:23.645736+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Q6dbc5a97d76760b5f5": {
+      "candidates": [
+        "https://www.interfax.ru/business/1052077",
+        "https://www.interfax.ru/business/1052049"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q6dbc5a97d76760b5f5",
+      "opened": [
+        "https://www.interfax.ru/business/1052077",
+        "https://www.interfax.ru/business/1052049"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:24.649090+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Q73ffb36df2650ef4b1": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q73ffb36df2650ef4b1",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2024 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:17.959675+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Rb76816b7Q7cdf29c29e7fc460ae": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q7cdf29c29e7fc460ae",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:59.049680+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Rb76816b7Q8062d4ea606a7cb66e": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=6528",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q8062d4ea606a7cb66e",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=6528",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2024 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:10:06.463451+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Rb76816b7Q80c75d13572d498806": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q80c75d13572d498806",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2025 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:52.731269+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Rb76816b7Q84fe18b548b570b6e7": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q84fe18b548b570b6e7",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:23.745785+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Q87563d7f465819226e": {
+      "direction": "support",
+      "id": "Rb76816b7Q87563d7f465819226e",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "лукойл",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:09:10.383310+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB"
+    },
+    "Rb76816b7Q88778232436200aa05": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q88778232436200aa05",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2023 аудит",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:48.593032+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%B0%D1%83%D0%B4%D0%B8%D1%82",
+      "unavailable": []
+    },
+    "Rb76816b7Q8a12314e118979c107": {
+      "candidates": [
+        "https://www.interfax.ru/russia/1002899",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q8a12314e118979c107",
+      "opened": [
+        "https://www.interfax.ru/russia/1002899",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл образование нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:25.125775+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Q8a66a15eb62e9aa6e4": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q8a66a15eb62e9aa6e4",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:13.715666+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Rb76816b7Q90ef581cdfd286ae49": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q90ef581cdfd286ae49",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2024 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:10:06.005366+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Rb76816b7Q95c339afc96838c3bc": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Q95c339afc96838c3bc",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:48.273133+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Rb76816b7Q96d928461958f1796a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q96d928461958f1796a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:26.404274+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Q9faaa9a9e3691d8685": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Rb76816b7Q9faaa9a9e3691d8685",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:22.511225+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Rb76816b7Qa0f7f1e08ba39c84e8": {
+      "candidates": [
+        "https://www.interfax.ru/business/1058856",
+        "https://www.interfax.ru/business/1043539"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Qa0f7f1e08ba39c84e8",
+      "opened": [
+        "https://www.interfax.ru/business/1058856",
+        "https://www.interfax.ru/business/1043539"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:24.513734+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Qa3652fca54ad0e7bdf": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Qa3652fca54ad0e7bdf",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:25.838529+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Qad2bfde17a3140344e": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Rb76816b7Qad2bfde17a3140344e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл 2025 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:15.345718+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Rb76816b7Qb9909c8458137d3128": {
+      "candidates": [
+        "https://www.interfax.ru/russia/964574",
+        "https://www.interfax.ru/russia/964570"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Qb9909c8458137d3128",
+      "opened": [
+        "https://www.interfax.ru/russia/964574",
+        "https://www.interfax.ru/russia/964570"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:23.245926+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Qba8d297d71ed9c3c1b": {
+      "candidates": [
+        "https://www.interfax.ru/business/1054382",
+        "https://www.interfax.ru/business/1052871"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Qba8d297d71ed9c3c1b",
+      "opened": [
+        "https://www.interfax.ru/business/1054382",
+        "https://www.interfax.ru/business/1052871"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:24.335329+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Qbbc7d8e00697ee2d65": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Qbbc7d8e00697ee2d65",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:28.840088+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Rb76816b7Qbce6e18a7136d63120": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/v_rosprirodnadzore_proydet_zasedanie_sektsii_po_voprosam_arktiki_i_sokhraneniya_bioraznoobraziya_pri/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Rb76816b7Qbce6e18a7136d63120",
+      "opened": [
+        "https://rpn.gov.ru/press/news/v_rosprirodnadzore_proydet_zasedanie_sektsii_po_voprosam_arktiki_i_sokhraneniya_bioraznoobraziya_pri/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:21.609539+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023",
+      "unavailable": []
+    },
+    "Rb76816b7Qbecd716e0fd9e78952": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Qbecd716e0fd9e78952",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:26.138331+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Qc26a16b3a099337a86": {
+      "direction": "support",
+      "id": "Rb76816b7Qc26a16b3a099337a86",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "лукойл 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:35.200680+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5"
+    },
+    "Rb76816b7Qc4e36a13bf6bc9357b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Qc4e36a13bf6bc9357b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:57.178295+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Rb76816b7Qc6c8eda2d38fb97c1e": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Qc6c8eda2d38fb97c1e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:24.090014+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Qcba5bc48da750d0b5f": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-16112023-n-301-es23-8748-po-delu-n-a29-76282021/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-23032023-n-301-es22-22981-po-delu-n-a29-132062020/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Rb76816b7Qcba5bc48da750d0b5f",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-16112023-n-301-es23-8748-po-delu-n-a29-76282021/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-23032023-n-301-es22-22981-po-delu-n-a29-132062020/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:12.075790+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Rb76816b7Qd1b17c5994c694d20f": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/v_rosprirodnadzore_proydet_zasedanie_sektsii_po_voprosam_arktiki_i_sokhraneniya_bioraznoobraziya_pri/",
+        "https://rpn.gov.ru/press/news/1105/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Rb76816b7Qd1b17c5994c694d20f",
+      "opened": [
+        "https://rpn.gov.ru/press/news/v_rosprirodnadzore_proydet_zasedanie_sektsii_po_voprosam_arktiki_i_sokhraneniya_bioraznoobraziya_pri/",
+        "https://rpn.gov.ru/press/news/1105/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:21.412342+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025",
+      "unavailable": []
+    },
+    "Rb76816b7Qd1ddba2f8f15031774": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Qd1ddba2f8f15031774",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:23.408708+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Qd677a38699c5088f57": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Qd677a38699c5088f57",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:23.472490+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Qdb3b0436f037fc9b94": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Qdb3b0436f037fc9b94",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:58.651456+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Rb76816b7Qe3cc506632d51a888c": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Qe3cc506632d51a888c",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:10:00.447053+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Rb76816b7Qe56a5e0bb0455305f0": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Qe56a5e0bb0455305f0",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2024 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:19.411247+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Rb76816b7Qe6a849bcdd46f5100d": {
+      "candidates": [
+        "https://www.interfax.ru/interview/996883",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Rb76816b7Qe6a849bcdd46f5100d",
+      "opened": [
+        "https://www.interfax.ru/interview/996883",
+        "https://www.interfax.ru/world/1138635"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:10:26.173452+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Rb76816b7Qf8c81141ebfc86319b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Qf8c81141ebfc86319b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:16.303005+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Rb76816b7Qf99164a42346980703": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Rb76816b7Qf99164a42346980703",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2025 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:09:52.451081+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2025+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Re2dc464bQ18fa77d7bbfe47777e": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-24122025-n-5-ad25-116-k2/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-16112023-n-301-es23-8748-po-delu-n-a29-76282021/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Re2dc464bQ18fa77d7bbfe47777e",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-24122025-n-5-ad25-116-k2/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-16112023-n-301-es23-8748-po-delu-n-a29-76282021/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:11:18.189240+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Re2dc464bQ433df23791b17c0f7f": {
+      "candidates": [
+        "https://www.interfax.ru/interview/938329",
+        "https://www.interfax.ru/business/906821"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Re2dc464bQ433df23791b17c0f7f",
+      "opened": [
+        "https://www.interfax.ru/interview/938329",
+        "https://www.interfax.ru/business/906821"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:11:21.696398+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Re2dc464bQ532f14b0910d6098ee": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Re2dc464bQ532f14b0910d6098ee",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:11:13.002952+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Re2dc464bQ5c00885655f193683b": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Re2dc464bQ5c00885655f193683b",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-26112024-n-306-es24-13246-po-delu-n-a12-97342023/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:11:19.152423+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Re2dc464bQ63f29b5ab6f8ec10dd": {
+      "candidates": [
+        "https://www.cbr.ru/finorg/foinfo/?id=1315037840190",
+        "https://www.cbr.ru/rbr/adm_proc/doc?id=27947"
+      ],
+      "direction": "support",
+      "id": "Re2dc464bQ63f29b5ab6f8ec10dd",
+      "opened": [
+        "https://www.cbr.ru/finorg/foinfo/?id=1315037840190",
+        "https://www.cbr.ru/rbr/adm_proc/doc?id=27947"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "лукойл",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:11:07.449405+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB",
+      "unavailable": []
+    },
+    "Re2dc464bQ87563d7f465819226e": {
+      "direction": "support",
+      "id": "Re2dc464bQ87563d7f465819226e",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "лукойл",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:11:15.947553+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB"
+    },
+    "Re2dc464bQ9faaa9a9e3691d8685": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Re2dc464bQ9faaa9a9e3691d8685",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:11:20.916310+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Re2dc464bQbce6e18a7136d63120": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/v_rosprirodnadzore_proydet_zasedanie_sektsii_po_voprosam_arktiki_i_sokhraneniya_bioraznoobraziya_pri/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Re2dc464bQbce6e18a7136d63120",
+      "opened": [
+        "https://rpn.gov.ru/press/news/v_rosprirodnadzore_proydet_zasedanie_sektsii_po_voprosam_arktiki_i_sokhraneniya_bioraznoobraziya_pri/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:11:20.234011+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023",
+      "unavailable": []
+    },
+    "Re2dc464bQc26a16b3a099337a86": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Re2dc464bQc26a16b3a099337a86",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "лукойл 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:11:10.238687+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Re2dc464bQc6c8eda2d38fb97c1e": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Re2dc464bQc6c8eda2d38fb97c1e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "лукойл охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:11:21.674270+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BB%D1%83%D0%BA%D0%BE%D0%B9%D0%BB+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    }
+  }
+}

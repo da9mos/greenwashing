@@ -6,8 +6,11 @@ function localRefs(row,focus,item){
  return focus>=0&&focus<=4?['F'+focus]:['S']
 }
 async function requestExplanation(code,question,mode,context,signal){
- const resp=await fetch('./api/chat',{method:'POST',credentials:'omit',cache:'no-store',redirect:'error',
+ // Reuse the page's HTTP/2 connection. The same-origin nginx location forwards
+ // only allowlisted headers to the API, never cookies or authorization.
+ const resp=await fetch('./api/chat',{method:'POST',credentials:'same-origin',priority:'high',cache:'no-store',redirect:'error',
    headers:{'Content-Type':'application/json'},body:JSON.stringify({code,question,mode,context}),signal})
+ if(resp.status===429)return {status:'busy'}
  if(!resp.ok)throw Error('Chat unavailable')
  const result=await resp.json()
  if(['insufficient','unrelated'].includes(result.status))return result
@@ -27,7 +30,7 @@ async function requestExplanation(code,question,mode,context,signal){
 function showSources(outer,result,row){
  const note=document.createElement('span')
  note.className='answerOrigin'
- note.textContent=result.status==='answered'?'DeepSeek · по материалам отчёта':'Фрагмент отчёта · без ответа модели'
+ note.textContent=result.status==='answered'?'По материалам отчёта':'Фрагмент отчёта · чат недоступен'
  outer.prepend(note)
  const actions=document.createElement('div')
  actions.className='chatPages aiPages'

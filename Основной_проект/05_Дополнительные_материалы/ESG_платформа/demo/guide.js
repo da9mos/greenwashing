@@ -59,8 +59,8 @@ const index=`<div class="converge">
 <div class="scores">${factors.map(([label,n],i)=>`<div style="--i:${i}">${label}<b>${n}</b></div>`).join('')}</div>
 <svg class="branches" viewBox="0 0 120 350" preserveAspectRatio="none" aria-hidden="true">${factors.map((_,i)=>`<path pathLength="1" d="M0 ${35+i*70}C67 ${35+i*70} 43 175 120 175"/>`).join('')}</svg>
 <div class="resultDisc"><div>${mark('CHMF')} Северсталь</div><b>0,271</b>Индекс риска</div></div>`
-const [open,partial,declarations,other]=overview.groups
-const totals=[[other,'Другие статусы','#9bf581'],[partial,'Частичная проверка','#ff997c'],[declarations,'Декларации','#ffda86'],[open,'Открыт поиск','#b9d2ca']]
+const [insufficient,partial,declarations,other]=overview.groups
+const totals=[[other,'Другие статусы','#9bf581'],[partial,'Частичная проверка','#ff997c'],[declarations,'Декларации','#ffda86'],[insufficient,'Мало данных','#b9d2ca']]
 let topY=72
 const flows=totals.map(([n,_,color],i)=>{
  const h=198*n/overview.claims,y=topY,to=[31,117,199,273][i]
@@ -76,7 +76,7 @@ const scenes=[
  ['Перевод PDF <br><em>в Markdown</em>',
   'Переносим текст и таблицы из отчёта в формат, который можно проверить построчно. У каждого фрагмента остаётся номер страницы в PDF.',
   'Как проверяем перенос?',
-  'DeepSeek распознаёт содержимое страниц, а Codex сверяет результат с оригиналом. Особенно важны заголовки таблиц, единицы измерения и сноски. В отчёте «Газпрома» число 761 относится ко всей группе. Без этого уточнения смысл меняется.',pages,pdf('GAZP-2023-eo/38','Газпром · 2023 · с. 38'),false],
+  'Распознанный текст сверяем с оригиналом. Особенно важны заголовки таблиц, единицы измерения и сноски. В отчёте «Газпрома» число 761 относится ко всей группе. Без этого уточнения смысл меняется.',pages,pdf('GAZP-2023-eo/38','Газпром · 2023 · с. 38'),false],
  ['Выделение <em>заявлений</em>',
   'Сохраняем цитату из отчёта, тему, период и номер страницы. Определяем тип заявления.',
   'Чем отличаются три типа?',
@@ -98,9 +98,9 @@ const scenes=[
   'Как рассчитали индекс?',
   'Складываем значения пяти показателей и делим на пять.<span class="equation">(2/4 + 2/37 + 2/5 + 2/5 + 0) / 5 ≈ 0,271</span>Для расчёта нужны хотя бы три показателя и три заявления с однозначной оценкой. Один из примеров невыполненной цели — частота травм у сотрудников и подрядчиков. Цель на 2025 год составляла 0,48 на миллион человеко-часов, фактическое значение — 0,59. Превышение составило 0,11.',index,pdf('CHMF-2023-our/66','Цель · с. 66')+pdf('CHMF-2025-io/90','Факт · с. 90'),true],
  ['Итоги <em>проверки</em>',
-  `В реестре <b>${overview.claims} заявления</b> из ${overview.reports} отчётов. Для ${overview.packets} заявлений сохранены результаты внешнего поиска.`,
+  `В реестре <b>${overview.claims} заявления</b> из ${overview.reports} отчётов. Внешний поиск проведён по всем строкам. В карточках доступны запросы и ссылки на документы.`,
   'Какие данные доступны?',
-  `В корпусе ${overview.comparisons} межгодовых сопоставлений, ${overview.goals} цель и ${overview.events} существенных внешних событий. В реестре доступны цитаты, результаты проверки и ссылки на отчёты.`,outcome,'<a class="explore" href="claims.html">Открыть все заявления</a> <a class="explore" href="#CHMF">Разбор «Северстали»</a>',true]
+  `В корпусе ${overview.comparisons} межгодовых сопоставлений, ${overview.goals} цель и ${overview.events} существенных внешних событий. Если источники не позволяют проверить показатель, в реестре указано, каких данных не хватает.`,outcome,'<a class="explore" href="claims.html">Открыть все заявления</a> <a class="explore" href="#CHMF">Разбор «Северстали»</a>',true]
 ]
 $('chapters').innerHTML=scenes.map(([title],i)=>`<button data-jump="${i}" aria-label="${i<7?'Этап '+i+'. ':''}${title.replace(/<br>/g,' ').replace(/<\/?em>/g,'')}">${i===7?'Итоги':i}</button>`).join('')
 $('story').innerHTML=scenes.map(([title,intro,more,body,art,refs,dark],i)=>`
@@ -119,13 +119,14 @@ const steps=[...$('story').children],buttons=[...$('chapters').children]
 const types=[...$('story').querySelectorAll('[data-kind]')]
 // All three excerpts contribute to grid sizing. Their controls stay put
 // while the selected quote, explanation and original report change.
-const extracts=samples.map(({code,company,year,hash,quote},i)=>{
+const extracts=samples.map(({code,company,year,hash,quote,ink},i)=>{
  const citation=document.createElement('blockquote')
  citation.textContent=quote
  const note=document.createElement('p')
  note.textContent=clues[i]
  const source=document.createElement('a')
  source.href=hash
+ source.citation={stem:hash.split("/")[1],page:+hash.split("/")[2],ink}
  source.innerHTML=mark(code)+'<span></span>'+icon('goOut')
  source.querySelector('span').textContent=company+' · '+year+' · с. '+hash.split('/').pop()
  $('excerpt').append(citation,note,source)

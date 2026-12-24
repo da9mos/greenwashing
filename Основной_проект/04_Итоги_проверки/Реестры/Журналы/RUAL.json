@@ -1,0 +1,2652 @@
+{
+  "claims": {
+    "RUAL-2023-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.493316+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «водопотребление».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q0876958bb81c646d3e",
+        "Q04081306cc9d5c9930",
+        "Q326ab0902506bb9c19",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Q9d4775175e400cf4dd"
+      ],
+      "statement_sha256": "fdaf037214e96741a7acca45adeb8b23915fc278ae1e7a8e1bf663deeedfca50",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=13",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.495687+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qbeb5909bcc4dc281de",
+        "Q04081306cc9d5c9930",
+        "Q7506db0b8746b99e86",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Qa1e7a03900f39540b4"
+      ],
+      "statement_sha256": "7a252ff75e5c0589173ed97e4a57ba8445e08f0f0deb54091a65d6255778485e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=20",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.498415+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 18, 70, 34,8, 166.",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qdf29b391f2d199cba9",
+        "Q04081306cc9d5c9930",
+        "Qfd71dc7e58ad9c7559",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Qa202b9d699f4842486"
+      ],
+      "statement_sha256": "1d96773a2064ebd1cc329edeaf1cf30bd0873ca1dc8045fc8f3d4725e5678baa",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=23",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.500697+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «водопотребление».",
+      "related": [
+        "RUAL-2024-ОУР, PDF с. 23, блок 23.10"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q0876958bb81c646d3e",
+        "Q04081306cc9d5c9930",
+        "Q326ab0902506bb9c19",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Q9d4775175e400cf4dd"
+      ],
+      "statement_sha256": "c5f41557cfbdc228eeb1b9883f60cf3cd1776be4713f123105447b0811e020e3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=29",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.503598+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q9a08edc8dded619730",
+        "Q04081306cc9d5c9930",
+        "Q326ab0902506bb9c19",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Q62e9c3e0eb828cbc7b"
+      ],
+      "statement_sha256": "afd0ec2eacbdd3750dbf6fd64ff482272983687ef1fb20ac083193b14972f9a1",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=40",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.506981+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 1, 2, 3.",
+      "related": [
+        "RUAL-2025-ИО, PDF с. 54, блок 54.60"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q42dd43a670b55b3aee",
+        "Q04081306cc9d5c9930",
+        "Q326ab0902506bb9c19",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Qc21cd096f84f31ef65"
+      ],
+      "statement_sha256": "083883d759bd10354448e3150976728ba4eda3de21d7814013e94d89e57ce12a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=48",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.510828+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 83.",
+      "related": [
+        "RUAL-2024-ОУР, PDF с. 50, блок 50.65",
+        "RUAL-2024-ОУР, PDF с. 50, блок 50.69"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qc2f75eaa4cb9ad37ef",
+        "Q04081306cc9d5c9930",
+        "Qfd71dc7e58ad9c7559",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Q571c570d9d2f549bb6"
+      ],
+      "statement_sha256": "eb1ba1330ad17368d10772110d6c84a0d2a1affcf2cbc313a015e767c3a834f3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=59",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.515598+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 0,15, 50, 0,08.",
+      "related": [
+        "RUAL-2025-ИО, PDF с. 95, блок 95.108",
+        "RUAL-2024-ОУР, PDF с. 58, блок 58.41"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q4ffe1b68de7e45fb34",
+        "Q04081306cc9d5c9930",
+        "Qfd71dc7e58ad9c7559",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Q60c85c82b801c9a1c8"
+      ],
+      "statement_sha256": "2070017b2fb1387440893b5a42c24081234ba5de7188a6d47963c8121fdea228",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=68",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.520485+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 62 352.",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qbeb5909bcc4dc281de",
+        "Q04081306cc9d5c9930",
+        "Q7506db0b8746b99e86",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Qa1e7a03900f39540b4"
+      ],
+      "statement_sha256": "5761178ac04257b1a4c223a34e1cc2649869609508bb04d8313f88647b1aa5e9",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=109",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.524582+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 37301, 37001.",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qfae008c09cdbb11cdb",
+        "Q04081306cc9d5c9930",
+        "Q7506db0b8746b99e86",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Q1fa41d9485faa644f9"
+      ],
+      "statement_sha256": "5255961d4fe4f8bd0a513c81208afcc8bd36701f93702411eef45533db07d6b3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=110",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.528542+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "RUAL-2025-ИО, PDF с. 119, блок 119.119",
+        "RUAL-2025-ИО, PDF с. 118, блок 118.66"
+      ],
+      "response": "C000011",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qbeb5909bcc4dc281de",
+        "Q04081306cc9d5c9930",
+        "Q7506db0b8746b99e86",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Qa1e7a03900f39540b4"
+      ],
+      "statement_sha256": "eb2372d63bb285f4e4b9ac9df3c090ad106e4848486e8d067924a60949b1a77b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=111",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.534203+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 1.",
+      "related": [
+        "RUAL-2024-ОУР, PDF с. 95, блок 95.53",
+        "RUAL-2025-ИО, PDF с. 129, блок 129.113"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qfae008c09cdbb11cdb",
+        "Q04081306cc9d5c9930",
+        "Q7506db0b8746b99e86",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Q1fa41d9485faa644f9"
+      ],
+      "statement_sha256": "8fe968bdafd52b2ffa7f26bcbe3a715687748cd404d9e360972ef3ad7fc5e2e0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=120",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.539496+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 80, 100.",
+      "related": [
+        "RUAL-2024-ОУР, PDF с. 94, блок 94.9",
+        "RUAL-2025-ИО, PDF с. 128, блок 128.70"
+      ],
+      "response": "C000013",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q5b5697b392c034c432",
+        "Q04081306cc9d5c9930",
+        "Q7506db0b8746b99e86",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Q3a4ca58517f9ba3785"
+      ],
+      "statement_sha256": "5deb0c413af33772b05a2d13d873b45769de89008251cedf9216fce706bceeb8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=116",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-014": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.544743+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 100.",
+      "related": [
+        "RUAL-2024-ОУР, PDF с. 103, блок 103.91",
+        "RUAL-2024-ОУР, PDF с. 13, блок 13.28"
+      ],
+      "response": "C000014",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qa0eda9f34c25bcfd38",
+        "Q04081306cc9d5c9930",
+        "Q7506db0b8746b99e86",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Qdef93cdd8148ef8864"
+      ],
+      "statement_sha256": "045bd7361b0f1a74ef2811f6754ac1bd624ffa5e3cce5330f6a1e159d26d8751",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=130",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-ОУР-06cdcbf449c111": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.557514+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 13.",
+      "related": [],
+      "response": "C000016",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q42dd43a670b55b3aee",
+        "Q04081306cc9d5c9930",
+        "Q326ab0902506bb9c19",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Qc21cd096f84f31ef65"
+      ],
+      "statement_sha256": "b622b62bd14860fbe1ddbe7976b1e08e8573f925162d1bdfc4adde7d20a67744",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=36",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-ОУР-35ef820084128e": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.576457+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000019",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q4ffe1b68de7e45fb34",
+        "Q04081306cc9d5c9930",
+        "Qfd71dc7e58ad9c7559",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Q60c85c82b801c9a1c8"
+      ],
+      "statement_sha256": "30e6eaf5c7dceb524dceafcddaaede6ad90f32c1bdc583a70c97399f201c1289",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=71",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-ОУР-6f4d32d5725741": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.611792+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000024",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qfae008c09cdbb11cdb",
+        "Q04081306cc9d5c9930",
+        "Q7506db0b8746b99e86",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Q1fa41d9485faa644f9"
+      ],
+      "statement_sha256": "90781058f0211b5fd73d6916c7005d58ef64ae1304d6f0fb2826a799f885669f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=111",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-ОУР-71fe62b09205fc": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.551908+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «отходы».",
+      "related": [],
+      "response": "C000015",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q402b9dbdaa178a069c",
+        "Q04081306cc9d5c9930",
+        "Q326ab0902506bb9c19",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Qdbfe5d6f369c613821"
+      ],
+      "statement_sha256": "a1b823f83bac30975db87def20a1f1448b424b6fd5290a2a5be067e46e477068",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=32",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-ОУР-a4a54feff1ea53": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.597270+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000022",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q4ffe1b68de7e45fb34",
+        "Q04081306cc9d5c9930",
+        "Qfd71dc7e58ad9c7559",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Q60c85c82b801c9a1c8"
+      ],
+      "statement_sha256": "551f12b0f65bfb73b5c8870c24383ad039851b11324b1bde84e17c184dab92fe",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=71",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-ОУР-aaa9552bca788a": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.570002+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000018",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q4ffe1b68de7e45fb34",
+        "Q04081306cc9d5c9930",
+        "Qfd71dc7e58ad9c7559",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Q60c85c82b801c9a1c8"
+      ],
+      "statement_sha256": "5de3caeea6d3d15d02269fb5485318b11ef23650ea6f9bca5a83fbb06732a630",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=71",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-ОУР-b75ca5daf5426f": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.584617+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000020",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q4ffe1b68de7e45fb34",
+        "Q04081306cc9d5c9930",
+        "Qfd71dc7e58ad9c7559",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Q60c85c82b801c9a1c8"
+      ],
+      "statement_sha256": "76613361910017d9b1cdec2b02d3a72f25f1c63c5cd90d8a2365121c0a4f6b34",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=71",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-ОУР-b9a2310c2af767": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.589797+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000021",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q4ffe1b68de7e45fb34",
+        "Q04081306cc9d5c9930",
+        "Qfd71dc7e58ad9c7559",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Q60c85c82b801c9a1c8"
+      ],
+      "statement_sha256": "9fac3a88b24d63539c6fc37ee16fe1308d7ae06beb8684554860c9be593a517c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=71",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-ОУР-cc9eeaefd3d94e": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.604673+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 17.",
+      "related": [],
+      "response": "C000023",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q4ffe1b68de7e45fb34",
+        "Q04081306cc9d5c9930",
+        "Qfd71dc7e58ad9c7559",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Q60c85c82b801c9a1c8"
+      ],
+      "statement_sha256": "f1cd48555d9e4f2fb37764a51c7e155b9d998858540e0941d2f2ce43cecee1b4",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=72",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2023-ОУР-f3812c941619ee": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.563985+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000017",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q4ffe1b68de7e45fb34",
+        "Q04081306cc9d5c9930",
+        "Qfd71dc7e58ad9c7559",
+        "Q0a26dd9efa78551bfc",
+        "Q2f43f459cbd8af851b",
+        "Q60c85c82b801c9a1c8"
+      ],
+      "statement_sha256": "7cabba45efbef60bb62e7224f52945ca725e8defda78748041122673fa550f3b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2023-our.pdf#page=68",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.635895+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 8,7.",
+      "related": [
+        "RUAL-2023-ОУР, PDF с. 62, блок 62.44",
+        "RUAL-2023-ОУР, PDF с. 22, блок 22.77"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qeebcad64c4ff4c572f",
+        "Q04081306cc9d5c9930",
+        "Q9522cb3e90458ca462",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Q6cc1f3690a292495df"
+      ],
+      "statement_sha256": "067b8bb3cccbc00b663cfd9e812407316867909fa62fd12563b3db4015c31663",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=18",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.638339+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 5.",
+      "related": [
+        "RUAL-2023-ОУР, PDF с. 14, блок 14.23"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q3b9ea2abc528e10e05",
+        "Q04081306cc9d5c9930",
+        "Qd092f8d5b94c729f87",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Q895a8bccb7507b3331"
+      ],
+      "statement_sha256": "7ed55f0ce8f9f9bcc3c55a25e699f97ca31dccccb3262b166e4a3b0cbb899f0d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=36",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.641325+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q4c572823526672b51e",
+        "Q04081306cc9d5c9930",
+        "Q9522cb3e90458ca462",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Qb79b257f77dac1464a"
+      ],
+      "statement_sha256": "f54f8d442a8bb1feaab4e50b90c1e41dc6235e1a697bb22fb9e3d9d532f12a28",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=50",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.644091+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qeebcad64c4ff4c572f",
+        "Q04081306cc9d5c9930",
+        "Q9522cb3e90458ca462",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Q6cc1f3690a292495df"
+      ],
+      "statement_sha256": "2751dad83dad2fb87d40a4c5ef68a4d4153e44cdc30fd3d2f97d89470b0076f4",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=55",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.648195+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 3, 546, 69, 20.",
+      "related": [
+        "RUAL-2023-ОУР, PDF с. 184, блок 184.12",
+        "RUAL-2023-ОУР, PDF с. 175, блок 175.22"
+      ],
+      "response": "C000005",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qfd79b23a088d74a14a",
+        "Q04081306cc9d5c9930",
+        "Q9522cb3e90458ca462",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Q8871f2bece8bad1b0a"
+      ],
+      "statement_sha256": "32706e8c301276c8297cea02cc0f0d6350ee3c7680dfe369ca154e53a55fd546",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=68",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.651809+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 570, 175.",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qeebcad64c4ff4c572f",
+        "Q04081306cc9d5c9930",
+        "Q9522cb3e90458ca462",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Q6cc1f3690a292495df"
+      ],
+      "statement_sha256": "12dabc1c3c39f235c1f9ec97e26247d236813d81382039f84aeacc1035dbc86e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=72",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.656553+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 80, 100, 2, 4.",
+      "related": [
+        "RUAL-2025-ИО, PDF с. 128, блок 128.70",
+        "RUAL-2023-ОУР, PDF с. 168, блок 168.7"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qaf83a23b86b7f92859",
+        "Q04081306cc9d5c9930",
+        "Qfdeeb8ca44ebe30791",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Qe1ad314c42ce65421f"
+      ],
+      "statement_sha256": "de4f2a9b9bf14ef2b60c85ccd8f05b46f053cfe28fcc508dc3cda22510f6a45e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=94",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.661506+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 55.",
+      "related": [
+        "RUAL-2023-ОУР, PDF с. 120, блок 120.29",
+        "RUAL-2025-ИО, PDF с. 129, блок 129.113"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q8885551e83d78d7318",
+        "Q04081306cc9d5c9930",
+        "Qfdeeb8ca44ebe30791",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Qcb7de2ebbed895f5be"
+      ],
+      "statement_sha256": "742a04639a029b34131c763261c6b3abccae28373bdb9f68a9ffc5b9e3e5500a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=95",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-ОУР-08ac037e7c42c2": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.670348+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 2, 4, 6.4.",
+      "related": [
+        "RUAL-2023-ОУР, PDF с. 143, блок 143.18",
+        "RUAL-2025-ИО, PDF с. 69, блок 69.157"
+      ],
+      "response": "C000010",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q584b52e0e971c65dd0",
+        "Q04081306cc9d5c9930",
+        "Qd092f8d5b94c729f87",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Qd493db8459c99cf4da"
+      ],
+      "statement_sha256": "ddf43a52dcda7a4331a203c5f3c47e2b23f98aeb3e9fabe2019395fcb47c61ac",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=23",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-ОУР-2d75f238801b2c": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.699300+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [
+        "RUAL-2025-ИО, PDF с. 104, блок 104.88",
+        "RUAL-2025-ИО, PDF с. 104, блок 104.86"
+      ],
+      "response": "C000015",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qbcf436160006f99c09",
+        "Q04081306cc9d5c9930",
+        "Q9522cb3e90458ca462",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Qe0f8574a4f3007558d"
+      ],
+      "statement_sha256": "19317834fdef466f5366e4085ff5f0fd7f772aeef7d3d86b1b1daf35fa323f9f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=66",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-ОУР-3aa7e634c58476": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.665167+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "RUAL-2025-ИО, PDF с. 69, блок 69.14",
+        "RUAL-2023-ОУР, PDF с. 28, блок 28.18"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q584b52e0e971c65dd0",
+        "Q04081306cc9d5c9930",
+        "Qd092f8d5b94c729f87",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Qd493db8459c99cf4da"
+      ],
+      "statement_sha256": "1daf71025a0fd858c6f633862d444d22ac760c77c366528eb08b5ad47244c928",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=22",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-ОУР-73d15c83f51951": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.686917+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000013",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qbcf436160006f99c09",
+        "Q04081306cc9d5c9930",
+        "Q9522cb3e90458ca462",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Qe0f8574a4f3007558d"
+      ],
+      "statement_sha256": "b02aafb868bbd64ff314b7aa8fd04b02bb588a314f95060068bfa9afd1db6d14",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=66",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-ОУР-7cb1a7ef3028db": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.674246+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «отходы».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q7d4e13865e01664ab5",
+        "Q04081306cc9d5c9930",
+        "Qd092f8d5b94c729f87",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Q2111e304f266894cea"
+      ],
+      "statement_sha256": "bd8566b3131ba8aa23a838a709363a13a46361578bbf3722eafd88c84e796eb6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=26",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-ОУР-88bbddbc5aab02": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.712576+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000017",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qaf83a23b86b7f92859",
+        "Q04081306cc9d5c9930",
+        "Qfdeeb8ca44ebe30791",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Qe1ad314c42ce65421f"
+      ],
+      "statement_sha256": "827b34b7fc63606af1196bf8a24f2664e7d4ba52971a910350b22ece96384fb9",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=90",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-ОУР-9949a14ff11384": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.680340+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 0,16.",
+      "related": [
+        "RUAL-2023-ОУР, PDF с. 72, блок 72.28",
+        "RUAL-2025-ИО, PDF с. 103, блок 103.124"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qbcf436160006f99c09",
+        "Q04081306cc9d5c9930",
+        "Q9522cb3e90458ca462",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Qe0f8574a4f3007558d"
+      ],
+      "statement_sha256": "af4ed58bf31fa3a223b2b472b474af4525e7b9e808e05b9344f71599aee311d1",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=65",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-ОУР-e7a4fc156ac34b": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.705698+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000016",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q8885551e83d78d7318",
+        "Q04081306cc9d5c9930",
+        "Qfdeeb8ca44ebe30791",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Qcb7de2ebbed895f5be"
+      ],
+      "statement_sha256": "a4f30f307c22b8926cb7cb4f75cc0f989b54e5e0124f2a273a92895b0efa7230",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=89",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2024-ОУР-eb6c3d3d82aca4": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.692764+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q4c572823526672b51e",
+        "Q04081306cc9d5c9930",
+        "Q9522cb3e90458ca462",
+        "Q7b1a10f101eebefa8e",
+        "Q9da5824e50043df0eb",
+        "Qb79b257f77dac1464a"
+      ],
+      "statement_sha256": "e443ae707f69d7759f1f7bb3048adfc751515745484c052b81a8d83c2d67b5e2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2024-our.pdf#page=66",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2025-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.733262+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "RUAL-2023-ОУР, PDF с. 140, блок 140.9",
+        "RUAL-2024-ОУР, PDF с. 13, блок 13.13"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q0d2ddadef40d2a6b11",
+        "Q04081306cc9d5c9930",
+        "Q30ff76261cb6ffa4fa",
+        "Q258ae764b3850ef8e9",
+        "Q5c67fe4dc38274f1d2",
+        "Q9e16eb773d04f2e943"
+      ],
+      "statement_sha256": "a56f0672f5d72858308d8f152aba48c72fe7d2a624550279f7db2ad9784a4a2c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2025-io.pdf#page=32",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2025-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.735787+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 3,7, 1.",
+      "related": [
+        "RUAL-2023-ОУР, PDF с. 50, блок 50.14",
+        "RUAL-2024-ОУР, PDF с. 39, блок 39.38"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q62705c7b33e33d9bbf",
+        "Q04081306cc9d5c9930",
+        "Q186b6efca5cabcbfde",
+        "Q258ae764b3850ef8e9",
+        "Q5c67fe4dc38274f1d2",
+        "Q81eb2bd4d87a2ab769"
+      ],
+      "statement_sha256": "eda7fee6a9e9ca9ed7152a0ffd8802b311d6deaee0a99db27bba1559ee1ab8a4",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2025-io.pdf#page=60",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2025-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.738138+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qc7005f08877de0c546",
+        "Q04081306cc9d5c9930",
+        "Qfb8a68d41509673d18",
+        "Q258ae764b3850ef8e9",
+        "Q5c67fe4dc38274f1d2",
+        "Q9c23825f2018cb2eec"
+      ],
+      "statement_sha256": "4067e09a2db740346df3a7940c26651b4b40031767da3dc4a44ab2da96e9a2b4",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2025-io.pdf#page=68",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2025-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.740664+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 76.",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qe0be5db32f07f3a305",
+        "Q04081306cc9d5c9930",
+        "Qfb8a68d41509673d18",
+        "Q258ae764b3850ef8e9",
+        "Q5c67fe4dc38274f1d2",
+        "Q467ef3869f6af028a7"
+      ],
+      "statement_sha256": "26f61345a3033dfc0f192f4474a947e38302c70c81bb07058b3008b0afc2d2d9",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2025-io.pdf#page=89",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2025-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.743269+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 52, 23.",
+      "related": [
+        "RUAL-2023-ОУР, PDF с. 59, блок 59.108",
+        "RUAL-2024-ОУР, PDF с. 51, блок 51.33"
+      ],
+      "response": "C000005",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qba0862801dccdac4c5",
+        "Q04081306cc9d5c9930",
+        "Q186b6efca5cabcbfde",
+        "Q258ae764b3850ef8e9",
+        "Q5c67fe4dc38274f1d2",
+        "Q7e2ee4f6326d9c88ca"
+      ],
+      "statement_sha256": "c8c0af2cda50e46898fb051fe3a08f6a20dfbeec8c875c89eb559f502ec4e649",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2025-io.pdf#page=89",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2025-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.747223+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "RUAL-2024-ОУР, PDF с. 83, блок 83.65",
+        "RUAL-2023-ОУР, PDF с. 84, блок 84.54"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qc7005f08877de0c546",
+        "Q04081306cc9d5c9930",
+        "Qfb8a68d41509673d18",
+        "Q258ae764b3850ef8e9",
+        "Q5c67fe4dc38274f1d2",
+        "Q9c23825f2018cb2eec"
+      ],
+      "statement_sha256": "9c26906f7e6c9e3c5b21c09800bb4c0b86101021920a716b01b5f475ba9ec05f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2025-io.pdf#page=95",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2025-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.751122+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q42a058576bb4d18a5a",
+        "Q04081306cc9d5c9930",
+        "Qfb8a68d41509673d18",
+        "Q258ae764b3850ef8e9",
+        "Q5c67fe4dc38274f1d2",
+        "Q7ca23abd9762ae1905"
+      ],
+      "statement_sha256": "d231e079a3cf3e2fa086a5d4fd12e0a4f8b4b9cbf849314230a7256d1cf2d037",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2025-io.pdf#page=117",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2025-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.755031+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q0d2ddadef40d2a6b11",
+        "Q04081306cc9d5c9930",
+        "Q30ff76261cb6ffa4fa",
+        "Q258ae764b3850ef8e9",
+        "Q5c67fe4dc38274f1d2",
+        "Q9e16eb773d04f2e943"
+      ],
+      "statement_sha256": "b2241981c8ce54a3922c9cfda3c7ce7ca40d8937d018ee32d9942da8f6e42a99",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2025-io.pdf#page=209",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2025-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.758811+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [
+        "RUAL-2023-ОУР, PDF с. 165, блок 165.22"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q7fd2c8326b3841582f",
+        "Q04081306cc9d5c9930",
+        "Qfb8a68d41509673d18",
+        "Q258ae764b3850ef8e9",
+        "Q5c67fe4dc38274f1d2",
+        "Qf304c3401b687b4225"
+      ],
+      "statement_sha256": "209b795bd6719b1594f58e04bdc4756b0b25b1bdf847b269a91d2949da241263",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2025-io.pdf#page=219",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2025-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.762500+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qc7005f08877de0c546",
+        "Q04081306cc9d5c9930",
+        "Qfb8a68d41509673d18",
+        "Q258ae764b3850ef8e9",
+        "Q5c67fe4dc38274f1d2",
+        "Q9c23825f2018cb2eec"
+      ],
+      "statement_sha256": "c22aea48e76290ca0d1d9dae4b1e62f437478f063d76958563253b06c408b626",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2025-io.pdf#page=221",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2025-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.767486+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q7fd2c8326b3841582f",
+        "Q04081306cc9d5c9930",
+        "Qfb8a68d41509673d18",
+        "Q258ae764b3850ef8e9",
+        "Q5c67fe4dc38274f1d2",
+        "Qf304c3401b687b4225"
+      ],
+      "statement_sha256": "c2c36360bbdce7647f6c9905feeba772620a029373a8867e0fda5efe7d7d4524",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2025-io.pdf#page=221",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2025-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.772330+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «выбросы».",
+      "related": [
+        "RUAL-2024-ОУР, PDF с. 8, блок 8.48",
+        "RUAL-2024-ОУР, PDF с. 38, блок 38.89"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q62705c7b33e33d9bbf",
+        "Q04081306cc9d5c9930",
+        "Q186b6efca5cabcbfde",
+        "Q258ae764b3850ef8e9",
+        "Q5c67fe4dc38274f1d2",
+        "Q81eb2bd4d87a2ab769"
+      ],
+      "statement_sha256": "e22502f4f4cd028b5c9108ad323a2a43266b83741de29dbf0e1aac2f6c68db53",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2025-io.pdf#page=244",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2025-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.777890+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000013",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qc7005f08877de0c546",
+        "Q04081306cc9d5c9930",
+        "Qfb8a68d41509673d18",
+        "Q258ae764b3850ef8e9",
+        "Q5c67fe4dc38274f1d2",
+        "Q9c23825f2018cb2eec"
+      ],
+      "statement_sha256": "6a4bde3ea4891fbdfea64cbf8feac1228228dd72867a798ea53c8a9a43e37872",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2025-io.pdf#page=244",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2025-ИО-193e3065ac0b97": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.789592+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 403, 9, 14.16, 10.",
+      "related": [
+        "RUAL-2023-ОУР, PDF с. 162, блок 162.25",
+        "RUAL-2024-ОУР, PDF с. 66, блок 66.217"
+      ],
+      "response": "C000015",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q0d2ddadef40d2a6b11",
+        "Q04081306cc9d5c9930",
+        "Q30ff76261cb6ffa4fa",
+        "Q258ae764b3850ef8e9",
+        "Q5c67fe4dc38274f1d2",
+        "Q9e16eb773d04f2e943"
+      ],
+      "statement_sha256": "c1e483f483786518462ea78c91679b989a7dd283befeb8b47163cb127225e78b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2025-io.pdf#page=103",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2025-ИО-3aa8883ada744f": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.795354+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [
+        "RUAL-2023-ОУР, PDF с. 71, блок 71.40",
+        "RUAL-2024-ОУР, PDF с. 66, блок 66.44"
+      ],
+      "response": "C000016",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Q0d2ddadef40d2a6b11",
+        "Q04081306cc9d5c9930",
+        "Q30ff76261cb6ffa4fa",
+        "Q258ae764b3850ef8e9",
+        "Q5c67fe4dc38274f1d2",
+        "Q9e16eb773d04f2e943"
+      ],
+      "statement_sha256": "59714eefc006f5882167d056b23693b7e8ccd194a121001dc53deb2227e732f0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2025-io.pdf#page=104",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "RUAL-2025-ИО-efa71cc6353c2b": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:21.783813+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 15, 4, 2,3.",
+      "related": [
+        "RUAL-2024-ОУР, PDF с. 22, блок 22.152"
+      ],
+      "response": "C000014",
+      "searches": [
+        "Q17a7ee127e5bd835ac",
+        "Qba0862801dccdac4c5",
+        "Q04081306cc9d5c9930",
+        "Q186b6efca5cabcbfde",
+        "Q258ae764b3850ef8e9",
+        "Q5c67fe4dc38274f1d2",
+        "Q7e2ee4f6326d9c88ca"
+      ],
+      "statement_sha256": "c91cb06c992f09b21fca6ed2a46ff065461204ed8e5c7b2ef1130d9059bf1aba",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/RUAL-2025-io.pdf#page=71",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    }
+  },
+  "key": "8f4057f6441d367620fb9a5c9db32cd9da55a91b54be19aa14cd1333353e884c",
+  "searches": {
+    "Q04081306cc9d5c9930": {
+      "candidates": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1142468039174",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1081690076214"
+      ],
+      "direction": "support",
+      "id": "Q04081306cc9d5c9930",
+      "opened": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1142468039174",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1081690076214"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "русал",
+      "scope": "identity",
+      "searched_at": "2026-12-24T06:58:34.279444+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB",
+      "unavailable": []
+    },
+    "Q0876958bb81c646d3e": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q0876958bb81c646d3e",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2023 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:21.565572+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2023+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q0a26dd9efa78551bfc": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q0a26dd9efa78551bfc",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:58:57.472954+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2023",
+      "unavailable": []
+    },
+    "Q0d2ddadef40d2a6b11": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q0d2ddadef40d2a6b11",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2025 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:14.804316+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q17a7ee127e5bd835ac": {
+      "direction": "support",
+      "id": "Q17a7ee127e5bd835ac",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "русал",
+      "scope": "identity",
+      "searched_at": "2026-12-24T06:57:26.806857+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D1%80%D1%83%D1%81%D0%B0%D0%BB"
+    },
+    "Q186b6efca5cabcbfde": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-25122025-n-302-af25-13504-po-delu-n-a74-101382024/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q186b6efca5cabcbfde",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-25122025-n-302-af25-13504-po-delu-n-a74-101382024/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2025 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:58:43.329121+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q1fa41d9485faa644f9": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q1fa41d9485faa644f9",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:01.434805+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q2111e304f266894cea": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q2111e304f266894cea",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:02.323432+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q258ae764b3850ef8e9": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q258ae764b3850ef8e9",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:58:57.561971+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2025",
+      "unavailable": []
+    },
+    "Q2f43f459cbd8af851b": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q2f43f459cbd8af851b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:58:59.590587+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Q30ff76261cb6ffa4fa": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q30ff76261cb6ffa4fa",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал 2025 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:58:41.363976+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q326ab0902506bb9c19": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ugolovnym-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-23052024-n-53-ud24-3-k8/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q326ab0902506bb9c19",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ugolovnym-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-23052024-n-53-ud24-3-k8/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:58:41.285053+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q3a4ca58517f9ba3785": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q3a4ca58517f9ba3785",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал аудит нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:01.589333+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%B0%D1%83%D0%B4%D0%B8%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q3b9ea2abc528e10e05": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q3b9ea2abc528e10e05",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2024 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:00.982673+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2024+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q402b9dbdaa178a069c": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q402b9dbdaa178a069c",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2023 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:57:59.047703+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2023+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q42a058576bb4d18a5a": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q42a058576bb4d18a5a",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2025 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:20.114828+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2025+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q42dd43a670b55b3aee": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q42dd43a670b55b3aee",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:57:46.392993+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q467ef3869f6af028a7": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q467ef3869f6af028a7",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал защита данных нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:02.800809+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q4c572823526672b51e": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q4c572823526672b51e",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "русал 2024 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:03.666786+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2024+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q4ffe1b68de7e45fb34": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q4ffe1b68de7e45fb34",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:57:53.586862+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q571c570d9d2f549bb6": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q571c570d9d2f549bb6",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:01.382422+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q584b52e0e971c65dd0": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q584b52e0e971c65dd0",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2024 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:10.616598+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2024+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q5b5697b392c034c432": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q5b5697b392c034c432",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2023 аудит",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:57:56.632843+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2023+%D0%B0%D1%83%D0%B4%D0%B8%D1%82",
+      "unavailable": []
+    },
+    "Q5c67fe4dc38274f1d2": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q5c67fe4dc38274f1d2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:00.839875+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    },
+    "Q60c85c82b801c9a1c8": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q60c85c82b801c9a1c8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:01.358874+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q62705c7b33e33d9bbf": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q62705c7b33e33d9bbf",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2025 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:15.070917+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2025+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q62e9c3e0eb828cbc7b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q62e9c3e0eb828cbc7b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:06.470843+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q6cc1f3690a292495df": {
+      "candidates": [
+        "https://www.interfax.ru/business/996071",
+        "https://www.interfax.ru/russia/952412"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6cc1f3690a292495df",
+      "opened": [
+        "https://www.interfax.ru/business/996071",
+        "https://www.interfax.ru/russia/952412"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "русал сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:01.830989+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q7506db0b8746b99e86": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-01112024-n-302-es24-18964-po-delu-n-a19-194222023/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-30092025-n-302-es25-9743-po-delu-n-a33-316162023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q7506db0b8746b99e86",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-01112024-n-302-es24-18964-po-delu-n-a19-194222023/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-30092025-n-302-es25-9743-po-delu-n-a33-316162023/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "русал 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:58:39.451150+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q7b1a10f101eebefa8e": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q7b1a10f101eebefa8e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:58:57.512208+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2024",
+      "unavailable": []
+    },
+    "Q7ca23abd9762ae1905": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q7ca23abd9762ae1905",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:02.969011+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q7d4e13865e01664ab5": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q7d4e13865e01664ab5",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2024 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:11.420387+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2024+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q7e2ee4f6326d9c88ca": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q7e2ee4f6326d9c88ca",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:02.778853+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q7fd2c8326b3841582f": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q7fd2c8326b3841582f",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2025 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:21.085300+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2025+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Q81eb2bd4d87a2ab769": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q81eb2bd4d87a2ab769",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:02.538749+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q8871f2bece8bad1b0a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q8871f2bece8bad1b0a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал благотворительность нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:02.053634+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q8885551e83d78d7318": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q8885551e83d78d7318",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2024 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:08.956176+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2024+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q895a8bccb7507b3331": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q895a8bccb7507b3331",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:01.869497+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q9522cb3e90458ca462": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ugolovnym-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-23052024-n-53-ud24-3-k8/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q9522cb3e90458ca462",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ugolovnym-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-23052024-n-53-ud24-3-k8/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:58:41.029065+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q9a08edc8dded619730": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q9a08edc8dded619730",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2023 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:57:52.091517+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2023+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q9c23825f2018cb2eec": {
+      "candidates": [
+        "https://www.interfax.ru/business/1043582",
+        "https://www.interfax.ru/business/1029049"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q9c23825f2018cb2eec",
+      "opened": [
+        "https://www.interfax.ru/business/1043582",
+        "https://www.interfax.ru/business/1029049"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "русал корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:02.715505+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q9d4775175e400cf4dd": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q9d4775175e400cf4dd",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:01.128089+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q9da5824e50043df0eb": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q9da5824e50043df0eb",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:58:59.820145+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Q9e16eb773d04f2e943": {
+      "candidates": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q9e16eb773d04f2e943",
+      "opened": [
+        "https://www.interfax.ru/business/1034185",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "русал охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:02.507288+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qa0eda9f34c25bcfd38": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qa0eda9f34c25bcfd38",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2023 защита данных",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:57:57.075108+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2023+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
+      "unavailable": []
+    },
+    "Qa1e7a03900f39540b4": {
+      "candidates": [
+        "https://www.interfax.ru/business/906821",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa1e7a03900f39540b4",
+      "opened": [
+        "https://www.interfax.ru/business/906821",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "русал корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:03.314235+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qa202b9d699f4842486": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa202b9d699f4842486",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал благотворительность нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:01.096498+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qaf83a23b86b7f92859": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qaf83a23b86b7f92859",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "русал 2024 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:09.021247+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2024+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qb79b257f77dac1464a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qb79b257f77dac1464a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:01.966083+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qba0862801dccdac4c5": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qba0862801dccdac4c5",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2025 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:19.069919+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2025+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qbcf436160006f99c09": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qbcf436160006f99c09",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:13.345297+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Qbeb5909bcc4dc281de": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qbeb5909bcc4dc281de",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:33.357490+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qc21cd096f84f31ef65": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc21cd096f84f31ef65",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:01.195972+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qc2f75eaa4cb9ad37ef": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qc2f75eaa4cb9ad37ef",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:57:50.162951+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Qc7005f08877de0c546": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qc7005f08877de0c546",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "русал 2025 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:17.576937+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2025+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qcb7de2ebbed895f5be": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qcb7de2ebbed895f5be",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:02.188467+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qd092f8d5b94c729f87": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ugolovnym-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-23052024-n-53-ud24-3-k8/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-25122025-n-302-af25-13504-po-delu-n-a74-101382024/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qd092f8d5b94c729f87",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ugolovnym-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-23052024-n-53-ud24-3-k8/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-25122025-n-302-af25-13504-po-delu-n-a74-101382024/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "русал 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:58:54.809287+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qd493db8459c99cf4da": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qd493db8459c99cf4da",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:02.271097+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qdbfe5d6f369c613821": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qdbfe5d6f369c613821",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:01.652571+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qdef93cdd8148ef8864": {
+      "candidates": [
+        "https://www.interfax.ru/business/887793",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qdef93cdd8148ef8864",
+      "opened": [
+        "https://www.interfax.ru/business/887793",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "русал защита данных нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:01.716467+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qdf29b391f2d199cba9": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qdf29b391f2d199cba9",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2023 благотворительность",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:57:44.318188+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2023+%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
+      "unavailable": []
+    },
+    "Qe0be5db32f07f3a305": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qe0be5db32f07f3a305",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2025 защита данных",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:18.300074+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2025+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
+      "unavailable": []
+    },
+    "Qe0f8574a4f3007558d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe0f8574a4f3007558d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "русал охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:02.417283+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qe1ad314c42ce65421f": {
+      "candidates": [
+        "https://www.interfax.ru/business/996071",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe1ad314c42ce65421f",
+      "opened": [
+        "https://www.interfax.ru/business/996071",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "русал корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:02.108563+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qeebcad64c4ff4c572f": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qeebcad64c4ff4c572f",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2024 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:00.908435+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2024+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Qf304c3401b687b4225": {
+      "candidates": [
+        "https://www.interfax.ru/business/1043582",
+        "https://www.interfax.ru/business/1034185"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qf304c3401b687b4225",
+      "opened": [
+        "https://www.interfax.ru/business/1043582",
+        "https://www.interfax.ru/business/1034185"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "русал совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:59:03.040421+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%80%D1%83%D1%81%D0%B0%D0%BB+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qfae008c09cdbb11cdb": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qfae008c09cdbb11cdb",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2023 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:57:53.546547+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2023+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qfb8a68d41509673d18": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-30092025-n-302-es25-9743-po-delu-n-a33-316162023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qfb8a68d41509673d18",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-30092025-n-302-es25-9743-po-delu-n-a33-316162023/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2025 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:58:41.923485+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qfd71dc7e58ad9c7559": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ugolovnym-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-23052024-n-53-ud24-3-k8/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qfd71dc7e58ad9c7559",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ugolovnym-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-23052024-n-53-ud24-3-k8/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:58:53.639044+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qfd79b23a088d74a14a": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qfd79b23a088d74a14a",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "русал 2024 благотворительность",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:58:05.690668+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2024+%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
+      "unavailable": []
+    },
+    "Qfdeeb8ca44ebe30791": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-01112024-n-302-es24-18964-po-delu-n-a19-194222023/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-30092025-n-302-es25-9743-po-delu-n-a33-316162023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qfdeeb8ca44ebe30791",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-01112024-n-302-es24-18964-po-delu-n-a19-194222023/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-30092025-n-302-es25-9743-po-delu-n-a33-316162023/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "русал 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T06:58:39.977786+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%80%D1%83%D1%81%D0%B0%D0%BB+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    }
+  }
+}

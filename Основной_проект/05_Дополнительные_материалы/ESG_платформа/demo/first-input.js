@@ -8,7 +8,7 @@ if(!location.hash&&welcome.showModal){
  welcome.oncancel=e=>e.preventDefault()
  welcome.onclose=()=>performance.mark('welcome-dismissed')
  welcome.showModal()
- setTimeout(()=>{if(welcome.open)welcome.close()},3700)
+ setTimeout(()=>{if(welcome.open)welcome.close()},1550)
 }
 form.onsubmit=e=>{
  e.preventDefault()

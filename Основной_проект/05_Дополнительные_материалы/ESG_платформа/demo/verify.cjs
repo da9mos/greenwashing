@@ -17,7 +17,7 @@ const norm=str=>str.replace(/\s+/g,' ').trim()
 // A progress percentage can straddle a stage or a countdown boundary.
 // Check that all three readings admit at least one common millisecond.
 const stages=['Поиск отчётов','Разбор документов','Выделение заявлений','Проверка фактов','Сводка по годам','Контроль качества','Расчёт индекса']
-const duration=8000,msPerPercent=duration/100
+const duration=3850,msPerPercent=duration/100
 function assertTick(tick,i){
  assert.equal(tick.stage,String(i))
  assert.equal(tick.label,'Этап '+i)
@@ -62,7 +62,7 @@ async function checkProgress(page,onTick){
  assert.equal(final.time,'Осталось 00:00')
  // Compare the real clock with the observed first percentage, not navigation time.
  const measured=final.now-ticks[0].now+ticks[0].value*msPerPercent
- assert(Math.abs(measured-duration)<1000,'Expected an eight-second countdown, got '+Math.round(measured)+' ms')
+ assert(Math.abs(measured-duration)<1000,'Unexpected countdown duration, got '+Math.round(measured)+' ms')
  return ticks
 }
 
@@ -139,7 +139,16 @@ async function simulateChatOutage(page){
 async function answered(page){
  await page.locator('#chatWindow:not([aria-busy])').waitFor()
 }
-module.exports={simulateChatOutage,answered,assertTick,checkProgress,checkWelcome,checkHero,openGuide,checkGuide,jumpToScene,guideScene}
+function checkCoverage(text){
+ const summary=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../../04_Итоги_проверки/Реестры/Сводка.json'),'utf8'))
+ const normalized=text.replace(/(\d)\s+(?=\d)/g,'$1')
+ for(const phrase of [summary.claims+' заявлен',summary.reports+' отчёт',
+     summary.interyear_comparisons+' межгодовых сопоставлений',
+     Object.values(summary.goals).reduce((a,b)=>a+b,0)+' цел',summary.event_candidates+' существенных внешних событий']){
+   assert(normalized.includes(phrase),'Missing coverage: '+phrase)
+ }
+}
+module.exports={checkCoverage,simulateChatOutage,answered,assertTick,checkProgress,checkWelcome,checkHero,openGuide,checkGuide,jumpToScene,guideScene}
 
 async function walk(browser,width,height,engine='cr',code='CHMF'){
  const label=engine+width, mobile=width<700
@@ -276,7 +285,7 @@ async function walk(browser,width,height,engine='cr',code='CHMF'){
      assert(Number.isFinite(start),'Missing welcome animation')
      await $('#welcome').waitFor({state:'hidden'})
      const elapsed=(await page.evaluate(()=>performance.now()))-start
-     assert(elapsed>=3500&&elapsed<5000,'Welcome was visible for '+Math.round(elapsed)+' ms')
+     assert(elapsed>=1450&&elapsed<3000,'Welcome was visible for '+Math.round(elapsed)+' ms')
    }else await page.keyboard.press('Escape')
    await $('#welcome').waitFor({state:'hidden'})
    await checkHero(page)
@@ -308,8 +317,7 @@ async function walk(browser,width,height,engine='cr',code='CHMF'){
          }
        }
        if(i===7){
-         assert.match(text,/\b1\s?874\b/)
-         assert.match(text,/\b123\b/)
+         checkCoverage(text)
          assert(await scene.locator('a[href="claims.html"]').isVisible())
          assert(await scene.locator('a[href="#CHMF"]').first().isVisible())
        }
