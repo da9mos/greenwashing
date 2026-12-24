@@ -62,6 +62,16 @@ with (benchmark_dir / 'gold_150_v2.csv').open(encoding='utf-8-sig', newline='') 
         for row in csv.DictReader(source, delimiter=';')
     ]
 
+# The historical benchmark uses printed page numbers for three Mosvodokanal rows.
+# Their exact quotes occur only on the physical pages already verified for the register.
+physical_pages = {'MVDK-2023-010': 91, 'MVDK-2025-003': 73, 'MVDK-2025-007': 142}
+for row in benchmark:
+    if row['id'] in physical_pages:
+        reference = next(c for c in claims if c['id'] == row['id'])
+        assert reference['pdf'].endswith('/' + str(physical_pages[row['id']]))
+        assert re.sub(r'\W', '', reference['quote']).lower() == re.sub(r'\W', '', row['quote']).lower()
+        row.update(source=reference['source'], pdf=reference['pdf'])
+
 assert len({r['id'] for r in claims}) == len(claims) == summary['claims']
 assert len({r['id'] for r in benchmark}) == len(benchmark) == summary['benchmark_rows']
 assert {r['id'] for r in benchmark} <= {r['id'] for r in claims}

@@ -1,5 +1,6 @@
 """Read-only rendering of individual pages of the 92 published reports."""
 from contextlib import closing
+from concurrent.futures import Future
 import functools
 import io
 import json
@@ -18,6 +19,20 @@ assert len(LIBRARY) == 92 and sum(r['pages'] for r in LIBRARY.values()) == 14731
 PREFIX = '/esg/pages/'
 URL = re.compile(r'/esg/pages/([A-Z]{4}-20[0-9]{2}-(?:our|go|io|eo))/([1-9][0-9]{0,2})(-hd)?\.webp')
 MAX = threading.BoundedSemaphore(2)
+PENDING = {}
+LOCK = threading.Lock()
+CACHE = Path(os.environ.get('READER_PREVIEWS', HERE/'previews'))
+
+
+def prepared_file(key, page):
+    # Files are generated offline only, never written from a visitor's request.
+    item = LIBRARY[key]
+    return CACHE/f"{key}-{item['cover']}-{item['size']}"/f"{page}.webp"
+
+
+def valid(data):
+    return len(data) >= 64 and data[:4] == b'RIFF' and data[8:12] == b'WEBP' and int.from_bytes(data[4:8], 'little')+8 == len(data)
+
 
 
 def pdf_file(key):
@@ -44,12 +59,19 @@ def render(key, page, edge):
             bitmap=sheet.render(scale=scale, draw_annots=False, rev_byteorder=True)
             image=bitmap.to_pil()
             buffer=io.BytesIO()
-            image.save(buffer,format='WEBP',quality=87,method=3)
+            image.save(buffer,format='WEBP',quality=87 if edge>1536 else 81,method=3)
             return buffer.getvalue()
 
 
 @functools.lru_cache(maxsize=56)
-def load(key, page, hd):
+def _load(key, page, hd):
+    if not hd:
+        try:
+            data = prepared_file(key, page).read_bytes()
+            if valid(data):
+                return data
+        except OSError:
+            pass
     if not MAX.acquire(timeout=2.5):
         raise TimeoutError
     try:
@@ -57,11 +79,33 @@ def load(key, page, hd):
                             'page',key,str(page),'2880' if hd else '1536'],
                            stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,
                            check=True,timeout=14).stdout
-        if len(out)<64 or out[:4]!=b'RIFF' or out[8:12]!=b'WEBP':
+        if not valid(out):
             raise ValueError('Blank render')
         return out
     finally:
         MAX.release()
+
+
+def load(key, page, hd):
+    # A concurrent cache miss should start a single isolated PDFium process.
+    request = (key, page, hd)
+    with LOCK:
+        job = PENDING.get(request)
+        owner = job is None
+        if owner:
+            job = PENDING[request] = Future()
+    if not owner:
+        return job.result(timeout=17)
+    try:
+        data = _load(*request)
+        job.set_result(data)
+        return data
+    except Exception as error:
+        job.set_exception(error)
+        raise
+    finally:
+        with LOCK:
+            PENDING.pop(request, None)
 
 
 class Handler(BaseHTTPRequestHandler):

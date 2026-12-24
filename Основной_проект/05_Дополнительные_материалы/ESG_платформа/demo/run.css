@@ -86,3 +86,5 @@
  .runDownloads{gap:6px 10px}
  #runReport .runDownloads a{font-size:.94rem;gap:5px}
 }
+.runItems article:is(:focus-within,:has(details[open])){background:#edf9f3;box-shadow:10px 0 #edf9f3,-10px 0 #edf9f3,-13px 0 #04794b}
+@media(hover:hover){.runItems article:hover{background:#f3f8f6}}

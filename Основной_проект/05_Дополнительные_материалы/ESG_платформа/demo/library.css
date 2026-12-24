@@ -49,12 +49,13 @@ body[data-page=company] header{background:linear-gradient(106deg,#041125 20%,#00
 }
 body[data-page=reader]{overflow:hidden}
 body[data-page=reader] header{display:none}
-#reader{height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;background:#e3e9ef;animation:rise .26s both}
+#reader{height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;background:#e3e9ef}
 .readerHead,.readerBar{position:relative;z-index:1;display:flex;background:white;align-items:center;gap:16px;justify-content:center;padding:12px max(22px,3.5vw)}
 .readerHead{display:grid;grid-template-columns:minmax(0,1fr) 52% minmax(0,1fr);box-shadow:0 2px 16px #152b420c}
 #readerBack{justify-self:start;max-width:100%}
 #readerBack span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #readerBack svg{flex:none}
+.shortTitle{display:none}
 #readTitle{font:600 clamp(1.04rem,1.5vw,1.38rem)/1.2 var(--display);text-align:center;text-wrap:balance}
 .downloadActions{display:flex;gap:10px;align-items:center;justify-content:flex-end}
 .readerHead a,.readerBar button,#readerBack{min-height:46px;min-width:46px;display:inline-flex;align-items:center;justify-content:center;border-radius:14px;text-decoration:none;gap:8px;color:#0a6a3d}
@@ -63,7 +64,20 @@ body[data-page=reader] header{display:none}
 .pageStage{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;position:relative;min-height:0;min-width:0}
 .pageStage:focus-visible{outline-offset:-3px}
 #paper{display:grid;place-items:center;max-width:none}
-#sheet{display:block;user-select:none;max-width:none;box-shadow:0 2px 12px #062b5017;background:#fff}
+#pageFrame{position:relative;isolation:isolate;min-width:0;min-height:0}
+#ink{position:absolute;inset:0;pointer-events:none;mix-blend-mode:multiply}
+#ink i{position:absolute;background:rgba(255,222,30,.57);border-radius:2px;box-shadow:0 0 0 1px #eca20066}
+.citationBar{grid-column:1/-1;display:flex;justify-content:center;align-items:center;gap:16px;border-top:1px solid #e1e9e7;padding-top:4px}
+.citationBar button{display:inline-flex;align-items:center;justify-content:center;min-height:36px;font-size:.92rem;color:#036338;line-height:1.18}
+#findQuote{color:#1e3342;gap:8px}
+#findQuote:before{content:'';width:16px;height:10px;background:#ffe862;border-radius:2px;flex:none}
+.citationBar:has(#toggleInk[hidden]) #findQuote:before,.citationBar:not(:has(#toggleInk)) #findQuote:before{display:none}
+@media(max-width:650px){
+ .citationBar{gap:10px;justify-content:space-around}
+ .citationBar button{font-size:.83rem}
+ #findQuote{gap:4px}#findQuote:before{width:11px}
+}
+#sheet{display:block;width:100%;height:100%;user-select:none;max-width:none;box-shadow:0 2px 12px #062b5017;background:#fff}
 #paperWait,#pageError{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;padding:20px;color:#33475a}
 #pageError{width:min(460px,91%);background:white;border-radius:24px}
 #pageError>p{margin:8px auto 20px}
@@ -91,7 +105,7 @@ body[data-page=reader] header{display:none}
 @media(max-width:860px){
  .business{grid-template-columns:1fr 150px}.business h1{font-size:2.25rem}
  .bizLogo>div{width:110px}.books{grid-template-columns:repeat(2,minmax(0,1fr))}
- .readerHead{display:flex;gap:6px;padding:8px}.readerHead #readerBack span{display:none}#readTitle{margin-right:auto;text-align:left}
+ .readerHead{grid-template-columns:auto minmax(0,1fr) auto;gap:6px;padding:8px}.readerHead #readerBack span{display:none}#readTitle{margin-right:auto;text-align:left}.readerHead .fullTitle{display:none}.readerHead .shortTitle{display:inline}
 }
 @media(max-width:690px){
  body[data-page=company] .top{height:62px}body[data-page=company] .brand{width:98px}

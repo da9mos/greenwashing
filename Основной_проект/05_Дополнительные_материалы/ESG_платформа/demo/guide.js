@@ -119,13 +119,14 @@ const steps=[...$('story').children],buttons=[...$('chapters').children]
 const types=[...$('story').querySelectorAll('[data-kind]')]
 // All three excerpts contribute to grid sizing. Their controls stay put
 // while the selected quote, explanation and original report change.
-const extracts=samples.map(({code,company,year,hash,quote},i)=>{
+const extracts=samples.map(({code,company,year,hash,quote,ink},i)=>{
  const citation=document.createElement('blockquote')
  citation.textContent=quote
  const note=document.createElement('p')
  note.textContent=clues[i]
  const source=document.createElement('a')
  source.href=hash
+ source.citation={stem:hash.split("/")[1],page:+hash.split("/")[2],ink}
  source.innerHTML=mark(code)+'<span></span>'+icon('goOut')
  source.querySelector('span').textContent=company+' · '+year+' · с. '+hash.split('/').pop()
  $('excerpt').append(citation,note,source)

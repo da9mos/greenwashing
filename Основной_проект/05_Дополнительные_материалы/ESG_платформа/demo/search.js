@@ -249,7 +249,7 @@ document.addEventListener('click',e=>{
  }else if(link.hash.startsWith('#pdf/')){
    e.preventDefault()
    const fromChat=!!link.closest('#chatWindow')
-   push((fromChat?'./':'')+link.hash,{fromChat})
+   push((fromChat?'./':'')+link.hash,{fromChat,citation:link.citation})
    route()
  }else if(link.closest('#guide')&&link.hash==='#CHMF'){
    e.preventDefault();start(catalogue.find(c=>c.code==='CHMF'))

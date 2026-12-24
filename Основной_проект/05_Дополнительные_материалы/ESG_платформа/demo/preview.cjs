@@ -27,7 +27,7 @@ http.createServer((req,res)=>{
    if(req.method==='HEAD')return res.end()
    return fs.createReadStream(file,{start,end}).pipe(res)
  }
- if(!/^(journal-[A-Z]{4}-[a-f0-9]{12}\.json|sw\.js|(?:index|claims|chat)\.html|(?:report|marks|library|guide)-[a-f0-9]{12}\.js|(?:art|covers)\/[\w-]+\.webp)$/.test(name)||!fs.existsSync(path.join(root,name)))return reject()
+ if(!/^((?:journal-[A-Z]{4}|lines)-[a-f0-9]{12}\.json|sw\.js|(?:index|claims|chat)\.html|(?:report|marks|library|guide)-[a-f0-9]{12}\.js|(?:art|covers)\/[\w-]+\.webp)$/.test(name)||!fs.existsSync(path.join(root,name)))return reject()
  const bytes=fs.readFileSync(path.join(root,name))
  const gzip=!name.endsWith('.webp')&&/\bgzip\b/.test(req.headers['accept-encoding']||'')
  const data=gzip?gzipSync(bytes):bytes

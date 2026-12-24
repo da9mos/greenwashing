@@ -10,6 +10,112 @@ const colors = new Map([
   ['противоречит фактам', 'red'], ['Расхождение в архиве — к ручной сверке', 'red']
 ])
 let currentPage = 0
+let activeSource
+const sourcePath = /^#pdf\/([A-Z]{4}-20\d\d-(?:our|io|eo|go))\/(\d{1,3})\?(.+)$/
+function highlight(node,words){
+  const text = node.textContent
+  const lower=text.toLocaleLowerCase('ru')
+  const ranges=[]
+  for(const word of words){
+    for(let i=lower.indexOf(word);i!==-1;i=lower.indexOf(word,i+word.length))ranges.push([i,i+word.length])
+  }
+  if(!ranges.length)return
+  ranges.sort((a,b)=>a[0]-b[0] || b[1]-a[1])
+  node.replaceChildren()
+  let end=0
+  for(const [a,b] of ranges){
+    if(b<=end)continue
+    node.append(text.slice(end,a),element('mark',text.slice(Math.max(end,a),b)))
+    end=b
+  }
+  node.append(text.slice(end))
+}
+
+function pageLink(row,bench){
+  return row.pdf.slice(2)+'?'+(bench?'benchmark':'claim')+'='+encodeURIComponent(row.id)
+}
+const geometry=new Map()
+function loadLines(row){
+  const url=data.lines[row.pdf.split('/')[2]]
+  if(!geometry.has(url))geometry.set(url,fetch(url,{signal:AbortSignal.timeout?.(6000)})
+    .then(r=>{if(!r.ok)throw Error();return r.json()})
+    .catch(()=>{geometry.delete(url);return null}))
+  return geometry.get(url)
+}
+// Keep in-flight requests alive while the URL changes and the reader mounts.
+const previews=new Map()
+function prime(key){
+  if(!previews.has(key)){
+    const img=new Image()
+    img.fetchPriority='low'
+    img.onerror=()=>previews.delete(key)
+    img.src='./pages/'+key+'.webp'
+    previews.set(key,img)
+    if(previews.size>3)previews.delete(previews.keys().next().value)
+  }
+  return previews.get(key)
+}
+function addReport(card,row,bench){
+  const link=element('a','Открыть отчёт · '+row.source)
+  link.href=pageLink(row,bench)
+  const line=element('p','')
+  line.append(link)
+  card.append(line)
+  let preview
+  card.addEventListener('toggle',()=>{
+    if(!card.open||preview||navigator.connection?.saveData)return
+    loadLines(row)
+    preview=prime(row.pdf.slice(7))
+  })
+  link.onclick=event=>{
+    if(event.button||event.ctrlKey||event.altKey||event.shiftKey||event.metaKey)return
+    event.preventDefault()
+    if(!window.libraryUI){location.href=row.pdf;return}
+    activeSource=link
+    history.replaceState({...history.state,scroll:scrollY},'')
+    history.pushState({register:true},'',link.hash)
+    readSource()
+  }
+}
+function readSource(){
+  const match=sourcePath.exec(location.hash)
+  if(!match)return false
+  const [,stem,number,query]=match
+  const params=new URLSearchParams(query)
+  const bench=params.has('benchmark')
+  const row=data[bench?'benchmark':'claims'].find(r=>r.id===params.get(bench?'benchmark':'claim'))
+  if(!row||!row.pdf.startsWith('./#pdf/'+stem+'/'))return false
+  if(!window.libraryUI){location.replace(row.pdf);return true}
+  const close=()=>{
+    if(history.state?.register&&activeSource)return history.back()
+    location.replace(bench?'#benchmark':'#claim/'+encodeURIComponent(row.id))
+  }
+  document.body.dataset.page='reader'
+  get('reader').hidden=false
+  document.title=row.company+' · '+row.source
+  const ink=loadLines(row).then(lines=>lines?.[(bench?'benchmark/':'claims/')+row.id]||[0])
+  window.libraryUI.reader({name:row.company,code:stem.slice(0,4)},stem,+number,close,
+    {stem,page:+row.pdf.split('/').pop(),ink,suffix:'?'+query})
+  get('readTitle').focus({preventScroll:true})
+  return true
+}
+function navigate(){
+  if(readSource())return
+  if(!get('reader').hidden){
+    window.libraryUI?.release()
+    get('reader').hidden=true
+    get('reader').replaceChildren()
+    delete document.body.dataset.page
+    if(activeSource?.isConnected){
+      document.title=get('title').textContent+' · Детектор гринвошинга'
+      activeSource.focus({preventScroll:true})
+      scrollTo(0,history.state?.scroll||0)
+      return
+    }
+  }
+  activeSource=null
+  setSection()
+}
 
 function element(tag, value) {
   const node = document.createElement(tag)
@@ -119,6 +225,10 @@ function render() {
     company.append(element('small', row.id))
     const quote = element('span', row.quote)
     quote.className = 'quote'
+    if(words.length){
+      highlight(quote,words)
+      highlight(company.querySelector('small'),words)
+    }
     const meta = element('span', row.status)
     meta.className = 'meta'
     meta.dataset.color = colors.get(row.status) || 'neutral'
@@ -130,7 +240,9 @@ function render() {
       card.append(element('p', `${row.kind[0].toUpperCase()+row.kind.slice(1)} · ${row.theme}. ${row.citation}`))
     }
     if (row.reason) card.append(element('p', row.reason))
-    addSource(card, row.pdf, row.pdf ? 'Открыть отчёт · ' + row.source : row.source)
+    if(row.pdf)addReport(card,row,bench)
+    else addSource(card,'',row.source)
+    if(location.hash.startsWith('#claim/')&&results.length===1&&get('query').value===row.id)card.open=true
     if (row.external) addSource(card, row.external, 'Внешний источник')
     if(!bench)addJournal(card,row)
     return card
@@ -168,6 +280,7 @@ get('clear').onclick = () => {
   get('query').focus()
 }
 filters.forEach(id => get(id).addEventListener(id === 'query' ? 'input' : 'change', () => {
+  if(location.hash.startsWith('#claim/'))history.replaceState(null,'','#corpus')
   currentPage = 0
   render()
 }))
@@ -179,5 +292,7 @@ for (const [id, delta] of [['prev', -1], ['next', 1]]) {
     get('count').scrollIntoView({block: 'start'})
   }
 }
-addEventListener('hashchange', setSection)
-setSection()
+history.scrollRestoration='manual'
+addEventListener('hashchange',navigate)
+if(sourcePath.test(location.hash))addEventListener('DOMContentLoaded',navigate,{once:true})
+else setSection()

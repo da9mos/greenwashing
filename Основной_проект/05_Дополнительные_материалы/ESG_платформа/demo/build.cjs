@@ -169,11 +169,20 @@ if(process.env.ESG_CHAT_INDEX){
    input:JSON.stringify({rows,claims,library}),stdio:['pipe','inherit','inherit']
  })
 }
+// A rect belongs to a specific quotation on a specific physical page.
+const highlights=JSON.parse(read('catalogue/highlights.json'))
+for(const row of [...dataset.claims,...dataset.benchmark]){
+ const digest=createHash('sha256').update(row.pdf+'\n'+row.quote).digest('hex').slice(0,16)
+ const ink=highlights[digest]
+ assert(ink&&[1,2,3,4].includes(ink[0])&&ink.length>1,'Regenerate highlights for '+row.id)
+ for(const [x,y,w,h] of ink.slice(1))assert([x,y,w,h].every(Number.isInteger)&&x>=0&&y>=0&&w>0&&h>0&&x+w<=10000&&y+h<=10000,row.id)
+ row.ink=ink
+}
 // Examples always use the public register's exact quotation and PDF location.
 const samples=['SVEZ-2023-016','KMAZ-2024-002','MTLR-2025-013'].map((id,i)=>{
  const row=dataset.claims.find(c=>c.id===id)
  assert(row?.quote && row.pdf.startsWith('./#pdf/') && row.kind===['обязательство','результат','декларация'][i],id)
- return {kind:row.kind,company:row.company,year:row.year,quote:row.quote,hash:row.pdf.slice(2),code:id.split('-')[0]}
+ return {kind:row.kind,company:row.company,year:row.year,quote:row.quote,ink:row.ink,hash:row.pdf.slice(2),code:id.split('-')[0]}
 })
 const scenes=min(`(()=>{const overview=${publicJSON(dataset.overview)},samples=${publicJSON(samples)},styles=${JSON.stringify(min(read('guide.css'),'css'))};\n${read('guide.js')}\n})()`)
 const files={guide:`guide-${id(scenes)}.js`,report:`report-${id(js)}.js`,marks:`marks-${id(sprite)}.js`,library:`library-${id(bookScript)}.js`}
@@ -198,8 +207,29 @@ if(!retained)for(const [code,info] of Object.entries(dataset.journals)){
  fs.writeFileSync(path.join(output,name),content)
  dataset.journals[code]=name
 }
+const readerSymbols=html.match(/<symbol id="(?:next|arrow|getPdf|goOut|plusSign|minusSign)"[^>]*>.*?<\/symbol>/g)
+assert.equal(readerSymbols.length,6)
+// Keep geometry out of the register's initial response. Fetch only the selected report.
+if(!retained){
+ const byBook=new Map()
+ for(const type of ['claims','benchmark'])for(const row of dataset[type]){
+   const key=row.pdf.split('/')[2]
+   if(!byBook.has(key))byBook.set(key,{})
+   byBook.get(key)[type+'/'+row.id]=row.ink
+   delete row.ink
+ }
+ dataset.lines={}
+ for(const [key,records] of byBook){
+   const json=publicJSON(records)
+   const name='lines-'+id(json)+'.json'
+   fs.writeFileSync(path.join(output,name),json)
+   dataset.lines[key]=name
+ }
+}
 const claimsPage=retained||read('claims.html').replace('/* CLAIMS_DATA */',()=>publicJSON(dataset))
  .replace('<!-- BRAND -->',()=>brand)
+ .replace('<!-- READER_SYMBOLS -->',()=>readerSymbols.join('').replaceAll('id="','id="book-'))
+ .replace('/* LIBRARY_JS */',files.library)
  .replace('/* FONTS */',()=>html.match(/<style id="sberFonts"[^>]*>([\s\S]*?)<\/style>/)[1])
  .replace('/* CLAIMS_CSS */',()=>min(read('claims.css'),'css'))
  .replace('/* CLAIMS_JS */',()=>min(read('claims.js')))
