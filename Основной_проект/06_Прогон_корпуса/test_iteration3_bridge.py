@@ -290,11 +290,11 @@ class Iteration3BridgeTests(unittest.TestCase):
         )
         self.assertEqual(
             iteration3_bridge.map_verdict_to_tz_class("not_verifiable", decl),
-            ("declarative", "non_verifiable_declaration"),
+            ("insufficient_evidence", "open_insufficient_evidence"),
         )
         self.assertEqual(
             iteration3_bridge.map_verdict_to_tz_class("not_verifiable", non_decl),
-            ("not_verifiable", "open_not_verifiable"),
+            ("insufficient_evidence", "open_insufficient_evidence"),
         )
         self.assertEqual(iteration3_bridge.map_verdict_to_tz_class("not_due"), ("not_due", "open_not_due"))
         self.assertEqual(
