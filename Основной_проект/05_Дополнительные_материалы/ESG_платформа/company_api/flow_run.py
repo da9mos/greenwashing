@@ -58,7 +58,7 @@ def run(name, job, target, save, refresh=False):
     if recent:
         return recent
     advance('Сверяем страницы, текст и контрольные суммы PDF')
-    registry,proof,reviews=flow_pdf.process(found,company,job,note)
+    registry,proof,reviews=flow_pdf.process(found,company,job,note,refresh=refresh)
     advance('Разбиваем документы на страницы и абзацы')
     model=Reviewer()
     records,requests=flow_extract.classify(registry,proof,reviews,job,model,note,requested_form)
@@ -66,7 +66,7 @@ def run(name, job, target, save, refresh=False):
     advance('Составляем реестр для проверки фактов')
     folder=flow_export.publish(registry,records,job)
     def factcheck(msg,fraction=0):
-        match=re.search(r'(\d+) из (\d+)',msg)
+        match=re.search(r'(\d+)(?: из |/)(\d+)',msg)
         if match and int(match[2]):
             fraction=(.76 if 'отчёт' in msg else 0)+(.20 if 'отчёт' in msg else .75)*int(match[1])/int(match[2])
         note(msg,fraction)
@@ -74,7 +74,8 @@ def run(name, job, target, save, refresh=False):
         summary=evidence.verify(registry,records,folder,factcheck,model.request)
     warnings=summary.pop('warnings')
     count=sum(q['model_ok'] for q in requests)
-    summary.update(model_packets=len(requests),model_ok=count,
+    summary.update(text_pages_reused=sum(len(r["pages"]) for r in reviews.values() if r["reused_text"]),
+                   model_packets=len(requests),model_ok=count,
                    model_cached=sum('cached_at' in q for q in requests),
                    model_complete=bool(requests) and count==len(requests)
                        and all(q['model_ids']==q['blocks'] and not q['rejected'] for q in requests)

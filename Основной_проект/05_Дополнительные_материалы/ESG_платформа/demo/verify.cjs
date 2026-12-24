@@ -139,7 +139,16 @@ async function simulateChatOutage(page){
 async function answered(page){
  await page.locator('#chatWindow:not([aria-busy])').waitFor()
 }
-module.exports={simulateChatOutage,answered,assertTick,checkProgress,checkWelcome,checkHero,openGuide,checkGuide,jumpToScene,guideScene}
+function checkCoverage(text){
+ const summary=JSON.parse(fs.readFileSync(path.resolve(__dirname,'../../../04_Итоги_проверки/Реестры/Сводка.json'),'utf8'))
+ const normalized=text.replace(/(\d)\s+(?=\d)/g,'$1')
+ for(const phrase of [summary.claims+' заявлен',summary.reports+' отчёт',
+     summary.interyear_comparisons+' межгодовых сопоставлений',
+     Object.values(summary.goals).reduce((a,b)=>a+b,0)+' цел',summary.event_candidates+' существенных внешних событий']){
+   assert(normalized.includes(phrase),'Missing coverage: '+phrase)
+ }
+}
+module.exports={checkCoverage,simulateChatOutage,answered,assertTick,checkProgress,checkWelcome,checkHero,openGuide,checkGuide,jumpToScene,guideScene}
 
 async function walk(browser,width,height,engine='cr',code='CHMF'){
  const label=engine+width, mobile=width<700
@@ -308,8 +317,7 @@ async function walk(browser,width,height,engine='cr',code='CHMF'){
          }
        }
        if(i===7){
-         assert.match(text,/\b1\s?874\b/)
-         assert.match(text,/\b123\b/)
+         checkCoverage(text)
          assert(await scene.locator('a[href="claims.html"]').isVisible())
          assert(await scene.locator('a[href="#CHMF"]').first().isVisible())
        }

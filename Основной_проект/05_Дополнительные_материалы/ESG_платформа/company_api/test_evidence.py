@@ -174,6 +174,27 @@ class EvidenceTest(unittest.TestCase):
         self.assertEqual(len(req),len({r.args[0] for r in req}))
         self.assertTrue(all('Реестр' in x['name'] for x in prior['sources']))
 
+    def test_doc_download_overlaps_search_but_stages_stay_chronological(self):
+        from threading import Event
+        registry_doc,courts=Event(),Event()
+        def simultaneous(url,**opts):
+            if url.startswith('https://www.cbr.ru/statistics/'):
+                registry_doc.set()
+                self.assertTrue(courts.wait(3))
+            if url.startswith('https://legalacts.ru/search/'):
+                courts.set()
+                self.assertTrue(registry_doc.wait(3))
+            return fetch(url, **opts)
+        row=claim('3','В 2024 году выбросы ПАО Сбербанк составили 12 тонн.')
+        result,_=self.run_check({2024:[row]},source=simultaneous)
+        self.assertTrue(registry_doc.is_set() and courts.is_set())
+        self.assertEqual(result['reviewed'],1)
+        jobs=self.read('searches.json')['searches']
+        self.assertEqual(list(dict.fromkeys(j['stage'] for j in jobs)),
+                         ['disclosures','registry','courts','regulators','media'])
+        stamps=[j['searched_at'] for j in jobs]
+        self.assertEqual(stamps,sorted(stamps))
+
     def test_media_requires_primary_followup(self):
         def media(url,**opts):
             if url.startswith('https://www.interfax.ru/search'):

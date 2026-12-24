@@ -44,13 +44,14 @@ function loadMarks(){
  document.head.append(sprite)
 }
 function prepare(){
- if(!lite||!location.hash||location.hash==='#home')loadMarks()
+ if(!lite)loadMarks()
  q.addEventListener('input',loadMarks,{once:true})
+ $('down').addEventListener('click',loadMarks,{once:true})
  const observer=new IntersectionObserver(entries=>{
    for(const entry of entries){
      if(!entry.isIntersecting)continue
      const t=entry.target
-     if(t.id==='companies'){loadMarks();loadGuide();if(!lite)loadBooks()}
+     if(t.id==='companies'){loadMarks();if(!lite){loadGuide();loadBooks()}}
      else loadGuide()
      observer.unobserve(t)
    }

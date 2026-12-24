@@ -10,7 +10,7 @@ const result={
  timings:{0:7.45,1:18.1,2:20.33,3:46.53,4:.20,5:0,6:.39},
  reports:[{title:'Отчёт об устойчивом развитии',year:2025,pages:198,url}],
  warnings:['По части заявлений недостаточно данных.','Два источника недоступны.','Для индекса нужно минимум три однозначно проверенных заявления и три доступных показателя.','Сверка за 2023 год не завершена.'],
- summary:{claims:10,confirmed:2,conflicts:1,declarations:2,open:5,score:null,reviewed:4,searches:21,documents:12,
+ summary:{text_pages_reused:198,model_packets:2,model_ok:1,claims:10,confirmed:2,conflicts:1,declarations:2,open:5,score:null,reviewed:4,searches:21,documents:12,
   factors:[{name:'Доля противоречий',value:1/3},{name:'Сопоставимость данных',value:null}],
   items:[{year:2025,page:31,topic:'Экология',quote:'Выбросы снизились на 12% за год.',status:'Недостаточно данных',url}]}
 }
@@ -121,6 +121,8 @@ async function test(engine,width,height){
    assert.equal(mock.names.length,1)
    assert.match(await $('#runReport').innerText(),/Индекс не рассчитан/)
    assert.match(await $('#runReport').innerText(),/0,333/)
+   assert.match(await $('.runCoverage').innerText(),/198 стр. использован сверенный текст/)
+   assert.equal(await $('#runFresh').count(),1)
    assert.match(await $('#runReport').innerText(),/Время проверки — 1 мин 33 с/)
    await click('.runTimings summary')
    assert.equal(await $('.runTimings li:visible').count(),7)
@@ -170,7 +172,7 @@ async function test(engine,width,height){
    assert.match(await $('.runItems details').innerText(),/Сверка по таблицам/)
    await capture('cached',true)
    const original=await $('#runTitle').innerText()
-   mock.data=result
+   mock.data={...result,summary:{...result.summary,text_pages_reused:0}}
    await click('#runFresh')
    await $('#runFresh').waitFor({state:'hidden'})
    await $('#runTitle').waitFor()

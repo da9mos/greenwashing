@@ -313,6 +313,9 @@ def research(rows, company, progress):
                        'phrase', 'media_incidents', df=f'{year}-01-01', dt=f'{year}-12-31', sec=0), year, topic)
 
     sources, documents = {}, {}
+    # The pinned verifier requires chronological searches in stage order.
+    # Only document downloads may overlap the next search stage. Record actual
+    # search timestamps and wait for all articles before opening primary leads.
     labels = {'registry': 'Сверяю записи реестра и Банка России', 'courts': 'Проверяю судебные акты',
               'regulators': 'Ищу материалы Росприроднадзора и акты по Ростехнадзору',
               'media': 'Проверяю сообщения о происшествиях', 'primary': 'Ищу первичные документы по сообщениям СМИ'}
@@ -323,7 +326,6 @@ def research(rows, company, progress):
                 continue
             label=f'{message} · шаг {step} из {len(labels)}'
             progress(label)
-            links = set()
             workers = registry if stage == 'registry' else pool
             for job, page, when, error, retries in search_pages(batch, workers, progress, label):
                 if retries:
@@ -338,17 +340,24 @@ def research(rows, company, progress):
                     job['outcome_note'] = 'Нельзя выделить поисковую выдачу.'
                     continue
                 job.update(status='completed', candidates=hits)
-                links.update(hits)
-            fresh = sorted(links - documents.keys())
-            for link, data in zip(fresh, workers.map(read_public, fresh)):
-                documents[link] = data
-            for job in batch:
+                # Start reading a hit as soon as its listing arrives. Each URL
+                # has just one future, even when several claims need it.
+                for link in hits:
+                    if link not in documents:
+                        documents[link] = workers.submit(read_public, link)
+            if stage not in ('media','primary'):
+                continue
+            # All public searches except primary leads have now finished.
+            # Resolve each reference once, even if several jobs used it.
+            ready = batch if stage=='primary' else [j for j,_,_ in jobs.values()]
+            for job in ready:
+                stage=job['stage']
                 if job['status'] != 'completed':
                     continue
                 _, year, topic = jobs[job['id']]
                 job['opened'], job['unavailable'] = [], []
                 for link in job['candidates']:
-                    doc, when, error = documents[link]
+                    doc, when, error = documents[link].result()
                     if error:
                         job['unavailable'].append(dict(url=link, reason=error))
                         continue

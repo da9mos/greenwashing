@@ -194,7 +194,7 @@ const claimsPage=retained||read('claims.html').replace('/* CLAIMS_DATA */',()=>p
  .replace('/* FONTS */',()=>html.match(/<style id="sberFonts"[^>]*>([\s\S]*?)<\/style>/)[1])
  .replace('/* CLAIMS_CSS */',()=>min(read('claims.css'),'css'))
  .replace('/* CLAIMS_JS */',()=>min(read('claims.js')))
-for(const [name,value] of [['index.html',html],['chat.html',html.replace('<title>Сбер · Детектор гринвошинга</title>','<title>Сбер · Чат по отчёту</title>')],[files.report,js],[files.marks,sprite],[files.library,bookScript],[files.guide,scenes],['claims.html',claimsPage],['sw.js',sw]]){
+for(const [name,value] of [['index.html',html],['chat.html',html.replace('<title>Сбер · Детектор гринвошинга</title>',`<title>Сбер · Чат по отчёту</title><link rel="preload" as="script" href="${files.report}" fetchpriority="high">`)],[files.report,js],[files.marks,sprite],[files.library,bookScript],[files.guide,scenes],['claims.html',claimsPage],['sw.js',sw]]){
  assert.doesNotMatch(value,/deep[ -]?seek|дип[ -]?с[ие]к/i,'Provider name in '+name)
  fs.writeFileSync(path.join(output,name),value)
  console.log(name,Buffer.byteLength(value),'bytes, gzip',gzipSync(value).length,'sha256',createHash('sha256').update(value).digest('hex'))

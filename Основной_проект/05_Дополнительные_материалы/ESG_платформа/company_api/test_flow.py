@@ -67,6 +67,37 @@ class PipelineTest(unittest.TestCase):
         return [dict(title=name+' Годовой отчёт',year=2024,type='ГО',pages=3,company=name,
                      url='https://example.org/report.pdf',path=str(pdf),code='TST')]
 
+    def test_pdf_layers_are_bound_to_complete_source(self):
+        import flow_pdf, flow_pages, os, shutil, sqlite3
+        from contextlib import closing
+        with tempfile.TemporaryDirectory() as work, patch.dict(os.environ,STATE_DIRECTORY=work):
+            root=Path(work)
+            row=self.new_report('Тест',root/'original',None)[0]
+            def attempt(n,refresh=False):
+                tmp=root/str(n)
+                tmp.mkdir()
+                pdf=tmp/'new.pdf'
+                shutil.copyfile(row['path'],pdf)
+                if n==5:
+                    with pdf.open('ab') as f: f.write(b'\\n%changed\\n')
+                _,proof,reviews=flow_pdf.process([dict(row,path=pdf)],'Тест',tmp,lambda *_:None,refresh)
+                info=reviews['TST-2024-ГО']
+                return info['reused_text'],info['pages'],proof,(tmp/'md/TST-2024-ГО.md').read_bytes()
+            first=attempt(1)
+            self.assertFalse(first[0])
+            with patch('flow_pdf.convert',side_effect=AssertionError('Redundant conversion')):
+                self.assertEqual(attempt(2),(True,*first[1:]))
+            with closing(sqlite3.connect(flow_pages.database())) as db, db:
+                db.execute("UPDATE layers SET body=X'00'")
+            self.assertEqual(attempt(3),first)
+            self.assertEqual(attempt(4,refresh=True),first)
+            self.assertFalse(attempt(5)[0])
+            with closing(sqlite3.connect(flow_pages.database())) as db, db:
+                db.execute('UPDATE layers SET created=0')
+            self.assertFalse(attempt(6)[0])
+            with patch('flow_pages.TTL',0):
+                self.assertFalse(attempt(7)[0])
+
     def test_roundtrip(self):
         stages=[]
         def update(**s):

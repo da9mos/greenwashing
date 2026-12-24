@@ -97,7 +97,9 @@ async function pollRun(job,cancelling=false){
    $('cancel').textContent='Отменить'
    $('loadingNote').textContent=cancelling?'Запрос на отмену отправлен.':''
    updateProgress(job,data)
-   timer=setTimeout(()=>pollRun(job),data.elapsed<10?650:data.elapsed>60?2500:1500)
+   // Slow down while queued. Once the package is being written, show it promptly.
+   const delay=data.status==='queued'?2500:data.stage>=5?400:data.elapsed<10?650:1500
+   timer=setTimeout(()=>pollRun(job),delay)
  }catch(error){
    if(current!==job||(!creating&&job.cancelling&&!cancelling))return
    if(cancelling){
@@ -161,7 +163,7 @@ function runWarnings(data,scoreReason){
  const visible=ordinary||legacy?0:2
  const rest=lines.slice(visible)
  const details=rest.length?`<details><summary>${visible?'Ещё ':''}${plural(rest.length,'ограничение','ограничения','ограничений')} проверки</summary>${rest.join('')}</details>`:''
- const retry=legacy?'<p>Часть отчётов осталась без разметки. При повторе сайт проверит, появилась ли разметка для этих PDF.</p><button class="link" id="rerunLimited">Проверить заново</button>':''
+ const retry=legacy?'<p>Часть отчётов осталась без разметки. При повторе сайт проверит, появилась ли разметка для этих PDF.</p><button class="link" id="rerunLimited">Повторить поиск разметки</button>':''
  return `<aside class="runWarnings">${retry}${lines.slice(0,visible).join('')}${details}</aside>`
 }
 function runCoverage(data){
@@ -176,11 +178,12 @@ function runCoverage(data){
  if(s.model_packets>0){
    const pages=data.reports.reduce((n,r)=>n+(r.pages||0),0)
    if(pages)lines.push('Обработано страниц — '+pages.toLocaleString('ru-RU')+'.')
+   if(s.text_pages_reused>0)lines.push('Для '+s.text_pages_reused.toLocaleString('ru-RU')+' стр. использован сверенный текст неизменившихся PDF.')
    if(s.model_cached===s.model_packets)lines.push('Сохранённая разметка сверена с PDF для всех пакетов ('+s.model_packets+' из '+s.model_packets+').')
    else if(s.model_ok)lines.push('Проверено пакетов разметки — '+s.model_ok+' из '+s.model_packets+'.')
    else lines.push('Предварительная проверка по правилам без разметки модели.')
  }
- const refresh=Number.isFinite(cachedAt)?' <button class="link" id="runFresh">Проверить заново</button>':''
+ const refresh=Number.isFinite(cachedAt)||s.text_pages_reused>0?' <button class="link" id="runFresh">Проверить заново</button>':''
  return lines.length?'<p class="runCoverage">'+esc(lines.join(' '))+refresh+'</p>':''
 }
 function runDuration(elapsed){

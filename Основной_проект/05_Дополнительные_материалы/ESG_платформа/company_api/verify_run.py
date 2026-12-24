@@ -36,7 +36,8 @@ def check(archive,excel,node=False,pdf=None):
         assert load(orig/'engine.json')==sources
         registry=load(orig/'reports.json')
         ledger=load(orig/'pages.json')
-        pages=0
+        pages=reused=0
+        assert set(ledger)=={r['report_id'] for r in registry}
         for r in registry:
             dep=folder/r['repository_path']
             rid=r['report_id']
@@ -45,7 +46,17 @@ def check(archive,excel,node=False,pdf=None):
             r['repository_path']=str(dep)
             assert ledger[rid]['pdf_sha256']==r['pdf_source_sha256']
             assert [x['page'] for x in ledger[rid]['pages']]==list(range(1,r['physical_pages']+1))
+            sections=dep.read_text(encoding='utf8').split('<!-- pdf_page: ')
+            assert len(sections)==r['physical_pages']+1
+            for n,entry in enumerate(ledger[rid]['pages'],1):
+                marker=f'{n} -->\n<a id="pdf-page-{n}"></a>\n\n'
+                assert sections[n].startswith(marker) and sections[n].endswith('\n\n')
+                text=sections[n][len(marker):-2]
+                assert len(text)==entry['chars'] and rc.digest(text)==entry['text_sha256']
+            if ledger[rid].get('reused_text'):
+                reused+=r['physical_pages']
             pages+=r['physical_pages']
+        assert reused==load(audit/'summary.json').get('text_pages_reused',0)
         records=rc.load_results(registry,directory)
         data=rc.workbook_input(registry,records)
         rows=[c for r in records.values() for c in r['claims'] if c['row_number']]
