@@ -33,6 +33,15 @@ class QueueTest(unittest.TestCase):
         group['running']=True
         return group
 
+    def test_legacy_run_warnings(self):
+        from unittest.mock import Mock
+        handler=Mock()
+        state={'message':'Проверено пакетов DeepSeek','warnings':['Дневной лимит DeepSeek исчерпан.']}
+        self.s.Handler.reply(handler,200,state)
+        public=json.loads(handler.wfile.write.call_args.args[0])
+        self.assertNotIn('DeepSeek',str(public))
+        self.assertIn('DeepSeek',state['warnings'][0])
+
     def test_multiple_users(self):
         s=self.s
         first=self.ticket()

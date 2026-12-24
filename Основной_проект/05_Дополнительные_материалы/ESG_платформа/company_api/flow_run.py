@@ -80,10 +80,10 @@ def run(name, job, target, save, refresh=False):
                        and all(q['model_ids']==q['blocks'] and not q['rejected'] for q in requests)
                        and all(c['status'] in ('ok','cached') for c in model.calls))
     if count < len(requests):
-        warnings.insert(0,f'Разметка DeepSeek прошла проверку для {count} из {len(requests)} пакетов. '
+        warnings.insert(0,f'Разметка прошла проверку для {count} из {len(requests)} пакетов. '
                         'Для остальных использованы правила отбора по PDF.')
     if any(c['status']=='quota' for c in model.calls):
-        warnings.insert(0,'Лимит сайта на новые запросы к DeepSeek исчерпан. Он обновляется в 00:00 UTC (05:00 по Екатеринбургу).')
+        warnings.insert(0,'Суточный лимит разметки отчётов исчерпан. Он обновляется в 00:00 UTC (05:00 по Екатеринбургу).')
     elif any(c['status']=='run_limit' for c in model.calls):
         warnings.insert(0,'Достигнут предел запросов к модели для одной проверки.')
     unmatched=[r['report_id'] for r in registry if not records[r['report_id']]['claims']]

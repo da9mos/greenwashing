@@ -36,12 +36,14 @@ class TestReportChat(unittest.TestCase):
         verified=chat.checked(good,pool)
         self.assertEqual(verified['sources'][0]['pages'],pool['C1'][1])
         for bad in [{**good,'refs':['F0']},{**good,'refs':[]},{**good,'refs':[{}]},
-                    {**good,'answer':'Результат 0,99.'},{**good,'answer':'Откройте https://example.org'},
+                    {**good,'answer':'Ответ DeepSeek.'},{**good,'answer':'Результат 0,99.'},{**good,'answer':'Откройте https://example.org'},
                     {**good,'answer':'<img onerror=alert()>'},[],None]:
             self.assertIsNone(chat.checked(bad,pool))
 
     def test_limits_and_persistence(self):
-        with tempfile.TemporaryDirectory() as d,patch.dict(os.environ,STATE_DIRECTORY=d):
+        with tempfile.TemporaryDirectory() as d,patch.dict(os.environ,STATE_DIRECTORY=d),patch.object(provider,'CHAT_MAX',16):
+            self.assertTrue(all(provider.reserve('pipeline') for _ in range(20)))
+            self.assertFalse(provider.reserve('pipeline'))
             self.assertTrue(all(provider.reserve('name') for _ in range(4)))
             self.assertFalse(provider.reserve('name'))
             with service.futures.ThreadPoolExecutor(max_workers=4) as executor:
@@ -49,11 +51,11 @@ class TestReportChat(unittest.TestCase):
             self.assertFalse(provider.reserve('report'))
 
     def test_provider_disabled_and_redaction(self):
-        with patch.dict(os.environ,ESG_REMOTE_MODEL='0'),patch('catalog.fetch') as fetch:
+        with patch.dict(os.environ,ESG_REMOTE_MODEL='0'),patch('deepseek_api.chat_post') as fetch:
             self.assertIsNone(provider.complete('report','sys','test'))
             fetch.assert_not_called()
         with tempfile.TemporaryDirectory() as d,patch.dict(os.environ,STATE_DIRECTORY=d,
-                CREDENTIALS_DIRECTORY=d,ESG_REMOTE_MODEL='1'),patch('catalog.fetch') as fetch:
+                CREDENTIALS_DIRECTORY=d,ESG_REMOTE_MODEL='1'),patch('deepseek_api.chat_post') as fetch:
             Path(d,'deepseek').write_text('synthetic-fixture')
             for reason,content in [('length','{}'),('stop','synthetic-fixture'),('stop','no json')]:
                 fetch.return_value={'choices':[{'message':{'content':content},'finish_reason':reason}]}
@@ -62,10 +64,29 @@ class TestReportChat(unittest.TestCase):
             self.assertEqual(payload['thinking']['type'],'disabled')
             self.assertEqual(payload['response_format']['type'],'json_object')
             self.assertNotIn('synthetic-fixture',str(payload))
-            self.assertEqual(fetch.call_args.args[0],'https://api.deepseek.com/chat/completions')
+            self.assertEqual(provider.ENDPOINT,'https://api.deepseek.com/chat/completions')
             fetch.side_effect=TimeoutError()
             self.assertIsNone(provider.complete('report','sys','q'))
             self.assertEqual(fetch.call_count,4)
+
+    def test_keepalive_no_duplicate_post(self):
+        with patch('deepseek_api.http.client.HTTPSConnection') as connect, \
+             patch('deepseek_api.select.select',return_value=([],[],[])), \
+             patch.object(provider,'_connections',threading.local()):
+            client=connect.return_value
+            response=client.getresponse.return_value.__enter__.return_value
+            response.will_close=False
+            response.status=200
+            response.read.return_value=b'{}'
+            for _ in range(2):
+                self.assertEqual(provider.chat_post(b'{}',{}),{})
+            connect.assert_called_once_with('api.deepseek.com',timeout=11)
+            client.request.assert_called_with('POST','/chat/completions',body=b'{}',headers={})
+            client.getresponse.side_effect=TimeoutError()
+            with self.assertRaises(TimeoutError):
+                provider.chat_post(b'{}',{})
+            self.assertEqual(client.request.call_count,3)
+            client.close.assert_called_once()
 
     def test_name_fallback(self):
         with patch.dict(os.environ,ESG_REMOTE_MODEL='1',ESG_LOCAL_MODEL='1'), \
@@ -98,7 +119,8 @@ class TestReportChat(unittest.TestCase):
             self.assertEqual(chat.respond(request())['status'],'excerpt')
             model.return_value={'answer':'По группе итог не подтверждён. Данные о снижении на 30,3% относятся к комбинату.','refs':['C1']}
             result=chat.respond(request(question='Что с выбросами?',context=['C1']))
-            self.assertEqual(result['engine'],'deepseek')
+            self.assertEqual(result['status'],'answered')
+            self.assertNotIn('engine',result)
             self.assertEqual(len(result['sources'][0]['pages']),3)
             self.assertEqual(json.loads(model.call_args.args[2])['прошлые источники'],['C1'])
             model.reset_mock()
@@ -146,7 +168,7 @@ class TestReportChat(unittest.TestCase):
                 self.assertEqual(call(request(question='x'*3000)),413)
                 self.assertEqual(call(request(context='untrusted')),400)
                 reply.assert_not_called()
-                for _ in range(4):
+                for _ in range(service.CHAT_PER_MINUTE):
                     self.assertEqual(call(request()),200)
                 self.assertEqual(call(request()),429)
             finally:

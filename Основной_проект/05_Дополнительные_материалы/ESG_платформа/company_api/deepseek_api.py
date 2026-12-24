@@ -1,8 +1,13 @@
-"""Fixed upstream, systemd credential, and one shared limit for this demo."""
+"""Fixed upstream and separate persistent quotas for short questions and long documents."""
 import datetime as dt
 import json
 import os
+import http.client
+import threading
+import time
+from contextlib import closing
 import sqlite3
+import select
 from pathlib import Path
 
 import catalog
@@ -10,6 +15,7 @@ import catalog
 ENDPOINT = 'https://api.deepseek.com/chat/completions'
 MODEL = 'deepseek-flash'
 DAILY_MAX = 20
+CHAT_MAX = 200
 NAME_MAX = 4
 
 
@@ -17,20 +23,44 @@ def reserve(kind):
     # Commit before the HTTP request. Timeouts use an attempt too.
     day = dt.datetime.now(dt.timezone.utc).date().isoformat()
     path = Path(os.environ['STATE_DIRECTORY']) / 'model-budget.sqlite'
-    with sqlite3.connect(path, timeout=.5) as db:
+    limits={'report':('chat_requests',CHAT_MAX),'pipeline':('spend',DAILY_MAX),'name':('lookups',NAME_MAX)}
+    table,cap=limits[kind]
+    # Keep the original pipeline counter intact across deployment and restarts.
+    with closing(sqlite3.connect(path,timeout=2)) as db, db:
         db.execute('BEGIN IMMEDIATE')
-        db.execute('CREATE TABLE IF NOT EXISTS spend (day TEXT PRIMARY KEY, used INTEGER NOT NULL)')
-        db.execute('CREATE TABLE IF NOT EXISTS lookups (day TEXT PRIMARY KEY, used INTEGER NOT NULL)')
-        db.execute('INSERT OR IGNORE INTO spend VALUES(?,0)', (day,))
-        if db.execute('SELECT used FROM spend WHERE day=?', (day,)).fetchone()[0] >= DAILY_MAX:
-            return False
-        if kind == 'name':
-            db.execute('INSERT OR IGNORE INTO lookups VALUES(?,0)', (day,))
-            if not db.execute('UPDATE lookups SET used=used+1 WHERE day=? AND used<?',
-                              (day, NAME_MAX)).rowcount:
-                return False
-        db.execute('UPDATE spend SET used=used+1 WHERE day=?', (day,))
-        return True
+        db.execute(f'CREATE TABLE IF NOT EXISTS {table} (day TEXT PRIMARY KEY, used INTEGER NOT NULL)')
+        db.execute(f'INSERT OR IGNORE INTO {table} VALUES(?,0)', (day,))
+        return bool(db.execute(f'UPDATE {table} SET used=used+1 WHERE day=? AND used<?',
+                               (day,cap)).rowcount)
+
+
+_connections=threading.local()
+
+
+def chat_post(data,headers):
+    # One TLS connection per chat worker. No redirects or unverified TLS.
+    # Never replay a POST after it has been sent. A dropped response may still be billed.
+    conn=getattr(_connections,'conn',None)
+    if conn and (time.monotonic()-_connections.last>15 or conn.sock is None
+                 or select.select([conn.sock],[],[],0)[0]):
+        conn.close()
+        conn=None
+    if not conn:
+        conn=http.client.HTTPSConnection('api.deepseek.com',timeout=11)
+    _connections.conn=None
+    try:
+        conn.request('POST','/chat/completions',body=data,headers=headers)
+        with conn.getresponse() as response:
+            if response.status!=200: return None
+            body=response.read(32769)
+            if len(body)>32768: return None
+            data=json.loads(body)
+            if not response.will_close and conn.sock is not None:
+                _connections.last=time.monotonic()
+                _connections.conn=conn
+            return data
+    finally:
+        if _connections.conn is None:conn.close()
 
 
 def complete(kind, system, prompt):
@@ -50,9 +80,10 @@ def complete(kind, system, prompt):
             payload['response_format'] = {'type':'json_object'}
         if not reserve(kind):
             return None
-        result = catalog.fetch(ENDPOINT, data=json.dumps(payload,ensure_ascii=False).encode(),
-                    headers={'Content-Type':'application/json','Authorization':'Bearer '+key},
-                    timeout=13 if chat else 2.2, limit=32768)
+        encoded=json.dumps(payload,ensure_ascii=False,separators=(',',':')).encode()
+        headers={'Content-Type':'application/json','Authorization':'Bearer '+key,'Accept':'application/json'}
+        result=(chat_post(data=encoded,headers=headers) if chat else
+                catalog.fetch(ENDPOINT,data=encoded,headers=headers,timeout=2.2,limit=32768))
         choice = result['choices'][0]
         if choice['finish_reason'] != 'stop':
             return None

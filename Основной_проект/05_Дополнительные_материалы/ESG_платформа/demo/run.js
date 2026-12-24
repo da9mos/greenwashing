@@ -40,7 +40,7 @@ async function requestRun(path,payload){
  const abort=controller=new AbortController()
  const timeout=setTimeout(()=>abort.abort(),20000)
  try{
-   const options={cache:'no-store',credentials:'omit',signal:abort.signal}
+   const options={cache:'no-store',credentials:'same-origin',redirect:'error',signal:abort.signal}
    if(payload)Object.assign(options,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
    const response=await fetch(path,options)
    const data=await response.json().catch(()=>null)
@@ -156,12 +156,12 @@ function runWarnings(data,scoreReason){
  const warnings=(data.warnings||[]).filter(x=>x&&x!==scoreReason)
  if(!warnings.length)return ''
  const lines=warnings.map(x=>'<p>'+esc(x)+'</p>')
- const legacy=warnings.some(x=>x.startsWith('Дневной лимит DeepSeek исчерпан.'))
+ const legacy=warnings.some(x=>x.startsWith('Дневной лимит '))
  const ordinary=data.summary?.model_complete
  const visible=ordinary||legacy?0:2
  const rest=lines.slice(visible)
  const details=rest.length?`<details><summary>${visible?'Ещё ':''}${plural(rest.length,'ограничение','ограничения','ограничений')} проверки</summary>${rest.join('')}</details>`:''
- const retry=legacy?'<p>Эта проверка сохранилась без полной разметки DeepSeek. При повторе сайт поищет проверенную разметку для тех же PDF.</p><button class="link" id="rerunLimited">Проверить заново</button>':''
+ const retry=legacy?'<p>Часть отчётов осталась без разметки. При повторе сайт проверит, появилась ли разметка для этих PDF.</p><button class="link" id="rerunLimited">Проверить заново</button>':''
  return `<aside class="runWarnings">${retry}${lines.slice(0,visible).join('')}${details}</aside>`
 }
 function runCoverage(data){
@@ -176,9 +176,9 @@ function runCoverage(data){
  if(s.model_packets>0){
    const pages=data.reports.reduce((n,r)=>n+(r.pages||0),0)
    if(pages)lines.push('Обработано страниц — '+pages.toLocaleString('ru-RU')+'.')
-   if(s.model_cached===s.model_packets)lines.push('Сохранённая разметка DeepSeek сверена с PDF для всех пакетов ('+s.model_packets+' из '+s.model_packets+').')
-   else if(s.model_ok)lines.push('Проверено пакетов разметки DeepSeek — '+s.model_ok+' из '+s.model_packets+'.')
-   else lines.push('Предварительная проверка по правилам без разметки DeepSeek.')
+   if(s.model_cached===s.model_packets)lines.push('Сохранённая разметка сверена с PDF для всех пакетов ('+s.model_packets+' из '+s.model_packets+').')
+   else if(s.model_ok)lines.push('Проверено пакетов разметки — '+s.model_ok+' из '+s.model_packets+'.')
+   else lines.push('Предварительная проверка по правилам без разметки модели.')
  }
  const refresh=Number.isFinite(cachedAt)?' <button class="link" id="runFresh">Проверить заново</button>':''
  return lines.length?'<p class="runCoverage">'+esc(lines.join(' '))+refresh+'</p>':''

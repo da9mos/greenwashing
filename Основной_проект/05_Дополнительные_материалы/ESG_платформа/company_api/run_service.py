@@ -206,6 +206,14 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header('Cross-Origin-Resource-Policy','same-origin')
 
     def reply(self,code,payload=None):
+        # Existing links can still refer to runs produced with older UI messages.
+        if payload:
+            payload=dict(payload)
+            if payload.get('message'):
+                payload['message']=payload['message'].replace('DeepSeek','модели')
+            if payload.get('warnings'):
+                payload['warnings']=[w.replace('к DeepSeek','к модели').replace('DeepSeek','модели')
+                                     for w in payload['warnings']]
         data=json.dumps(payload or {},ensure_ascii=False,allow_nan=False).encode()
         self.headers_for(code,'application/json; charset=utf-8',len(data))
         self.end_headers()

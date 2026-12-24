@@ -16,7 +16,7 @@ function chatWindow(c,rank){
  return `<div id="chatWindow" data-empty>
   <div class="chatHead row">
    <button id="chatBack" aria-label="Назад к отчёту" title="Назад к отчёту">${icon('arrow')}</button>
-   ${logo(c.code)}<div><h1 id="chatHeading" tabindex="-1">${c.name}</h1><span>Чат с DeepSeek <span>· 2023–2025</span></span></div>
+   ${logo(c.code)}<div><h1 id="chatHeading" tabindex="-1">${c.name}</h1><span>Чат по отчёту <span>· 2023–2025</span></span></div>
   </div>
   <div class="chatSpace">
    <div id="chatStart">
@@ -174,7 +174,7 @@ function connectChat(row){
    const outer=say('theirs',result.text,src,details,detail)
    const note=document.createElement('span')
    note.className='answerOrigin'
-   note.textContent='Готовый расчёт · DeepSeek недоступен'
+   note.textContent='Готовый расчёт · чат недоступен'
    outer.prepend(note)
  }
  async function ask(text,mode,prior,mine){
@@ -182,7 +182,7 @@ function connectChat(row){
    const pending=document.createElement('div')
    pending.className='thinking'
    pending.setAttribute('role','status')
-   pending.textContent='DeepSeek сверяет данные отчёта…'
+   pending.textContent='Сверяю данные отчёта…'
    feed.append(pending)
    const request=activeCall=new AbortController()
    const timeout=setTimeout(()=>request.abort(),18000)
@@ -194,7 +194,9 @@ function connectChat(row){
    try{
      const result=await requestExplanation(row.code,text,mode,prior,request.signal)
      if(activeCall!==request||!chat.isConnected)return
-     if(result.status==='unrelated'){
+     if(result.status==='busy'){
+       say('theirs','Сейчас много вопросов. Повторите свой вопрос через минуту.')
+     }else if(result.status==='unrelated'){
        mine.remove()
        error.textContent='Здесь можно спросить только об отчёте и его расчётах.'
        input.setAttribute('aria-invalid','true')
@@ -226,7 +228,7 @@ function connectChat(row){
      if(activeCall!==request||!chat.isConnected)return
      const local=answerQuestion(text,data,focus)
      if(local.ok)fallback(local,detail)
-     else say('theirs','DeepSeek сейчас недоступен. Попробуйте позже или откройте подсказки рядом с кнопкой отправки.')
+     else say('theirs','Чат сейчас недоступен. Попробуйте ещё раз чуть позже.')
    }finally{
      clearTimeout(timeout)
      pending.remove()

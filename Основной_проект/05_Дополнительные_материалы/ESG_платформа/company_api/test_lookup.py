@@ -98,13 +98,15 @@ class Lookup(unittest.TestCase):
                 for body,origin,status in [({'name':'Yandex'},'https://synapt.tech',200),
                         ({'name':'Yandex'},'https://elsewhere.invalid',403),({'name':'Yandex','prompt':'evil'},'',400),
                         ({'name':'A'*800},'',413),({'name':'<q>'},'',400)]:
-                    with patch('service.resolve',return_value={'status':'verified','name':'Yandex'}):
+                    with patch('service.resolve',return_value={'status':'verified','name':'Yandex','deepseek':True}):
                         c=http.client.HTTPConnection(*server.server_address, timeout=2)
                         c.request('POST',service.ROUTE,json.dumps(body),{'Content-Type':'application/json','Origin':origin})
                         r=c.getresponse()
                         self.assertEqual(r.status,status)
                         self.assertEqual(r.headers['Cache-Control'],'no-store')
-                        r.read()
+                        data=json.loads(r.read())
+                        self.assertNotIn('deepseek',data)
+                        if status==200:self.assertTrue(data['name_confirmed'])
                         c.close()
             finally:server.shutdown()
 

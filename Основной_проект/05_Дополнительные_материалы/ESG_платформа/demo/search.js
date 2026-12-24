@@ -279,7 +279,7 @@ async function lookup(s){
  const abort=controller=new AbortController()
  const timeout=setTimeout(()=>abort.abort(),12500)
  try{
-  const response=await fetch('./api/company',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:s.name}),signal:abort.signal,credentials:'omit',cache:'no-store'})
+  const response=await fetch('./api/company',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:s.name}),signal:abort.signal,credentials:'same-origin',redirect:'error',cache:'no-store'})
   if(response.status===400)return {status:'unknown'}
   if(!response.ok)throw Error()
   const result=await response.json()

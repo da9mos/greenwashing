@@ -9,7 +9,7 @@ from urllib.error import HTTPError
 import catalog
 import deepseek_api as provider
 
-# Shared with the company and chat routes. Even a failed HTTP request consumes one attempt.
+# The pipeline budget is separate from the chat and company lookup allowances. Failed attempts count.
 class Reviewer:
     def __init__(self):
         self.lock=threading.Lock()

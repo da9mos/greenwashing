@@ -149,7 +149,7 @@ async function test(engine,width,height){
    assert.match(await $('#runReport').innerText(),/Индекс риска · 0,000/)
    assert.equal(await $('.runItems a,.runItems b').count(),0)
    assert.equal(mock.names.length,1)
-   mock.data={...result,warnings:['Дневной лимит DeepSeek исчерпан.'],summary:{...result.summary,
+   mock.data={...result,warnings:['Дневной лимит модели исчерпан.'],summary:{...result.summary,
      claims:61,reviewed:50,confirmed:0,conflicts:0,declarations:0,open:61}}
    await page.reload({waitUntil:'domcontentloaded'})
    await $('#rerunLimited').waitFor()

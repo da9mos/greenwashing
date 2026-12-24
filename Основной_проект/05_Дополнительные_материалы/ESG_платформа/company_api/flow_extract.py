@@ -268,7 +268,7 @@ def classify(reports, proof, reviews, job, model, progress, requested_form=''):
                              prompt_sha256=rc.digest(sys_prompt+'\n'+text),
                              response_sha256=rc.digest(json.dumps(answer,ensure_ascii=False)))
             requests.append(metadata[i])
-            progress(f'Проверено пакетов DeepSeek — {sum(x["model_ok"] for x in requests)} из {len(bundles)}',
+            progress(f'Сверено пакетов с PDF — {sum(x["model_ok"] for x in requests)} из {len(bundles)}',
                      .12+.64*len(requests)/len(bundles))
     workspace=job/'batches'
     tasks=[]
