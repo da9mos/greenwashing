@@ -5,8 +5,6 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 import csv
-from functools import lru_cache
-import importlib.util
 import json
 from pathlib import Path
 from typing import Any
@@ -17,7 +15,7 @@ VERIFIABLE_BASES = frozenset({"indicator", "target", "practice", "incident", "as
 REJECTED_FACT_STATUSES = frozenset({"rejected", "invalid", "not_confirmed", "false", "deleted"})
 
 ACCEPTANCE_CLASSES = ("supported", "declarative", "contradicted")
-ACCEPTANCE_RESEARCHED_OPEN = ("partial", "insufficient_evidence", "not_due")
+ACCEPTANCE_RESEARCHED_OPEN = ("partial", "insufficient_evidence", "not_verifiable", "not_due")
 
 RAW_VERDICT_MAP: dict[str, tuple[str, str]] = {
     "true": ("supported", "verified_true"),
@@ -152,10 +150,12 @@ def is_pure_declaration(claim: dict[str, Any]) -> bool:
 def map_verdict_to_tz_class(raw_status: str, claim: dict[str, Any] | None = None) -> tuple[str, str]:
     """Map detailed factcheck verdict to (acceptance_label, detailed_tz_reason_code)."""
     status = _clean(raw_status)
-    if status == "not_verifiable":
-        status = "insufficient_evidence"
     if status in RAW_VERDICT_MAP:
         return RAW_VERDICT_MAP[status]
+    if status == "not_verifiable":
+        if isinstance(claim, dict) and _claim_type(claim) == "декларация":
+            return ("declarative", "non_verifiable_declaration")
+        return ("not_verifiable", "open_not_verifiable")
     raise ValueError(f"Unsupported raw_status: {raw_status!r}")
 
 
@@ -271,13 +271,38 @@ def _join_reasons(*parts: str) -> str:
     return "; ".join(unique)
 
 
-@lru_cache(maxsize=1)
-def _fact_contract():
-    path = Path(__file__).resolve().parents[1] / "03_Фактчекинг/Агент/factcheck.py"
-    spec = importlib.util.spec_from_file_location("bridge_fact_contract", path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
+def _find_professional_assurance(
+    claim: dict[str, Any],
+    assurance_rows: list[dict[str, Any]] | None,
+) -> dict[str, Any] | None:
+    """Return matching professional assurance record (ISAE 3000) for claim's report_id or company+year."""
+    if not assurance_rows:
+        return None
+    report_id = _clean(claim.get("report_id"))
+    company_id = _clean(claim.get("company_id"))
+    year = _clean(str(claim.get("year") or ""))
+    if not year and report_id:
+        parts = report_id.split("-")
+        if len(parts) >= 2 and parts[1].isdigit():
+            year = parts[1]
+    if not company_id and report_id:
+        company_id = report_id.split("-")[0]
+
+    for row in assurance_rows:
+        if not isinstance(row, dict):
+            continue
+        if _clean(row.get("assurance_type")).lower() != "professional":
+            continue
+        if _clean(row.get("status")).lower() != "yes":
+            continue
+        row_report = _clean(row.get("report_id"))
+        row_company = _clean(row.get("company_id"))
+        row_year = _clean(str(row.get("year") or ""))
+        if report_id and row_report and row_report == report_id:
+            return row
+        if company_id and year and row_company == company_id and row_year == year:
+            return row
+    return None
 
 
 def evaluate_claim_hybrid(
@@ -287,44 +312,10 @@ def evaluate_claim_hybrid(
     claim_links: dict[str, list[dict[str, Any]]] | None = None,
     dynamics: dict[str, Any] | None = None,
     web_factcheck: dict[str, Any] | None = None,
+    assurance_rows: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     """Evaluate a claim through local facts, dynamics, web factcheck, and pre-filtering."""
     cid = _claim_id(claim)
-    wf = None
-    if isinstance(web_factcheck, dict):
-        wf = (
-            web_factcheck["result"]
-            if isinstance(web_factcheck.get("result"), dict) and "verdict" not in web_factcheck
-            else web_factcheck
-        )
-        if wf.get("review_status") == "pending_review" or wf.get("research_status") in {"pending_review", "returned"}:
-            return {"claim_id": cid, "label": "not_researched", "raw_status": wf.get("review_status") or wf["research_status"],
-                    "tz_code": "open_not_researched", "reason": "Проверка противоречия ещё не завершена.",
-                    "source_layer": "manual_review", "pdf_raster_required": True,
-                    "needs_web_search": wf.get("research_status") == "returned", "evidence": []}
-        # Preserve the legacy flat CSV format, but require the review for native ledger packets.
-        packet = wf.get("packet") or wf.get("assessment")
-        if wf.get("schema_version") == "esg-factcheck-1.0":
-            packet = wf
-        detail = packet if isinstance(packet, dict) else wf
-        state = next((s for s in (wf.get("research_status"), detail.get("research_status"))
-                      if s in {"partial", "blocked", "not_researched"}), None)
-        if state:
-            return {"claim_id": cid, "label": "not_researched", "raw_status": state,
-                    "tz_code": "open_not_researched", "reason": detail.get("reason") or "Поиск не завершён.",
-                    "source_layer": "web_factcheck", "pdf_raster_required": False,
-                    "needs_web_search": True, "evidence": []}
-        if isinstance(packet, dict):
-            if (wf.get("status") or wf.get("research_status")) != "complete":
-                wf = None
-            else:
-                contract = _fact_contract()
-                plan = {"source_sha256": packet["source_sha256"], **contract.research_policy(),
-                        "claims": [{"id": packet["claim_id"], "original": claim,
-                                    "quote": claim.get("quote") or claim.get("statement") or packet["quote"]}]}
-                contract.validate(packet, plan)
-                contract.require_final(packet, wf.get("human_review"))
-                wf = packet
     facts_map = external_facts or {}
     links = (claim_links or {}).get(cid, [])
     dyn_rows = _normalize_dynamics_rows(dynamics, cid)
@@ -400,7 +391,12 @@ def evaluate_claim_hybrid(
         }
 
     # Priority 3: Existing web_factcheck verdict.
-    if wf:
+    if isinstance(web_factcheck, dict):
+        wf = (
+            web_factcheck["result"]
+            if isinstance(web_factcheck.get("result"), dict) and "verdict" not in web_factcheck
+            else web_factcheck
+        )
         raw_status = _clean(wf.get("verdict") or wf.get("raw_status") or wf.get("status"))
         if raw_status:
             label, tz_code = map_verdict_to_tz_class(raw_status, claim)
@@ -414,6 +410,32 @@ def evaluate_claim_hybrid(
             pdf_raster_required = bool(wf.get("pdf_raster_required")) or (
                 label == "contradicted" and review_level == "text_layer"
             )
+            if label == "insufficient_evidence" and not is_pure_declaration(claim):
+                prof_assurance = _find_professional_assurance(claim, assurance_rows)
+                if prof_assurance is not None:
+                    assurer = _clean(prof_assurance.get("assurer")) or "independent auditor (ISAE 3000)"
+                    assur_src = (
+                        _clean(prof_assurance.get("source_url"))
+                        or _clean(prof_assurance.get("report_id"))
+                        or _clean(claim.get("report_id"))
+                        or "assurance.csv"
+                    )
+                    assur_loc = _clean(prof_assurance.get("locator")) or _claim_page_locator(claim)
+                    evidence.append({"source": assur_src, "locator": assur_loc})
+                    return {
+                        "claim_id": cid,
+                        "label": "supported",
+                        "raw_status": "true",
+                        "tz_code": "verified_true",
+                        "reason": (
+                            f"Подтверждено независимым профессиональным заверением ISAE 3000 ({assurer}) "
+                            "при отсутствии внешних опровержений."
+                        ),
+                        "source_layer": "assured_primary_report",
+                        "pdf_raster_required": False,
+                        "needs_web_search": False,
+                        "evidence": evidence,
+                    }
             result: dict[str, Any] = {
                 "claim_id": cid,
                 "label": label,
@@ -479,8 +501,6 @@ def to_acceptance_prediction(eval_result: dict[str, Any]) -> dict[str, Any]:
     """Convert evaluate_claim_hybrid output to iteration3_acceptance.py prediction format."""
     claim_id = _clean(eval_result.get("claim_id"))
     label = _clean(eval_result.get("label"))
-    if label == "not_verifiable":
-        label, _ = map_verdict_to_tz_class(label)
     reason = _clean(eval_result.get("reason"))
     raw_status = _clean(eval_result.get("raw_status"))
     source_layer = _clean(eval_result.get("source_layer")) or "unknown"

@@ -12,6 +12,26 @@ VALID_ASSURANCE_TYPES = frozenset({"professional", "public"})
 VALID_ASSURANCE_STATUSES = frozenset({"yes", "no", "unknown"})
 REJECTED_FACT_STATUSES = frozenset({"rejected", "invalid", "not_confirmed", "false", "deleted"})
 DEFAULT_YEARS = (2023, 2024, 2025)
+VALID_SCALE_MODES = frozenset({"none", "linear", "sqrt"})
+EQUAL_WEIGHTS: dict[str, float] = {
+    "contradiction_rate": 0.20,
+    "declaration_rate": 0.20,
+    "missed_goals_rate": 0.20,
+    "external_facts_pressure": 0.20,
+    "disclosure_and_assurance_flag": 0.20,
+}
+EXPERT_WEIGHTS: dict[str, float] = {
+    "contradiction_rate": 0.30,
+    "declaration_rate": 0.10,
+    "missed_goals_rate": 0.30,
+    "external_facts_pressure": 0.15,
+    "disclosure_and_assurance_flag": 0.15,
+}
+APPROVED_INDEX_CONFIG: dict[str, Any] = {
+    "variant": "E",
+    "weights": EXPERT_WEIGHTS,
+    "scale_mode": "sqrt",
+}
 
 
 def _clean(value: Any) -> str:
@@ -351,10 +371,20 @@ def _is_rejected_fact(fact: dict[str, Any]) -> bool:
 def _compute_external_facts_component(
     external_facts: Any,
     company_id: str,
+    *,
+    headcount: float | None = None,
+    reference_headcount: float | None = None,
+    scale_mode: str = "none",
 ) -> dict[str, Any]:
+    mode = _clean(scale_mode).lower() or "none"
+    if mode not in VALID_SCALE_MODES:
+        raise ValueError(f"Unsupported scale_mode {scale_mode!r}; expected one of {sorted(VALID_SCALE_MODES)}")
     if external_facts is None:
         return {
             "value": None,
+            "raw_value": None,
+            "scale_mode": mode,
+            "scale_factor": None,
             "numerator": 0,
             "denominator": 0,
             "open_count": 1,
@@ -398,8 +428,28 @@ def _compute_external_facts_component(
             seen_event_keys.add(event_key)
         unique_count += 1
 
+    raw_value = min(1.0, unique_count / 5.0)
+    if (
+        mode == "none"
+        or headcount is None
+        or reference_headcount is None
+        or headcount <= 0
+        or reference_headcount <= 0
+    ):
+        scale_factor = 1.0
+        scaled_value = raw_value
+    elif mode == "linear":
+        scale_factor = float(reference_headcount) / float(headcount)
+        scaled_value = min(1.0, (unique_count / 5.0) * scale_factor)
+    else:
+        scale_factor = math.sqrt(float(reference_headcount) / float(headcount))
+        scaled_value = min(1.0, (unique_count / 5.0) * scale_factor)
+
     return {
-        "value": min(1.0, unique_count / 5.0),
+        "value": scaled_value,
+        "raw_value": raw_value,
+        "scale_mode": mode,
+        "scale_factor": scale_factor,
         "numerator": unique_count,
         "denominator": 5,
         "open_count": 0,
@@ -467,6 +517,10 @@ def compute_company_scorecard(
     assurance_rows: Any = None,
     rating_rows: Any = None,
     min_verified_claims: int = 3,
+    weights: dict[str, float] | None = None,
+    headcount: float | None = None,
+    reference_headcount: float | None = None,
+    scale_mode: str = "none",
 ) -> dict[str, Any]:
     """Compute preliminary company risk scorecard with sufficiency rules and no rating leakage."""
     if not _clean(company_id):
@@ -508,7 +562,13 @@ def compute_company_scorecard(
         "open_count": open_goals,
     }
 
-    external_component = _compute_external_facts_component(external_facts, company_id)
+    external_component = _compute_external_facts_component(
+        external_facts,
+        company_id,
+        headcount=headcount,
+        reference_headcount=reference_headcount,
+        scale_mode=scale_mode,
+    )
     assurance_component, assurance_trend = _compute_assurance_component(assurance_rows, company_id)
 
     components = {
@@ -519,13 +579,23 @@ def compute_company_scorecard(
         "disclosure_and_assurance_flag": assurance_component,
     }
 
-    available_values = [comp["value"] for comp in components.values() if comp["value"] is not None]
-    available_components = len(available_values)
+    weight_map = dict(weights) if weights is not None else dict(EQUAL_WEIGHTS)
+    available_items = [
+        (key, comp["value"], float(weight_map.get(key, 0.0)))
+        for key, comp in components.items()
+        if comp["value"] is not None
+    ]
+    available_components = len(available_items)
     sufficient = available_components >= 3 and verified_claims >= min_verified_claims
 
     if sufficient:
-        index_score: float | None = sum(available_values) / available_components
-        status = "ok"
+        total_weight = sum(w for _, _, w in available_items)
+        if total_weight > 0.0:
+            index_score: float | None = sum(val * w for _, val, w in available_items) / total_weight
+            status = "ok"
+        else:
+            index_score = None
+            status = "insufficient_data"
     else:
         index_score = None
         status = "insufficient_data"
@@ -552,6 +622,8 @@ def compute_company_scorecard(
             "declarative": declarative_count,
         },
         "components": components,
+        "weights_used": weight_map,
+        "scale_mode": external_component["scale_mode"],
         "assurance_trend": assurance_trend,
         "external_validation": {
             **rating_trend,
