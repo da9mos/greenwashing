@@ -1,0 +1,176 @@
+{
+  "url": "https://synapt.tech/esg/#run/2567d5944ea34491ab55d65e73aa443d",
+  "started": 1798071129.5101824,
+  "posts": [
+    [
+      "https://synapt.tech/esg/api/run",
+      {
+        "name": "Сбербанк"
+      }
+    ]
+  ],
+  "errors": [],
+  "elapsed": 108.3,
+  "timings": {
+    "0": 2.74,
+    "1": 41.68,
+    "2": 17.38,
+    "3": 39.33,
+    "4": 4.78,
+    "5": 0.27,
+    "6": 0.36
+  },
+  "reports": [
+    {
+      "report_id": "SBER-2023-ИО",
+      "company_id": "SBER",
+      "company": "Сбербанк",
+      "year": 2023,
+      "report_type": "ИО",
+      "physical_pages": 402,
+      "packaged_md_sha256": "57da6907bc38546a77755e3658f65b139975d7bc47096889c2bdd33ef48dba29",
+      "pdf_source_url": "https://rspp.ru/files/rspp.ru/download/b4672411c1183efd5185f1ca6e06e1676aaae968fc52e9bc/sber-ar-2023-ru.pdf",
+      "pdf_source_sha256": "f83a1cb08b1cc49b041a81ca2037bd4ccec99f413516d5a2a2e00fa52e8023b8",
+      "visual_reference_count": 0
+    },
+    {
+      "report_id": "SBER-2024-ИО",
+      "company_id": "SBER",
+      "company": "Сбербанк",
+      "year": 2024,
+      "report_type": "ИО",
+      "physical_pages": 486,
+      "packaged_md_sha256": "6d0a7e2baffa6aa2eef67119270a46eb72169451c5d8967a4c06c505e53315d6",
+      "pdf_source_url": "https://www.akm.ru/upload/akmrating/Sber_annual_report_2024.pdf",
+      "pdf_source_sha256": "c0bbd5aecd772490baf1be08459731c4fb9f1954aebc9c19119b5ef9b96d7c19",
+      "visual_reference_count": 0
+    },
+    {
+      "report_id": "SBER-2025-ИО",
+      "company_id": "SBER",
+      "company": "Сбербанк",
+      "year": 2025,
+      "report_type": "ИО",
+      "physical_pages": 414,
+      "packaged_md_sha256": "a75652e9f5d5beec74675f291dd40b2be53e12fd78eca3c5013f71765e254102",
+      "pdf_source_url": "https://rspp.ru/files/rspp.ru/download/11ee598236ba224d0afde75511fe2b705ca8752d783aa334/sber-ar-2025-ru.pdf",
+      "pdf_source_sha256": "4550c786daa88e7e9de0ab5bbb650c27273b3e9d12fa67693d5768702358a6cd",
+      "visual_reference_count": 0
+    }
+  ],
+  "page_methods": {
+    "weak": 6,
+    "text": 1288,
+    "ocr": 8
+  },
+  "model_packets": [
+    {
+      "packet": 1,
+      "blocks": 39,
+      "model_ids": 39,
+      "rejected": 0,
+      "retried": false,
+      "model_ok": true,
+      "candidates_without_anchor": 0,
+      "prompt_sha256": "fde65983b4a3e14402ee5c0d8e77131f446fdfb10a5b39232e744414fbe74bad",
+      "response_sha256": "764126627111c61e64fc607463908027159b3d04d1dd789b9fca576bfbfd910b"
+    },
+    {
+      "packet": 2,
+      "blocks": 24,
+      "model_ids": 24,
+      "rejected": 0,
+      "retried": false,
+      "model_ok": true,
+      "candidates_without_anchor": 0,
+      "prompt_sha256": "fb351c808d6c1f413bf1e007c63ea17dd12f176ef98e456d8f6183a7ecc0d6e3",
+      "response_sha256": "4659179ad0fe943254b62b203adc1f40dbc0dac91ea5306c21afaa8e90dd33c8"
+    },
+    {
+      "packet": 3,
+      "blocks": 30,
+      "model_ids": 30,
+      "rejected": 0,
+      "retried": false,
+      "model_ok": true,
+      "candidates_without_anchor": 0,
+      "prompt_sha256": "7801f77694c16445f4ce64ed6fa208d6d79327e91c681adc7170845e6b585a9d",
+      "response_sha256": "f3c47b1cc89d20e735f4da3eb8e56932bc5772960ffb472bbc30be6e5e04d50b"
+    },
+    {
+      "packet": 4,
+      "blocks": 24,
+      "model_ids": 24,
+      "rejected": 0,
+      "retried": false,
+      "model_ok": true,
+      "candidates_without_anchor": 0,
+      "prompt_sha256": "d18c0684bafe2b7fb903a0b44dfe3bf02fdf6c3143e611d62339505e69378183",
+      "response_sha256": "9568fe0618a66a05b55989adbd01a4ec909f7f46440c21323e6eb379fd7c8d4f"
+    }
+  ],
+  "calls": 5,
+  "summary": {
+    "claims": 87,
+    "confirmed": 0,
+    "conflicts": 0,
+    "open": 84,
+    "declarations": 3,
+    "score": null,
+    "factors": [
+      {
+        "name": "Противоречия",
+        "value": null
+      },
+      {
+        "name": "Декларации",
+        "value": 0.034482758620689655
+      },
+      {
+        "name": "Невыполненные цели",
+        "value": null
+      },
+      {
+        "name": "Внешние события",
+        "value": null
+      },
+      {
+        "name": "Заверение отчётов",
+        "value": 0
+      }
+    ],
+    "reviewed": 87,
+    "searches": 79,
+    "documents": 37
+  },
+  "warnings": [
+    "Поисковых запросов без доступа к выдаче — 1 из 79.",
+    "Для индекса нужно минимум три однозначно проверенных заявления и три доступных показателя.",
+    "События без проверенной даты, последствий и периметра исключены из индекса.",
+    "Страниц со слабым текстовым слоем или распознаванием — 14."
+  ],
+  "years": {
+    "2023": 36,
+    "2024": 29,
+    "2025": 22
+  },
+  "controls": {
+    "books": 1,
+    "sheets": 3,
+    "claims": 87,
+    "sources": 87,
+    "evidence": 0
+  },
+  "verification": [
+    "Source PDFs {'PDFium': 87, 'MuPDF': 87, 'checked': 87, 'numbers_missing': 0}",
+    "OK 147 hashes 1302 pages 87 rows 3 years",
+    "model selections [(True, 39, 0), (True, 24, 0), (True, 30, 0), (True, 24, 0)]"
+  ],
+  "files": {
+    "Сбербанк.xlsx": "0d5bf28046b08a43b4b9088d14d5b93558bc89c947b13b8804ddbc5306c040c5",
+    "Сбербанк.zip": "0b1f9ccc5f4a56d81ddcca280c80b1d14fb12947a55212ffa936a0af97262de0",
+    "Результат.png": "fcd3b233101d004566ff04e5febbe432620a6374e664a869b5f1327ecd796412",
+    "Телефон.png": "de5bf0a6b907b52509954b8ffdba91ebb208634abe0d40b07fba9031625fdffd",
+    "Запуск.png": "0e48465835909a09cfe72512489c7d9a80344fa16409ff227fa903a4f60cd1b7"
+  }
+}

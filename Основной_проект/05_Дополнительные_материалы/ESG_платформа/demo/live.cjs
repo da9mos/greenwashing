@@ -1,0 +1,72 @@
+// Real public endpoint. No fixtures, no time manipulation and no credentials.
+const {chromium,webkit}=require('playwright')
+const assert=require('node:assert/strict')
+const {checkProgress,checkWelcome,checkHero}=require('./verify.cjs')
+const base=process.argv[2]||'https://synapt.tech/esg/'
+const banned=/контур|урфу|демо|пилот|учебн|раскройте показатель|оценка предварительн|пока нет вывода/i
+async function verify(engine,width){
+ const browser=await engine.launch()
+ const phone=width<600
+ const p=await browser.newPage({viewport:{width,height:phone?844:900},locale:'ru-RU',hasTouch:phone,isMobile:phone})
+ p.setDefaultTimeout(20000)
+ const errors=[]
+ p.on('pageerror',e=>errors.push(e.message))
+ p.on('request',r=>{if(r.resourceType()==='media'||/\.mp4(?:\?|$)/i.test(r.url()))errors.push('Unexpected media '+r.url())})
+ const $=s=>p.locator(s)
+ const click=s=>phone?$(s).tap():$(s).click()
+ async function screen(){
+   assert.doesNotMatch(await $('body').innerText(),banned)
+   assert.equal(await $('canvas,video,audio,iframe').count(),0)
+   assert.equal(await $('#how').isVisible(),await $('#home').isVisible())
+   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1))
+ }
+ try{
+   assert.equal((await p.goto(base,{waitUntil:'domcontentloaded'})).status(),200)
+   await checkWelcome(p)
+   await screen()
+   await p.reload({waitUntil:'domcontentloaded'})
+   await checkWelcome(p)
+   await click('#welcome')
+   await $('#welcome').waitFor({state:'hidden'})
+   await checkHero(p)
+   // Use the archive here. A fresh check has its own explicit test-run-live.cjs.
+   await click('#companies .co[data-code="CHMF"]')
+   await click('#checkCompany')
+   await $('#pending').waitFor()
+   await click('#cancel')
+   await $('#company').waitFor()
+   await click('#checkCompany')
+   const phases=(await checkProgress(p,screen)).map(t=>t.title)
+   assert.equal(new Set(phases).size,7)
+   await $('#score').waitFor()
+   assert.equal(await $('#progress').evaluate(el=>el.value),100)
+   assert.equal(await $('#score').textContent(),'0,271')
+   await screen()
+   await click('.talk')
+   await $('#question').fill('Какое место в рейтинге?')
+   await click('#submitQ')
+   await $('#chatWindow:not([aria-busy])').waitFor()
+   assert.match(await $('.theirs').last().innerText(),/3(?:-е|е)?(?: место)?\s+из\s+9|треть[ея]/i)
+   await $('#question').fill('Какая завтра погода?')
+   await click('#submitQ')
+   await $('#chatWindow:not([aria-busy])').waitFor()
+   assert.match(await $('#refusal').innerText(),/только/)
+   await screen()
+   await click('#chatBack')
+   await click('#showRank')
+   await click('#ranking [data-code=NORN]')
+   await $('#pending').waitFor()
+   await $('#score').waitFor()
+   assert.equal(await $('#score').textContent(),'0,063')
+   await click('#again')
+   await $('#home').waitFor()
+   assert.equal(p.url(),base)
+   assert.equal(await $('#q').inputValue(),'')
+   assert.deepEqual(errors,[])
+   console.log('PASS',engine.name(),width,'reload, catalogue, return, cancel, seven phases, reports, chat, ranking, return',phases)
+ }finally{await browser.close()}
+}
+;(async()=>{
+ await verify(chromium,1440)
+ await verify(webkit,390)
+})().catch(e=>{console.error(e);process.exitCode=1})

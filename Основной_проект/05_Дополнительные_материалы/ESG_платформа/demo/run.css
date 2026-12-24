@@ -1,0 +1,82 @@
+#pending.liveRun{padding-bottom:max(18px,env(safe-area-inset-bottom))}
+.liveRun #processing,.liveRun #loadingNote{max-width:min(100%,56ch);overflow-wrap:anywhere}
+.liveRun .waitActions{flex-wrap:wrap;margin-top:clamp(12px,3svh,32px);gap:4px 20px}
+.liveRun .waitActions a{color:var(--accent);display:inline-flex;align-items:center;min-height:44px}
+.liveRun #cancel:disabled{color:#c0d8d3;cursor:progress}
+#runSteps{margin-top:8px;max-width:100%;color:#c0d8d3}
+#runSteps summary{padding:10px 0}
+#runSteps summary:hover{color:white}
+#runSteps ol{text-align:left;padding-left:28px;line-height:1.75}
+#runSteps .completed{color:var(--accent)}
+#runSteps [aria-current]{color:white;font-weight:600}
+#runReport{padding-block:clamp(10px,2.2vw,28px) 72px;max-width:1100px;overflow-wrap:anywhere}
+#runReport :is(h1,h2){text-wrap:balance}
+#runReport a{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none;font:600 1rem/1.35 var(--display)}
+#runReport a:not(.action):hover{text-decoration:underline}
+#runReport .actions{flex-wrap:wrap;column-gap:20px}
+.runNav,.runHeading,.runDownloads,.runItems article div{display:flex;align-items:center;flex-wrap:wrap;gap:8px 22px}
+.runNav,.runHeading,.runReports li,#runReport dl div{justify-content:space-between}
+.runNav .icon{transform:rotate(180deg);width:18px}
+.runHeading{margin:clamp(16px,3vw,40px) 0;align-items:flex-start}
+.runName{flex:1 1 400px;min-width:0}
+.runName p{margin-top:8px;color:var(--muted)}
+.runTimings{max-width:28rem}
+.runTimings ol{padding-left:22px}
+.runTimings li{line-height:1.35;padding:6px 0}
+.runTimings li::marker{color:var(--muted)}
+.runTimings div{display:flex;gap:12px;justify-content:space-between}
+.runTimings b{white-space:nowrap}
+.runHeading h1{font-size:clamp(2rem,4vw,4rem);line-height:1.06}
+.runDownloads a.action{min-height:50px;padding:12px 20px}
+.runWarnings{background:var(--tint);padding:16px 20px;border-radius:12px;margin:22px 0}
+.runWarnings p+p{margin-top:.6em}
+.runWarnings summary,.runTimings summary{color:#00643c;padding-block:12px;min-height:44px;font:600 1rem/1.35 var(--display)}
+.runWarnings details:not([open]){margin-bottom:-10px}
+.runWarnings summary:hover,.runTimings summary:hover{text-decoration:underline;text-underline-offset:.2em}
+.runColumns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 7%}
+#runReport h2{margin-bottom:16px;font-size:clamp(1.4rem,2.2vw,1.8rem)}
+#runReport dl div,.runReports li{border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;min-height:49px;padding-block:6px}
+#runReport dl dt{display:flex;align-items:center;gap:10px}
+#runReport dl dd{font-weight:600;white-space:nowrap}
+#runReport dl span{display:inline-block;width:5.25em;text-align:right;font-size:.94rem;font-weight:400}
+.runColumns .swatch{flex:none;width:10px;height:10px;border-radius:50%}
+.swatch.confirmed{background:#17855d}.swatch.conflicts{background:#c75638}
+.swatch.declarations{background:#d19a2b}.swatch.open{background:#c3d3cd}
+.runColumns p,#runReport dl span,.runReports span,.runItems article div{color:var(--muted)}
+.runColumns p{margin-top:14px;max-width:67ch}
+.runColumns p+p{margin-top:4px}
+.runItems,.runReports{margin-top:clamp(30px,5vw,58px)}
+.runReports ul{margin:0;padding:0;list-style:none}
+.runReports li{padding-block:3px}
+.runReports span{flex:none}
+.runReports .icon,.runItems .icon{width:16px}
+.runItems article{padding:18px 0 12px;border-bottom:1px solid var(--line)}
+.runItems article p{max-width:75ch;font-size:1.09rem;line-height:1.5}
+.runItems strong{color:var(--text)}
+.runItems article div{margin-top:5px}
+@media(max-width:850px){
+ .runColumns{grid-template-columns:100%}
+ .runHeading{gap:20px}
+}
+@media(max-width:600px){
+ .liveRun #waitTitle{margin-block:5px 26px}
+ .liveRun #processing{min-height:2.9em}
+ .liveRun #currentStep{min-height:2.6em}
+ .liveRun .timeline{margin-top:14px}
+ .liveRun .waitActions{margin-top:14px}
+ #runSteps{margin-top:0}
+ #runReport dl span{width:4.7em;font-size:.87rem}
+ #runReport dl dt{gap:7px}
+ #runReport dl div{gap:8px}
+ .runReports li{flex-wrap:wrap;gap:0 12px;padding-block:6px 12px}
+ .runReports span{font-size:.92rem}
+ .runDownloads{gap:6px 16px}
+ .runDownloads a.action{padding:10px 13px}
+ .runItems article p{font-size:1rem}
+ .runItems article div{gap:4px 14px}
+}
+@media(max-width:360px){
+ .runDownloads a.action{padding-inline:10px}
+ .runDownloads{gap:6px 10px}
+ #runReport .runDownloads a{font-size:.94rem;gap:5px}
+}

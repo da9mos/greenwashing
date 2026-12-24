@@ -1,0 +1,34 @@
+[Unit]
+Description=Sber ESG report viewer
+After=network.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+WorkingDirectory=/opt/sber-esg-reader
+ExecStart=/usr/bin/python3 -B -s /opt/sber-esg-reader/reader.py
+Environment=PYTHONPATH=/opt/sber-esg-reader/vendor
+Environment=REPORT_DIR=/var/www/synapt-landing/esg/reports
+Restart=on-failure
+RestartSec=8
+Nice=8
+CPUQuota=145%
+MemoryMax=850M
+TasksMax=48
+ProtectSystem=strict
+ProtectHome=true
+PrivateDevices=yes
+PrivateTmp=yes
+NoNewPrivileges=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+ProtectKernelModules=true
+RestrictSUIDSGID=true
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_UNIX
+IPAddressDeny=any
+IPAddressAllow=localhost
+LimitCORE=0
+
+[Install]
+WantedBy=multi-user.target

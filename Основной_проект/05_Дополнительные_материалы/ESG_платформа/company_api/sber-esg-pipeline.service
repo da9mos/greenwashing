@@ -1,0 +1,47 @@
+[Unit]
+Description=ESG full per-company run
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+User=sber-esg-company
+StateDirectory=sber-esg-company
+StateDirectoryMode=0700
+WorkingDirectory=/opt/sber-esg-pipeline
+Environment=ESG_REMOTE_MODEL=1
+Environment=PYTHONPATH=/opt/sber-esg-pipeline/vendor
+Environment=TESSDATA_PREFIX=/opt/sber-esg-pipeline/tessdata
+Environment=OMP_THREAD_LIMIT=1
+LoadCredential=deepseek:/etc/sber-esg-company/deepseek
+ExecStart=/usr/bin/python3 -B -u run_service.py
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=8
+MemoryMax=1700M
+CPUQuota=200%
+TasksMax=110
+LimitNOFILE=128
+LimitCORE=0
+NoNewPrivileges=true
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectSystem=strict
+ProtectHome=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+ProtectKernelLogs=yes
+ProtectClock=yes
+ProtectHostname=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+RestrictRealtime=yes
+RestrictNamespaces=yes
+RestrictSUIDSGID=true
+LockPersonality=yes
+CapabilityBoundingSet=
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

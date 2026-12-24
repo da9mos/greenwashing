@@ -1,0 +1,116 @@
+body:is([data-page=company],[data-page=reader]){background:#f5f7fa;color:var(--text)}
+body[data-page=company] .top{height:74px}
+body[data-page=company] .brand{width:114px}
+body[data-page=company] header{background:linear-gradient(106deg,#041125 20%,#003d40 77%,#00654a)}
+.profileNav{height:70px;display:flex;align-items:center}
+.profileNav button,#readerBack{color:var(--green);font-size:1rem}
+.profileNav .icon,#readerBack .icon,#prevPage .icon{transform:rotate(180deg)}
+#company{padding-bottom:64px;max-width:1190px}
+.business{position:relative;isolation:isolate;background:radial-gradient(ellipse 48% 132% at 91% 0%,#cefa91,transparent 96%),linear-gradient(116deg,#edf6f3,#d6f6ea 58%,#69d4b7);border-radius:32px;padding:clamp(26px,3.05vw,52px);display:grid;grid-template-columns:minmax(0,1fr) 27%;overflow:hidden;animation:rise .5s both;color:#121f2a}
+.business:after,.business:before{content:"";position:absolute;z-index:-1;right:-16%;top:-75%;width:74%;height:200%;border:1px solid #fff9;border-radius:50%;transform:rotate(-26deg);box-shadow:0 0 0 1rem #ffffff19,0 0 0 2rem #ffffff15}
+.business:after{transform:rotate(-13deg);top:-42%;right:-20%}
+.business h1{font-size:clamp(2.7rem,4vw,4.2rem);font-weight:600;line-height:1.04;letter-spacing:-.03em;text-wrap:balance}
+.about{font-size:clamp(1.09rem,1.57vw,1.37rem);max-width:34em;line-height:1.42;margin-top:14px}
+.profileAction{margin-top:26px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+#checkCompany,#resetProfile,#retryPage{font-size:1.14rem;padding:0 36px;min-height:56px;border-radius:15px;background:#067d34;color:#fff;box-shadow:0 5px 18px #03653418}
+#checkCompany:hover,#resetProfile:hover,#retryPage:hover{background:#01622c}
+.reason{font-weight:600}
+.bizLogo{display:grid;grid-column:2;grid-row:1/4;place-items:center}
+.bizLogo>div{width:clamp(128px,12vw,184px);aspect-ratio:1;display:grid;place-items:center;background:#fff;border-radius:50%;box-shadow:0 22px 48px #054e3a21;animation:rise .8s both}
+.bizLogo .logo{position:relative;width:70%;height:auto;aspect-ratio:1;background:transparent}
+.booksHeading{display:flex;align-items:baseline;justify-content:space-between;margin:36px 0 20px;gap:12px}
+.booksHeading h2{font-size:clamp(1.9rem,2.75vw,2.75rem)}
+.booksHeading span{color:#576577}
+.booksHeading h2 span{font-size:.65em;vertical-align:.22em}
+.booksHeading>span{font-weight:500;font-size:1.12rem}
+.books{display:grid;grid-template-columns:repeat(var(--count),minmax(0,1fr));gap:20px}
+.bookCard{position:relative;display:flex;flex-direction:column;border-radius:24px;background:#fff;box-shadow:0 3px 10px #0a302d04;animation:rise .55s calc(.06s + var(--i)*.07s) both;transition:box-shadow .25s}
+.readBook{flex:1;display:flex;flex-direction:column;gap:19px;padding:12px 12px 23px;border-radius:inherit;text-decoration:none;color:var(--text)}
+.shelf{display:grid;place-items:center;height:clamp(165px,14.5vw,232px);border-radius:16px;background:radial-gradient(ellipse 80% 55% at 60% 90%,#ced8df66,transparent),linear-gradient(130deg,#eff4fb,#eef8f6);overflow:hidden;perspective:800px}
+.bookCard:nth-child(2) .shelf{background:linear-gradient(138deg,#eef9f0,#e3f4f3)}
+.bookCard:nth-child(3) .shelf{background:linear-gradient(135deg,#f1f1fb,#eaf1f8)}
+.shelf img{display:block;max-height:82%;max-width:84%;width:auto;height:auto;border-radius:2px 4px 4px 2px;transform:rotateY(-9deg) rotateZ(4deg);box-shadow:-2px 1px 0 #fdfdfd,-3px 2px 1px #bec3cc,-4px 2px 0 #fff,-7px 9px 15px #26353b34;transition:transform .43s cubic-bezier(.2,.75,.22,1)}
+.shelf{grid-template:100% / 100%}
+.bookMeta{display:flex;flex-direction:column;gap:5px;flex:1;padding:0 10px}
+.bookMeta strong{font:600 1.8rem/1.05 var(--display);letter-spacing:-.022em}
+.bookMeta span{font:500 1.07rem/1.28 var(--display);margin-bottom:12px;text-wrap:balance}
+.bookMeta small{font-size:.9rem;color:#566572;margin-top:auto;padding-right:36px;font-variant-numeric:tabular-nums}
+.original{display:grid;place-items:center;width:46px;height:46px;position:absolute;bottom:10px;right:12px;border-radius:50%;background:#eef9f1;color:#007732}
+.original:hover{background:#ceefda}
+@media(hover:hover){
+ .bookCard:has(.readBook:hover){box-shadow:0 10px 28px #0a302d12}
+ .readBook:hover .shelf img{transform:translateY(-3px) rotateY(0) rotateZ(0) scale(1.04)}
+ .readBook:hover .bookMeta strong{color:var(--green)}
+}
+.waitBooks{margin:auto;padding-top:20vh;min-height:40vh;text-align:center;font-size:1.2rem}
+.waitBooks button{margin:24px 12px}
+body[data-page=reader]{overflow:hidden}
+body[data-page=reader] header{display:none}
+#reader{height:100vh;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr) auto;background:#e3e9ef;animation:rise .26s both}
+.readerHead,.readerBar{position:relative;z-index:1;display:flex;background:white;align-items:center;gap:16px;justify-content:center;padding:12px max(22px,3.5vw)}
+.readerHead{display:grid;grid-template-columns:minmax(0,1fr) 52% minmax(0,1fr);box-shadow:0 2px 16px #152b420c}
+#readerBack{justify-self:start;max-width:100%}
+#readerBack span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#readerBack svg{flex:none}
+#readTitle{font:600 clamp(1.04rem,1.5vw,1.38rem)/1.2 var(--display);text-align:center;text-wrap:balance}
+.downloadActions{display:flex;gap:10px;align-items:center;justify-content:flex-end}
+.readerHead a,.readerBar button,#readerBack{min-height:46px;min-width:46px;display:inline-flex;align-items:center;justify-content:center;border-radius:14px;text-decoration:none;gap:8px;color:#0a6a3d}
+#openPdf{padding-inline:14px;background:#edfaf1;font-size:1rem;font-weight:550}
+.readerBar button:hover:not(:disabled),#readerBack:hover,.readerHead a:hover{background:#e1f5e7}
+.pageStage{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;position:relative;min-height:0;min-width:0}
+.pageStage:focus-visible{outline-offset:-3px}
+#paper{display:grid;place-items:center;max-width:none}
+#sheet{display:block;user-select:none;max-width:none;box-shadow:0 2px 12px #062b5017;background:#fff}
+#paperWait,#pageError{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;padding:20px;color:#33475a}
+#pageError{width:min(460px,91%);background:white;border-radius:24px}
+#pageError>p{margin:8px auto 20px}
+#pageError>button{padding-inline:19px;margin-right:14px}
+#paperWait b{display:block;margin:0 auto 12px;width:70px;height:5px;background:linear-gradient(105deg,#15993c,#1fdc78,#00b8ba,#158531) 0/200%;border-radius:5px;animation:breathe 1.2s infinite alternate}
+@keyframes breathe{to{transform:scaleX(1.45);background-position:90%}}
+.readerBar{padding:7px 16px max(7px,env(safe-area-inset-bottom));box-shadow:0 -3px 14px #1837420c}
+.readerBar button{font-size:.98rem;color:#1a3142}
+.readerBar button:disabled{opacity:.32;cursor:default}
+.readerBar .icon,.downloadActions .icon{width:21px;height:21px}
+.pageBar,.magBar,#jumpPage{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.magBar{border-left:1px solid #d9e1e6;padding-left:16px}
+#pageNumber{background:#edf2f6;height:40px;width:56px;border-radius:12px;text-align:center;font-weight:600;font-size:1.02rem}
+#zoomFit{width:55px}
+@media(min-width:861px) and (max-height:950px){
+ .profileNav{height:clamp(49px,7svh,64px)}
+ .business{padding:clamp(23px,4svh,38px) clamp(32px,3vw,48px)}
+ .business h1{font-size:clamp(2.4rem,6svh,3.4rem)}.business .about{margin-top:10px;font-size:clamp(1.07rem,2.32svh,1.28rem)}
+ .profileAction{margin-top:18px}#checkCompany,#resetProfile{min-height:50px}
+ .bizLogo>div{width:clamp(106px,16svh,150px)}
+ .booksHeading{margin:clamp(20px,3.3svh,30px) 0 16px}.booksHeading h2{font-size:clamp(1.9rem,4.4svh,2.5rem)}
+ .shelf{height:clamp(125px,20svh,196px)}.readBook{gap:14px;padding-bottom:18px}
+}
+@media(max-width:1140px){.books{gap:14px}.books:has(.bookCard:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr))}.bookMeta small{font-size:.82rem}.bookMeta{padding-inline:4px}}
+@media(max-width:860px){
+ .business{grid-template-columns:1fr 150px}.business h1{font-size:2.25rem}
+ .bizLogo>div{width:110px}.books{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .readerHead{display:flex;gap:6px;padding:8px}.readerHead #readerBack span{display:none}#readTitle{margin-right:auto;text-align:left}
+}
+@media(max-width:690px){
+ body[data-page=company] .top{height:62px}body[data-page=company] .brand{width:98px}
+ .profileNav{height:54px}.profileNav button{font-size:.95rem}
+ .business{grid-template-columns:1fr 64px;align-items:center;padding:20px;border-radius:23px}
+ .business h1{font-size:clamp(1.54rem,7.1vw,2.23rem);letter-spacing:-.035em;hyphens:auto}
+ .business h1.longName{font-size:clamp(1.12rem,5.1vw,1.6rem)}
+ .about{grid-column:1/-1;font-size:1rem;line-height:1.35;margin-top:15px}
+ .bizLogo{grid-row:1;justify-self:end;padding-right:9px}.bizLogo>div{width:49px}
+ .profileAction{grid-column:1/-1;margin-top:18px;gap:10px}
+ #checkCompany,#resetProfile{width:100%;min-height:50px;font-size:1.04rem}
+ .booksHeading{margin:24px 0 14px}.booksHeading h2{font-size:1.6rem}.booksHeading>span{font-size:.91rem}
+ .books,.books:has(.bookCard:nth-child(4)){grid-template-columns:minmax(0,1fr);gap:10px}
+ .bookCard{border-radius:19px}
+ .readBook{display:grid;grid-template-columns:32% 1fr;padding:10px;gap:14px}
+ .shelf{height:118px;border-radius:13px}.shelf img{max-height:80%;max-width:88%}
+ .bookMeta{padding:4px 0;gap:6px}.bookMeta strong{font-size:1.35rem}.bookMeta span{font-size:.98rem;max-width:94%;margin:0}.bookMeta small{font-size:.8rem}
+ .original{width:44px;height:44px;bottom:3px;right:5px;background:none}
+ .readerHead{padding:6px;gap:6px}#readerBack{min-width:40px}.readerHead #readTitle{font-size:.96rem;line-height:1.23}
+ .downloadActions{gap:1px}#openPdf{padding-inline:8px;font-size:.89rem;gap:4px}
+ .readerBar{gap:7px;padding-inline:3px}.pageBar,.magBar{gap:0}.magBar{padding-left:7px}.readerBar button{min-width:42px}
+ #jumpPage{gap:4px;font-size:.91rem}#pageNumber{width:43px;font-size:1rem}#zoomFit{width:48px;font-size:.85rem}
+}
+@media(max-width:370px){.readerBar{gap:2px}.magBar{padding-left:2px}.readerBar button{min-width:39px}.bookMeta small{font-size:.76rem;padding-right:28px;white-space:normal}.readBook{gap:9px}.business{padding:16px}.shelf{height:126px}.bookMeta span{font-size:.93rem}}
+@media(max-height:490px){.readerHead,.readerBar{padding-block:1px}}

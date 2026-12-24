@@ -1,0 +1,166 @@
+// Loaded only as the user approaches the catalogue. Only a single PDF page is fetched per turn.
+const style=document.createElement('style')
+style.textContent=styles
+document.head.append(style)
+const $=id=>document.getElementById(id)
+const cover=d=>'./covers/'+d.key+'-'+d.version+'.webp'
+const pdf=d=>'./reports/'+d.key+'.pdf'
+const pages=d=>d.pages+' стр.'
+const mb=d=>String(d.mb).replace('.',',')+' МБ'
+const icon=id=>`<svg class="icon" aria-hidden="true"><use href="#${id}"/></svg>`
+const anchor=(el,act)=>el.onclick=e=>{if(e.button===0&&!e.altKey&&!e.shiftKey&&!e.metaKey&&!e.ctrlKey){e.preventDefault();act()}}
+let life
+function release(){life?.abort();life=null}
+function company(c,{back,check,open,checked,fromReport}){
+ release()
+ const {docs,about}=books[c.code]
+ const out=$('company')
+ out.innerHTML=`<div class="profileNav"><button id="profileBack">${icon('arrow')}${fromReport?'К анализу':'Компании выборки'}</button></div>
+ <section class="business">
+  <div class="bizLogo" aria-hidden="true"><div><svg class="logo"><use href="#logo${c.code}"/></svg></div></div>
+  <h1 class="${c.name.length>16?'longName':''}" id="profileTitle" tabindex="-1">${c.name}</h1><p class="about">${about}</p>
+  <div class="profileAction">${checked?`<p class="reason" role="status">Индекс не рассчитан</p><button id="resetProfile">Новый поиск</button>`:'<button id="checkCompany">Проверить</button>'}</div>
+ </section>
+ <section aria-labelledby="booksTitle" class="editions">
+  <div class="booksHeading"><h2 id="booksTitle">Отчёты <span>${docs.length}</span></h2><span>${docs.at(-1).year}–${docs[0].year}</span></div>
+  <div class="books" style="--count:${docs.length}">
+   ${docs.map((d,i)=>`<article class="bookCard" style="--i:${i}">
+    <a class="readBook" href="#pdf/${d.key}/1" aria-label="Читать. ${d.title}, ${d.year} год">
+     <div class="shelf"><img width="${d.w}" height="${d.h}" alt="" src="${cover(d)}" decoding="async"></div>
+     <div class="bookMeta"><strong>${d.year}</strong><span>${d.title}</span><small>PDF · ${pages(d)} · ${mb(d)}</small></div>
+    </a>
+    <a class="original" href="${pdf(d)}" download aria-label="Скачать PDF. ${d.title}, ${d.year} год" title="Скачать PDF">${icon('getPdf')}</a>
+    </article>`).join('')}
+  </div>
+ </section>`
+ $('profileBack').onclick=()=>back(false)
+ if(!checked)$('checkCompany').onclick=check
+ else $('resetProfile').onclick=()=>back(true)
+ for(const [i,link] of out.querySelectorAll('.readBook').entries()){
+   anchor(link,()=>open(docs[i].key))
+   link.querySelector('img').onerror=e=>{e.target.hidden=true;e.target.parentNode.innerHTML=icon('doc')}
+ }
+}
+function reader(c,stem,n,back){
+ release()
+ const d=books[c.code].docs.find(x=>x.key===stem)
+ if(!d)return false
+ life=new AbortController()
+ const {signal}=life
+ const root=$('reader')
+ root.innerHTML=`<div class="readerHead">
+  <button id="readerBack" aria-label="${history.state?.fromChat?'К чату':history.state?.from==='report'?'К анализу':history.state?.from==='home'?'К методике':'К компании'}">${icon('arrow')}<span>${history.state?.fromChat?'К чату':history.state?.from==='report'?'К анализу':history.state?.from==='home'?'К методике':c.name}</span></button>
+  <h1 tabindex="-1" id="readTitle">${d.title} · ${d.year}</h1>
+  <div class="downloadActions"><a id="openPdf" target="_blank" rel="noopener noreferrer" href="${pdf(d)}">PDF ${icon('goOut')}</a><a id="downloadPdf" href="${pdf(d)}" download title="Скачать PDF" aria-label="Скачать PDF, ${mb(d)}">${icon('getPdf')}</a></div>
+ </div>
+ <div class="pageStage" tabindex="0" aria-label="Страница PDF">
+  <div id="paper"><img id="sheet" alt="" hidden></div>
+  <div id="paperWait" role="status"><b></b><span>Открываем страницу</span></div>
+  <div id="pageError" role="status" hidden><p>Не удалось открыть страницу.</p><button id="retryPage">Повторить</button><a href="${pdf(d)}" target="_blank" rel="noopener noreferrer">Открыть PDF</a></div>
+ </div>
+ <div class="readerBar">
+   <div class="pageBar"><button id="prevPage" aria-label="Предыдущая страница">${icon('next')}</button>
+   <form id="jumpPage"><input id="pageNumber" type="text" inputmode="numeric" enterkeyhint="go" maxlength="3" autocomplete="off" aria-label="Страница PDF"><span>из ${d.pages}</span></form>
+   <button id="nextPage" aria-label="Следующая страница">${icon('next')}</button></div>
+   <div class="magBar"><button id="zoomOut" aria-label="Уменьшить">${icon('minusSign')}</button><button id="zoomFit" aria-label="Вписать страницу">100%</button><button id="zoomIn" aria-label="Увеличить">${icon('plusSign')}</button></div>
+ </div>`
+ const field=$('pageNumber'),stage=root.querySelector('.pageStage'),sheet=$('sheet')
+ const levels=[1,1.5,2,3,4,5],clamp=x=>Math.min(d.pages,Math.max(1,x||1))
+ let pos=clamp(n),level=0,ticket=0,hd=false,waiting=false
+ function fit(center=false){
+   if(!stage.isConnected||signal.aborted)return
+   const w=stage.clientWidth,h=stage.clientHeight
+   const ratio=(sheet.naturalWidth/sheet.naturalHeight)||d.w/d.h
+   const full=Math.min(w-16,(h-20)*ratio)
+   const width=full*levels[level],height=width/ratio
+   const x=(stage.scrollLeft+w/2)/Math.max(1,stage.scrollWidth),y=(stage.scrollTop+h/2)/Math.max(1,stage.scrollHeight)
+   sheet.style.width=width+'px'
+   sheet.style.height=height+'px'
+   $('paper').style.width=Math.max(w,width+16)+'px'
+   $('paper').style.height=Math.max(h,height+20)+'px'
+   if(center){stage.scrollTop=0;stage.scrollLeft=0}
+   else {stage.scrollLeft=x*stage.scrollWidth-w/2;stage.scrollTop=y*stage.scrollHeight-h/2}
+ }
+ function fetchPage(upgrade=false){
+   const key=++ticket
+   const target=level>0
+   const big=new Image()
+   if(!upgrade){
+     waiting=true;hd=false
+     $('pageError').hidden=true
+     $('paperWait').hidden=pos===1
+     sheet.hidden=pos!==1
+     sheet.alt=`${c.name}. ${d.title}, ${d.year}. Страница PDF ${pos} из ${d.pages}`
+     if(pos===1){sheet.src=cover(d);fit(true)}
+     else sheet.removeAttribute('src')
+   }
+   big.onload=()=>{
+     if(signal.aborted||ticket!==key)return
+     sheet.src=big.src;sheet.hidden=false;hd=target;waiting=false
+     $('paperWait').hidden=true
+     if(!upgrade&&!matchMedia('(prefers-reduced-motion:reduce)').matches)sheet.animate([{opacity:.55,transform:'translateY(5px)'},{opacity:1,transform:'none'}],{duration:230,easing:'ease-out'})
+     fit(!upgrade)
+     if(level>0&&!hd)fetchPage(true)
+   }
+   big.onerror=()=>{
+     if(signal.aborted||ticket!==key)return
+     waiting=false
+     if(!upgrade){sheet.hidden=true;$('paperWait').hidden=true;$('pageError').hidden=false}
+   }
+   big.src=`./pages/${stem}/${pos}${target?'-hd':''}.webp`
+ }
+ function go(value,first=false){
+   const num=clamp(value)
+   field.value=num
+   if(!first&&num===pos)return
+   pos=num
+   $('prevPage').disabled=pos<=1
+   $('nextPage').disabled=pos>=d.pages
+   $('openPdf').href=pdf(d)+'#page='+pos
+   history.replaceState(history.state,'','#pdf/'+stem+'/'+pos)
+   fetchPage()
+ }
+ function magnify(next){
+   level=Math.max(0,Math.min(levels.length-1,next))
+   $('zoomFit').textContent=Math.round(levels[level]*100)+'%'
+   $('zoomIn').disabled=level===levels.length-1
+   $('zoomOut').disabled=level===0
+   fit()
+   if(level>0&&!hd&&!waiting)fetchPage(true)
+ }
+ $('readerBack').onclick=()=>back(stem)
+ $('retryPage').onclick=()=>fetchPage()
+ $('prevPage').onclick=()=>go(pos-1)
+ $('nextPage').onclick=()=>go(pos+1)
+ $('zoomIn').onclick=()=>magnify(level+1)
+ $('zoomOut').onclick=()=>magnify(level-1)
+ $('zoomFit').onclick=()=>magnify(0)
+ field.onfocus=()=>field.select()
+ const apply=()=>go(/^\d+$/.test(field.value)?Number(field.value):pos)
+ field.onblur=apply
+ $('jumpPage').onsubmit=e=>{e.preventDefault();apply();field.blur()}
+ sheet.onload=()=>fit()
+ sheet.onerror=()=>{if(!signal.aborted&&waiting&&!sheet.naturalWidth)$('paperWait').hidden=false}
+ sheet.ondblclick=()=>magnify(level?0:2)
+ window.addEventListener('keydown',e=>{
+   if(e.key==='Escape'){e.preventDefault();back(stem);return}
+   if(e.target===field||e.metaKey||e.altKey||e.ctrlKey)return
+   if(['ArrowLeft','ArrowRight','PageUp','PageDown'].includes(e.key)){e.preventDefault();go(pos+(['ArrowLeft','PageUp'].includes(e.key)?-1:1))}
+   if(['+','=','-'].includes(e.key)){e.preventDefault();magnify(level+(e.key==='-'?-1:1))}
+ },{signal})
+ let gesture
+ stage.addEventListener('touchstart',e=>{gesture=e.touches.length===1?e.touches[0]:null},{passive:true})
+ stage.addEventListener('touchend',e=>{
+   if(!gesture||level||e.touches.length||visualViewport?.scale>1)return
+   const x=e.changedTouches[0].clientX-gesture.clientX,y=e.changedTouches[0].clientY-gesture.clientY
+   if(Math.abs(x)>60&&Math.abs(x)>2*Math.abs(y))go(pos+(x<0?1:-1))
+   gesture=null
+ },{passive:true})
+ const ro=new ResizeObserver(()=>fit())
+ ro.observe(stage)
+ signal.addEventListener('abort',()=>ro.disconnect(),{once:true})
+ magnify(0)
+ go(pos,true)
+ return true
+}
+window.libraryUI={company,reader,release}

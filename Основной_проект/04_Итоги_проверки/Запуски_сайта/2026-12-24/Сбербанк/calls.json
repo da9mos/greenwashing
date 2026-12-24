@@ -1,0 +1,105 @@
+{
+  "requests": [
+    {
+      "packet": 1,
+      "blocks": 39,
+      "model_ids": 39,
+      "rejected": 0,
+      "retried": false,
+      "model_ok": true,
+      "candidates_without_anchor": 0,
+      "prompt_sha256": "fde65983b4a3e14402ee5c0d8e77131f446fdfb10a5b39232e744414fbe74bad",
+      "response_sha256": "764126627111c61e64fc607463908027159b3d04d1dd789b9fca576bfbfd910b"
+    },
+    {
+      "packet": 2,
+      "blocks": 24,
+      "model_ids": 24,
+      "rejected": 0,
+      "retried": false,
+      "model_ok": true,
+      "candidates_without_anchor": 0,
+      "prompt_sha256": "fb351c808d6c1f413bf1e007c63ea17dd12f176ef98e456d8f6183a7ecc0d6e3",
+      "response_sha256": "4659179ad0fe943254b62b203adc1f40dbc0dac91ea5306c21afaa8e90dd33c8"
+    },
+    {
+      "packet": 3,
+      "blocks": 30,
+      "model_ids": 30,
+      "rejected": 0,
+      "retried": false,
+      "model_ok": true,
+      "candidates_without_anchor": 0,
+      "prompt_sha256": "7801f77694c16445f4ce64ed6fa208d6d79327e91c681adc7170845e6b585a9d",
+      "response_sha256": "f3c47b1cc89d20e735f4da3eb8e56932bc5772960ffb472bbc30be6e5e04d50b"
+    },
+    {
+      "packet": 4,
+      "blocks": 24,
+      "model_ids": 24,
+      "rejected": 0,
+      "retried": false,
+      "model_ok": true,
+      "candidates_without_anchor": 0,
+      "prompt_sha256": "d18c0684bafe2b7fb903a0b44dfe3bf02fdf6c3143e611d62339505e69378183",
+      "response_sha256": "9568fe0618a66a05b55989adbd01a4ec909f7f46440c21323e6eb379fd7c8d4f"
+    }
+  ],
+  "usage": [
+    {
+      "kind": "extraction",
+      "model": "deepseek-flash",
+      "input_chars": 917786,
+      "usage": {
+        "prompt_tokens": 280563,
+        "completion_tokens": 822
+      },
+      "status": "ok",
+      "seconds": 3.49
+    },
+    {
+      "kind": "extraction",
+      "model": "deepseek-flash",
+      "input_chars": 892613,
+      "usage": {
+        "prompt_tokens": 267825,
+        "completion_tokens": 539
+      },
+      "status": "ok",
+      "seconds": 2.98
+    },
+    {
+      "kind": "extraction",
+      "model": "deepseek-flash",
+      "input_chars": 883115,
+      "usage": {
+        "prompt_tokens": 274534,
+        "completion_tokens": 675
+      },
+      "status": "ok",
+      "seconds": 3.78
+    },
+    {
+      "kind": "extraction",
+      "model": "deepseek-flash",
+      "input_chars": 583461,
+      "usage": {
+        "prompt_tokens": 175992,
+        "completion_tokens": 494
+      },
+      "status": "ok",
+      "seconds": 2.99
+    },
+    {
+      "kind": "evidence",
+      "model": "deepseek-flash",
+      "input_chars": 2132,
+      "usage": {
+        "prompt_tokens": 715,
+        "completion_tokens": 55
+      },
+      "status": "ok",
+      "seconds": 0.82
+    }
+  ]
+}
