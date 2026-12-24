@@ -35,7 +35,7 @@ class Reviewer:
                 return None
             with self.lock:
                 if self.remaining<=0 or not provider.reserve('pipeline'):
-                    entry['status']='quota'
+                    entry['status']='run_limit' if self.remaining<=0 else 'quota'
                     return None
                 self.remaining-=1
             body=json.dumps({'model':provider.MODEL,'messages':[

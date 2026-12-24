@@ -67,6 +67,7 @@ def check(archive,excel,node=False,pdf=None):
             import pymupdf
             import pypdfium2 as pdfium
             from flow_pdf import folded
+            import flow_tables
             from collections import Counter
             counters=Counter()
             for r in registry:
@@ -75,13 +76,22 @@ def check(archive,excel,node=False,pdf=None):
                 assert rc.base.sha(path)==r['pdf_source_sha256']
                 with pymupdf.open(path) as a, pdfium.PdfDocument(path) as b:
                     assert len(a)==len(b)==r['physical_pages']
+                    lines={n:items for batch in rc.batches(r) for n,items in batch.items()}
                     for c in records[rid]['claims']:
                         if not c['row_number']: continue
                         n=c['page']-1
                         q=folded(c['exact_quote'])
                         text=folded(a[n].get_text())
                         with closing(b[n]) as p, closing(p.get_textpage()) as layer:
-                            seen=q in folded(layer.get_text_bounded())
+                            proof=folded(layer.get_text_bounded())
+                            seen=q in proof
+                        if c.get('table'):
+                            cells=flow_tables.scan(a[n],r,lines[n+1],proof)
+                            cell=cells[rid,c['refs'][0]]
+                            for key in ('metric','boundary','unit','standard','columns','statement','header','pdf'):
+                                assert cell[key]==c['table'][key]
+                            assert c['statement']==cell['statement']
+                            counters['table_cells']+=1
                         assert seen==c['review']['literal_pdfium']
                         counters['PDFium']+=int(seen)
                         counters['MuPDF']+=int(q in text)

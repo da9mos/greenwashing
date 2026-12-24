@@ -1,0 +1,2356 @@
+{
+  "claims": {
+    "SIBR-2023-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.279264+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 1, 25, 3, 21.",
+      "related": [
+        "SIBR-2024-ИО, PDF с. 127, блок 127.9",
+        "SIBR-2025-ИО, PDF с. 167, блок 167.58"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q2e7691d4f6e08b057b",
+        "Q06a6bfa7b98c6424c0",
+        "Q9f765da98d9b4da76a",
+        "Qf187749b359cddbbc5",
+        "Q754e9c3af5ec31edde",
+        "Q62ed6a8e53d058114d"
+      ],
+      "statement_sha256": "de8d1e93b3d63891f9eed6ff673398e5b88f3857aaff348be3360f1383d799ce",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=14",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2023-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.280321+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «образование».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Qbed8911b4979cbe098",
+        "Q06a6bfa7b98c6424c0",
+        "Q33a98ef905d981d1e7",
+        "Qf187749b359cddbbc5",
+        "Q754e9c3af5ec31edde",
+        "Q3f87c604ee9539fe03"
+      ],
+      "statement_sha256": "a3a3eecf0abf6887e5abb47d09535a44d41a6807d17d8c589e66c007294318a0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=57",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2023-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.281303+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «климат».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q758853defe8ae79319",
+        "Q06a6bfa7b98c6424c0",
+        "Q9f765da98d9b4da76a",
+        "Qf187749b359cddbbc5",
+        "Q754e9c3af5ec31edde",
+        "Q4e22b27b28136a756b"
+      ],
+      "statement_sha256": "f56dce3af4622cb49af287516d60938f767c6331798f974731e28245e34092da",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=102",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2023-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.283443+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 55, 582, 24.",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q2e7691d4f6e08b057b",
+        "Q06a6bfa7b98c6424c0",
+        "Q9f765da98d9b4da76a",
+        "Qf187749b359cddbbc5",
+        "Q754e9c3af5ec31edde",
+        "Q62ed6a8e53d058114d"
+      ],
+      "statement_sha256": "c8c9701d612983a24450579dfd8212541a10952c2b1a8d8e7206a2801c8a6a26",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=125",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2023-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.284938+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 6,7.",
+      "related": [
+        "SIBR-2024-ИО, PDF с. 171, блок 171.106",
+        "SIBR-2025-ИО, PDF с. 207, блок 207.87"
+      ],
+      "response": "C000005",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Qbed8911b4979cbe098",
+        "Q06a6bfa7b98c6424c0",
+        "Q33a98ef905d981d1e7",
+        "Qf187749b359cddbbc5",
+        "Q754e9c3af5ec31edde",
+        "Q3f87c604ee9539fe03"
+      ],
+      "statement_sha256": "4563ce0946fb07ca90d956da74200afdbe9705c7e5f922e78e5a82002be96646",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=139",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2023-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.286307+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q48a42965012a0e844a",
+        "Q06a6bfa7b98c6424c0",
+        "Q51737138f458fc94e2",
+        "Qf187749b359cddbbc5",
+        "Q754e9c3af5ec31edde",
+        "Q52e27da1016b872db5"
+      ],
+      "statement_sha256": "9a76e25ed7c80657220b6cdb2381816772091290443dbe2dadca64379ad28f0b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=145",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2023-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.287696+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 16 798.",
+      "related": [
+        "SIBR-2024-ИО, PDF с. 175, блок 175.17",
+        "SIBR-2025-ИО, PDF с. 189, блок 189.44"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q48a42965012a0e844a",
+        "Q06a6bfa7b98c6424c0",
+        "Q51737138f458fc94e2",
+        "Qf187749b359cddbbc5",
+        "Q754e9c3af5ec31edde",
+        "Q52e27da1016b872db5"
+      ],
+      "statement_sha256": "420fb18a760860380ec2e2070279c7f47b03b8d16378f537d2d4d31e2cf47c8b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=146",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2023-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.289224+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 80, 2.",
+      "related": [
+        "SIBR-2024-ИО, PDF с. 164, блок 164.36"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q1c67191c65e84c8f2d",
+        "Q06a6bfa7b98c6424c0",
+        "Q33a98ef905d981d1e7",
+        "Qf187749b359cddbbc5",
+        "Q754e9c3af5ec31edde",
+        "Q99d6f4ca80b05d1668"
+      ],
+      "statement_sha256": "ed8adb3360ac3aac9b58b0e0db425908dc6d830fb8e708e366b286c797a4b008",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=148",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2023-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.290837+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 5, 1.",
+      "related": [
+        "SIBR-2024-ИО, PDF с. 127, блок 127.9",
+        "SIBR-2024-ИО, PDF с. 133, блок 133.16"
+      ],
+      "response": "C000009",
+      "searches": [
+        "CQ2e7691d4f6e08b057b",
+        "CQf98bf5b921e028d9f8",
+        "CQ06a6bfa7b98c6424c0",
+        "CQ9f765da98d9b4da76a",
+        "CQf187749b359cddbbc5",
+        "CQ754e9c3af5ec31edde",
+        "CQ62ed6a8e53d058114d"
+      ],
+      "statement_sha256": "4fed722d06312d2750b89c3fc65bec0ed4af123327a9dd284c6855a0fbcffc20",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=98",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "не менее 5\nмлн \nдеревьев\nвысажено в регионах \nприсутствия компании\nСнизить климатическое \nвоздействие\nв 5 раз2\n1 предприятия\nУвеличить объем зеленой \nэлектроэнергии\nОбеспечить углеродную \nнейтральность как минимум \nСнизить удельный показатель \nвыброс",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "SIBR-2023-ИО, с. 98",
+        "pdf": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=98"
+      }
+    },
+    "SIBR-2023-ИО-08116e07a22faf": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.303954+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 77, 70.",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q2e7691d4f6e08b057b",
+        "Q06a6bfa7b98c6424c0",
+        "Q9f765da98d9b4da76a",
+        "Qf187749b359cddbbc5",
+        "Q754e9c3af5ec31edde",
+        "Q62ed6a8e53d058114d"
+      ],
+      "statement_sha256": "a4777e5ab9f9f4db53796c8db72b5f83599364512b08cba3cdd1e8da0cff03ca",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=118",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2023-ИО-1914c9d4626066": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.309725+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "SIBR-2025-ИО, PDF с. 222, блок 222.35",
+        "SIBR-2024-ИО, PDF с. 183, блок 183.37"
+      ],
+      "response": "C000016",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q48a42965012a0e844a",
+        "Q06a6bfa7b98c6424c0",
+        "Q51737138f458fc94e2",
+        "Qf187749b359cddbbc5",
+        "Q754e9c3af5ec31edde",
+        "Q52e27da1016b872db5"
+      ],
+      "statement_sha256": "4de3625b302dad3a486095d6aeb2efe252e85caf7cc4ee7a8d7b692314592435",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=150",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2023-ИО-192acb36bf8f22": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.295994+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 3037.",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q2e7691d4f6e08b057b",
+        "Q06a6bfa7b98c6424c0",
+        "Q9f765da98d9b4da76a",
+        "Qf187749b359cddbbc5",
+        "Q754e9c3af5ec31edde",
+        "Q62ed6a8e53d058114d"
+      ],
+      "statement_sha256": "e69dab4f17edd1606338c90d9b9e36ccfe1cd214ab73204d0a130f01f744acfd",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=109",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2023-ИО-31835e601c3fa7": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.298104+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 103,82, 8.",
+      "related": [
+        "SIBR-2025-ИО, PDF с. 179, блок 179.8",
+        "SIBR-2025-ИО, PDF с. 172, блок 172.96"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q2e7691d4f6e08b057b",
+        "Q06a6bfa7b98c6424c0",
+        "Q9f765da98d9b4da76a",
+        "Qf187749b359cddbbc5",
+        "Q754e9c3af5ec31edde",
+        "Q62ed6a8e53d058114d"
+      ],
+      "statement_sha256": "9ebdefe2bb53ff0230c7a596fcdbf96a59a04652eb37812d3b3a433e1775680c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=117",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2023-ИО-4ae4b1b42aabc8": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.306228+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 174,2, 29.",
+      "related": [
+        "SIBR-2025-ИО, PDF с. 182, блок 182.76",
+        "SIBR-2024-ИО, PDF с. 145, блок 145.16"
+      ],
+      "response": "C000015",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Qd84fb66d42921ccbc9",
+        "Q06a6bfa7b98c6424c0",
+        "Q9f765da98d9b4da76a",
+        "Qf187749b359cddbbc5",
+        "Q754e9c3af5ec31edde",
+        "Qfc04c3b5c21d1778cb"
+      ],
+      "statement_sha256": "a22b000c783e5938ae5a45b2067d4d2bf307d053b600a5c96060b397ccf7bde3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=121",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2023-ИО-8534438a7596f6": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.293441+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 3, 21, 46,5.",
+      "related": [
+        "SIBR-2025-ИО, PDF с. 167, блок 167.81",
+        "SIBR-2024-ИО, PDF с. 133, блок 133.3"
+      ],
+      "response": "C000010",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q2e7691d4f6e08b057b",
+        "Q06a6bfa7b98c6424c0",
+        "Q9f765da98d9b4da76a",
+        "Qf187749b359cddbbc5",
+        "Q754e9c3af5ec31edde",
+        "Q62ed6a8e53d058114d"
+      ],
+      "statement_sha256": "2eac30ad999a35ab7ffe3645c0f73849c714f69bfa6aa12e50b2f93f773bcdd3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=107",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2023-ИО-bab30b7c939aab": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.301581+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 76.",
+      "related": [
+        "SIBR-2024-ИО, PDF с. 142, блок 142.10",
+        "SIBR-2025-ИО, PDF с. 179, блок 179.8"
+      ],
+      "response": "C000013",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q2e7691d4f6e08b057b",
+        "Q06a6bfa7b98c6424c0",
+        "Q9f765da98d9b4da76a",
+        "Qf187749b359cddbbc5",
+        "Q754e9c3af5ec31edde",
+        "Q62ed6a8e53d058114d"
+      ],
+      "statement_sha256": "e991872ceecf846769f6fd4051377a617bf1ce793247eeb3301701e9daa22928",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2023-io.pdf#page=118",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.213520+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q6171d60d43bec7c3ed",
+        "Q06a6bfa7b98c6424c0",
+        "Qf0ccdef8736f1f01db",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Qf55eaee6dfa2f9e98a"
+      ],
+      "statement_sha256": "4166c06367f08288fc6f6f4a1310a3ce2ce6db95e112f213c25499e0781f7435",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=56",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.214612+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q0d044c3b5a7612229b",
+        "Q06a6bfa7b98c6424c0",
+        "Q7102062eeb13555aad",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Q04ae7856bf44c78ec1"
+      ],
+      "statement_sha256": "ff7608b6108480e8af9bc1e5b4496ce1fdbcd42234b3afcf3a8441feb3ec6709",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=76",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.216797+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q0d044c3b5a7612229b",
+        "Q06a6bfa7b98c6424c0",
+        "Q7102062eeb13555aad",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Q04ae7856bf44c78ec1"
+      ],
+      "statement_sha256": "611b16d6a60b0f9bd7bce3ac2247e658e9b93b861dc86c54cc8b5e10c0553084",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=89",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.218177+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q0813c602c8d4a90c21",
+        "Q06a6bfa7b98c6424c0",
+        "Q7102062eeb13555aad",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Q5c80fff1af4537aefe"
+      ],
+      "statement_sha256": "d176ab59931d54a81291d8edac671d4f25a13e23fe52fbe6f6a0a47040c450a8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=94",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.219676+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «выбросы».",
+      "related": [
+        "SIBR-2025-ИО, PDF с. 157, блок 157.7"
+      ],
+      "response": "C000005",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q00ca589ae9c965d208",
+        "Q06a6bfa7b98c6424c0",
+        "Qcf3e6d637cd998213f",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Qd2eedc91c90b388207"
+      ],
+      "statement_sha256": "9dd31959bf09929bfe51ea473138ac895611b57bb9c1344f6b5968b702dc02c2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=121",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.221139+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q00ca589ae9c965d208",
+        "Q06a6bfa7b98c6424c0",
+        "Qcf3e6d637cd998213f",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Qd2eedc91c90b388207"
+      ],
+      "statement_sha256": "6e3c9a9a8157257b5f2ec2f14ffc159f3b21b306dd830d4869f1c03b550450e9",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=122",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.222689+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q6171d60d43bec7c3ed",
+        "Q06a6bfa7b98c6424c0",
+        "Qf0ccdef8736f1f01db",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Qf55eaee6dfa2f9e98a"
+      ],
+      "statement_sha256": "c71c35397a46435c3b84b7b54d720360cdc329074e7a444320846905dad374e0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=123",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.224289+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q00ca589ae9c965d208",
+        "Q06a6bfa7b98c6424c0",
+        "Qcf3e6d637cd998213f",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Qd2eedc91c90b388207"
+      ],
+      "statement_sha256": "eb59a798a10b2f46944217a3d673cd2ec9dc05aba3c09e73c086754b131901ec",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=135",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.227943+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "SIBR-2023-ИО, PDF с. 116, блок 116.15"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q8a0d04f940e8d0e610",
+        "Q06a6bfa7b98c6424c0",
+        "Qcf3e6d637cd998213f",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Qd9770ce547e7953e57"
+      ],
+      "statement_sha256": "561f4912b8aad24e896574c6e22b8d1e14178cd914b4bded4646da586d783fa6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=139",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.230116+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 27, 14, 14001, 30.",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q8a0d04f940e8d0e610",
+        "Q06a6bfa7b98c6424c0",
+        "Qcf3e6d637cd998213f",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Qd9770ce547e7953e57"
+      ],
+      "statement_sha256": "c2316b878750b58277e644640416c41787e2e2e36ab9700b5f83430647f649a7",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=149",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.233014+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 5, 1.",
+      "related": [
+        "SIBR-2023-ИО, PDF с. 68, блок 68.71",
+        "SIBR-2023-ИО, PDF с. 67, блок 67.30"
+      ],
+      "response": "C000011",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q0813c602c8d4a90c21",
+        "Q06a6bfa7b98c6424c0",
+        "Q7102062eeb13555aad",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Q5c80fff1af4537aefe"
+      ],
+      "statement_sha256": "56a0d171129941165740d8babc93a68297d569ed1651c537a920d19c702a5cfc",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=163",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.236088+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q6171d60d43bec7c3ed",
+        "Q06a6bfa7b98c6424c0",
+        "Qf0ccdef8736f1f01db",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Qf55eaee6dfa2f9e98a"
+      ],
+      "statement_sha256": "19bde3041880293de26be07a842aac33428c3ae5f6c7014dfcade7b0b004a256",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=168",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.238319+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000013",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q662f626f83955f5d80",
+        "Q06a6bfa7b98c6424c0",
+        "Qf0ccdef8736f1f01db",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Qea6daf0e2bcda5a6fe"
+      ],
+      "statement_sha256": "6ab094645b4129fcc694347fb341a638196506826dfd58690cecbe1f29d7985c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=177",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-014": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.240608+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q6171d60d43bec7c3ed",
+        "Q06a6bfa7b98c6424c0",
+        "Qf0ccdef8736f1f01db",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Qf55eaee6dfa2f9e98a"
+      ],
+      "statement_sha256": "0aa701cbb891e82e91b05101a90fc3f83af679c663b2f9a463d73482f9bcadc5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=178",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-015": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.245194+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000015",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q662f626f83955f5d80",
+        "Q06a6bfa7b98c6424c0",
+        "Qf0ccdef8736f1f01db",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Qea6daf0e2bcda5a6fe"
+      ],
+      "statement_sha256": "dbef859b53fe4e2289ab2e2ea6064d50c403b68273d5eac49317bf8f32b81994",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=179",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-ИО-09ea379a64c53f": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.248239+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 12.",
+      "related": [
+        "SIBR-2025-ИО, PDF с. 179, блок 179.55",
+        "SIBR-2025-ИО, PDF с. 179, блок 179.54"
+      ],
+      "response": "C000016",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q00ca589ae9c965d208",
+        "Q06a6bfa7b98c6424c0",
+        "Qcf3e6d637cd998213f",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Qd2eedc91c90b388207"
+      ],
+      "statement_sha256": "aa6cd916c6f0acba9faf3b33251047cfa159042ca2c34377f3750d06100654e3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=33",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-ИО-0c9ad9f1e568b4": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.251406+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 7, 5.",
+      "related": [
+        "SIBR-2025-ИО, PDF с. 123, блок 123.55"
+      ],
+      "response": "C000017",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q0d044c3b5a7612229b",
+        "Q06a6bfa7b98c6424c0",
+        "Q7102062eeb13555aad",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Q04ae7856bf44c78ec1"
+      ],
+      "statement_sha256": "1680310cee6bf490933a419826aefe635c5cd8a0270046f99f31e6f74cdd9e0e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=92",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-ИО-4554f736175f80": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.261752+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 7.",
+      "related": [
+        "SIBR-2023-ИО, PDF с. 118, блок 118.53",
+        "SIBR-2025-ИО, PDF с. 179, блок 179.70"
+      ],
+      "response": "C000020",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q00ca589ae9c965d208",
+        "Q06a6bfa7b98c6424c0",
+        "Qcf3e6d637cd998213f",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Qd2eedc91c90b388207"
+      ],
+      "statement_sha256": "cefda5e77d6327218d6d961ad8757b0a8fc346d4d69d6dbfa798a9a8f2c3b4fa",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=142",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-ИО-76231f3998d86f": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.257562+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 30.",
+      "related": [],
+      "response": "C000019",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q00ca589ae9c965d208",
+        "Q06a6bfa7b98c6424c0",
+        "Qcf3e6d637cd998213f",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Qd2eedc91c90b388207"
+      ],
+      "statement_sha256": "2c7010f1320e3d7b028c1021200587a845357b87088f101f0075e91b443305aa",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=140",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-ИО-7b555d0faf3637": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.265244+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "SIBR-2025-ИО, PDF с. 222, блок 222.35"
+      ],
+      "response": "C000021",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q6171d60d43bec7c3ed",
+        "Q06a6bfa7b98c6424c0",
+        "Qf0ccdef8736f1f01db",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Qf55eaee6dfa2f9e98a"
+      ],
+      "statement_sha256": "0140a4d787cdbe52f44c7664ef1299db2c7cdca91c3d4f8636d583fa90ddb59a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=183",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2024-ИО-df2acb297a78cd": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.254293+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 1, 3.",
+      "related": [
+        "SIBR-2025-ИО, PDF с. 167, блок 167.56",
+        "SIBR-2025-ИО, PDF с. 167, блок 167.58"
+      ],
+      "response": "C000018",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q00ca589ae9c965d208",
+        "Q06a6bfa7b98c6424c0",
+        "Qcf3e6d637cd998213f",
+        "Qf68def244dacbe91cb",
+        "Q62ee37a264f8fdd2b2",
+        "Qd2eedc91c90b388207"
+      ],
+      "statement_sha256": "9adcec546fe3943f99e9da4a506d9d2ac7e68105fe22c564df97f7f516be2214",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=132",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2025-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.319707+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q06a6bfa7b98c6424c0",
+        "Qd1d86410e3a0c12466",
+        "Q9b19cae5817b1c335a",
+        "Q402d8785f285a4cfc9",
+        "Q752648e43742eace75",
+        "Q7886a1802412a8ebef"
+      ],
+      "statement_sha256": "3516b1fdf62bf1c94cec3f8cb32e0daacde48cb8d1005ed86dea63fadfea4061",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2025-io.pdf#page=82",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2025-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.320638+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "SIBR-2024-ИО, PDF с. 123, блок 123.44"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q06a6bfa7b98c6424c0",
+        "Qd1d86410e3a0c12466",
+        "Q9b19cae5817b1c335a",
+        "Q402d8785f285a4cfc9",
+        "Q752648e43742eace75",
+        "Q7886a1802412a8ebef"
+      ],
+      "statement_sha256": "5f2af9c40972c7e350f94459e940eb9e1e3b061c512e22e45559bf3b3f8f1082",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2025-io.pdf#page=158",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2025-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.321617+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q06a6bfa7b98c6424c0",
+        "Q1716d730df06dae7c5",
+        "Qf0b9f0315d3595379b",
+        "Q402d8785f285a4cfc9",
+        "Q752648e43742eace75",
+        "Q0e5c8e61266f304532"
+      ],
+      "statement_sha256": "e35a121a1e7c434717d8b1f08085faa56906e6f507305dd46b30e56a7d741c98",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2025-io.pdf#page=160",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2025-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.322733+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q06a6bfa7b98c6424c0",
+        "Q1716d730df06dae7c5",
+        "Qf0b9f0315d3595379b",
+        "Q402d8785f285a4cfc9",
+        "Q752648e43742eace75",
+        "Q0e5c8e61266f304532"
+      ],
+      "statement_sha256": "fc758bbf4bd0b316ae0de2fffb013b2cee84dfcfe2e866b80d1f147ce050ed33",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2025-io.pdf#page=161",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2025-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.324235+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q06a6bfa7b98c6424c0",
+        "Q1716d730df06dae7c5",
+        "Qf0b9f0315d3595379b",
+        "Q402d8785f285a4cfc9",
+        "Q752648e43742eace75",
+        "Q0e5c8e61266f304532"
+      ],
+      "statement_sha256": "9bb036d091be655fbf6d207dde999e34c2882dea413926f9a91fdab01a5e3ab6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2025-io.pdf#page=175",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2025-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.325756+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 470, 163, 27, 5.",
+      "related": [
+        "SIBR-2024-ИО, PDF с. 149, блок 149.31"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q82f9f034d37150c3b0",
+        "Q06a6bfa7b98c6424c0",
+        "Qf0b9f0315d3595379b",
+        "Q402d8785f285a4cfc9",
+        "Q752648e43742eace75",
+        "Qc4ab09e6ca1306f380"
+      ],
+      "statement_sha256": "55b613d137e69d8648fd24ec98608f47c5bfe18ada86c001e604f9f750080669",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2025-io.pdf#page=189",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2025-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.327832+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q06a6bfa7b98c6424c0",
+        "Q796c16c9bdb1d64d40",
+        "Q9b19cae5817b1c335a",
+        "Q402d8785f285a4cfc9",
+        "Q752648e43742eace75",
+        "Q89cfb50d83b11196c5"
+      ],
+      "statement_sha256": "5b9d132d585635002fd43fd0540a0289145b630d7c0181b4b751fe4698f24ca9",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2025-io.pdf#page=201",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2025-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.329641+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 5,3.",
+      "related": [
+        "SIBR-2024-ИО, PDF с. 171, блок 171.106",
+        "SIBR-2024-ИО, PDF с. 97, блок 97.9"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q06a6bfa7b98c6424c0",
+        "Qcbfe7823fc1bbd7935",
+        "Q92175277be92703207",
+        "Q402d8785f285a4cfc9",
+        "Q752648e43742eace75",
+        "Q6852373288e13a4aec"
+      ],
+      "statement_sha256": "ffae301d8443c5ecc12a9c5ba07e205f502c55cb0ab4287c536919aaa44523ba",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2025-io.pdf#page=207",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2025-ИО-143d35844cb107": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.339121+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "SIBR-2024-ИО, PDF с. 138, блок 138.112"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q06a6bfa7b98c6424c0",
+        "Qae130cbe554d19b2f6",
+        "Qf0b9f0315d3595379b",
+        "Q402d8785f285a4cfc9",
+        "Q752648e43742eace75",
+        "Q7c393d1f8a5f6b7170"
+      ],
+      "statement_sha256": "06d6495f2ede5ae558751f30ef09b729a1f8b90ee72a09f7fc2b84e3028cfb62",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2025-io.pdf#page=173",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2025-ИО-19ffa60047847a": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.341186+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 303, 5, 36 840.",
+      "related": [
+        "SIBR-2024-ИО, PDF с. 143, блок 143.94",
+        "SIBR-2023-ИО, PDF с. 121, блок 121.89"
+      ],
+      "response": "C000013",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q06a6bfa7b98c6424c0",
+        "Q0ea679af45e3195489",
+        "Qf0b9f0315d3595379b",
+        "Q402d8785f285a4cfc9",
+        "Q752648e43742eace75",
+        "Qc305e6d50172b0dd87"
+      ],
+      "statement_sha256": "f32c776594556ef50c521cf96b7275d3863844186feec4433eaa19ffb5965d44",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2025-io.pdf#page=180",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2025-ИО-9a798bb86c5e84": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.331320+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 25.",
+      "related": [
+        "SIBR-2023-ИО, PDF с. 167, блок 167.18"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q06a6bfa7b98c6424c0",
+        "Q1dd4f054a938769ee5",
+        "Q92175277be92703207",
+        "Q402d8785f285a4cfc9",
+        "Q752648e43742eace75",
+        "Q97aba76e9ce53d9785"
+      ],
+      "statement_sha256": "650305dfe84238bcdc6c0a86995ec2cf33a53b2936272fbb53787ef5dbe858c7",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2025-io.pdf#page=122",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2025-ИО-dd9097a9ec36fa": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.334215+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 13.",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q06a6bfa7b98c6424c0",
+        "Q1dd4f054a938769ee5",
+        "Q92175277be92703207",
+        "Q402d8785f285a4cfc9",
+        "Q752648e43742eace75",
+        "Q97aba76e9ce53d9785"
+      ],
+      "statement_sha256": "584ee1b9ceafdd4ed82dc9b06b3d03f6cdcd2e2df640058c247369bd54236e72",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2025-io.pdf#page=123",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2025-ИО-e9ea030020fd9f": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.337111+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 7, 452,5.",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q06a6bfa7b98c6424c0",
+        "Qae130cbe554d19b2f6",
+        "Qf0b9f0315d3595379b",
+        "Q402d8785f285a4cfc9",
+        "Q752648e43742eace75",
+        "Q7c393d1f8a5f6b7170"
+      ],
+      "statement_sha256": "e5828709b7c077d81655885faf7b91c1f2a095c0269fde8ef3e9d5bdb93ce8bb",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2025-io.pdf#page=173",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SIBR-2025-ИО-ebf1a1970e7393": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.345066+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "SIBR-2024-ИО, PDF с. 183, блок 183.37"
+      ],
+      "response": "C000014",
+      "searches": [
+        "Qf98bf5b921e028d9f8",
+        "Q06a6bfa7b98c6424c0",
+        "Qd1d86410e3a0c12466",
+        "Q9b19cae5817b1c335a",
+        "Q402d8785f285a4cfc9",
+        "Q752648e43742eace75",
+        "Q7886a1802412a8ebef"
+      ],
+      "statement_sha256": "429aeead43545a0d15abedfc1d4f7c4bb3932c96076e10cec09ab46c39c0a202",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SIBR-2025-io.pdf#page=222",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    }
+  },
+  "key": "bdf2bba3d1811490a11c9f131daf651a09de47098efcf7a3a7d4d89a8b1a6ef7",
+  "searches": {
+    "CQ06a6bfa7b98c6424c0": {
+      "direction": "support",
+      "id": "CQ06a6bfa7b98c6424c0",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "сибур",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:14:27.579963+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D1%81%D0%B8%D0%B1%D1%83%D1%80"
+    },
+    "CQ2e7691d4f6e08b057b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQ2e7691d4f6e08b057b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:14:17.401409+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "CQ62ed6a8e53d058114d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQ62ed6a8e53d058114d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:31.052982+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "CQ754e9c3af5ec31edde": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "CQ754e9c3af5ec31edde",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:30.265275+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "CQ9f765da98d9b4da76a": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "CQ9f765da98d9b4da76a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:29.576076+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "CQf187749b359cddbbc5": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/v_korporativnom_tsentre_ozdorovleniya_sibur_yug_v_anape_sotrudniki_rosprirodnadzora_proveli_otkrytyy/",
+        "https://rpn.gov.ru/press/news/premiya_rosprirodnadzora_ekologiya_delo_kazhdogo_obyavila_imena_pobediteley_iv_sezona/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "CQf187749b359cddbbc5",
+      "opened": [
+        "https://rpn.gov.ru/press/news/v_korporativnom_tsentre_ozdorovleniya_sibur_yug_v_anape_sotrudniki_rosprirodnadzora_proveli_otkrytyy/",
+        "https://rpn.gov.ru/press/news/premiya_rosprirodnadzora_ekologiya_delo_kazhdogo_obyavila_imena_pobediteley_iv_sezona/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сибур 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:30.057094+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2023",
+      "unavailable": []
+    },
+    "CQf98bf5b921e028d9f8": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/rbr_fr/doc?id=12752",
+        "https://www.cbr.ru/rbr/rbr_fr/doc?id=7377"
+      ],
+      "direction": "support",
+      "id": "CQf98bf5b921e028d9f8",
+      "opened": [
+        "https://www.cbr.ru/rbr/rbr_fr/doc?id=12752",
+        "https://www.cbr.ru/rbr/rbr_fr/doc?id=7377"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сибур",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:14:17.576972+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80",
+      "unavailable": []
+    },
+    "Q00ca589ae9c965d208": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q00ca589ae9c965d208",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2024 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:24.727618+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2024+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q04ae7856bf44c78ec1": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q04ae7856bf44c78ec1",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:03.493086+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q06a6bfa7b98c6424c0": {
+      "direction": "support",
+      "id": "Q06a6bfa7b98c6424c0",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "сибур",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:01:30.238219+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D1%81%D0%B8%D0%B1%D1%83%D1%80"
+    },
+    "Q0813c602c8d4a90c21": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q0813c602c8d4a90c21",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2024 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:22.450830+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2024+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q0d044c3b5a7612229b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q0d044c3b5a7612229b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:23.141589+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q0e5c8e61266f304532": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q0e5c8e61266f304532",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:00.857065+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q0ea679af45e3195489": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q0ea679af45e3195489",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2025 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:32.200710+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2025+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q1716d730df06dae7c5": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1716d730df06dae7c5",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2025 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:30.523269+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2025+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q1c67191c65e84c8f2d": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1c67191c65e84c8f2d",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:27.501543+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q1dd4f054a938769ee5": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1dd4f054a938769ee5",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2025 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:18.205560+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q2e7691d4f6e08b057b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q2e7691d4f6e08b057b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:25.459735+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q33a98ef905d981d1e7": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q33a98ef905d981d1e7",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:37.859902+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q3f87c604ee9539fe03": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q3f87c604ee9539fe03",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур образование нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:00.009490+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q402d8785f285a4cfc9": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/zapadno_uralskoe_upravlenie_rosprirodnadzora_priglasilo_sotrudnikov_kholdinga_sibur_i_ikh_detey_k_uch/",
+        "https://rpn.gov.ru/press/news/v_moskve_vruchili_nagrady_prizeram_iv_sezona_premii_rosprirodnadzora_ekologiya_delo_kazhdogo/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q402d8785f285a4cfc9",
+      "opened": [
+        "https://rpn.gov.ru/press/news/zapadno_uralskoe_upravlenie_rosprirodnadzora_priglasilo_sotrudnikov_kholdinga_sibur_i_ikh_detey_k_uch/",
+        "https://rpn.gov.ru/press/news/v_moskve_vruchili_nagrady_prizeram_iv_sezona_premii_rosprirodnadzora_ekologiya_delo_kazhdogo/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сибур 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:49.667830+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2025",
+      "unavailable": []
+    },
+    "Q48a42965012a0e844a": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q48a42965012a0e844a",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:27.791441+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q4e22b27b28136a756b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q4e22b27b28136a756b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур климат нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:00.162636+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q51737138f458fc94e2": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-12112024-n-307-es24-19559-po-delu-n-a56-166022023/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-30102024-n-304-es24-18407-po-delu-n-a70-141182023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q51737138f458fc94e2",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-12112024-n-307-es24-19559-po-delu-n-a56-166022023/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-30102024-n-304-es24-18407-po-delu-n-a70-141182023/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сибур 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:36.921715+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q52e27da1016b872db5": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q52e27da1016b872db5",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:00.334245+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q5c80fff1af4537aefe": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q5c80fff1af4537aefe",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:01.990620+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q6171d60d43bec7c3ed": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q6171d60d43bec7c3ed",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сибур 2024 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:22.501147+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2024+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q62ed6a8e53d058114d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q62ed6a8e53d058114d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:59.872264+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q62ee37a264f8fdd2b2": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q62ee37a264f8fdd2b2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:56.099426+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Q662f626f83955f5d80": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q662f626f83955f5d80",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2024 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:24.541840+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2024+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q6852373288e13a4aec": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6852373288e13a4aec",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур образование нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:01.204761+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q7102062eeb13555aad": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q7102062eeb13555aad",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:46.460829+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q752648e43742eace75": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q752648e43742eace75",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:53.421431+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    },
+    "Q754e9c3af5ec31edde": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q754e9c3af5ec31edde",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:56.452355+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Q758853defe8ae79319": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q758853defe8ae79319",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2023 климат",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:27.393925+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2023+%D0%BA%D0%BB%D0%B8%D0%BC%D0%B0%D1%82",
+      "unavailable": []
+    },
+    "Q7886a1802412a8ebef": {
+      "candidates": [
+        "https://www.interfax.ru/business/1043582",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q7886a1802412a8ebef",
+      "opened": [
+        "https://www.interfax.ru/business/1043582",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сибур корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:00.690529+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q796c16c9bdb1d64d40": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q796c16c9bdb1d64d40",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2025 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:32.458019+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2025+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Q7c393d1f8a5f6b7170": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q7c393d1f8a5f6b7170",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:01.447669+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q82f9f034d37150c3b0": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q82f9f034d37150c3b0",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2025 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:29.641089+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2025+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q89cfb50d83b11196c5": {
+      "candidates": [
+        "https://www.interfax.ru/business/1043582",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q89cfb50d83b11196c5",
+      "opened": [
+        "https://www.interfax.ru/business/1043582",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сибур совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:01.196606+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q8a0d04f940e8d0e610": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q8a0d04f940e8d0e610",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2024 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:24.675236+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2024+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q92175277be92703207": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q92175277be92703207",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур 2025 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:39.313113+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q97aba76e9ce53d9785": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q97aba76e9ce53d9785",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:01.461391+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q99d6f4ca80b05d1668": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q99d6f4ca80b05d1668",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:00.411010+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q9b19cae5817b1c335a": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q9b19cae5817b1c335a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур 2025 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:37.464238+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q9f765da98d9b4da76a": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q9f765da98d9b4da76a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:47.418072+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qae130cbe554d19b2f6": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qae130cbe554d19b2f6",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2025 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:32.654186+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2025+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qbed8911b4979cbe098": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qbed8911b4979cbe098",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2023 образование",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:27.788743+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2023+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qc305e6d50172b0dd87": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc305e6d50172b0dd87",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:01.718164+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qc4ab09e6ca1306f380": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc4ab09e6ca1306f380",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:00.935512+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qcbfe7823fc1bbd7935": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qcbfe7823fc1bbd7935",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2025 образование",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:32.139783+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2025+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qcf3e6d637cd998213f": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qcf3e6d637cd998213f",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:36.275160+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qd1d86410e3a0c12466": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qd1d86410e3a0c12466",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сибур 2025 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:30.532886+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2025+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qd2eedc91c90b388207": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qd2eedc91c90b388207",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:59.530312+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qd84fb66d42921ccbc9": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qd84fb66d42921ccbc9",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сибур 2023 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:29.846990+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2023+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Qd9770ce547e7953e57": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qd9770ce547e7953e57",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:59.611512+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qea6daf0e2bcda5a6fe": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qea6daf0e2bcda5a6fe",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:59.767414+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qf0b9f0315d3595379b": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qf0b9f0315d3595379b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур 2025 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:39.057677+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qf0ccdef8736f1f01db": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-12112024-n-307-es24-19559-po-delu-n-a56-166022023/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-30102024-n-304-es24-18407-po-delu-n-a70-141182023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qf0ccdef8736f1f01db",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-12112024-n-307-es24-19559-po-delu-n-a56-166022023/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-30102024-n-304-es24-18407-po-delu-n-a70-141182023/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сибур 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:45.814062+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qf187749b359cddbbc5": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/v_korporativnom_tsentre_ozdorovleniya_sibur_yug_v_anape_sotrudniki_rosprirodnadzora_proveli_otkrytyy/",
+        "https://rpn.gov.ru/press/news/premiya_rosprirodnadzora_ekologiya_delo_kazhdogo_obyavila_imena_pobediteley_iv_sezona/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qf187749b359cddbbc5",
+      "opened": [
+        "https://rpn.gov.ru/press/news/v_korporativnom_tsentre_ozdorovleniya_sibur_yug_v_anape_sotrudniki_rosprirodnadzora_proveli_otkrytyy/",
+        "https://rpn.gov.ru/press/news/premiya_rosprirodnadzora_ekologiya_delo_kazhdogo_obyavila_imena_pobediteley_iv_sezona/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сибур 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:49.622525+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2023",
+      "unavailable": []
+    },
+    "Qf55eaee6dfa2f9e98a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qf55eaee6dfa2f9e98a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:03.685988+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qf68def244dacbe91cb": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/zapadno_uralskoe_upravlenie_rosprirodnadzora_priglasilo_sotrudnikov_kholdinga_sibur_i_ikh_detey_k_uch/",
+        "https://rpn.gov.ru/press/news/v_korporativnom_tsentre_ozdorovleniya_sibur_yug_v_anape_sotrudniki_rosprirodnadzora_proveli_otkrytyy/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qf68def244dacbe91cb",
+      "opened": [
+        "https://rpn.gov.ru/press/news/zapadno_uralskoe_upravlenie_rosprirodnadzora_priglasilo_sotrudnikov_kholdinga_sibur_i_ikh_detey_k_uch/",
+        "https://rpn.gov.ru/press/news/v_korporativnom_tsentre_ozdorovleniya_sibur_yug_v_anape_sotrudniki_rosprirodnadzora_proveli_otkrytyy/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 1.",
+      "query": "сибур 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:49.653259+00:00",
+      "source_ids": [
+        "S54be7b491f1a321e9a"
+      ],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%81%D0%B8%D0%B1%D1%83%D1%80+2024",
+      "unavailable": []
+    },
+    "Qf98bf5b921e028d9f8": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/rbr_fr/doc?id=12752",
+        "https://www.cbr.ru/rbr/rbr_fr/doc?id=7377"
+      ],
+      "direction": "support",
+      "id": "Qf98bf5b921e028d9f8",
+      "opened": [
+        "https://www.cbr.ru/rbr/rbr_fr/doc?id=12752",
+        "https://www.cbr.ru/rbr/rbr_fr/doc?id=7377"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сибур",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:01:22.390183+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B8%D0%B1%D1%83%D1%80",
+      "unavailable": []
+    },
+    "Qfc04c3b5c21d1778cb": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qfc04c3b5c21d1778cb",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сибур отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:00.613856+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B8%D0%B1%D1%83%D1%80+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    }
+  }
+}

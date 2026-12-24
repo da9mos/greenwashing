@@ -15,7 +15,7 @@ import evidence
 if os.getenv('ESG_ENGINE') or (Path(__file__).parent / 'engine/sources.json').is_file():
     from flow_engine import rc
 else:
-    sys.path.insert(0, str(Path(__file__).resolve().parents[3] / '06_Прогон_корпуса'))
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'greenwashing/Основной_проект/06_Прогон_корпуса'))
     import run_company as rc
 
 
@@ -123,6 +123,27 @@ class EvidenceTest(unittest.TestCase):
         self.assertEqual(packet['verdict'],'true')
         self.assertEqual({s['id'] for s in packet['sources']},
                          {sid for q in packet['searches'] for sid in q['source_ids']})
+
+    def test_retry_only_interrupted_queries_keep_original_count(self):
+        for failures, reviewed in [(['Источник недоступен','Истекло время загрузки'],1),
+                                    (['Источник недоступен']*3,0),
+                                    (['Источник недоступен','Источник ответил HTTP 429'],0),
+                                    (['Источник ответил HTTP 403'],0)]:
+            calls=[]
+            def intermittent(url, **opts):
+                if 'выбросы' in parse_qs(urlsplit(url).query).get('text',[''])[0]:
+                    calls.append(url)
+                    if len(calls)<=len(failures):
+                        raise ValueError(failures[len(calls)-1])
+                return fetch(url, **opts)
+            row=claim('retry','В 2024 году выбросы ПАО Сбербанк составили 12 тонн.')
+            with patch.object(evidence.time,'sleep') as pause:
+                result,_=self.run_check({2024:[row]},source=intermittent)
+            self.assertEqual(result['reviewed'],reviewed)
+            self.assertEqual(len(calls),len(failures)+reviewed)
+            self.assertEqual(pause.call_count,len(calls)-1)
+            job,=[q for q in self.read('searches.json')['searches'] if q['tool_ref']==calls[0]]
+            self.assertEqual(job.get('transport_retries',0),len(calls)-1)
 
     def test_dispute_needs_review(self):
         row = claim('b','В 2024 году выбросы ПАО Сбербанк составили 11 тонн.')

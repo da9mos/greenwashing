@@ -50,6 +50,7 @@ for item in json.loads((corpus/'Реестр.json').read_text()):
                citation=item['citation'].rstrip('.') + '. ' + item['cross'] + '.')
     if re.findall(r'\d+', row['quote']) != re.findall(r'\d+', item['quote']):
         raise ValueError(f"Изменились числа в записи {item['id']}")
+    row.update(code=item['code'],review=item['source_review'],research=item['research_status'])
     claims.append(row)
 
 with (benchmark_dir / 'gold_150_v2.csv').open(encoding='utf-8-sig', newline='') as source:
@@ -69,10 +70,27 @@ agreed = sum(r['a'] == r['b'] for r in benchmark)
 assert agreed == summary['benchmark_metrics']['matches_before_adjudication']
 counts = Counter(r['status'] for r in claims)
 assert all(summary['claim_statuses'][key] == value for key, value in counts.items())
-groups = [counts['Внешняя проверка открыта'], counts['Внешняя проверка частичная'], counts['Общая декларация']]
+groups = [counts['Недостаточно данных'], counts['Внешняя проверка частичная'], counts['Общая декларация']]
 groups.append(len(claims) - sum(groups))
 overview = dict(claims=len(claims), reports=summary['reports'], companies=len(companies), groups=groups,
                 tested=len(benchmark), agreed=agreed, kappa=summary['benchmark_metrics']['kappa_archive'],
-                packets=summary['linked_live_packets'], comparisons=summary['interyear_comparisons'],
+                complete=summary['research'].get('complete',0), packets=summary['linked_live_packets'], comparisons=summary['interyear_comparisons'],
                 goals=sum(summary['goals'].values()), events=summary['event_candidates'])
-print(json.dumps(dict(overview=overview, claims=claims, benchmark=benchmark), ensure_ascii=False))
+journals={}
+for code in companies:
+    detail=json.loads((corpus/'Журналы'/(code+'.json')).read_text())
+    claims_for_code={r['id']:r for r in claims if r['code']==code}
+    assert set(detail['claims'])==set(claims_for_code)
+    searches={}
+    passages={}
+    for cid,result in detail['claims'].items():
+        assert result['status']==claims_for_code[cid]['research']
+        order=result['searches']
+        passages[cid]=[order,result['related'],result['checked_at'][:10]]
+        for key in order:
+            q=detail['searches'][key]
+            links=q.get('opened',[])
+            assert all(urlsplit(url).scheme=='https' for url in [q['tool_ref'],*links])
+            searches[key]=[q['tool'],q['query'],q['status'],q['tool_ref'],links,q['outcome_note'],q['searched_at']]
+    journals[code]=dict(queries=searches,claims=passages)
+print(json.dumps(dict(overview=overview, claims=claims, benchmark=benchmark,journals=journals),ensure_ascii=False,separators=(',',':')))

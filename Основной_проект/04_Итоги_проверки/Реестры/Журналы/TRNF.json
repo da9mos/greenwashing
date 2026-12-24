@@ -1,0 +1,2477 @@
+{
+  "claims": {
+    "TRNF-2023-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.592457+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q341aa926cf39cd8e40",
+        "Q0a88572aabea5765b5",
+        "Qa39e25500a71d0fe37",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q85bffb359b44117b6d"
+      ],
+      "statement_sha256": "3a294b783282ab229cc844f6dc33caaf557263ea2b875ed7c889b76f9194739b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=11",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.595871+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 1,8.",
+      "related": [
+        "TRNF-2025-ИО, PDF с. 102, блок 102.19",
+        "TRNF-2025-ИО, PDF с. 102, блок 102.18"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q97d55e68d5f1b68179",
+        "Q0a88572aabea5765b5",
+        "Q48d4e622bf762ebebb",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q9a20fff7bbaa3e7963"
+      ],
+      "statement_sha256": "04adde19c4dbb30fbfac7df511f373b3780cc1c4d138305aa4e695896a730444",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=24",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.597830+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q97d55e68d5f1b68179",
+        "Q0a88572aabea5765b5",
+        "Q48d4e622bf762ebebb",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q9a20fff7bbaa3e7963"
+      ],
+      "statement_sha256": "6730625d46301273e93dbcde6eb8671e42b840844aaf56eed40bdc90d5ed7174",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=75",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.604597+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 09.06, 1523.",
+      "related": [
+        "TRNF-2024-ИО, PDF с. 75, блок 75.1"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q97d55e68d5f1b68179",
+        "Q0a88572aabea5765b5",
+        "Q48d4e622bf762ebebb",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q9a20fff7bbaa3e7963"
+      ],
+      "statement_sha256": "0ac270168389ee4cde60dc2ae839274085d9045f70af674a49d7225a0089b45c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=75",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.608100+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Q7aaad6f71758d89c05",
+        "Qa39e25500a71d0fe37",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q1c5c2a9d66f14c321d"
+      ],
+      "statement_sha256": "c35746c4af94869b83d364e53dc3bbb058018df076be6dea807d5f48ee34266a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=82",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.627149+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 800.",
+      "related": [
+        "TRNF-2025-ИО, PDF с. 69, блок 69.10"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Qd085a084123d946312",
+        "Qa39e25500a71d0fe37",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Qe8bd42f741e856a03b"
+      ],
+      "statement_sha256": "acc04a09ca0ce3d0f6bb754cc5134e2752abd6c54b7c9a46b96ab946285ee0a2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=98",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.631574+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 24,19.",
+      "related": [
+        "TRNF-2025-ИО, PDF с. 69, блок 69.8"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Qd085a084123d946312",
+        "Qa39e25500a71d0fe37",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Qe8bd42f741e856a03b"
+      ],
+      "statement_sha256": "13f7006a1148883121a1c96983b20d83f1aa93a82eecb55b5e64c6586cd687fa",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=99",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.646185+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Qba796c3a899b5044b6",
+        "Q0a88572aabea5765b5",
+        "Q48bb1da8192abe9c48",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q2ae2dc416a89e01f79"
+      ],
+      "statement_sha256": "e3cd21fd2dfabb8b9bc1c5c9f5bb19273e080ce5f7d44b2d7b46df9db0fb6852",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=102",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.654801+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "TRNF-2024-ИО, PDF с. 133, блок 133.1",
+        "TRNF-2024-ИО, PDF с. 134, блок 134.1"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Qe412ad8a998fdb8342",
+        "Q0a88572aabea5765b5",
+        "Q48bb1da8192abe9c48",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Qcaed0b9c7a3256c1d5"
+      ],
+      "statement_sha256": "3e516349c932974481eb4ab5509f0e9255292613ef96902dcc2f20434e4a03fa",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=129",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.662395+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q50a601a4383e55409e",
+        "Q0a88572aabea5765b5",
+        "Q48bb1da8192abe9c48",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q4bf7e66be31ba2c6f0"
+      ],
+      "statement_sha256": "2cf331d36dd6cbebe4ccde7351451d2e6e75ba43d2cd09e7f2d2da15297ae7ab",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=135",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.669773+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q50a601a4383e55409e",
+        "Q0a88572aabea5765b5",
+        "Q48bb1da8192abe9c48",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q4bf7e66be31ba2c6f0"
+      ],
+      "statement_sha256": "dc814142d966bd2e4e1fda8f2756f03e8712cfb5140b61de2d1aa2c5cb374a75",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=135",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.677358+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Q7aaad6f71758d89c05",
+        "Qa39e25500a71d0fe37",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q1c5c2a9d66f14c321d"
+      ],
+      "statement_sha256": "c477dca0d94aed33a7267c2a600a9bf700bfddb1315ad3237893667fcd07384e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=141",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.686033+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [
+        "TRNF-2024-ИО, PDF с. 148, блок 148.1"
+      ],
+      "response": "C000013",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Q7aaad6f71758d89c05",
+        "Qa39e25500a71d0fe37",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q1c5c2a9d66f14c321d"
+      ],
+      "statement_sha256": "9dd418482026d548e0591ac0727a5fae3832ff7df2888500629a33cca832914b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=144",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-014": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.693071+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Q7aaad6f71758d89c05",
+        "Qa39e25500a71d0fe37",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q1c5c2a9d66f14c321d"
+      ],
+      "statement_sha256": "51733324c4c03e6700bb5c3277352e9f5f6ec9233d0a22ba62ed1ffbcf243874",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=147",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-015": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.702322+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000015",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Qde2b4ef24504e7abda",
+        "Q0a88572aabea5765b5",
+        "Q48d4e622bf762ebebb",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q0c5832226841467498"
+      ],
+      "statement_sha256": "014799528e926979e657e903f4e7b1c40a16d6a1f176db042ab35e18c002569e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=155",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-016": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.710211+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [
+        "TRNF-2025-ИО, PDF с. 115, блок 115.22"
+      ],
+      "response": "C000016",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Qec38cf98f2d0530956",
+        "Q0a88572aabea5765b5",
+        "Q48bb1da8192abe9c48",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q3db64c51d63ab22d98"
+      ],
+      "statement_sha256": "e675a1f35fac9373b2ab28257ddb183579825608c542b53f709b267d788191d8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=195",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-017": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.718998+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 9, 7, 12, 14.",
+      "related": [
+        "TRNF-2024-ИО, PDF с. 199, блок 199.1",
+        "TRNF-2024-ИО, PDF с. 198, блок 198.1"
+      ],
+      "response": "C000017",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q1a3458f17ba4eb7745",
+        "Q0a88572aabea5765b5",
+        "Q48bb1da8192abe9c48",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q8f4eda74fbbcd18ed1"
+      ],
+      "statement_sha256": "6297b1e2e2221129de71ef17fd430a297954a054ce05222d0c092d5e8a0677fc",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=197",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-018": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.728057+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 25.",
+      "related": [
+        "TRNF-2025-ИО, PDF с. 109, блок 109.48"
+      ],
+      "response": "C000018",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Qec38cf98f2d0530956",
+        "Q0a88572aabea5765b5",
+        "Q48bb1da8192abe9c48",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q3db64c51d63ab22d98"
+      ],
+      "statement_sha256": "f65d45f00a20ef9ad219a9a1e7c81855e95c652a31be5834b96f92b73eab8091",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=324",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-019": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.738931+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 10, 0,5.",
+      "related": [
+        "TRNF-2025-ИО, PDF с. 38, блок 38.19",
+        "TRNF-2024-ИО, PDF с. 47, блок 47.1"
+      ],
+      "response": "C000019",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Qf778604007b9261cd5",
+        "Q0a88572aabea5765b5",
+        "Q48d4e622bf762ebebb",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q8b04a30312ff5c62e9"
+      ],
+      "statement_sha256": "d1db8a84c14b3a05d6a105317a36cf03a86a8dfdab9f5b239fbf93b2c516ebea",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=47",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-020": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.746477+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 1 000, -15, 1000, 0,065.",
+      "related": [
+        "TRNF-2024-ИО, PDF с. 39, блок 39.1",
+        "TRNF-2025-ИО, PDF с. 39, блок 39.5"
+      ],
+      "response": "C000020",
+      "searches": [
+        "CQ0a88572aabea5765b5",
+        "CQbd6013abfd2d06b095",
+        "CQ19299ecff3349013e9",
+        "CQa39e25500a71d0fe37",
+        "CQ5132749217c024f8d2",
+        "CQ827c805f9ad0970c5d",
+        "CQ6dde80b3d3a480e2c0"
+      ],
+      "statement_sha256": "2d08078cb18d01edbfb0646b87db6750a9496c9007a435d90f0656becbb67c0f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=48",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "Удельная \nаварийность на \nмагистральных \nтрубопроводах \n(аварийных \nслучаев на 1 000 \nкм магистрального \nтрубопровода) \n-15 \nАварийные \nсобытия на \n1000 км \nлинейной \nчасти \n0,065 \n0,063 \n0,063 \n \n4.7. Инвестиционные проекты \nРазвитие корпоративной сети передачи данных для построения единой информационной системы \nПАО «Транснефть» (Программа ЕИС)  \nЦель проекта \nПовышение надежности работы сетей технологической связи магистральных нефтепроводов, \nсоздание высокоскоростной сети связи Группы «Транснефть» для модернизации систем \nтехнологического управления и контроля за работой всех объектов нефтепроводного \nтранспорта, а также внедрение современных информационных систем для решения \nпроизводственных и управленческих задач. \nОснование реализа",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "TRNF-2023-ИО, с. 48",
+        "pdf": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=48"
+      }
+    },
+    "TRNF-2023-ИО-9004150f99eacc": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.765605+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 1,8.",
+      "related": [
+        "TRNF-2025-ИО, PDF с. 102, блок 102.19"
+      ],
+      "response": "C000022",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q97d55e68d5f1b68179",
+        "Q0a88572aabea5765b5",
+        "Q48d4e622bf762ebebb",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q9a20fff7bbaa3e7963"
+      ],
+      "statement_sha256": "a504f1be20f73dddceeace6f8daf8c743444f46e17714568d5c792924a34ea35",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=81",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-ИО-b45243fe490ad9": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.780816+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 607,994, 250,276.",
+      "related": [
+        "TRNF-2025-ИО, PDF с. 97, блок 97.67",
+        "TRNF-2025-ИО, PDF с. 97, блок 97.36"
+      ],
+      "response": "C000023",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q97d55e68d5f1b68179",
+        "Q0a88572aabea5765b5",
+        "Q48d4e622bf762ebebb",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Q9a20fff7bbaa3e7963"
+      ],
+      "statement_sha256": "81c27b2d09f61f8742794276dd2a303e441c75baa8b70d44c96d607acc92b5e2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=159",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2023-ИО-d66b4c1e035df8": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.755713+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000021",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Qe38ca0fd022603fa66",
+        "Q48d4e622bf762ebebb",
+        "Q5132749217c024f8d2",
+        "Q827c805f9ad0970c5d",
+        "Qfd2b38b1d2ce112afd"
+      ],
+      "statement_sha256": "35d6268dafdde663d08ff2c905123ae82b937904b0e9d2fa573e0dfccf5afbe2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2023-io.pdf#page=80",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2024-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.945252+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "TRNF-2023-ИО, PDF с. 24, блок 24.13",
+        "TRNF-2023-ИО, PDF с. 82, блок 82.6"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Qedd459e03a13b1df57",
+        "Qbee8740f1c3a88cc78",
+        "Q08ff35e34d490721e2",
+        "Q17473462d852613067",
+        "Qc46786e64b7aec0128"
+      ],
+      "statement_sha256": "542ff24b2cc8011b399200b1534717996296b0fff6f374464ca5f2918d09ef86",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2024-io.pdf#page=27",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2024-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.947879+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "TRNF-2023-ИО, PDF с. 74, блок 74.11",
+        "TRNF-2023-ИО, PDF с. 74, блок 74.10"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Qedd459e03a13b1df57",
+        "Qbee8740f1c3a88cc78",
+        "Q08ff35e34d490721e2",
+        "Q17473462d852613067",
+        "Qc46786e64b7aec0128"
+      ],
+      "statement_sha256": "aeb40e277ae5bcce59537868d372aac09889b34796791c16ec4ba533ecc0838d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2024-io.pdf#page=75",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2024-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.951507+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Q1f1fe966e9cb7aac7e",
+        "Q12c936b43e2bb27641",
+        "Q08ff35e34d490721e2",
+        "Q17473462d852613067",
+        "Qc97acdae37efc4655b"
+      ],
+      "statement_sha256": "f76d15876c651b275182bd737fa36ce40bdf61557110236be06e49cdddddad0b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2024-io.pdf#page=119",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2024-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.957860+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Q1f1fe966e9cb7aac7e",
+        "Q12c936b43e2bb27641",
+        "Q08ff35e34d490721e2",
+        "Q17473462d852613067",
+        "Qc97acdae37efc4655b"
+      ],
+      "statement_sha256": "ea5150d006f06ae95f3c4b9dbc94c2136e2bc818678147b40f60e4eaa366bfcc",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2024-io.pdf#page=120",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2024-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.962269+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 06.03, 30134.",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Qf94367ead825350336",
+        "Q8eaf4ed9369822222d",
+        "Q08ff35e34d490721e2",
+        "Q17473462d852613067",
+        "Q590ef23eb5ec39f8b2"
+      ],
+      "statement_sha256": "95bf908851f2def6837c6feba0338aa657d92a4f243d1f42064a3e44c83e578c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2024-io.pdf#page=133",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2024-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.969512+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Q0861209ff8ea2edd1e",
+        "Q12c936b43e2bb27641",
+        "Q08ff35e34d490721e2",
+        "Q17473462d852613067",
+        "Q1e982d90dd352783aa"
+      ],
+      "statement_sha256": "14e3853e87fd42dd690afda1fcdb5e5c22a3f7d8cd239769be35862f872a7502",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2024-io.pdf#page=148",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2024-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.983387+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "TRNF-2023-ИО, PDF с. 161, блок 161.3",
+        "TRNF-2025-ИО, PDF с. 98, блок 98.13"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Qedd459e03a13b1df57",
+        "Qbee8740f1c3a88cc78",
+        "Q08ff35e34d490721e2",
+        "Q17473462d852613067",
+        "Qc46786e64b7aec0128"
+      ],
+      "statement_sha256": "c03b8eb193036865223b60e1ebc580040ce79c446e992fc9cf5902cf72cd12ad",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2024-io.pdf#page=163",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2024-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.989081+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [
+        "TRNF-2025-ИО, PDF с. 115, блок 115.22",
+        "TRNF-2023-ИО, PDF с. 195, блок 195.28"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Q5bc44e261de39035f8",
+        "Q8eaf4ed9369822222d",
+        "Q08ff35e34d490721e2",
+        "Q17473462d852613067",
+        "Q17cd8bc8f05311a595"
+      ],
+      "statement_sha256": "1c4e89800625d1d80f091ca5431274b7bed88d082d58c516d6b059eb7ccd3713",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2024-io.pdf#page=197",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2025-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.845068+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 800.",
+      "related": [
+        "TRNF-2023-ИО, PDF с. 15, блок 15.4",
+        "TRNF-2023-ИО, PDF с. 78, блок 78.3"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Qec68285ecd7b003e41",
+        "Qf6bf2d3640e39dcad7",
+        "Qc610000ab5788b41d6",
+        "Qbaaf560807e98a9cb2",
+        "Q70105317578632ef45"
+      ],
+      "statement_sha256": "acc04a09ca0ce3d0f6bb754cc5134e2752abd6c54b7c9a46b96ab946285ee0a2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2025-io.pdf#page=69",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2025-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.852155+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Qbb0dcda07a211251f7",
+        "Qb5007fc4dafafd9f1f",
+        "Qc610000ab5788b41d6",
+        "Qbaaf560807e98a9cb2",
+        "Qa9029b994bd938fe56"
+      ],
+      "statement_sha256": "c09f2defde0b3ea4db9641b6b6e3cd85dd92e76b7400619d8a022de349ed1e75",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2025-io.pdf#page=69",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2025-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.855295+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 198.",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Qd74c85374657acf74b",
+        "Qf6bf2d3640e39dcad7",
+        "Qc610000ab5788b41d6",
+        "Qbaaf560807e98a9cb2",
+        "Qd766ccdc61f44ed58f"
+      ],
+      "statement_sha256": "423ed4fc8c071fd5fa5d3e20a98d53f7c3ca261722b18340f03619d8bb6ba1c7",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2025-io.pdf#page=71",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2025-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.859230+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [
+        "TRNF-2024-ИО, PDF с. 148, блок 148.1"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Q108c643d4dfe40fb95",
+        "Qf6bf2d3640e39dcad7",
+        "Qc610000ab5788b41d6",
+        "Qbaaf560807e98a9cb2",
+        "Qf1a37be2622429a257"
+      ],
+      "statement_sha256": "d1b0704f0ed2408a1c693489da9730a74beb9b185097aa63a3dda4e74d780f9b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2025-io.pdf#page=89",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2025-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.862584+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [
+        "TRNF-2023-ИО, PDF с. 147, блок 147.15"
+      ],
+      "response": "C000005",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Qbf7a02cff2d0779349",
+        "Qf6bf2d3640e39dcad7",
+        "Qc610000ab5788b41d6",
+        "Qbaaf560807e98a9cb2",
+        "Q6f0fb9d235979764b4"
+      ],
+      "statement_sha256": "4d856d389dd531edbeddf22572c0f78d25dc688cfb648ed1e4e1785e4b4473bd",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2025-io.pdf#page=93",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2025-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.867215+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 447, 0,5, 423,4, 638,7.",
+      "related": [
+        "TRNF-2024-ИО, PDF с. 180, блок 180.1",
+        "TRNF-2023-ИО, PDF с. 177, блок 177.4"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Q52397287a42cddbba2",
+        "Qcbd0f334b2908ee4cc",
+        "Qc610000ab5788b41d6",
+        "Qbaaf560807e98a9cb2",
+        "Q673b0cace9936cd040"
+      ],
+      "statement_sha256": "a2fd9aba52467746afa26c47250800419fcbd80a7aa5ac21f5adc89a0bb49eb8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2025-io.pdf#page=105",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2025-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.872102+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «аудит».",
+      "related": [
+        "TRNF-2024-ИО, PDF с. 199, блок 199.1"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Qb1dcc27edbe9c4b492",
+        "Qb5007fc4dafafd9f1f",
+        "Qc610000ab5788b41d6",
+        "Qbaaf560807e98a9cb2",
+        "Q99da56b77289d244ad"
+      ],
+      "statement_sha256": "d7cf04be25b15a043144334f41a0fb5d59c3c481cb89e5e45c537abab1750fdc",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2025-io.pdf#page=116",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2025-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.878187+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 30.12, 307.",
+      "related": [
+        "TRNF-2023-ИО, PDF с. 216, блок 216.9",
+        "TRNF-2023-ИО, PDF с. 214, блок 214.23"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Q155705c23db69158d2",
+        "Qb5007fc4dafafd9f1f",
+        "Qc610000ab5788b41d6",
+        "Qbaaf560807e98a9cb2",
+        "Q5cb5e6e6c7cb49c79b"
+      ],
+      "statement_sha256": "089f6004c35998dc39b7577f9d3e1f084ad3081751dc671b94899f44ce2320a8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2025-io.pdf#page=126",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2025-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.882702+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «коррупция».",
+      "related": [
+        "TRNF-2023-ИО, PDF с. 135, блок 135.22",
+        "TRNF-2023-ИО, PDF с. 134, блок 134.41"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Qe5c33a882b73381485",
+        "Qb5007fc4dafafd9f1f",
+        "Qc610000ab5788b41d6",
+        "Qbaaf560807e98a9cb2",
+        "Qcdc54168b3a7b40e35"
+      ],
+      "statement_sha256": "d70b2a5c19d84cd97bef16633c3539a630e23481be8dee6aa0ba88edbd8b1219",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2025-io.pdf#page=127",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2025-ИО-147423d026fba7": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.901522+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 2,32, 582,101.",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Qcb60a8f2660e2899e8",
+        "Qcbd0f334b2908ee4cc",
+        "Qc610000ab5788b41d6",
+        "Qbaaf560807e98a9cb2",
+        "Qb92d91d98a05b115ac"
+      ],
+      "statement_sha256": "ccd5ba86226d3f1a24c2afef230af196eba29660d796c8c71c70ff1bd9f8f36c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2025-io.pdf#page=97",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "TRNF-2025-ИО-9aaaf3457adc46": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:27.891140+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 31.12, 97,4, 1,3.",
+      "related": [
+        "TRNF-2023-ИО, PDF с. 140, блок 140.10",
+        "TRNF-2024-ИО, PDF с. 143, блок 143.1"
+      ],
+      "response": "C000010",
+      "searches": [
+        "Q19299ecff3349013e9",
+        "Q0a88572aabea5765b5",
+        "Q108c643d4dfe40fb95",
+        "Qf6bf2d3640e39dcad7",
+        "Qc610000ab5788b41d6",
+        "Qbaaf560807e98a9cb2",
+        "Qf1a37be2622429a257"
+      ],
+      "statement_sha256": "a253d55a3910e5e577676ac762f994f8acb95cde49eddd7315602c1bf34d611a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/TRNF-2025-io.pdf#page=86",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    }
+  },
+  "key": "47eb821c2985b213f0796dec9136e3bf2767ea1f55aba97806333378f5a73c92",
+  "searches": {
+    "CQ0a88572aabea5765b5": {
+      "candidates": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1027739149459",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1157700011017"
+      ],
+      "direction": "support",
+      "id": "CQ0a88572aabea5765b5",
+      "opened": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1027739149459",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1157700011017"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "транснефть",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:13:55.600064+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C",
+      "unavailable": []
+    },
+    "CQ19299ecff3349013e9": {
+      "direction": "support",
+      "id": "CQ19299ecff3349013e9",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "транснефть",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:14:01.334093+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C"
+    },
+    "CQ5132749217c024f8d2": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/sotrudniki_yuzhnogo_upravleniya_rosprirodnadzora_prinyali_uchastie_v_podgotovke_proekta_i_otkrytii_p/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "CQ5132749217c024f8d2",
+      "opened": [
+        "https://rpn.gov.ru/press/news/sotrudniki_yuzhnogo_upravleniya_rosprirodnadzora_prinyali_uchastie_v_podgotovke_proekta_i_otkrytii_p/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:05.129230+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023",
+      "unavailable": []
+    },
+    "CQ6dde80b3d3a480e2c0": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQ6dde80b3d3a480e2c0",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:06.385357+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "CQ827c805f9ad0970c5d": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "CQ827c805f9ad0970c5d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:05.523443+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "CQa39e25500a71d0fe37": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "CQa39e25500a71d0fe37",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:04.421452+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "CQbd6013abfd2d06b095": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQbd6013abfd2d06b095",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2023 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:13:55.620171+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q0861209ff8ea2edd1e": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q0861209ff8ea2edd1e",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2024 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:29.625765+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q08ff35e34d490721e2": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/sud_otkazal_vladeltsu_tankera_volgoneft_212_v_peresmotre_dela_o_vzyskanii_49_5_mlrd_rub_za_ushcherb_/",
+        "https://rpn.gov.ru/press/news/krasnodarskiy_sud_postanovil_vzyskat_s_vladeltsev_zatonuvshikh_v_chernom_more_tankerov_ushcherb_ekol/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q08ff35e34d490721e2",
+      "opened": [
+        "https://rpn.gov.ru/press/news/sud_otkazal_vladeltsu_tankera_volgoneft_212_v_peresmotre_dela_o_vzyskanii_49_5_mlrd_rub_za_ushcherb_/",
+        "https://rpn.gov.ru/press/news/krasnodarskiy_sud_postanovil_vzyskat_s_vladeltsev_zatonuvshikh_v_chernom_more_tankerov_ushcherb_ekol/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "транснефть 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:03.556525+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024",
+      "unavailable": []
+    },
+    "Q0a88572aabea5765b5": {
+      "candidates": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1027739149459",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1157700011017"
+      ],
+      "direction": "support",
+      "id": "Q0a88572aabea5765b5",
+      "opened": [
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1027739149459",
+        "https://www.cbr.ru/finorg/foinfo/?ogrn=1157700011017"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "транснефть",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:00:15.492164+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C",
+      "unavailable": []
+    },
+    "Q0c5832226841467498": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q0c5832226841467498",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть энергосбережение нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:09.574386+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q108c643d4dfe40fb95": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q108c643d4dfe40fb95",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2025 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:21.610124+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q12c936b43e2bb27641": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q12c936b43e2bb27641",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:45.631401+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q155705c23db69158d2": {
+      "candidates": [
+        "https://www.cbr.ru/press/pr/?file=04092019_090000if2019-09-03t19_19_08.htm",
+        "https://www.cbr.ru/press/pr/?file=29012020_091454if2020-01-29t09_13_12.htm"
+      ],
+      "direction": "support",
+      "id": "Q155705c23db69158d2",
+      "opened": [
+        "https://www.cbr.ru/press/pr/?file=04092019_090000if2019-09-03t19_19_08.htm",
+        "https://www.cbr.ru/press/pr/?file=29012020_091454if2020-01-29t09_13_12.htm"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "транснефть 2025 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:24.131094+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Q17473462d852613067": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q17473462d852613067",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:08.046618+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Q17cd8bc8f05311a595": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q17cd8bc8f05311a595",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:11.393290+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q19299ecff3349013e9": {
+      "direction": "support",
+      "id": "Q19299ecff3349013e9",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "транснефть",
+      "scope": "identity",
+      "searched_at": "2026-12-24T06:59:23.568489+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C"
+    },
+    "Q1a3458f17ba4eb7745": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1a3458f17ba4eb7745",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2023 аудит",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:12.122905+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%B0%D1%83%D0%B4%D0%B8%D1%82",
+      "unavailable": []
+    },
+    "Q1c5c2a9d66f14c321d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q1c5c2a9d66f14c321d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:09.103943+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q1e982d90dd352783aa": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q1e982d90dd352783aa",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:11.272506+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q1f1fe966e9cb7aac7e": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1f1fe966e9cb7aac7e",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:27.971619+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q2ae2dc416a89e01f79": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q2ae2dc416a89e01f79",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:11.889287+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q341aa926cf39cd8e40": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q341aa926cf39cd8e40",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:00.352682+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q3db64c51d63ab22d98": {
+      "candidates": [
+        "https://www.interfax.ru/business/921370",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q3db64c51d63ab22d98",
+      "opened": [
+        "https://www.interfax.ru/business/921370",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "транснефть совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:09.662888+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q48bb1da8192abe9c48": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-28052024-n-89-kg24-4-k7-uid-72rs0025-01-2022-003212-44/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-11112024-n-304-es24-19041-po-delu-n-a67-38372023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q48bb1da8192abe9c48",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-28052024-n-89-kg24-4-k7-uid-72rs0025-01-2022-003212-44/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-11112024-n-304-es24-19041-po-delu-n-a67-38372023/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "транснефть 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:57.509332+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q48d4e622bf762ebebb": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-29022024-n-309-es24-83-po-delu-n-a07-236662020/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q48d4e622bf762ebebb",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-29022024-n-309-es24-83-po-delu-n-a07-236662020/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:43.147310+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q4bf7e66be31ba2c6f0": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q4bf7e66be31ba2c6f0",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:09.352414+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q50a601a4383e55409e": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q50a601a4383e55409e",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2023 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:07.688846+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q5132749217c024f8d2": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/sotrudniki_yuzhnogo_upravleniya_rosprirodnadzora_prinyali_uchastie_v_podgotovke_proekta_i_otkrytii_p/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q5132749217c024f8d2",
+      "opened": [
+        "https://rpn.gov.ru/press/news/sotrudniki_yuzhnogo_upravleniya_rosprirodnadzora_prinyali_uchastie_v_podgotovke_proekta_i_otkrytii_p/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:03.531979+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023",
+      "unavailable": []
+    },
+    "Q52397287a42cddbba2": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q52397287a42cddbba2",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2025 энергосбережение",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:21.862829+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q590ef23eb5ec39f8b2": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q590ef23eb5ec39f8b2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть защита данных нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:11.613842+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q5bc44e261de39035f8": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=6528",
+        "https://www.cbr.ru/press/pr/?file=04092019_090000if2019-09-03t19_19_08.htm"
+      ],
+      "direction": "support",
+      "id": "Q5bc44e261de39035f8",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=6528",
+        "https://www.cbr.ru/press/pr/?file=04092019_090000if2019-09-03t19_19_08.htm"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "транснефть 2024 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:30.240327+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Q5cb5e6e6c7cb49c79b": {
+      "candidates": [
+        "https://www.interfax.ru/interview/1065601",
+        "https://www.interfax.ru/business/1032773"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q5cb5e6e6c7cb49c79b",
+      "opened": [
+        "https://www.interfax.ru/interview/1065601",
+        "https://www.interfax.ru/business/1032773"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "транснефть совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:10.609676+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q673b0cace9936cd040": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q673b0cace9936cd040",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть энергосбережение нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:10.415492+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q6dde80b3d3a480e2c0": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6dde80b3d3a480e2c0",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:09.894435+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q6f0fb9d235979764b4": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6f0fb9d235979764b4",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:10.366656+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q70105317578632ef45": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q70105317578632ef45",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть благотворительность нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:10.007889+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q7aaad6f71758d89c05": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q7aaad6f71758d89c05",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:15.884024+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q827c805f9ad0970c5d": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q827c805f9ad0970c5d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:06.990801+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Q85bffb359b44117b6d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q85bffb359b44117b6d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:09.109730+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q8b04a30312ff5c62e9": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q8b04a30312ff5c62e9",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:09.789769+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q8eaf4ed9369822222d": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-28052024-n-89-kg24-4-k7-uid-72rs0025-01-2022-003212-44/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-11112024-n-304-es24-19041-po-delu-n-a67-38372023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q8eaf4ed9369822222d",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-grazhdanskim-delam-verkhovnogo-suda-rossiiskoi-federatsii-ot-28052024-n-89-kg24-4-k7-uid-72rs0025-01-2022-003212-44/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-11112024-n-304-es24-19041-po-delu-n-a67-38372023/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "транснефть 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:46.838684+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q8f4eda74fbbcd18ed1": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q8f4eda74fbbcd18ed1",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть аудит нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:09.652959+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%B0%D1%83%D0%B4%D0%B8%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q97d55e68d5f1b68179": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q97d55e68d5f1b68179",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:59.473582+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q99da56b77289d244ad": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q99da56b77289d244ad",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть аудит нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:10.852820+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%B0%D1%83%D0%B4%D0%B8%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q9a20fff7bbaa3e7963": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q9a20fff7bbaa3e7963",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:18.779773+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qa39e25500a71d0fe37": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qa39e25500a71d0fe37",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:42.915585+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qa9029b994bd938fe56": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa9029b994bd938fe56",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:10.149390+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qb1dcc27edbe9c4b492": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qb1dcc27edbe9c4b492",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2025 аудит",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:24.286412+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D0%B0%D1%83%D0%B4%D0%B8%D1%82",
+      "unavailable": []
+    },
+    "Qb5007fc4dafafd9f1f": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qb5007fc4dafafd9f1f",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть 2025 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:42.629199+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qb92d91d98a05b115ac": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qb92d91d98a05b115ac",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:10.820956+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qba796c3a899b5044b6": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qba796c3a899b5044b6",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:04.429535+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qbaaf560807e98a9cb2": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Qbaaf560807e98a9cb2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:08.029620+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    },
+    "Qbb0dcda07a211251f7": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qbb0dcda07a211251f7",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "транснефть 2025 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:20.091813+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qbd6013abfd2d06b095": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qbd6013abfd2d06b095",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2023 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:17.555621+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Qbee8740f1c3a88cc78": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-29022024-n-309-es24-83-po-delu-n-a07-236662020/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qbee8740f1c3a88cc78",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-29022024-n-309-es24-83-po-delu-n-a07-236662020/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:46.386446+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qbf7a02cff2d0779349": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qbf7a02cff2d0779349",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "транснефть 2025 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:24.169442+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Qc46786e64b7aec0128": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc46786e64b7aec0128",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:11.046059+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qc610000ab5788b41d6": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qc610000ab5788b41d6",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:03.526882+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025",
+      "unavailable": []
+    },
+    "Qc97acdae37efc4655b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc97acdae37efc4655b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:11.087721+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qcaed0b9c7a3256c1d5": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qcaed0b9c7a3256c1d5",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть защита данных нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:09.384989+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qcb60a8f2660e2899e8": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qcb60a8f2660e2899e8",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2025 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:25.886960+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Qcbd0f334b2908ee4cc": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qcbd0f334b2908ee4cc",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть 2025 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:46.137079+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qcdc54168b3a7b40e35": {
+      "candidates": [
+        "https://www.interfax.ru/business/1029583",
+        "https://www.interfax.ru/business/1003439"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qcdc54168b3a7b40e35",
+      "opened": [
+        "https://www.interfax.ru/business/1029583",
+        "https://www.interfax.ru/business/1003439"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "транснефть коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:10.989757+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qd085a084123d946312": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qd085a084123d946312",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2023 благотворительность",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:33.817233+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
+      "unavailable": []
+    },
+    "Qd74c85374657acf74b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qd74c85374657acf74b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2025 образование",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:21.612693+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qd766ccdc61f44ed58f": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qd766ccdc61f44ed58f",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть образование нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:10.114340+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qde2b4ef24504e7abda": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qde2b4ef24504e7abda",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2023 энергосбережение",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:08.721551+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qe38ca0fd022603fa66": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qe38ca0fd022603fa66",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2023 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:17.390822+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qe412ad8a998fdb8342": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qe412ad8a998fdb8342",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2023 защита данных",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:06.982501+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
+      "unavailable": []
+    },
+    "Qe5c33a882b73381485": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qe5c33a882b73381485",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2025 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:24.461923+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qe8bd42f741e856a03b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe8bd42f741e856a03b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть благотворительность нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:09.429769+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qec38cf98f2d0530956": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5047",
+        "https://www.cbr.ru/press/pr/?file=04092019_090000if2019-09-03t19_19_08.htm"
+      ],
+      "direction": "support",
+      "id": "Qec38cf98f2d0530956",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5047",
+        "https://www.cbr.ru/press/pr/?file=04092019_090000if2019-09-03t19_19_08.htm"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "транснефть 2023 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:10.669631+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Qec68285ecd7b003e41": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qec68285ecd7b003e41",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2025 благотворительность",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:20.294663+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
+      "unavailable": []
+    },
+    "Qedd459e03a13b1df57": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qedd459e03a13b1df57",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2024 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:28.098840+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qf1a37be2622429a257": {
+      "candidates": [
+        "https://www.interfax.ru/business/1043539",
+        "https://www.interfax.ru/russia/1034661"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qf1a37be2622429a257",
+      "opened": [
+        "https://www.interfax.ru/business/1043539",
+        "https://www.interfax.ru/russia/1034661"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "транснефть сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:10.236916+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qf6bf2d3640e39dcad7": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qf6bf2d3640e39dcad7",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть 2025 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:57.955018+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qf778604007b9261cd5": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qf778604007b9261cd5",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2023 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:12.741768+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2023+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qf94367ead825350336": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qf94367ead825350336",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "транснефть 2024 защита данных",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:28.023208+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+2024+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
+      "unavailable": []
+    },
+    "Qfd2b38b1d2ce112afd": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qfd2b38b1d2ce112afd",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "транснефть экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:09.885241+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%82%D1%80%D0%B0%D0%BD%D1%81%D0%BD%D0%B5%D1%84%D1%82%D1%8C+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    }
+  }
+}

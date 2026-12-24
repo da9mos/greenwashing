@@ -8,6 +8,9 @@ import pymupdf
 
 from flow_engine import rc, local, RunError, write_json
 from flow_pdf import folded
+import flow_cache
+import flow_tables
+import deepseek_api
 
 rules = rc.agent.iteration3
 SENSITIVE = re.compile(r'\b\S+@\S+\.\S+|https?://\S+|\+7[\s\-()0-9]{10,18}\d|\bsk-[a-zA-Z0-9]{12,}')
@@ -207,7 +210,7 @@ def decode(answer,ids):
     return output,rejected
 
 
-def classify(reports, proof, reviews, job, model, progress):
+def classify(reports, proof, reviews, job, model, progress, requested_form=''):
     groups,bundles=packets(reports)
     if len(bundles)>6:
         raise RunError('Объём отчётов превышает лимит одного прогона. Результат не сформирован.')
@@ -216,17 +219,29 @@ def classify(reports, proof, reviews, job, model, progress):
     metadata={}
     requests=[]
     recoveries=max(0,6-len(bundles))
-    progress(f'Отправляем на проверку {len(bundles)} пакетов страниц',0)
+    cached=flow_cache.annotations(reports,bundles,sys_prompt,decode)
+    for i,(subset,item) in cached.items():
+        picked.update(subset)
+        metadata[i]=item
+        requests.append(item)
+        model.calls.append(dict(kind='extraction',model=deepseek_api.MODEL,status='cached',
+                                packet=i+1,cached_at=item['cached_at']))
+    progress(f'Проверяем разметку по PDF. Сохранённых пакетов — {len(cached)} из {len(bundles)}',0)
     with ThreadPoolExecutor(max_workers=min(len(bundles),4)) as pool:
-        jobs={pool.submit(model.request,sys_prompt,text,extraction=True):i for i,(text,ids) in enumerate(bundles)}
+        jobs={pool.submit(model.request,sys_prompt,text,extraction=True):i for i,(text,ids) in enumerate(bundles)
+              if i not in cached}
         # A worker owns one run. Keep MuPDF on this thread while HTTPS requests are in flight.
-        numbers={}
+        tables={}
+        by_page={(r['report_id'],n):lines for r,group,_ in groups for n,lines in group.items()}
         for report in reports:
-            path=job/'pdf'/(report['report_id']+'.pdf')
+            rid=report['report_id']
+            path=job/'pdf'/(rid+'.pdf')
             with pymupdf.open(path) as pdf:
-                for page in pdf:
-                    numbers[str(path),page.number]=rc.pdf_numbers(page)
-            progress(f'Сверены числа в PDF за {report["year"]} год · ожидаем обработку страниц',.12)
+                for n in range(1,len(pdf)+1):
+                    text=proof[rid][n]
+                    if 'gri4039' in text and 'травм' in text:
+                        tables.update(flow_tables.scan(pdf[n-1],report,by_page[rid,n],text,requested_form))
+            progress(f'Проверены таблицы по травматизму в PDF за {report["year"]} год',.12)
         for future in as_completed(jobs):
             i=jobs[future]
             text,ids=bundles[i]
@@ -234,7 +249,7 @@ def classify(reports, proof, reviews, job, model, progress):
             subset,invalid=decode(answer,ids)
             retried=False
             if ids and len(subset)<.85*len(ids) and recoveries and not any(
-                    c.get('status') in ('quota','disabled') for c in model.calls):
+                    c.get('status') in ('quota','disabled','run_limit') for c in model.calls):
                 # Retry only the source-linked candidate table. Do not send all pages twice.
                 recoveries-=1
                 retried=True
@@ -253,8 +268,8 @@ def classify(reports, proof, reviews, job, model, progress):
                              prompt_sha256=rc.digest(sys_prompt+'\n'+text),
                              response_sha256=rc.digest(json.dumps(answer,ensure_ascii=False)))
             requests.append(metadata[i])
-            progress(f'Получено ответов DeepSeek {sum(x["model_ok"] for x in requests)} из {len(jobs)} · сверяем с PDF',
-                     .12+.64*len(requests)/len(jobs))
+            progress(f'Проверено пакетов DeepSeek — {sum(x["model_ok"] for x in requests)} из {len(bundles)}',
+                     .12+.64*len(requests)/len(bundles))
     workspace=job/'batches'
     tasks=[]
     matches={}
@@ -265,6 +280,11 @@ def classify(reports, proof, reviews, job, model, progress):
         for n,lines in group.items():
             decisions=[]
             for key,quote in lines.items():
+                cell=tables.get((rid,key))
+                if cell:
+                    decisions.append(f'{key}|S|Р|'+cell['statement'])
+                    matches[rid,key]=(quote,None,'SR','SR',None)
+                    continue
                 chosen,anchor=picked.get((rid,key),(None,None))
                 rule=independent(quote,int(report['year']))
                 if chosen=='X':
@@ -304,14 +324,17 @@ def classify(reports, proof, reviews, job, model, progress):
         tasks.append((report,group,path,prompt))
         batches_meta[rid,min(group)]=metadata[index]
     progress('Проверяем цитаты и числовые значения по оригиналам',.8)
-    records=rc.assemble(reports,tasks,'deepseek-flash + PDF cross-check')
+    method=('deepseek-flash + ' if picked else '')+'PDF cross-check'
+    records=rc.assemble(reports,tasks,method)
     reader=rc.pdf_numbers
     try:
-        rc.pdf_numbers=lambda page: numbers[str(page.parent.name),page.number]
+        # audit_pdf consumes numbers only on pages referenced by at least one claim.
+        needed={(str(job/'pdf'/(rid+'.pdf')),int(ref.split('.')[0])-1)
+                for rid,record in records.items() for claim in record['claims'] for ref in claim['refs']}
+        rc.pdf_numbers=lambda page: reader(page) if (str(page.parent.name),page.number) in needed else set()
         rc.audit_pdf(reports,records,job/'pdf')
     finally:
         rc.pdf_numbers=reader
-        numbers.clear()
     for report in reports:
         rid=report['report_id']
         record=records[rid]
@@ -328,9 +351,19 @@ def classify(reports, proof, reviews, job, model, progress):
                 c['checks'].append('Проверить порядок текста по вёрстке PDF')
             if rule and chosen and chosen!=rule:
                 c['checks'].append('Классификация требует сверки')
-            if not chosen:
+            if (rid,key) in tables:
+                c['table']=tables[rid,key]
+                # The generic prose parser merges adjacent cells separated by a space
+                # as thousands. Only resolve this one warning on an independently read cell.
+                value=c['table']['columns'][str(report['year'])]
+                warning=f'Проверить числа в исходной вёрстке ({value})'
+                if (warning in c['checks'] and c['pdf_number_check']=='found' and c['review']['literal_pdfium']
+                        and re.search(r'\b\d{1,3} '+re.escape(value)+r'$',quote) and len(value)==3):
+                    c['checks'].remove(warning)
+                    c['review']['resolved_by_cell']=warning
+            elif not chosen:
                 c['checks'].append('Добавлено при повторной проверке по правилам')
-            counts['model' if chosen else 'added']+=1
+            counts['table' if 'table' in c else 'model' if chosen else 'added']+=1
             counts['literal_matches']+=int(c['review']['literal_pdfium'])
         record['manifest']['review_counts']=dict(counts)
     write_json(job/'decisions.json',[

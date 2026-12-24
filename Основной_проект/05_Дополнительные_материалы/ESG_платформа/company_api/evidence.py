@@ -6,6 +6,7 @@ import csv
 import hashlib
 import json
 import re
+import time
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
@@ -119,16 +120,23 @@ class Page(HTMLParser):
             self.parts.append(data)
 
 
-def read_public(url):
+TRANSPORT_ERROR = 'Соединение с источником прервано или истекло время ожидания.'
+
+
+def interrupted(exc):
+    return (isinstance(exc, (TimeoutError, ConnectionError)) or
+            str(exc) in {'Истекло время загрузки', 'Источник недоступен', 'Загрузка не завершена'})
+
+
+def read_public(url, *, retry=True, timeout=None):
     try:
         host = urlsplit(url).hostname
         try:
-            body, mime, final = fetch_public(url, timeout=8 if host=='www.cbr.ru' else 6,
+            body, mime, final = fetch_public(url, timeout=timeout or (8 if host=='www.cbr.ru' else 6),
                                            max_bytes=2_000_000)
         except (ValueError, OSError) as exc:
             # Only transient transport failures. Preserve denials, rate limits and validation errors.
-            if not (isinstance(exc,(TimeoutError,ConnectionError)) or
-                    str(exc) in {'Истекло время загрузки','Источник недоступен','Загрузка не завершена'}):
+            if not retry or not interrupted(exc):
                 raise
             body, mime, final = fetch_public(url, timeout=6, max_bytes=2_000_000)
         if urlsplit(final).hostname != host or host not in NAMES or 'captcha' in final.lower():
@@ -146,6 +154,8 @@ def read_public(url):
             raise ValueError('Источник не предоставил текст')
         return page, now(), None
     except (ValueError, KeyError, TypeError, OSError, AssertionError, RecursionError) as err:
+        if interrupted(err):
+            return None, now(), TRANSPORT_ERROR
         code = re.search(r'HTTP [1-5]\d\d', str(err))
         note = 'Источник ответил ' + code[0] + '.' if code else 'Нет доступа к читаемому документу или источник изменил формат.'
         return None, now(), note
@@ -250,6 +260,30 @@ def query(stage, text, base, field, category=None, **options):
     return entry
 
 
+def search_pages(batch, pool, progress, label):
+    """Space out retries across a search batch. HTTP refusals and invalid documents are final."""
+    pending = batch
+    done = 0
+    for attempt, timeout in enumerate((None, 12, 12)):
+        if not pending:
+            break
+        if attempt:
+            progress(f'{label} · повторяем запросы после обрыва связи ({len(pending)})')
+            time.sleep(2 ** attempt)
+        futures = {pool.submit(read_public, q['tool_ref'], retry=False, timeout=timeout): q for q in pending}
+        pending = []
+        for future in as_completed(futures):
+            job = futures[future]
+            page, when, error = future.result()
+            if error == TRANSPORT_ERROR and attempt < 2:
+                pending.append(job)
+                continue
+            done += 1
+            if done % 3 == 0 or done == len(batch):
+                progress(f'{label} · запросы {done}/{len(batch)}')
+            yield job, page, when, error, attempt
+
+
 def research(rows, company, progress):
     """One bounded search plan per company, year and topic, shared across matching rows."""
     jobs = {}
@@ -282,7 +316,7 @@ def research(rows, company, progress):
     labels = {'registry': 'Сверяю записи реестра и Банка России', 'courts': 'Проверяю судебные акты',
               'regulators': 'Ищу материалы Росприроднадзора и акты по Ростехнадзору',
               'media': 'Проверяю сообщения о происшествиях', 'primary': 'Ищу первичные документы по сообщениям СМИ'}
-    with ThreadPoolExecutor(max_workers=5) as pool:
+    with ThreadPoolExecutor(max_workers=5) as pool, ThreadPoolExecutor(max_workers=3) as registry:
         for step, (stage, message) in enumerate(labels.items(), 1):
             batch = [job for job, _, _ in jobs.values() if job['stage'] == stage]
             if not batch:
@@ -290,12 +324,10 @@ def research(rows, company, progress):
             label=f'{message} · шаг {step} из {len(labels)}'
             progress(label)
             links = set()
-            futures={pool.submit(read_public,job['tool_ref']):job for job in batch}
-            for done,future in enumerate(as_completed(futures),1):
-                job=futures[future]
-                page,when,error=future.result()
-                if done%3==0 or done==len(batch):
-                    progress(f'{label} · запросы {done}/{len(batch)}')
+            workers = registry if stage == 'registry' else pool
+            for job, page, when, error, retries in search_pages(batch, workers, progress, label):
+                if retries:
+                    job['transport_retries'] = retries
                 job['searched_at'] = when
                 if error:
                     job['outcome_note'] = error
@@ -308,7 +340,7 @@ def research(rows, company, progress):
                 job.update(status='completed', candidates=hits)
                 links.update(hits)
             fresh = sorted(links - documents.keys())
-            for link, data in zip(fresh, pool.map(read_public, fresh)):
+            for link, data in zip(fresh, workers.map(read_public, fresh)):
                 documents[link] = data
             for job in batch:
                 if job['status'] != 'completed':
@@ -355,10 +387,11 @@ def valid_quote(row):
 
 def disclosures(rows, all_rows):
     """Find related records in other editions, including nonselected PDF statements."""
+    import flow_tables
     sources, links, searches = {}, {}, {}
     pool = defaultdict(list)
     for row in all_rows:
-        if row['quote']:
+        if row['quote'] and not row.get('table'):
             pool[row['block']].append((row, tokens(row['statement'])))
     for row in rows:
         wanted = tokens(row['statement'])
@@ -377,9 +410,18 @@ def disclosures(rows, all_rows):
             matches.append((score + common_year, other))
         refs = []
         when = now()
-        for _, other in sorted(matches, key=lambda x: -x[0])[:3]:
+        if row.get('table'):
+            matches = [(r['year'],r) for r in flow_tables.counterparts(row,all_rows,valid_quote)]
+        ranked = sorted(matches, key=lambda x: -x[0])
+        for _, other in (ranked if row.get('table') else ranked[:3]):
+            locator = f"{other['report_id']}, PDF с. {other['page']}"
+            period = other['year']
+            if row.get('table'):
+                cell = other['table']
+                period = row['year']
+                locator += f", {cell['standard']}, {cell['boundary']}, столбец {period}"
             src = snapshot(other['url'], other['company'], 'Отчёт той же компании за другой год.',
-                           other['year'], f"{other['report_id']}, PDF с. {other['page']}",
+                           period, locator,
                            other['quote'], other['url'], when, independence='issuer',
                            report_id=other['report_id'], claim_id=other['id'])
             sources[src['id']] = src
@@ -480,10 +522,29 @@ def interpret_pair(item, row, other, longitudinal):
 
 
 def compare(rows, links, model, warnings):
+    import flow_tables
     from longitudinal import amount
     import longitudinal
-    pairs = [(r, sid, other) for r in rows for sid, other in links[r['id']] if eligible(r, other)]
     found = defaultdict(list)
+    pairs = []
+    for row in rows:
+        for sid, other in links[row['id']]:
+            if row.get('table'):
+                match = flow_tables.comparison(row, other, sid)
+                if match:
+                    found[row['id']].append(match)
+                else:
+                    row['table_ambiguous']=True
+            elif eligible(row, other):
+                # Explicitly distinct reporting periods cannot verify one another.
+                # Retain the related sources as context without spending a model call.
+                years = set(YEAR.findall(row['quote']))
+                later = set(YEAR.findall(other['quote']))
+                if (row['type']=='результат' and str(row['year']) in years
+                        and str(other['year']) in later and years.isdisjoint(later)):
+                    found[row['id']].append(dict(relation='context',source=sid,different_periods=True))
+                    continue
+                pairs.append((row, sid, other))
     if not pairs:
         return found
     if not model:
@@ -567,10 +628,25 @@ def registry_matches(row, queries, sources):
 
 
 def comparison_text(matches, refs, sources):
+    if matches and all(m.get('table') and m['relation']=='supports' for m in matches):
+        first = matches[0]
+        locations = ', '.join(sources[m['source']]['locator'].split(', GRI')[0] for m in matches)
+        return (f"{first['boundary']}. {first['metric']} за {first['period']} год — "
+                f"{first['first']} {first['unit']} Значение совпадает со столбцом за тот же год "
+                f"в сравнительных данных компании ({locations}).")
     if matches:
         parts = []
         for m in matches:
             source = sources[m['source']]
+            if m.get('different_periods'):
+                parts.append(f"Периоды различаются. Для сравнения см. {source['locator']}.")
+                continue
+            if m.get('table'):
+                result = 'Значения совпадают' if m['relation']=='supports' else 'Есть расхождение'
+                parts.append(f"{result}. {m['boundary']}, {m['metric'].lower()} за {m['period']} год. "
+                             f"В первом отчёте — {m['first']} {m['unit']} "
+                             f"В сравнительной таблице — {m['second']} {m['unit']} ({source['locator']}).")
+                continue
             if m['relation'] == 'context':
                 parts.append(f"{m['metric']}, {m['boundary']}. В отчёте за {m['period'][0]} год указано "
                              f"{m['first']} {m['unit']}, за {m['period'][1]} год — {m['second']} {m['unit']} "
@@ -619,7 +695,7 @@ def assess(fc, plan, claim, row, queries, sources, matches, cross_year, revision
     evidence = []
     matches = [m for m in matches if m['relation'] != 'context'] + registry_matches(row, queries, sources)
     candidates = {m['source']: m for m in matches}
-    unresolved = bool(missing or not verified or not matches or declaration)
+    unresolved = bool(missing or not verified or not matches or declaration or row.get('table_ambiguous'))
     conflicted = any(m['relation'] == 'contradicts' for m in matches)
     if matches:
         first = matches[0]
@@ -656,6 +732,10 @@ def assess(fc, plan, claim, row, queries, sources, matches, cross_year, revision
         reason = 'Нужна сверка исходной формулировки и чисел на странице PDF.'
     elif declaration:
         reason = 'Заявлен принцип без самостоятельного измеримого результата.'
+    elif row.get('table_ambiguous'):
+        reason = 'Значения за соседние годы в таблицах расходятся. Нужно сверить методику и границы отчётности.'
+    elif row.get('table') and not matches:
+        reason = 'Нет сопоставимой таблицы в более позднем отчёте с данными за этот год.'
     elif not matches:
         reason = ('Нет сопоставимого результата за срок обязательства.' if goal else
                   'Для показателя «' + row['topic'] + '» не найдено сопоставимого первичного свидетельства.')
@@ -665,6 +745,26 @@ def assess(fc, plan, claim, row, queries, sources, matches, cross_year, revision
         reason = 'Обнаружены сопоставимые данные. Для вывода нужна дополнительная сверка.'
     else:
         reason = next(e['reason'] for e in evidence if e['relation'] == 'supports')
+    method='Сверка цитаты и чисел PDF'
+    if 'verified_md' in row:
+        method='Поиск фрагмента в постраничном тексте и PDF'
+        if row['source_refs']:
+            absent=row.get('absent_numbers',[])
+            reason='Сверены блоки '+', '.join(row['source_refs'])+'. '
+            if absent:
+                reason+='В этих блоках не найдены числа '+', '.join(absent)+'. Нужна сверка вёрстки и единиц.'
+            else:
+                reason+='Для независимого вывода нужны данные с тем же охватом по теме «'+row['topic']+'».'
+        elif not verified:
+            reason='Не удалось однозначно привязать полную цитату к одной странице. Требуется сверка с вёрсткой.'
+        elif not matches and not declaration:
+            figures=[v for v in NUMBER.findall(row['statement']) if not YEAR.fullmatch(v)]
+            reason=('Не найден сопоставимый первичный документ за срок исполнения обязательства.'
+                    if goal else 'Не найдено независимое подтверждение с тем же охватом за ' + str(row['year']) + ' год.')
+            if figures:
+                reason+=' К сверке по первоисточнику — ' + ', '.join(dict.fromkeys(figures[:4])) + '.'
+            else:
+                reason+=' Требуется первичная запись по теме «' + row['topic'] + '».'
     if missing:
         reason += ' Часть обязательных источников недоступна.'
     # Even if the numbers differ, a human must examine the originals first.
@@ -674,7 +774,7 @@ def assess(fc, plan, claim, row, queries, sources, matches, cross_year, revision
                 quote=claim['quote'], reviewer='Автоматическая сверка ESG', checked_at=now(), revision=revision,
                 target=target, searches=queries, sources=[sources[sid] for sid in used], evidence=evidence,
                 research_status=state, risk_checks=checks, verdict=verdict, reason=reason,
-                source_review=dict(status='verified' if verified else 'unverified', method='Сверка цитаты и чисел PDF',
+                source_review=dict(status='verified' if verified else 'unverified', method=method,
                                    locator=f"{row['report_id']}, PDF с. {row['page']}"),
                 aspects=[dict(id='A1', proposition=row['statement'], reason=reason, status=status,
                               evidence_ids=[e['id'] for e in evidence])],
@@ -847,6 +947,7 @@ def verify(reports, records, folder: Path, progress, model):
         original[cid].update(cross_year=row['cross_year'], verdict=verdict, reason=reason, sources=display,
                              support_url=support_url)
         presentation.append(dict(atom_id=cid, report_id=row['report_id'], year=row['year'], page=row['page'],
+                                 support_url=support_url, table=row.get('table'),
                                  statement=row['statement'], exact_quote=row['quote'], source_url=row['url'],
                                  type=row['type'], block=row['block'], cross_year=row['cross_year'],
                                  verdict=verdict, short_reason=reason, sources=display,
@@ -875,6 +976,10 @@ def verify(reports, records, folder: Path, progress, model):
     if rows:
         warnings.append('События без проверенной даты, последствий и периметра исключены из индекса.')
     summary = dict(claims=len(rows), confirmed=coverage['supported'], conflicts=coverage['contradicted'],
+                   confirmed_tables=sum(bool(p['table']) and p['native_verdict']=='true' for p in presentation),
+                   unfinished=sum(p['verdict']=='Проверка не завершена' for p in presentation),
+                   pending=sum(p['verdict']=='Требуется ручная сверка' for p in presentation),
+                   insufficient=sum(p['verdict']=='Недостаточно данных' for p in presentation),
                    open=coverage['open_claims'], declarations=coverage['declarative'], score=card['index_score'],
                    factors=[{'name': name, 'value': card['components'][key]['value']} for key, name in FACTORS.items()],
                    reviewed=sum(p['research_status'] == 'complete' for p in presentation),

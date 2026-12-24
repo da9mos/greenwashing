@@ -1,0 +1,1735 @@
+{
+  "claims": {
+    "SVEZ-2023-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.507779+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qcc02910629985215fb",
+        "Qfe888cdea67d853e9c",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Q16c26120f2595b1bee"
+      ],
+      "statement_sha256": "74b280ad67309c47e8319aa904b4fcd1900733fa1455d149f43b865ecd18faf3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=4",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.509454+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «энергосбережение».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Qaa88ab672a9b59be1a",
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q907d8f1f1b399f8abb",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Q4b0f170a9d60e55ae6"
+      ],
+      "statement_sha256": "c6ba9e74d94fad5f74e24e97710d3b17cf577b84131a03a094d23745786cecc0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=17",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.511848+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "SVEZ-2024-ОУР, PDF с. 11, блок 11.32",
+        "SVEZ-2024-ОУР, PDF с. 8, блок 8.71"
+      ],
+      "response": "C000003",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q3aa578212d51554f52",
+        "Q951ff4826928d710c2",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Q9bae98c6f907c1d52e"
+      ],
+      "statement_sha256": "ed60feb9fac3f8e0bedb4ac2e7cc42b77b1576ce3b03ba4ad234279f0b07990a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=19",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.513107+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "SVEZ-2024-ОУР, PDF с. 14, блок 14.18"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q3aa578212d51554f52",
+        "Q951ff4826928d710c2",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Q9bae98c6f907c1d52e"
+      ],
+      "statement_sha256": "a5ca47def6d0c9dd2792c65b211293831f4d2cb4c0031651f5e9b75480fb5f11",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=22",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.514384+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q070ac9f495073746aa",
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qfe888cdea67d853e9c",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Qfd6c789b770a57380a"
+      ],
+      "statement_sha256": "230c6a8953cc502bddf60c36cf860971bee36b8073edd98e061300f615bdc416",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=25",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.516772+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 14001.",
+      "related": [
+        "SVEZ-2024-ОУР, PDF с. 28, блок 28.36",
+        "SVEZ-2024-ОУР, PDF с. 12, блок 12.25"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q0629817d33ba0aff08",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q907d8f1f1b399f8abb",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Qb36b1bf9dbe4d4e275"
+      ],
+      "statement_sha256": "8bd9e1654ec15801e155caecd8289df047e83a81ea509059c72439cc078fd4c8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=39",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.518278+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «отходы».",
+      "related": [
+        "SVEZ-2024-ОУР, PDF с. 29, блок 29.94"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q8c8f2e6a3afa17c3d8",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q907d8f1f1b399f8abb",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Q044140e0ee3a08f4b6"
+      ],
+      "statement_sha256": "433f6c17d51b3fb7e47f45df10ea059318b466977bfd59eeaca71812d21d2022",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=40",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.519825+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 1,6, 400.",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q0629817d33ba0aff08",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q907d8f1f1b399f8abb",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Qb36b1bf9dbe4d4e275"
+      ],
+      "statement_sha256": "fbe13303fa3f81f8098de2b1a24c007e199ae78de9ce9205e997bb4565edd8e1",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=42",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.521475+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qcc02910629985215fb",
+        "Qfe888cdea67d853e9c",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Q16c26120f2595b1bee"
+      ],
+      "statement_sha256": "6f99a9b94d87b56e28646431cd667dd9ae035ee13caeedeb1f895b4bb0347364",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=59",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.523535+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qa6e06364990a686941",
+        "Qfe888cdea67d853e9c",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Q8488cfe33fdeaed9ed"
+      ],
+      "statement_sha256": "0d36aaebc2fc599b1134a506e0ee105514d4d3ce7e216882d088b9824cb22efe",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=62",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.525958+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qcc02910629985215fb",
+        "Qfe888cdea67d853e9c",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Q16c26120f2595b1bee"
+      ],
+      "statement_sha256": "ce7e5f5d2d3e4d09301a16322b7f29d1093a012457af2a34fc07fdc92cdc1c70",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=63",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.528647+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Q070ac9f495073746aa",
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qfe888cdea67d853e9c",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Qfd6c789b770a57380a"
+      ],
+      "statement_sha256": "4ffe748a202793956c3a27f5ec37ef17353f74bd70453898122bd3144431c7c3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=69",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.530673+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 3 149.",
+      "related": [
+        "SVEZ-2024-ОУР, PDF с. 35, блок 35.69"
+      ],
+      "response": "C000013",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q92244693ef89a62b8b",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qfe888cdea67d853e9c",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Qdd02e97892d857d04b"
+      ],
+      "statement_sha256": "f5e994c93fb7e3869328f0d294730cd1e432f0783bc1f6c465da913da7259395",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=77",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-014": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.534049+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Q070ac9f495073746aa",
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qfe888cdea67d853e9c",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Qfd6c789b770a57380a"
+      ],
+      "statement_sha256": "fae1001a572d116fb1eecba2c5ffb775b6e1432375ec418288667243b627cd22",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=77",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-015": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.536816+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000015",
+      "searches": [
+        "Q070ac9f495073746aa",
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qfe888cdea67d853e9c",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Qfd6c789b770a57380a"
+      ],
+      "statement_sha256": "e4d66822b10841a2959e5442b9b837ddbe15e07046da7388675eb63c3436551f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=78",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-016": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.539206+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «выбросы».",
+      "related": [
+        "SVEZ-2024-ОУР, PDF с. 23, блок 23.11"
+      ],
+      "response": "C000016",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qde1a90af08cebfaeca",
+        "Q907d8f1f1b399f8abb",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Qc8926cd4ea9574aa12"
+      ],
+      "statement_sha256": "31f3cacf4f9451f71557b9657774645b0cff7581cde5d2e1485408e28afa1d7a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=112",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-ОУР-3afcd1e7224974": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.552983+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 9.",
+      "related": [],
+      "response": "C000020",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q0629817d33ba0aff08",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q907d8f1f1b399f8abb",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Qb36b1bf9dbe4d4e275"
+      ],
+      "statement_sha256": "c2e842dffc8c33ddb03aa0ad44554eae9d62ae5141e9a60cc97f244d3992405f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=89",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-ОУР-5fa112566a24a2": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.541714+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000017",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q1de27775cf8acc52b6",
+        "Q951ff4826928d710c2",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Qf363391e05f0c66ea3"
+      ],
+      "statement_sha256": "0d28c30c49de20edb552161f1107cc43dd9d2c6c043a138f9fa0f7d7b7483639",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=33",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-ОУР-84ae23137afe52": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.549139+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 20.",
+      "related": [],
+      "response": "C000019",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q2532baba2f09979819",
+        "Q907d8f1f1b399f8abb",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Q49619600cdcadf4738"
+      ],
+      "statement_sha256": "b981ed753ae387a64b0244a9cf6d248e32e53a69e95156486f7ebaf7e30d27fc",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=48",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2023-ОУР-8e99e04de5ecbe": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.545923+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 7, 2910.",
+      "related": [],
+      "response": "C000018",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q2532baba2f09979819",
+        "Q907d8f1f1b399f8abb",
+        "Qa8abec3ef4c05d4d30",
+        "Q9b14d5052ed7292051",
+        "Q49619600cdcadf4738"
+      ],
+      "statement_sha256": "5cef57e769821d46cfb9cfc80be00b91906d3d2bb4fc1403b500c528bf1d292e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2023-our.pdf#page=48",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.566486+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qa12cfd38039a61fc10",
+        "Qc3ee9b219f1002cc58",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Q2c98701ed63ca0bde2"
+      ],
+      "statement_sha256": "9444ac97da2ec95abe6071c6f529a937c7077f17ebe3d70bc76ce5470350b398",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=12",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.568312+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «аудит».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qc2b5193dc6fbd9344c",
+        "Qc3ee9b219f1002cc58",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Qd2436f8aad158feab4"
+      ],
+      "statement_sha256": "98a47b929ea42d5a535c3072c5f4b254951933a51683dd28c1799c25999f5ec1",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=14",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.569803+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qc84406b99a3a387334",
+        "Qb10068e536082a8544",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Q877f6626a1d5fa2159"
+      ],
+      "statement_sha256": "e0b96a9ce5dfc03a3e79d196520c1cb4d86fd3c2d6c1c377b17533f848475a51",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=16",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.571433+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q170c2c0628ed8d51d4",
+        "Qf435ec9ed8b0528021",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Q3b93fb5e6c142ee0d8"
+      ],
+      "statement_sha256": "5b438a68411fe0bb2cd1f249383bc79fd30b6775311e247d9cc9fdb8aac06a12",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=19",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.573221+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 2, 1, 3.",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q2daac039614a085cfb",
+        "Qf435ec9ed8b0528021",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Q800e36a561757a5312"
+      ],
+      "statement_sha256": "f3b9e550533c983abf13da7f6ba94f85dcc2934ae75619fc19d538fdade88673",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=19",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.575131+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 1.",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q170c2c0628ed8d51d4",
+        "Qf435ec9ed8b0528021",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Q3b93fb5e6c142ee0d8"
+      ],
+      "statement_sha256": "ff25dca68a2982e1aa2925470d52618614350ce2f1721a44040ac9596378e742",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=28",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.579279+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 3,7.",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qabd77846f152313042",
+        "Qf435ec9ed8b0528021",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Q63f58402710d1877fb"
+      ],
+      "statement_sha256": "17c7a509771938a0a0bb2a060011b5ba88d791dd5a0d3517f9e3d4bc7f990722",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=28",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.581589+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [
+        "SVEZ-2023-ОУР, PDF с. 76, блок 76.63"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qc84406b99a3a387334",
+        "Qb10068e536082a8544",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Q877f6626a1d5fa2159"
+      ],
+      "statement_sha256": "e8c3edbdab397916f2443e028e58af4ee7ed6d9972431f794a9532a7b9e9a5bf",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=34",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.583682+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qc84406b99a3a387334",
+        "Qb10068e536082a8544",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Q877f6626a1d5fa2159"
+      ],
+      "statement_sha256": "93ebccfd352d4751938b8a4d54d8f1ca857426b982259c50d3891e3043fd8c91",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=35",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.585522+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qc84406b99a3a387334",
+        "Qb10068e536082a8544",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Q877f6626a1d5fa2159"
+      ],
+      "statement_sha256": "e0d1ddc4479b9cc4b9e0293713350deff69962ea8b7049ca47bb21a6c6c95cb6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=43",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-ОУР-1e5c097130a9b6": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.611590+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 1, −5.",
+      "related": [],
+      "response": "C000018",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qfa576b54d551652b53",
+        "Qb10068e536082a8544",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Qbbb87a841abcace30d"
+      ],
+      "statement_sha256": "2fb8f4c1bbeab25c7fe05de59aa62236674c306c3b89f55a45fdc02c8290d5b2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=39",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-ОУР-53adaaf4dc7db9": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.590499+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 28, 1, 38.",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q2daac039614a085cfb",
+        "Qf435ec9ed8b0528021",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Q800e36a561757a5312"
+      ],
+      "statement_sha256": "c882b5e2819dfd2721a0860c6dd758b8807596645854341afb4a71bf4a0c3e48",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=23",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-ОУР-6549e2bd6f88e3": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.602403+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 72, 2.",
+      "related": [],
+      "response": "C000015",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q2daac039614a085cfb",
+        "Qf435ec9ed8b0528021",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Q800e36a561757a5312"
+      ],
+      "statement_sha256": "ba0fff9042fdeba5b342e03c8907b25919a06c3b89e73452081aaa828a7cc986",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=29",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-ОУР-9373fa07105f99": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.597917+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 21, 3, 15.",
+      "related": [],
+      "response": "C000013",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q1ca221e58c37b9bc04",
+        "Qf435ec9ed8b0528021",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Qaf808579e10ff64a2d"
+      ],
+      "statement_sha256": "11024b36fdce586bbe3dae926ed2751e07bcfa8d054abf7fc6d33d2cfcfbe6b5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=29",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-ОУР-ad62e57a1196a5": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.600196+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 16 310, 12.",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q2daac039614a085cfb",
+        "Qf435ec9ed8b0528021",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Q800e36a561757a5312"
+      ],
+      "statement_sha256": "372a94d30e55834d531155700fecbb39cd967d56ac3844f06089501ba5e21aad",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=29",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-ОУР-bfcaae5f3d62f8": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.607412+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 45, 25.",
+      "related": [],
+      "response": "C000017",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Qfa576b54d551652b53",
+        "Qb10068e536082a8544",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Qbbb87a841abcace30d"
+      ],
+      "statement_sha256": "16fc9d4c4d8e091698e14bdc412165acce756510c36dd53bdb54da3922979ebc",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=38",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-ОУР-d4f7f44c7d6bf0": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.604959+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 78, 69, 37.",
+      "related": [],
+      "response": "C000016",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q2daac039614a085cfb",
+        "Qf435ec9ed8b0528021",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Q800e36a561757a5312"
+      ],
+      "statement_sha256": "dff75cad71df2ae354de4c194fb1226c9286615dac5fd11b18dc6e47b8965c00",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=29",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SVEZ-2024-ОУР-e2884ed938586f": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:25.595088+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 97.",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Q436b9cf642038dce55",
+        "Q9a2ca7bc7dbf61ea56",
+        "Q170c2c0628ed8d51d4",
+        "Qf435ec9ed8b0528021",
+        "Qe642c45d33e8e96bb8",
+        "Qd7a8c2edf497cccd7c",
+        "Q3b93fb5e6c142ee0d8"
+      ],
+      "statement_sha256": "da7516f8f23b9974a58b07fc6d0ad84de0a2e37da0bb85415ca9f7c5a89c28dd",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SVEZ-2024-our.pdf#page=28",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    }
+  },
+  "key": "bf6dbff27a8b8ceaeecc3a49406b44f32b260a241a2fb281104e1dd4a3d259e1",
+  "searches": {
+    "Q044140e0ee3a08f4b6": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q044140e0ee3a08f4b6",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:33.953425+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q0629817d33ba0aff08": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q0629817d33ba0aff08",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2023 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:02.487120+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2023+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q070ac9f495073746aa": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q070ac9f495073746aa",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:00.732481+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q16c26120f2595b1bee": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q16c26120f2595b1bee",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:33.711879+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q170c2c0628ed8d51d4": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q170c2c0628ed8d51d4",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2024 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:10.625496+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2024+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q1ca221e58c37b9bc04": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1ca221e58c37b9bc04",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2024 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:12.212703+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2024+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q1de27775cf8acc52b6": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1de27775cf8acc52b6",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2023 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:14.594260+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2023+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q2532baba2f09979819": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q2532baba2f09979819",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2023 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:09.070456+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2023+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q2c98701ed63ca0bde2": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q2c98701ed63ca0bde2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:34.407962+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q2daac039614a085cfb": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q2daac039614a085cfb",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2024 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:12.217983+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2024+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q3aa578212d51554f52": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q3aa578212d51554f52",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:07.615312+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q3b93fb5e6c142ee0d8": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q3b93fb5e6c142ee0d8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:35.647720+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q436b9cf642038dce55": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/insidedko/doc?id=26919",
+        "https://www.cbr.ru/rbr/insidedko/doc?id=47837"
+      ],
+      "direction": "support",
+      "id": "Q436b9cf642038dce55",
+      "opened": [
+        "https://www.cbr.ru/rbr/insidedko/doc?id=26919",
+        "https://www.cbr.ru/rbr/insidedko/doc?id=47837"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "свеза",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:08:02.431354+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0",
+      "unavailable": []
+    },
+    "Q49619600cdcadf4738": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q49619600cdcadf4738",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:34.255745+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q4b0f170a9d60e55ae6": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q4b0f170a9d60e55ae6",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза энергосбережение нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:33.767457+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q63f58402710d1877fb": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q63f58402710d1877fb",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:34.930868+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q800e36a561757a5312": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q800e36a561757a5312",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:34.705910+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q8488cfe33fdeaed9ed": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q8488cfe33fdeaed9ed",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:33.994082+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q877f6626a1d5fa2159": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q877f6626a1d5fa2159",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:34.486633+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q8c8f2e6a3afa17c3d8": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q8c8f2e6a3afa17c3d8",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2023 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:04.580353+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2023+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q907d8f1f1b399f8abb": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q907d8f1f1b399f8abb",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:32.403445+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q92244693ef89a62b8b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q92244693ef89a62b8b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2023 образование",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:06.885462+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2023+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q951ff4826928d710c2": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q951ff4826928d710c2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:30.217936+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q9a2ca7bc7dbf61ea56": {
+      "direction": "support",
+      "id": "Q9a2ca7bc7dbf61ea56",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "свеза",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:08:07.101665+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0"
+    },
+    "Q9b14d5052ed7292051": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q9b14d5052ed7292051",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:33.474533+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Q9bae98c6f907c1d52e": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q9bae98c6f907c1d52e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:33.744089+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qa12cfd38039a61fc10": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qa12cfd38039a61fc10",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "свеза 2024 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:10.788118+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2024+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qa6e06364990a686941": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qa6e06364990a686941",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2023 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:07.570939+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2023+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Qa8abec3ef4c05d4d30": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qa8abec3ef4c05d4d30",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:33.429874+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2023",
+      "unavailable": []
+    },
+    "Qaa88ab672a9b59be1a": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qaa88ab672a9b59be1a",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2023 энергосбережение",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:07:58.621783+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2023+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qabd77846f152313042": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qabd77846f152313042",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2024 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:12.224798+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2024+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qaf808579e10ff64a2d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qaf808579e10ff64a2d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:35.105470+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qb10068e536082a8544": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qb10068e536082a8544",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:30.908482+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qb36b1bf9dbe4d4e275": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qb36b1bf9dbe4d4e275",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:35.354348+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qbbb87a841abcace30d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qbbb87a841abcace30d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:35.167666+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qc2b5193dc6fbd9344c": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qc2b5193dc6fbd9344c",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2024 аудит",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:10.403498+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2024+%D0%B0%D1%83%D0%B4%D0%B8%D1%82",
+      "unavailable": []
+    },
+    "Qc3ee9b219f1002cc58": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-22042026-n-307-es26-1747-po-delu-n-a13-108992024/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qc3ee9b219f1002cc58",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-22042026-n-307-es26-1747-po-delu-n-a13-108992024/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:31.821418+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qc84406b99a3a387334": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qc84406b99a3a387334",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2024 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:10.389966+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2024+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Qc8926cd4ea9574aa12": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc8926cd4ea9574aa12",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:34.175637+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qcc02910629985215fb": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qcc02910629985215fb",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:08.880662+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Qd2436f8aad158feab4": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qd2436f8aad158feab4",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза аудит нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:34.858557+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D0%B0%D1%83%D0%B4%D0%B8%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qd7a8c2edf497cccd7c": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Qd7a8c2edf497cccd7c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:33.470276+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Qdd02e97892d857d04b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qdd02e97892d857d04b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза образование нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:34.023493+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qde1a90af08cebfaeca": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qde1a90af08cebfaeca",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:08.779830+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Qe642c45d33e8e96bb8": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qe642c45d33e8e96bb8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:33.449082+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2024",
+      "unavailable": []
+    },
+    "Qf363391e05f0c66ea3": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qf363391e05f0c66ea3",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:34.269351+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qf435ec9ed8b0528021": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qf435ec9ed8b0528021",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:31.416430+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qfa576b54d551652b53": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qfa576b54d551652b53",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "свеза 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:08:16.601656+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Qfd6c789b770a57380a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qfd6c789b770a57380a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:35.422973+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qfe888cdea67d853e9c": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qfe888cdea67d853e9c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "свеза 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:08:30.796796+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B2%D0%B5%D0%B7%D0%B0+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    }
+  }
+}

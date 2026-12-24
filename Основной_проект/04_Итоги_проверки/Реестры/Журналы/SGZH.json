@@ -1,0 +1,2537 @@
+{
+  "claims": {
+    "SGZH-2023-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.380661+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Q61e452a6bb5b3ec0ac",
+        "Qc751d4915f9e14bf3c",
+        "Q48a16a4e5ed5c1b564",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Q4badfddd1c23ba7862"
+      ],
+      "statement_sha256": "e106bd0a3d8d413cbf952bf064a2e4af9aa3c6f540b45541acbb57b0f55f6042",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=36",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.384154+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 27.",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Q61e452a6bb5b3ec0ac",
+        "Qc751d4915f9e14bf3c",
+        "Q48a16a4e5ed5c1b564",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Q4badfddd1c23ba7862"
+      ],
+      "statement_sha256": "5a65b6860335ecc851b073bdfd1bda6ce3661aa07befa3bf5495cd8dc58641c5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=86",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.386991+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Q94d89b81229baf7c67",
+        "Qc751d4915f9e14bf3c",
+        "Q95c5f19d483371842b",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Qb9ee0aa60aa22d12f2"
+      ],
+      "statement_sha256": "0998411d03d24cbe65e406021ec53994121b6e7b7cdbfa8281c7ba7fd2ff1cd2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=86",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.389684+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 5, 47.",
+      "related": [
+        "SGZH-2024-ИО, PDF с. 86, блок 86.134"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Q05f290166039b377c1",
+        "Qc751d4915f9e14bf3c",
+        "Q480b49b0094f160898",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Q4a60b194a1c80b12a9"
+      ],
+      "statement_sha256": "16a7143bf8eca5e82a243b7c6843f6bded5cca16490e3ce09265e7b36717d074",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=87",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.392189+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Q05f290166039b377c1",
+        "Qc751d4915f9e14bf3c",
+        "Q480b49b0094f160898",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Q4a60b194a1c80b12a9"
+      ],
+      "statement_sha256": "74789aa792efacd6d71dd26e2cc4f02b7cf1b2e1b37c6ff1689f320fb32a2834",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=91",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.394752+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Qf6a50d272fbff32107",
+        "Q480b49b0094f160898",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Qf558a51e89f3e8b2b6"
+      ],
+      "statement_sha256": "75e54cf55658612935bd21d2a1994060727308782cf24d8f529478c0c8f26cbc",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=94",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.397137+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 100.",
+      "related": [
+        "SGZH-2025-ИО, PDF с. 102, блок 102.82"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Qf6a50d272fbff32107",
+        "Q480b49b0094f160898",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Qf558a51e89f3e8b2b6"
+      ],
+      "statement_sha256": "72acf2a715f64bb30f345e1e5bfb831c73049e21e9977c664aa598fe797141d0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=97",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.401052+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Qb8abe9e776c413bd91",
+        "Q480b49b0094f160898",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Q09289ef21fe0c11ac7"
+      ],
+      "statement_sha256": "8a21b12a67a4ec5aa5938eed99c768fd7eba062500f54c5d9d1457554f013375",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=101",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.405542+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q524685bd973a900508",
+        "Q48a16a4e5ed5c1b564",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Qedd7edcb6ba420acea"
+      ],
+      "statement_sha256": "09a1be40681c0fdf7f1598b5d6298a9eb2543c522d02700590fa646fac8c8ce5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=102",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.409480+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q333d02b09265f7b509",
+        "Q48a16a4e5ed5c1b564",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Q0391a99a3c411d3728"
+      ],
+      "statement_sha256": "da1c8c4a750026f00320ddce518b6c292560a52787623a2b901d3d329163a56d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=110",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.414710+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Q61e452a6bb5b3ec0ac",
+        "Qc751d4915f9e14bf3c",
+        "Q48a16a4e5ed5c1b564",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Q4badfddd1c23ba7862"
+      ],
+      "statement_sha256": "7afa01a0aaf30fe86d278fedeef3f5b98f2cc02dcd6bfc4f36c3dd28a4436b04",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=144",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.424329+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 3.",
+      "related": [
+        "SGZH-2024-ИО, PDF с. 153, блок 153.5",
+        "SGZH-2024-ИО, PDF с. 154, блок 154.5"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q64f2738351ab6d47b6",
+        "Q48a16a4e5ed5c1b564",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Q0a8424b4cce802b1c4"
+      ],
+      "statement_sha256": "13a1941e1967af889fbf85ed1624a9d3ed9e9d7d1e62a5ec43b76e5f8eee5869",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=149",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.433114+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [
+        "SGZH-2024-ИО, PDF с. 125, блок 125.99",
+        "SGZH-2024-ИО, PDF с. 124, блок 124.24"
+      ],
+      "response": "C000013",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q524685bd973a900508",
+        "Q48a16a4e5ed5c1b564",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Qedd7edcb6ba420acea"
+      ],
+      "statement_sha256": "20d596660f8136bf5e22e25e91489b0a666722e934c3464d00c2a860e63631c4",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=149",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-014": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.438183+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Q61e452a6bb5b3ec0ac",
+        "Qc751d4915f9e14bf3c",
+        "Q48a16a4e5ed5c1b564",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Q4badfddd1c23ba7862"
+      ],
+      "statement_sha256": "adec9cf35a9257be8d505a6a468c6968eb976bcf5295a11e75f5820f17afeeef",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=149",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-015": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.443981+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [
+        "SGZH-2025-ИО, PDF с. 112, блок 112.5",
+        "SGZH-2025-ИО, PDF с. 114, блок 114.4"
+      ],
+      "response": "C000015",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q524685bd973a900508",
+        "Q48a16a4e5ed5c1b564",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Qedd7edcb6ba420acea"
+      ],
+      "statement_sha256": "eddba6de7785064f43134be74965d1c6db510a8258caf6e79af1b511920eb66b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=150",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-016": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.447762+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «защита данных».",
+      "related": [],
+      "response": "C000016",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q60613ea760121bc273",
+        "Q48a16a4e5ed5c1b564",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Q8fd6b76f86376f925b"
+      ],
+      "statement_sha256": "50444c01eca4abdd7f652c0f50ff5fac8db8fef168efeb4ad3966a941ae1c7ce",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=154",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-017": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.455343+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «аудит».",
+      "related": [],
+      "response": "C000017",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q64f2738351ab6d47b6",
+        "Q48a16a4e5ed5c1b564",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Q0a8424b4cce802b1c4"
+      ],
+      "statement_sha256": "00a0a1006e6cd44a640a3796fc05c94d2e5d0506e9e80444db2a160a0d0c4c98",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=155",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2023-018": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.462865+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 100, 65.",
+      "related": [],
+      "response": "C000018",
+      "searches": [
+        "CQc751d4915f9e14bf3c",
+        "CQ60613ea760121bc273",
+        "CQddfd5ab90ded84cf59",
+        "CQ48a16a4e5ed5c1b564",
+        "CQ5c6485770e6d8dc97a",
+        "CQeb53ab949c5e57b847",
+        "CQ8fd6b76f86376f925b"
+      ],
+      "statement_sha256": "d0abb0387bb70c7e4b371217fc35c4153d25237bfe6447dffab7cf293f4962c6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=83",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "внедрение АСД «СегежаЛес» на 100% арендных \nучастков\nĥ\nпроведение лесоустроительных работ в соответствии \nс федеральным десятилетним планом\nĥ\nвнедрение государственной информационной \nсистемы «ЛесЕГАИС»\nКлючевые показатели 2023 г.\nĥ\nГруппа подтвердила методами дистанционного зондирования земли почти 65 тыс. га, пройденных лесовосстановительными раб",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "SGZH-2023-ИО, с. 83",
+        "pdf": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=83"
+      }
+    },
+    "SGZH-2023-019": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.470535+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 100.",
+      "related": [],
+      "response": "C000019",
+      "searches": [
+        "CQ61e452a6bb5b3ec0ac",
+        "CQc751d4915f9e14bf3c",
+        "CQddfd5ab90ded84cf59",
+        "CQ48a16a4e5ed5c1b564",
+        "CQ5c6485770e6d8dc97a",
+        "CQeb53ab949c5e57b847",
+        "CQ4badfddd1c23ba7862"
+      ],
+      "statement_sha256": "e9237dddbc9d4bd3f00d4258dc9ad399f542df80a58846d784c7c977d8281d2e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=84",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "согласование 100% инвестиционных проектов с учетом ESG-факторов \nĥ\nструктурирование проектов с привлечением зеленого финансирования в программе CAPEX\nĥ\nдо 100% cамообеспечение посадочным \nматериалом в регионах с дефицитом сеянцев с закрытой корневой системой \nĥ\nвнедрение интенсивной модели лесного \nхозяйства на основе оценки эффективности \nв регион",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "SGZH-2023-ИО, с. 84",
+        "pdf": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=84"
+      }
+    },
+    "SGZH-2023-ИО-66fa688b74bde5": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.476990+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [
+        "SGZH-2024-ИО, PDF с. 101, блок 101.57",
+        "SGZH-2024-ИО, PDF с. 92, блок 92.53"
+      ],
+      "response": "C000020",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Qb8abe9e776c413bd91",
+        "Q480b49b0094f160898",
+        "Q5c6485770e6d8dc97a",
+        "Qeb53ab949c5e57b847",
+        "Q09289ef21fe0c11ac7"
+      ],
+      "statement_sha256": "891cbd5dc11128081dde6d6bd334b991f4758774ffec4c4baaad9cf40c8eae23",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2023-io.pdf#page=100",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.500045+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q7abec5950042cce84c",
+        "Q84498de4fe77ac01b6",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Qd84921514d004cbee9"
+      ],
+      "statement_sha256": "fc074c0f9d4a82e02010e2937c54e7c069aa748734891bd74f89a58112fd586b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=13",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.502456+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 256, 10, 4.",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q1b24d47fc78ca053db",
+        "Q84498de4fe77ac01b6",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Q865811c4fa42e56745"
+      ],
+      "statement_sha256": "4c5dbea10ae2ec22f4340118ded12083263a09e228f9497e3861cd69ece12f1b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=82",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.504774+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "SGZH-2025-ИО, PDF с. 102, блок 102.82"
+      ],
+      "response": "C000003",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q7e9735d5ab6276a466",
+        "Q08d6e8cf212644f92a",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Q8b1b97084df1dae12c"
+      ],
+      "statement_sha256": "f8095d099192db9db34cbc08a87c50253b98b54ccd1a3f96dac6394972ad409d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=84",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.507441+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q7e9735d5ab6276a466",
+        "Q08d6e8cf212644f92a",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Q8b1b97084df1dae12c"
+      ],
+      "statement_sha256": "d90a40a335ddb9b4ae78e5ae1fba7a23f6ff2a68d5a836adaf4769914e5952df",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=85",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.509910+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q407231a84795dab426",
+        "Q7aa9d14035721e914a",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Q3245e3c32ca6a0ee8f"
+      ],
+      "statement_sha256": "17784de4d75de7fc23643006a3a1f8c6ed63676bd54355b719d92b22a6c8cda6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=92",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.512882+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "SGZH-2023-ИО, PDF с. 101, блок 101.43",
+        "SGZH-2023-ИО, PDF с. 83, блок 83.92"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q56dac952c0a7286964",
+        "Q7aa9d14035721e914a",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Q3140f2b182c42a2546"
+      ],
+      "statement_sha256": "9662dad7a2273e70bedfbeb5a430bc8b73ef045534a2281330a227b42bc145d9",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=95",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.516601+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [
+        "SGZH-2023-ИО, PDF с. 110, блок 110.93"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q1aaa9649f077e8350b",
+        "Q08d6e8cf212644f92a",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Q853e46478ab5bd0a3a"
+      ],
+      "statement_sha256": "da1c8c4a750026f00320ddce518b6c292560a52787623a2b901d3d329163a56d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=109",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.521060+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q1aaa9649f077e8350b",
+        "Q08d6e8cf212644f92a",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Q853e46478ab5bd0a3a"
+      ],
+      "statement_sha256": "181c79fac35f85bcca372d7ac788428db331120a1f2307aa2cff56d427470639",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=109",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.524890+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Qd31d3c0e69a0fbcc1e",
+        "Q08d6e8cf212644f92a",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Q04b0c103ee673f6923"
+      ],
+      "statement_sha256": "4769648a9cc9a23397fbd2638d083c3b9c4a7d8dca6ea78284a78e0c488df833",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=117",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.529159+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 27, 29, 1, 24.",
+      "related": [
+        "SGZH-2025-ИО, PDF с. 108, блок 108.81",
+        "SGZH-2025-ИО, PDF с. 105, блок 105.48"
+      ],
+      "response": "C000010",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Qd31d3c0e69a0fbcc1e",
+        "Q08d6e8cf212644f92a",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Q04b0c103ee673f6923"
+      ],
+      "statement_sha256": "81f5ccdec40b46ce10cad6a9039a39f6317507cbd44a11d1f90e262230b26f00",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=119",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.533802+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Qd31d3c0e69a0fbcc1e",
+        "Q08d6e8cf212644f92a",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Q04b0c103ee673f6923"
+      ],
+      "statement_sha256": "16c96a253080737347a044bef96ad898262ebcc641113b367cbdae8a68fb50c8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=150",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.538169+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «аудит».",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Qd2c6f20286e871f533",
+        "Q08d6e8cf212644f92a",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Qe69362d23d293ae1c1"
+      ],
+      "statement_sha256": "f9333485dadf990e897cec4ba7aeb170ef94470a669c48d769dcd99911b141fc",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=153",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.542867+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [
+        "SGZH-2023-ИО, PDF с. 149, блок 149.50",
+        "SGZH-2023-ИО, PDF с. 149, блок 149.53"
+      ],
+      "response": "C000013",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Qd31d3c0e69a0fbcc1e",
+        "Q08d6e8cf212644f92a",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Q04b0c103ee673f6923"
+      ],
+      "statement_sha256": "12714df0dd1953432f2b6b47be987f0f40611e5f7b22e403f5058e5937c2c979",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=154",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-ИО-604e2a76f66a78": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.554849+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000015",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q56dac952c0a7286964",
+        "Q7aa9d14035721e914a",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Q3140f2b182c42a2546"
+      ],
+      "statement_sha256": "a1287a013e9d337b8c3b35a602b1069aa42a1bf03472102b790e65a4a684f80c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=96",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-ИО-b9e5af5bc614ec": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.560535+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [
+        "SGZH-2023-ИО, PDF с. 113, блок 113.77"
+      ],
+      "response": "C000016",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Qc0401cf28941019f62",
+        "Q7aa9d14035721e914a",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Q8ef0d8ac5092ad8563"
+      ],
+      "statement_sha256": "6b73dcbf98755bb03e8d6bbb1506b45d3b3ffd671b768b5e88761e6cbb56093b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=97",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-ИО-d41912bd5cca2f": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.547994+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 10, 4.",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q1b24d47fc78ca053db",
+        "Q84498de4fe77ac01b6",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Q865811c4fa42e56745"
+      ],
+      "statement_sha256": "0f086fe75c532ebd1175b5d9e586ddae59bad44b27854829b0dc34d38d5b0431",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=82",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2024-ИО-eed3382e99f9a1": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.568149+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 60, 63.",
+      "related": [],
+      "response": "C000017",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q91f57d60dc451c3375",
+        "Q84498de4fe77ac01b6",
+        "Q7e0b5e1b75da0f8cd2",
+        "Q3ce9f6ef0237a78d08",
+        "Qc1f0bb15c19c86862a"
+      ],
+      "statement_sha256": "121a6154023e3f342bc9965dece64100ac4f9c46a37839365ae8903a68f8379c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=106",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2025-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.589178+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q58b26f1bac28ad9d24",
+        "Qab4bbbcb0f816511bb",
+        "Qbdd0681b7258f23b17",
+        "Qfa63ba2855f4424f3c",
+        "Q06f11cfb2b1b62218d"
+      ],
+      "statement_sha256": "ff5ee5c7f6f2972c1c84b1ce8eba53e3febf966ab844cb26e931ab39a6ecb9c6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2025-io.pdf#page=83",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2025-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.591846+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 0,5.",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q3c7352dfd90d8903ff",
+        "Qb12d4e612d0a05922b",
+        "Qbdd0681b7258f23b17",
+        "Qfa63ba2855f4424f3c",
+        "Q3fc8f8fa870105ad64"
+      ],
+      "statement_sha256": "c9244ed1aa952eb7edb81724159fdf3dea22bf40f3512759d2b0ace627cdd513",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2025-io.pdf#page=90",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2025-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.593901+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Qe5c6a7e9190779fcda",
+        "Qb12d4e612d0a05922b",
+        "Qbdd0681b7258f23b17",
+        "Qfa63ba2855f4424f3c",
+        "Q6cdaf7e999657c41dc"
+      ],
+      "statement_sha256": "0f27fb25ffc9a7a37d2be9f9c98b10fece071cfc50439e9bb8a392bf3451bd02",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2025-io.pdf#page=90",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2025-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.596934+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q3c7352dfd90d8903ff",
+        "Qb12d4e612d0a05922b",
+        "Qbdd0681b7258f23b17",
+        "Qfa63ba2855f4424f3c",
+        "Q3fc8f8fa870105ad64"
+      ],
+      "statement_sha256": "5397c7d90ec79962fd54f1ab44995e42e2d0ab851e3d7ce1fc1fa2d74605e0ea",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2025-io.pdf#page=92",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2025-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.601149+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q9fe8dfefc4a490f532",
+        "Qcca3374eb47eb89029",
+        "Qbdd0681b7258f23b17",
+        "Qfa63ba2855f4424f3c",
+        "Qff57118304624108f5"
+      ],
+      "statement_sha256": "36b8a795c583709d500c668507dd0029ea0e45e7c6e8fa0cc94b35b95ed31c40",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2025-io.pdf#page=121",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2025-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.605055+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "SGZH-2023-ИО, PDF с. 127, блок 127.60",
+        "SGZH-2023-ИО, PDF с. 127, блок 127.59"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q9fe8dfefc4a490f532",
+        "Qcca3374eb47eb89029",
+        "Qbdd0681b7258f23b17",
+        "Qfa63ba2855f4424f3c",
+        "Qff57118304624108f5"
+      ],
+      "statement_sha256": "81ad646f81752a0811a02129cc4ac49f6fec9ae2b5163fbe547c1740f2ec80e6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2025-io.pdf#page=121",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2025-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.609727+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "SGZH-2023-ИО, PDF с. 138, блок 138.16",
+        "SGZH-2024-ИО, PDF с. 142, блок 142.8"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q228594d4a5aa246953",
+        "Qcca3374eb47eb89029",
+        "Qbdd0681b7258f23b17",
+        "Qfa63ba2855f4424f3c",
+        "Q9b9bdf7200731df8f1"
+      ],
+      "statement_sha256": "7078e6cce5b2e42458369038132e5ebe0059c56f31befefc61e4ee5b6a470c40",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2025-io.pdf#page=124",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2025-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.614142+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «коррупция».",
+      "related": [
+        "SGZH-2023-ИО, PDF с. 110, блок 110.93"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q889c787f0bd7d1c459",
+        "Qcca3374eb47eb89029",
+        "Qbdd0681b7258f23b17",
+        "Qfa63ba2855f4424f3c",
+        "Q13f2ee12dae504a7aa"
+      ],
+      "statement_sha256": "da1c8c4a750026f00320ddce518b6c292560a52787623a2b901d3d329163a56d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2025-io.pdf#page=126",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2025-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.619171+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Qc900b6fa68d68cfbad",
+        "Qcca3374eb47eb89029",
+        "Qbdd0681b7258f23b17",
+        "Qfa63ba2855f4424f3c",
+        "Qa91b54d49a31ab9297"
+      ],
+      "statement_sha256": "2be0be0b905a49a69017113bb8818d88ac026b5f586d45a45c9372693c633536",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2025-io.pdf#page=129",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2025-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.623183+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [
+        "SGZH-2023-ИО, PDF с. 149, блок 149.20",
+        "SGZH-2023-ИО, PDF с. 152, блок 152.41"
+      ],
+      "response": "C000010",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Qc900b6fa68d68cfbad",
+        "Qcca3374eb47eb89029",
+        "Qbdd0681b7258f23b17",
+        "Qfa63ba2855f4424f3c",
+        "Qa91b54d49a31ab9297"
+      ],
+      "statement_sha256": "20d596660f8136bf5e22e25e91489b0a666722e934c3464d00c2a860e63631c4",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2025-io.pdf#page=155",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "SGZH-2025-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:23.627452+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Qddfd5ab90ded84cf59",
+        "Qc751d4915f9e14bf3c",
+        "Q9fe8dfefc4a490f532",
+        "Qcca3374eb47eb89029",
+        "Qbdd0681b7258f23b17",
+        "Qfa63ba2855f4424f3c",
+        "Qff57118304624108f5"
+      ],
+      "statement_sha256": "17bd49d5e6b141347304cea8f0360261b7409e0aaf360f332f59e379ee7a40e8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/SGZH-2025-io.pdf#page=159",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    }
+  },
+  "key": "e281d65ecce4ef93bf33efe17ba0c09602503e980471d0cf637229d0c19360d0",
+  "searches": {
+    "CQ48a16a4e5ed5c1b564": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-16062023-n-307-es23-9410-po-delu-n-a26-2842022/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-16062023-n-307-es23-9497-po-delu-n-a26-97162021/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "CQ48a16a4e5ed5c1b564",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-16062023-n-307-es23-9410-po-delu-n-a26-2842022/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-16062023-n-307-es23-9497-po-delu-n-a26-97162021/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сегежа 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:02.068817+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "CQ4badfddd1c23ba7862": {
+      "candidates": [
+        "https://www.interfax.ru/business/903955",
+        "https://www.interfax.ru/business/903053"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQ4badfddd1c23ba7862",
+      "opened": [
+        "https://www.interfax.ru/business/903955",
+        "https://www.interfax.ru/business/903053"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сегежа корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:03.750129+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "CQ5c6485770e6d8dc97a": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "CQ5c6485770e6d8dc97a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:03.246398+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "CQ60613ea760121bc273": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQ60613ea760121bc273",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2023 защита данных",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:13:53.054374+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
+      "unavailable": []
+    },
+    "CQ61e452a6bb5b3ec0ac": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQ61e452a6bb5b3ec0ac",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:13:52.071212+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "CQ8fd6b76f86376f925b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQ8fd6b76f86376f925b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа защита данных нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:03.752752+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "CQc751d4915f9e14bf3c": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=33560",
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=32756"
+      ],
+      "direction": "support",
+      "id": "CQc751d4915f9e14bf3c",
+      "opened": [
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=33560",
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=32756"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сегежа",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:13:53.052162+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0",
+      "unavailable": []
+    },
+    "CQddfd5ab90ded84cf59": {
+      "direction": "support",
+      "id": "CQddfd5ab90ded84cf59",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "сегежа",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:14:00.352814+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0"
+    },
+    "CQeb53ab949c5e57b847": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "CQeb53ab949c5e57b847",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:03.466763+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023",
+      "unavailable": []
+    },
+    "Q0391a99a3c411d3728": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q0391a99a3c411d3728",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:30.211011+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q04b0c103ee673f6923": {
+      "candidates": [
+        "https://www.interfax.ru/business/957609",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q04b0c103ee673f6923",
+      "opened": [
+        "https://www.interfax.ru/business/957609",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сегежа совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:31.060544+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q05f290166039b377c1": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q05f290166039b377c1",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:36.056380+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q06f11cfb2b1b62218d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q06f11cfb2b1b62218d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:31.367978+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q08d6e8cf212644f92a": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q08d6e8cf212644f92a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:24.688725+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q09289ef21fe0c11ac7": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q09289ef21fe0c11ac7",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:32.184986+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q0a8424b4cce802b1c4": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q0a8424b4cce802b1c4",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа аудит нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:30.206584+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%B0%D1%83%D0%B4%D0%B8%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q13f2ee12dae504a7aa": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q13f2ee12dae504a7aa",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:31.916980+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q1aaa9649f077e8350b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1aaa9649f077e8350b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2024 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:44.058829+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2024+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q1b24d47fc78ca053db": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1b24d47fc78ca053db",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2024 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:39.976173+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2024+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q228594d4a5aa246953": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q228594d4a5aa246953",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2025 защита данных",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:55.424510+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2025+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
+      "unavailable": []
+    },
+    "Q3140f2b182c42a2546": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q3140f2b182c42a2546",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:30.793430+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q3245e3c32ca6a0ee8f": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q3245e3c32ca6a0ee8f",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:30.791187+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q333d02b09265f7b509": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q333d02b09265f7b509",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2023 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:37.640597+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q3c7352dfd90d8903ff": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q3c7352dfd90d8903ff",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2025 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:48.406381+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2025+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q3ce9f6ef0237a78d08": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/ooo_aktivpro_obyazano_pogasit_dolg_po_plate_za_nvos/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q3ce9f6ef0237a78d08",
+      "opened": [
+        "https://rpn.gov.ru/press/news/ooo_aktivpro_obyazano_pogasit_dolg_po_plate_za_nvos/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:28.663898+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2024",
+      "unavailable": []
+    },
+    "Q3fc8f8fa870105ad64": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q3fc8f8fa870105ad64",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:31.560369+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q407231a84795dab426": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q407231a84795dab426",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2024 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:44.050641+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2024+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q480b49b0094f160898": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q480b49b0094f160898",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:27.524619+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q48a16a4e5ed5c1b564": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-16062023-n-307-es23-9410-po-delu-n-a26-2842022/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-16062023-n-307-es23-9497-po-delu-n-a26-97162021/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q48a16a4e5ed5c1b564",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-16062023-n-307-es23-9410-po-delu-n-a26-2842022/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-16062023-n-307-es23-9497-po-delu-n-a26-97162021/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сегежа 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:24.727181+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q4a60b194a1c80b12a9": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q4a60b194a1c80b12a9",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:29.931779+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q4badfddd1c23ba7862": {
+      "candidates": [
+        "https://www.interfax.ru/business/903955",
+        "https://www.interfax.ru/business/903053"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q4badfddd1c23ba7862",
+      "opened": [
+        "https://www.interfax.ru/business/903955",
+        "https://www.interfax.ru/business/903053"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сегежа корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:29.942051+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q524685bd973a900508": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5047",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q524685bd973a900508",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5047",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сегежа 2023 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:37.147604+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Q56dac952c0a7286964": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q56dac952c0a7286964",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:45.781107+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q58b26f1bac28ad9d24": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q58b26f1bac28ad9d24",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2025 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:49.401189+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2025+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q5c6485770e6d8dc97a": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q5c6485770e6d8dc97a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:28.570497+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Q60613ea760121bc273": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q60613ea760121bc273",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2023 защита данных",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:42.016078+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
+      "unavailable": []
+    },
+    "Q61e452a6bb5b3ec0ac": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q61e452a6bb5b3ec0ac",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:34.848536+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q64f2738351ab6d47b6": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q64f2738351ab6d47b6",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2023 аудит",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:41.977811+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023+%D0%B0%D1%83%D0%B4%D0%B8%D1%82",
+      "unavailable": []
+    },
+    "Q6cdaf7e999657c41dc": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6cdaf7e999657c41dc",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:31.631456+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q7aa9d14035721e914a": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q7aa9d14035721e914a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:25.898433+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q7abec5950042cce84c": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q7abec5950042cce84c",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2024 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:39.669191+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2024+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q7e0b5e1b75da0f8cd2": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q7e0b5e1b75da0f8cd2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:28.519048+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Q7e9735d5ab6276a466": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q7e9735d5ab6276a466",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сегежа 2024 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:42.602941+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2024+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q84498de4fe77ac01b6": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q84498de4fe77ac01b6",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:26.862869+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q853e46478ab5bd0a3a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q853e46478ab5bd0a3a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:31.040087+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q865811c4fa42e56745": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q865811c4fa42e56745",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:30.461962+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q889c787f0bd7d1c459": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q889c787f0bd7d1c459",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2025 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:50.896326+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2025+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q8b1b97084df1dae12c": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q8b1b97084df1dae12c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:30.795260+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q8ef0d8ac5092ad8563": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q8ef0d8ac5092ad8563",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:31.328015+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q8fd6b76f86376f925b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q8fd6b76f86376f925b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа защита данных нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:30.521645+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q91f57d60dc451c3375": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q91f57d60dc451c3375",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2024 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:47.824494+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2024+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q94d89b81229baf7c67": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q94d89b81229baf7c67",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2023 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:34.367026+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q95c5f19d483371842b": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q95c5f19d483371842b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:25.025234+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q9b9bdf7200731df8f1": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q9b9bdf7200731df8f1",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа защита данных нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:31.877606+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q9fe8dfefc4a490f532": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q9fe8dfefc4a490f532",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сегежа 2025 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:50.994640+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2025+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qa91b54d49a31ab9297": {
+      "candidates": [
+        "https://www.interfax.ru/business/1032773",
+        "https://www.interfax.ru/business/1028806"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa91b54d49a31ab9297",
+      "opened": [
+        "https://www.interfax.ru/business/1032773",
+        "https://www.interfax.ru/business/1028806"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сегежа совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:31.979975+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qab4bbbcb0f816511bb": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qab4bbbcb0f816511bb",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа 2025 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:25.650384+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qb12d4e612d0a05922b": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qb12d4e612d0a05922b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа 2025 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:25.908749+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qb8abe9e776c413bd91": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qb8abe9e776c413bd91",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:37.739707+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Qb9ee0aa60aa22d12f2": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qb9ee0aa60aa22d12f2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:32.512865+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qbdd0681b7258f23b17": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qbdd0681b7258f23b17",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:28.817485+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2025",
+      "unavailable": []
+    },
+    "Qc0401cf28941019f62": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qc0401cf28941019f62",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сегежа 2024 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:46.934338+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2024+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Qc1f0bb15c19c86862a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc1f0bb15c19c86862a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:31.326199+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qc751d4915f9e14bf3c": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=33560",
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=32756"
+      ],
+      "direction": "support",
+      "id": "Qc751d4915f9e14bf3c",
+      "opened": [
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=33560",
+        "https://www.cbr.ru/rbr/issue_msg/doc?id=32756"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сегежа",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:01:36.070572+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0",
+      "unavailable": []
+    },
+    "Qc900b6fa68d68cfbad": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qc900b6fa68d68cfbad",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2025 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:51.902612+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2025+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Qcca3374eb47eb89029": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qcca3374eb47eb89029",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа 2025 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:26.262818+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qd2c6f20286e871f533": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qd2c6f20286e871f533",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2024 аудит",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:48.108475+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2024+%D0%B0%D1%83%D0%B4%D0%B8%D1%82",
+      "unavailable": []
+    },
+    "Qd31d3c0e69a0fbcc1e": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=6528",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qd31d3c0e69a0fbcc1e",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=6528",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сегежа 2024 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:46.048969+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2024+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Qd84921514d004cbee9": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qd84921514d004cbee9",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:30.460023+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qddfd5ab90ded84cf59": {
+      "direction": "support",
+      "id": "Qddfd5ab90ded84cf59",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "сегежа",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:01:31.760220+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0"
+    },
+    "Qe5c6a7e9190779fcda": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qe5c6a7e9190779fcda",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2025 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:49.315871+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2025+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Qe69362d23d293ae1c1": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe69362d23d293ae1c1",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа аудит нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:31.036908+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%B0%D1%83%D0%B4%D0%B8%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qeb53ab949c5e57b847": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qeb53ab949c5e57b847",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:28.860426+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023",
+      "unavailable": []
+    },
+    "Qedd7edcb6ba420acea": {
+      "candidates": [
+        "https://www.interfax.ru/business/903955",
+        "https://www.interfax.ru/business/903053"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qedd7edcb6ba420acea",
+      "opened": [
+        "https://www.interfax.ru/business/903955",
+        "https://www.interfax.ru/business/903053"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "сегежа совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:30.208528+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qf558a51e89f3e8b2b6": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qf558a51e89f3e8b2b6",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:29.940139+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qf6a50d272fbff32107": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qf6a50d272fbff32107",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "сегежа 2023 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:01:56.263616+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+2023+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Qfa63ba2855f4424f3c": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Qfa63ba2855f4424f3c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:28.974065+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    },
+    "Qff57118304624108f5": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qff57118304624108f5",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "сегежа корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:02:31.696647+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%81%D0%B5%D0%B3%D0%B5%D0%B6%D0%B0+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    }
+  }
+}

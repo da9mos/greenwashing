@@ -381,7 +381,7 @@ function start(choice,pop=false,chat=false){
  }
  s.file=loadReport()
  if(pop&&chat){s.chat=true;finish(s);return}
- const t0=Date.now(),duration=8000
+ const t0=Date.now(),duration=3850
  let last=-1
  function tick(){
   const elapsed=Math.min(duration,Math.max(0,Date.now()-t0))

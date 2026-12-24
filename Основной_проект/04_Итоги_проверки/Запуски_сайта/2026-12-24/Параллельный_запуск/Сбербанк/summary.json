@@ -1,0 +1,46 @@
+{
+  "claims": 93,
+  "confirmed": 4,
+  "conflicts": 0,
+  "confirmed_tables": 4,
+  "unfinished": 0,
+  "pending": 0,
+  "insufficient": 86,
+  "open": 86,
+  "declarations": 3,
+  "score": 0.01075268817204301,
+  "factors": [
+    {
+      "name": "Противоречия",
+      "value": 0.0
+    },
+    {
+      "name": "Декларации",
+      "value": 0.03225806451612903
+    },
+    {
+      "name": "Невыполненные цели",
+      "value": null
+    },
+    {
+      "name": "Внешние события",
+      "value": null
+    },
+    {
+      "name": "Заверение отчётов",
+      "value": 0.0
+    }
+  ],
+  "reviewed": 93,
+  "searches": 79,
+  "documents": 31,
+  "model_packets": 4,
+  "model_ok": 4,
+  "model_cached": 4,
+  "model_complete": true,
+  "warnings": [
+    "Поисковых запросов без доступа к выдаче — 1 из 79.",
+    "События без проверенной даты, последствий и периметра исключены из индекса.",
+    "Страниц со слабым текстовым слоем или распознаванием — 14."
+  ]
+}

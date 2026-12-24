@@ -1,0 +1,2346 @@
+{
+  "claims": {
+    "AKRN-2023-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.819903+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q7d52a6f8702214a25a",
+        "Q516a0efcd0c4a033bc",
+        "Q509f8d1bfba051d60c",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Qe3de677c74d7f3fd7e"
+      ],
+      "statement_sha256": "098a0eb575742e4e6537ef4a13f93714059cd5f3a7f8e9969f9bd1e9561d1cd5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=9",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.821150+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q7d52a6f8702214a25a",
+        "Q516a0efcd0c4a033bc",
+        "Q509f8d1bfba051d60c",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Qe3de677c74d7f3fd7e"
+      ],
+      "statement_sha256": "de3de78e8591ec34304c7a6434f0e654186703bc28983004bb19a155554094a6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=17",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.822315+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «водопотребление».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qe6dfe0c4adb1b880b5",
+        "Q516a0efcd0c4a033bc",
+        "Q49bbab5ea7d946c9f7",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Q7bf1b4fabdd4db3b30"
+      ],
+      "statement_sha256": "74c9e1e582f259c6bcc48efb9bd39a1f89d233edb611bef9a332a59743bebf87",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=18",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.823740+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «отходы».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qb98bb3eb4b75b0b8e3",
+        "Q516a0efcd0c4a033bc",
+        "Q49bbab5ea7d946c9f7",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Qc25e048e96b81e90fa"
+      ],
+      "statement_sha256": "935b241a0c05979fc09b4b24dfa3828c0fedde1093e95a40c31f19df5b619da8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=19",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.825181+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q516a0efcd0c4a033bc",
+        "Q0d64e9c9d75339683d",
+        "Q509f8d1bfba051d60c",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Q877cf92e24ba3716ce"
+      ],
+      "statement_sha256": "565c3b3fb1f11478e84f73e1f8b485a19a8154795e0e22d9ac19af801d2f9367",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=22",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.826643+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q516a0efcd0c4a033bc",
+        "Q0d64e9c9d75339683d",
+        "Q509f8d1bfba051d60c",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Q877cf92e24ba3716ce"
+      ],
+      "statement_sha256": "5527b6bd3b1735aeef8b26d5f5adc48e3186fa922673ae7ffb777f6a7eb3bf3e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=22",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.829013+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q516a0efcd0c4a033bc",
+        "Q0d64e9c9d75339683d",
+        "Q509f8d1bfba051d60c",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Q877cf92e24ba3716ce"
+      ],
+      "statement_sha256": "8aca9afd582a59d5ec331f459184e903b72774cf12e7a781c97d095b05965056",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=23",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.831097+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q516a0efcd0c4a033bc",
+        "Q0d64e9c9d75339683d",
+        "Q509f8d1bfba051d60c",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Q877cf92e24ba3716ce"
+      ],
+      "statement_sha256": "f35557a0e8a57827698ff830a9f3120c8570de07ec416777f3f0ae993b5b7e8b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=24",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.833674+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 10.",
+      "related": [
+        "AKRN-2024-ОУР, PDF с. 32, блок 32.141"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q516a0efcd0c4a033bc",
+        "Q0d64e9c9d75339683d",
+        "Q509f8d1bfba051d60c",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Q877cf92e24ba3716ce"
+      ],
+      "statement_sha256": "12187fac5a36781616d21a4396ddd41d75bfeab77f9c17b09e87ae60b9071a4e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=24",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.835890+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q516a0efcd0c4a033bc",
+        "Q0d64e9c9d75339683d",
+        "Q509f8d1bfba051d60c",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Q877cf92e24ba3716ce"
+      ],
+      "statement_sha256": "2808bab0c3caeac28df36fc64a44c36b71babade334d111d09559a88c734df40",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=24",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.837945+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q516a0efcd0c4a033bc",
+        "Q0d64e9c9d75339683d",
+        "Q509f8d1bfba051d60c",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Q877cf92e24ba3716ce"
+      ],
+      "statement_sha256": "5ce97add0746465a1386a0ea261f748dbcfc32b3a45dacbb87a8e1a340520ed7",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=26",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.840528+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q516a0efcd0c4a033bc",
+        "Q0d64e9c9d75339683d",
+        "Q509f8d1bfba051d60c",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Q877cf92e24ba3716ce"
+      ],
+      "statement_sha256": "574213241c282a7fe346d28e0c36ed001aeeb76a51fe4a163dc18b759f69a212",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=27",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.843453+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000013",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qb57443d8cc5cc4326c",
+        "Q516a0efcd0c4a033bc",
+        "Q6fd273ca9a55c3e946",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Q34a611b779993522fc"
+      ],
+      "statement_sha256": "90b872420945553716393f3ffdb1186024133bb21b4b52c63d1ee03b13b7c0be",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=38",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-014": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.845972+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q7d52a6f8702214a25a",
+        "Q516a0efcd0c4a033bc",
+        "Q509f8d1bfba051d60c",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Qe3de677c74d7f3fd7e"
+      ],
+      "statement_sha256": "157c0aeb71454c6f0a0c8ef121237c4ca1b6aeaa82f44519bb3d2a7a84868883",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=28",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-015": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.848805+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000015",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q7d52a6f8702214a25a",
+        "Q516a0efcd0c4a033bc",
+        "Q509f8d1bfba051d60c",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Qe3de677c74d7f3fd7e"
+      ],
+      "statement_sha256": "8de06ecf925b668a74db9cd60eeda87c93c3c69a89ebfa70bee2a0fe8d673788",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=33",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-016": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.851863+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000016",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qa4e59045fed475f828",
+        "Q516a0efcd0c4a033bc",
+        "Q509f8d1bfba051d60c",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Qb733d4a8d317dca61c"
+      ],
+      "statement_sha256": "4c45cb78d519a5a423519876fdc21356ee4d31394723de39d1ce49bef33fa3c8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=35",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-017": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.855785+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [],
+      "response": "C000017",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q8828709faeadaced69",
+        "Q516a0efcd0c4a033bc",
+        "Q6fd273ca9a55c3e946",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Qe8fd7e5985b78012f8"
+      ],
+      "statement_sha256": "efd25809e7067dbd18ea8bdddb05298442d308205221a09a0d72336f6067e6ee",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=40",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-018": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.858992+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [],
+      "response": "C000018",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q8828709faeadaced69",
+        "Q516a0efcd0c4a033bc",
+        "Q6fd273ca9a55c3e946",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Qe8fd7e5985b78012f8"
+      ],
+      "statement_sha256": "9b034d871c7a2b90c51d73001d8c3441407ed22e0f827cf7c81d881f82b17425",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=42",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-019": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.862190+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000019",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qb57443d8cc5cc4326c",
+        "Q516a0efcd0c4a033bc",
+        "Q6fd273ca9a55c3e946",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Q34a611b779993522fc"
+      ],
+      "statement_sha256": "3d43882d631ccea811f7deee2d729c7a561824e2032f16bb7160521ccda287b2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=43",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-ОУР-0bb1297e03699f": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.878038+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 0,13, 0,11.",
+      "related": [],
+      "response": "C000023",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q516a0efcd0c4a033bc",
+        "Q0d64e9c9d75339683d",
+        "Q509f8d1bfba051d60c",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Q877cf92e24ba3716ce"
+      ],
+      "statement_sha256": "77aa37dc03ea465694cd02ba21dacf50cd6f9c39ab9d5966fe4241cb26a48ff3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=25",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-ОУР-21de05d67b4401": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.870485+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 5, 19 500.",
+      "related": [
+        "AKRN-2024-ОУР, PDF с. 24, блок 24.64",
+        "AKRN-2024-ОУР, PDF с. 24, блок 24.58"
+      ],
+      "response": "C000021",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qb98bb3eb4b75b0b8e3",
+        "Q516a0efcd0c4a033bc",
+        "Q49bbab5ea7d946c9f7",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Qc25e048e96b81e90fa"
+      ],
+      "statement_sha256": "f1545da55cf3765169ed399eabe6b1a0b2cda0f00740974d61a853b3c20aedcd",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=19",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-ОУР-64a808696627ae": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.874192+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 9,5, 37,0.",
+      "related": [
+        "AKRN-2024-ОУР, PDF с. 26, блок 26.12",
+        "AKRN-2025-ИО, PDF с. 48, блок 48.95"
+      ],
+      "response": "C000022",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q0a4e8aed58c3a66024",
+        "Q516a0efcd0c4a033bc",
+        "Q49bbab5ea7d946c9f7",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Q91a757dd16114773e6"
+      ],
+      "statement_sha256": "d6a339d029ac7da7daa9fa2c1eeb7a4a4ad506f281eead683a3f729a383974b4",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=20",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-ОУР-7fd3d62bb2fcbc": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.882487+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 12,4.",
+      "related": [
+        "AKRN-2024-ОУР, PDF с. 33, блок 33.40",
+        "AKRN-2024-ОУР, PDF с. 33, блок 33.66"
+      ],
+      "response": "C000024",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q516a0efcd0c4a033bc",
+        "Q0d64e9c9d75339683d",
+        "Q509f8d1bfba051d60c",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Q877cf92e24ba3716ce"
+      ],
+      "statement_sha256": "4497f1484d7a2ea22beb499bedff0fc23688c8a4791033ff9f2b4e31e03b3f44",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=25",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-ОУР-a8eb7ae4ac2962": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.866070+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 6, 3.",
+      "related": [],
+      "response": "C000020",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qb98bb3eb4b75b0b8e3",
+        "Q516a0efcd0c4a033bc",
+        "Q49bbab5ea7d946c9f7",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Qc25e048e96b81e90fa"
+      ],
+      "statement_sha256": "793cc5bb2c666cf5bd842695a9417f6a28359644a3c67c7c0641274f7eb647a0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=4",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-ОУР-bb6b89365156ea": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.886412+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000025",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q05f8750c406a1d62f1",
+        "Q516a0efcd0c4a033bc",
+        "Q509f8d1bfba051d60c",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Qfb99d4bbaf52d5a286"
+      ],
+      "statement_sha256": "8a6e6d2d3e1fc121a1af4985d6164b44df91e4c049914468c9e8d441b4a2573c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=27",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2023-ОУР-f968d3b96b5b87": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.894125+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "AKRN-2024-ОУР, PDF с. 55, блок 55.27"
+      ],
+      "response": "C000026",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qb57443d8cc5cc4326c",
+        "Q516a0efcd0c4a033bc",
+        "Q6fd273ca9a55c3e946",
+        "Q7ab8f27b33a6b91493",
+        "Q1a839db8cda4ed36bd",
+        "Q34a611b779993522fc"
+      ],
+      "statement_sha256": "ffc2bbe2ae02e11ae40e0ad4c2d1a093960d87727fe5e76fc70083cd7ea23a17",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2023-our.pdf#page=46",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2024-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.910075+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qb36331f93b52d99ec2",
+        "Q516a0efcd0c4a033bc",
+        "Q6b35cc300961bb10d0",
+        "Q2e6b76c6b7fdbef4ea",
+        "Q9b24b92f1cee811ba3",
+        "Q7cf82bc363eb5c0a72"
+      ],
+      "statement_sha256": "b4dd902b9a7020c02ae5efb4368c313f414b6273432e08aff8e48abc72d0c989",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2024-our.pdf#page=11",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2024-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.911108+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q224d07a90249a78c1c",
+        "Q516a0efcd0c4a033bc",
+        "Q6b35cc300961bb10d0",
+        "Q2e6b76c6b7fdbef4ea",
+        "Q9b24b92f1cee811ba3",
+        "Qdf703edff3eae514d3"
+      ],
+      "statement_sha256": "098a0eb575742e4e6537ef4a13f93714059cd5f3a7f8e9969f9bd1e9561d1cd5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2024-our.pdf#page=11",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2024-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.912423+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «образование».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q95766b2323bd876122",
+        "Q516a0efcd0c4a033bc",
+        "Q6b35cc300961bb10d0",
+        "Q2e6b76c6b7fdbef4ea",
+        "Q9b24b92f1cee811ba3",
+        "Qf88a91867576dabdba"
+      ],
+      "statement_sha256": "24d802d87f45c2d95f8122882a03356d896fa06017cbf55414542d75b4e074e3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2024-our.pdf#page=13",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2024-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.913600+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «защита данных».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q149a7315a53ab0dd7e",
+        "Q516a0efcd0c4a033bc",
+        "Q54cb3f9f805d953ac6",
+        "Q2e6b76c6b7fdbef4ea",
+        "Q9b24b92f1cee811ba3",
+        "Q932b4fa4541c65e8f0"
+      ],
+      "statement_sha256": "d951c8c58423c9327ca79098abf9da7cf5bcc0376708cef68fe9ba1096e95253",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2024-our.pdf#page=59",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2024-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.915328+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q224d07a90249a78c1c",
+        "Q516a0efcd0c4a033bc",
+        "Q6b35cc300961bb10d0",
+        "Q2e6b76c6b7fdbef4ea",
+        "Q9b24b92f1cee811ba3",
+        "Qdf703edff3eae514d3"
+      ],
+      "statement_sha256": "c50670528413441f2b4c5b9f1db54685f99778e5ef860f31e147892567e47e45",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2024-our.pdf#page=16",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2024-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.917076+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qe617ddefc69f1b257b",
+        "Q516a0efcd0c4a033bc",
+        "Q6b35cc300961bb10d0",
+        "Q2e6b76c6b7fdbef4ea",
+        "Q9b24b92f1cee811ba3",
+        "Q820aee49833316f7ba"
+      ],
+      "statement_sha256": "3ba6755f2754cb96b6d9b4a09818856ad1c0158e2015f6177a9b4af5549a3ab8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2024-our.pdf#page=31",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2024-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.918900+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qe617ddefc69f1b257b",
+        "Q516a0efcd0c4a033bc",
+        "Q6b35cc300961bb10d0",
+        "Q2e6b76c6b7fdbef4ea",
+        "Q9b24b92f1cee811ba3",
+        "Q820aee49833316f7ba"
+      ],
+      "statement_sha256": "d94885440dc709aa0fe8f8031b2939017b694392c3285029047f743d34625ec8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2024-our.pdf#page=34",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2024-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.921337+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "AKRN-2023-ОУР, PDF с. 33, блок 33.20"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q224d07a90249a78c1c",
+        "Q516a0efcd0c4a033bc",
+        "Q6b35cc300961bb10d0",
+        "Q2e6b76c6b7fdbef4ea",
+        "Q9b24b92f1cee811ba3",
+        "Qdf703edff3eae514d3"
+      ],
+      "statement_sha256": "7bc4d472c42a90ce09b119a7d18a20cd8e4b78b24977f65097d02e536c63e914",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2024-our.pdf#page=38",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2024-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.923144+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "AKRN-2023-ОУР, PDF с. 45, блок 45.37"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qa8cd24f6edc8d67cfe",
+        "Q516a0efcd0c4a033bc",
+        "Q54cb3f9f805d953ac6",
+        "Q2e6b76c6b7fdbef4ea",
+        "Q9b24b92f1cee811ba3",
+        "Qb3c9e4f38a6be1e168"
+      ],
+      "statement_sha256": "c12400c64683f4bbc27e6ace000dffc1c37d0da0eff234668b03fe54a8aa997f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2024-our.pdf#page=53",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2024-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.925527+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q9c41e1b27d49e3529f",
+        "Q516a0efcd0c4a033bc",
+        "Q54cb3f9f805d953ac6",
+        "Q2e6b76c6b7fdbef4ea",
+        "Q9b24b92f1cee811ba3",
+        "Qf9f41dd70ef9b440e8"
+      ],
+      "statement_sha256": "e6eb57c188338a4acd57f14b89538284a4fc74b35d3deb0e2d1d984240edd443",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2024-our.pdf#page=53",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2024-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.927633+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q9c41e1b27d49e3529f",
+        "Q516a0efcd0c4a033bc",
+        "Q54cb3f9f805d953ac6",
+        "Q2e6b76c6b7fdbef4ea",
+        "Q9b24b92f1cee811ba3",
+        "Qf9f41dd70ef9b440e8"
+      ],
+      "statement_sha256": "0e4fc1a0916d11f756d00cb00228edabcafb0bbb5e88913a9ee544fcca96bd9b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2024-our.pdf#page=54",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2024-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.929749+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q9c41e1b27d49e3529f",
+        "Q516a0efcd0c4a033bc",
+        "Q54cb3f9f805d953ac6",
+        "Q2e6b76c6b7fdbef4ea",
+        "Q9b24b92f1cee811ba3",
+        "Qf9f41dd70ef9b440e8"
+      ],
+      "statement_sha256": "31dee77fb107bb94c3bc951465cd8cfdce8190eb04cf4d1afd50a1f266df3195",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2024-our.pdf#page=54",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2024-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.934840+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000013",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qa8cd24f6edc8d67cfe",
+        "Q516a0efcd0c4a033bc",
+        "Q54cb3f9f805d953ac6",
+        "Q2e6b76c6b7fdbef4ea",
+        "Q9b24b92f1cee811ba3",
+        "Qb3c9e4f38a6be1e168"
+      ],
+      "statement_sha256": "2bdfd6bce43e7a3f75ba32b46610667a09ee219adba67dbf68b579eed25ee730",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2024-our.pdf#page=56",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2024-ОУР-63227c5dba433f": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.943433+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 20,37, 1.",
+      "related": [
+        "AKRN-2023-ОУР, PDF с. 25, блок 25.55"
+      ],
+      "response": "C000016",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qe617ddefc69f1b257b",
+        "Q516a0efcd0c4a033bc",
+        "Q6b35cc300961bb10d0",
+        "Q2e6b76c6b7fdbef4ea",
+        "Q9b24b92f1cee811ba3",
+        "Q820aee49833316f7ba"
+      ],
+      "statement_sha256": "bfc4f3179b55c1157784a390068e9e6f486396514a83753d6860c00c0303136a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2024-our.pdf#page=33",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2024-ОУР-71713daf2fddf1": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.937624+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «отходы».",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q3ef4bef6bde2544b68",
+        "Q516a0efcd0c4a033bc",
+        "Q51aa5da53dea3f5e71",
+        "Q2e6b76c6b7fdbef4ea",
+        "Q9b24b92f1cee811ba3",
+        "Q0188bb95cebfbf97bc"
+      ],
+      "statement_sha256": "905c74493b3a636a7374b9415ade391665956cb21dc12ec339434122206b3204",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2024-our.pdf#page=25",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2024-ОУР-773ad18c8472cd": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.940424+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 5, 38,7.",
+      "related": [
+        "AKRN-2023-ОУР, PDF с. 20, блок 20.18"
+      ],
+      "response": "C000015",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qa31c038200ffffbd45",
+        "Q516a0efcd0c4a033bc",
+        "Q51aa5da53dea3f5e71",
+        "Q2e6b76c6b7fdbef4ea",
+        "Q9b24b92f1cee811ba3",
+        "Q2c9c3589edea3a6807"
+      ],
+      "statement_sha256": "02c495ae5bc471cff9eba0019e9728b97eaf7bd1391ad2c90ace8c2e19ca8236",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2024-our.pdf#page=26",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2025-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.953679+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 6,2, 60.",
+      "related": [
+        "AKRN-2024-ОУР, PDF с. 2, блок 2.21"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qc0fb325d5bc974db82",
+        "Q516a0efcd0c4a033bc",
+        "Qd08b6d93c40cd28e3f",
+        "Q881a49554bd625f08f",
+        "Q033b398bfdbbe492bb",
+        "Q6bdcb3541c016204e5"
+      ],
+      "statement_sha256": "b73971f87a76102ee3009fa2cea5cdc45ea001051f0dba6be809f9314fc63eec",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2025-io.pdf#page=15",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2025-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.954652+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qd6a61e72d9fbdcd744",
+        "Q516a0efcd0c4a033bc",
+        "Qa555391a4f45a0d418",
+        "Q881a49554bd625f08f",
+        "Q033b398bfdbbe492bb",
+        "Q99596b4f52a910aca8"
+      ],
+      "statement_sha256": "0e08edf6b38091fed4c5a67bc354f8576e9d9358f8ee4e4adf815a444c5cafb0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2025-io.pdf#page=47",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2025-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.955695+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q1c80f7abf08157d24a",
+        "Q516a0efcd0c4a033bc",
+        "Q63c7caf7355ff61664",
+        "Q881a49554bd625f08f",
+        "Q033b398bfdbbe492bb",
+        "Q12db09b2c50f47e6f2"
+      ],
+      "statement_sha256": "49af4f763c87469d3a7660f46a3b68fa3584bd26042183709402d0049c01d54b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2025-io.pdf#page=51",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2025-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.956838+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 4, 1, 3, 5.",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q906c2e862daa871feb",
+        "Q516a0efcd0c4a033bc",
+        "Qd08b6d93c40cd28e3f",
+        "Q881a49554bd625f08f",
+        "Q033b398bfdbbe492bb",
+        "Q1fb465efd23e47d9bb"
+      ],
+      "statement_sha256": "8559a1206add59f1eba253c3a69dc599b4e162fe8f17dc01ef655a09b7085801",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2025-io.pdf#page=67",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2025-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.959844+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Qc0fb325d5bc974db82",
+        "Q516a0efcd0c4a033bc",
+        "Qd08b6d93c40cd28e3f",
+        "Q881a49554bd625f08f",
+        "Q033b398bfdbbe492bb",
+        "Q6bdcb3541c016204e5"
+      ],
+      "statement_sha256": "f0e4694f588a0ff57b22cb82b8317980be539da0f8a7ab9001b36b7f84a60fb7",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2025-io.pdf#page=73",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2025-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.962133+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «совет директоров».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q4258b4610b28846321",
+        "Q516a0efcd0c4a033bc",
+        "Qd08b6d93c40cd28e3f",
+        "Q881a49554bd625f08f",
+        "Q033b398bfdbbe492bb",
+        "Q29a677cb029f21512b"
+      ],
+      "statement_sha256": "27bc15e3034f1c3ce516c9a88d51a5fd8012851053add539c29637737714f27c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2025-io.pdf#page=73",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2025-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.965681+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q3b2d2d81a39c8bded7",
+        "Q516a0efcd0c4a033bc",
+        "Qd08b6d93c40cd28e3f",
+        "Q881a49554bd625f08f",
+        "Q033b398bfdbbe492bb",
+        "Qffb522421dd9b3aef8"
+      ],
+      "statement_sha256": "b1cee018b25d0bc1c61ad3c0f7e6a88724bc7726098e274fa05d8e8805a8fa27",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2025-io.pdf#page=78",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "AKRN-2025-ИО-6ac7a2b95f66d4": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:14:54.968423+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 16.",
+      "related": [
+        "AKRN-2024-ОУР, PDF с. 21, блок 21.64"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Q705429aef2989924ee",
+        "Q2f778411e147e8a492",
+        "Q516a0efcd0c4a033bc",
+        "Qa555391a4f45a0d418",
+        "Q881a49554bd625f08f",
+        "Q033b398bfdbbe492bb",
+        "Qcaf4acfcf91e2429f5"
+      ],
+      "statement_sha256": "fc06e5e1ec8bf5787c4a163600c23e312ed924162546914890c33e0238ec82b8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/AKRN-2025-io.pdf#page=49",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    }
+  },
+  "key": "7bb1a261419d34a3dd6d2ef2fc1208c501d952ed498e8da9b9a0b3e0ca34ff60",
+  "searches": {
+    "Q0188bb95cebfbf97bc": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q0188bb95cebfbf97bc",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:12.943957+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q033b398bfdbbe492bb": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q033b398bfdbbe492bb",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:08.759750+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    },
+    "Q05f8750c406a1d62f1": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q05f8750c406a1d62f1",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2023 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:38.351167+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2023+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q0a4e8aed58c3a66024": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q0a4e8aed58c3a66024",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:35.789634+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q0d64e9c9d75339683d": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q0d64e9c9d75339683d",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:00:32.525127+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q12db09b2c50f47e6f2": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q12db09b2c50f47e6f2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:13.220727+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q149a7315a53ab0dd7e": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q149a7315a53ab0dd7e",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2024 защита данных",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:43.705445+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2024+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
+      "unavailable": []
+    },
+    "Q1a839db8cda4ed36bd": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q1a839db8cda4ed36bd",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:08.101680+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Q1c80f7abf08157d24a": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1c80f7abf08157d24a",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2025 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:51.834746+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2025+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q1fb465efd23e47d9bb": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q1fb465efd23e47d9bb",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон аудит нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:13.413326+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%B0%D1%83%D0%B4%D0%B8%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q224d07a90249a78c1c": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q224d07a90249a78c1c",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2024 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:40.765183+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2024+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q29a677cb029f21512b": {
+      "candidates": [
+        "https://www.interfax.ru/business/1043582",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q29a677cb029f21512b",
+      "opened": [
+        "https://www.interfax.ru/business/1043582",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "акрон совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:13.458307+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q2c9c3589edea3a6807": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q2c9c3589edea3a6807",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:12.986090+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q2e6b76c6b7fdbef4ea": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q2e6b76c6b7fdbef4ea",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:04.801644+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2024",
+      "unavailable": []
+    },
+    "Q2f778411e147e8a492": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q2f778411e147e8a492",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2025 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:57.254529+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2025+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q34a611b779993522fc": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q34a611b779993522fc",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:11.650426+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q3b2d2d81a39c8bded7": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q3b2d2d81a39c8bded7",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2025 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:55.921469+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2025+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q3ef4bef6bde2544b68": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q3ef4bef6bde2544b68",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2024 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:48.481986+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2024+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q4258b4610b28846321": {
+      "candidates": [
+        "https://www.cbr.ru/press/pr/?file=29012020_091454if2020-01-29t09_13_12.htm",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q4258b4610b28846321",
+      "opened": [
+        "https://www.cbr.ru/press/pr/?file=29012020_091454if2020-01-29t09_13_12.htm",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "акрон 2025 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:54.802960+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2025+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Q49bbab5ea7d946c9f7": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q49bbab5ea7d946c9f7",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:58.744200+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q509f8d1bfba051d60c": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q509f8d1bfba051d60c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:36.177348+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q516a0efcd0c4a033bc": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/insidedko/doc?id=22089",
+        "https://www.cbr.ru/rbr/insidedko/doc?id=9136"
+      ],
+      "direction": "support",
+      "id": "Q516a0efcd0c4a033bc",
+      "opened": [
+        "https://www.cbr.ru/rbr/insidedko/doc?id=22089",
+        "https://www.cbr.ru/rbr/insidedko/doc?id=9136"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "акрон",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:00:32.237795+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD",
+      "unavailable": []
+    },
+    "Q51aa5da53dea3f5e71": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q51aa5da53dea3f5e71",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:38.367634+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q54cb3f9f805d953ac6": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-04122024-n-305-es24-17374-po-delu-n-a40-1948092023/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-24012025-n-305-es24-17374-po-delu-n-a40-1948092023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q54cb3f9f805d953ac6",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-04122024-n-305-es24-17374-po-delu-n-a40-1948092023/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-24012025-n-305-es24-17374-po-delu-n-a40-1948092023/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "акрон 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:38.230038+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q63c7caf7355ff61664": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q63c7caf7355ff61664",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон 2025 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:40.306741+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q6b35cc300961bb10d0": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q6b35cc300961bb10d0",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:00.934549+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q6bdcb3541c016204e5": {
+      "candidates": [
+        "https://www.interfax.ru/business/1043582",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6bdcb3541c016204e5",
+      "opened": [
+        "https://www.interfax.ru/business/1043582",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "акрон корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:13.195432+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q6fd273ca9a55c3e946": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-04122024-n-305-es24-17374-po-delu-n-a40-1948092023/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-24012025-n-305-es24-17374-po-delu-n-a40-1948092023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q6fd273ca9a55c3e946",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-04122024-n-305-es24-17374-po-delu-n-a40-1948092023/",
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-24012025-n-305-es24-17374-po-delu-n-a40-1948092023/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 2.",
+      "query": "акрон 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:59.312846+00:00",
+      "source_ids": [
+        "S32fde9ead6a08dcbdd",
+        "S04c6f85cd231b53534"
+      ],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q705429aef2989924ee": {
+      "direction": "support",
+      "id": "Q705429aef2989924ee",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "акрон",
+      "scope": "identity",
+      "searched_at": "2026-12-24T06:59:21.113583+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD"
+    },
+    "Q7ab8f27b33a6b91493": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/rosprirodnadzor_dobilsya_peresmotra_dela_o_prichinenii_pao_akron_vreda_r_volkhov/",
+        "https://rpn.gov.ru/press/news/rosprirodnadzor_dobilsya_vozmeshcheniya_bolee_7_3_mln_rubley_za_zagryaznenie_reki_volkhov/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q7ab8f27b33a6b91493",
+      "opened": [
+        "https://rpn.gov.ru/press/news/rosprirodnadzor_dobilsya_peresmotra_dela_o_prichinenii_pao_akron_vreda_r_volkhov/",
+        "https://rpn.gov.ru/press/news/rosprirodnadzor_dobilsya_vozmeshcheniya_bolee_7_3_mln_rubley_za_zagryaznenie_reki_volkhov/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "акрон 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:04.617388+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2023",
+      "unavailable": []
+    },
+    "Q7bf1b4fabdd4db3b30": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q7bf1b4fabdd4db3b30",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:16.200846+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q7cf82bc363eb5c0a72": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q7cf82bc363eb5c0a72",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:12.214748+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q7d52a6f8702214a25a": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q7d52a6f8702214a25a",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:57.785784+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q820aee49833316f7ba": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q820aee49833316f7ba",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:12.680095+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q877cf92e24ba3716ce": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q877cf92e24ba3716ce",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:11.529018+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q881a49554bd625f08f": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q881a49554bd625f08f",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:04.806489+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2025",
+      "unavailable": []
+    },
+    "Q8828709faeadaced69": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5047",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q8828709faeadaced69",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5047",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "акрон 2023 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:36.272243+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2023+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Q906c2e862daa871feb": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q906c2e862daa871feb",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2025 аудит",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:54.440376+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2025+%D0%B0%D1%83%D0%B4%D0%B8%D1%82",
+      "unavailable": []
+    },
+    "Q91a757dd16114773e6": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q91a757dd16114773e6",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:11.969899+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q932b4fa4541c65e8f0": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q932b4fa4541c65e8f0",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон защита данных нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:12.519971+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q95766b2323bd876122": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q95766b2323bd876122",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2024 образование",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:41.593996+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2024+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q99596b4f52a910aca8": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q99596b4f52a910aca8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:13.236633+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q9b24b92f1cee811ba3": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q9b24b92f1cee811ba3",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:08.813286+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Q9c41e1b27d49e3529f": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q9c41e1b27d49e3529f",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2024 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:46.881394+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2024+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qa31c038200ffffbd45": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qa31c038200ffffbd45",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2024 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:48.466653+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2024+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Qa4e59045fed475f828": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qa4e59045fed475f828",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2023 образование",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:33.717512+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2023+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qa555391a4f45a0d418": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qa555391a4f45a0d418",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон 2025 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:40.274532+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qa8cd24f6edc8d67cfe": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qa8cd24f6edc8d67cfe",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "акрон 2024 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:46.213544+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2024+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qb36331f93b52d99ec2": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qb36331f93b52d99ec2",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "акрон 2024 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:38.454362+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2024+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Qb3c9e4f38a6be1e168": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qb3c9e4f38a6be1e168",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:12.770061+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qb57443d8cc5cc4326c": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qb57443d8cc5cc4326c",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:33.507623+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qb733d4a8d317dca61c": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qb733d4a8d317dca61c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон образование нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:11.736867+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qb98bb3eb4b75b0b8e3": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qb98bb3eb4b75b0b8e3",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2023 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:31.192047+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2023+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Qc0fb325d5bc974db82": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qc0fb325d5bc974db82",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "акрон 2025 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:52.865983+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2025+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qc25e048e96b81e90fa": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc25e048e96b81e90fa",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:12.106794+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qcaf4acfcf91e2429f5": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qcaf4acfcf91e2429f5",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:13.625347+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qd08b6d93c40cd28e3f": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-24012025-n-305-es24-17374-po-delu-n-a40-1948092023/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-24022025-n-305-es24-22583-po-delu-n-a40-1695772023/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qd08b6d93c40cd28e3f",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-sudebnoi-kollegii-po-ekonomicheskim-sporam-verkhovnogo-suda-rossiiskoi-federatsii-ot-24012025-n-305-es24-17374-po-delu-n-a40-1948092023/",
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-24022025-n-305-es24-22583-po-delu-n-a40-1695772023/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "акрон 2025 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:38.708730+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qd6a61e72d9fbdcd744": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qd6a61e72d9fbdcd744",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2025 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:49.997721+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2025+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Qdf703edff3eae514d3": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qdf703edff3eae514d3",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:12.703181+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qe3de677c74d7f3fd7e": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe3de677c74d7f3fd7e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:16.141291+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qe617ddefc69f1b257b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qe617ddefc69f1b257b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:45.290654+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Qe6dfe0c4adb1b880b5": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qe6dfe0c4adb1b880b5",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "акрон 2023 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:29.771382+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+2023+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qe8fd7e5985b78012f8": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe8fd7e5985b78012f8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:11.959007+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qf88a91867576dabdba": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qf88a91867576dabdba",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон образование нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:12.453510+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qf9f41dd70ef9b440e8": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qf9f41dd70ef9b440e8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:12.905590+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qfb99d4bbaf52d5a286": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qfb99d4bbaf52d5a286",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:12.247616+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qffb522421dd9b3aef8": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qffb522421dd9b3aef8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "акрон коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:13.447364+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B0%D0%BA%D1%80%D0%BE%D0%BD+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    }
+  }
+}

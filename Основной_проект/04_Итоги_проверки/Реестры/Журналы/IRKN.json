@@ -1,0 +1,2446 @@
+{
+  "claims": {
+    "IRKN-2023-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.741010+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 98.",
+      "related": [
+        "IRKN-2025-ИО, PDF с. 36, блок 36.16",
+        "IRKN-2025-ИО, PDF с. 36, блок 36.17"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q94bb9b8afb654fdfa6",
+        "Qbfa21d0919c6e31826",
+        "Qd7ca1f491a238a2860",
+        "Qe35bb75e97ba987295",
+        "Qdecacdab70fa82f893"
+      ],
+      "statement_sha256": "3467b1fb7c693fc3c00ee057aadcb6e0c50297a608a3f233458f021255644390",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=29",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2023-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.741957+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q68279eda4c6769a62d",
+        "Q22ea181dcc65657df3",
+        "Qd7ca1f491a238a2860",
+        "Qe35bb75e97ba987295",
+        "Qc6b6bf666e979e7428"
+      ],
+      "statement_sha256": "be54e8d85359f53e601b1a7a79c50c8ddb3a53e865365bd3a9e7077294fff3d7",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=40",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2023-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.742931+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «выбросы».",
+      "related": [
+        "IRKN-2025-ИО, PDF с. 164, блок 164.31"
+      ],
+      "response": "C000003",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q68279eda4c6769a62d",
+        "Q22ea181dcc65657df3",
+        "Qd7ca1f491a238a2860",
+        "Qe35bb75e97ba987295",
+        "Qc6b6bf666e979e7428"
+      ],
+      "statement_sha256": "c105fdfd5332dad4920692b848f4fea4fb89712dbc94ca25e95ec34202c94222",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=40",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2023-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.744509+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q1d9fcec4dda99bfe97",
+        "Q22ea181dcc65657df3",
+        "Qd7ca1f491a238a2860",
+        "Qe35bb75e97ba987295",
+        "Qd6759a0d168aa2aba8"
+      ],
+      "statement_sha256": "7b49506b3c910fb4e07bf9371f4b3285bcc38b77646f8476349022d3f9137aa6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=55",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2023-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.745885+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q94bb9b8afb654fdfa6",
+        "Qbfa21d0919c6e31826",
+        "Qd7ca1f491a238a2860",
+        "Qe35bb75e97ba987295",
+        "Qdecacdab70fa82f893"
+      ],
+      "statement_sha256": "ef309f0783ad33756141ec25f8ffb85bb45516666065f8570b6c2ae90342751b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=58",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2023-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.747263+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q94bb9b8afb654fdfa6",
+        "Qbfa21d0919c6e31826",
+        "Qd7ca1f491a238a2860",
+        "Qe35bb75e97ba987295",
+        "Qdecacdab70fa82f893"
+      ],
+      "statement_sha256": "361a8253268262b1fea1aabdbeeb4d50334d87788518e1e08b5966e1dff2bb71",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=60",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2023-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.748724+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 82, 2.",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Qd5bea18d96875842cf",
+        "Qbfa21d0919c6e31826",
+        "Qd7ca1f491a238a2860",
+        "Qe35bb75e97ba987295",
+        "Q4f29def35fbb620673"
+      ],
+      "statement_sha256": "c8757227ea66049c3f0be69f1a02dc809fd5e5dfba066e1b3237ab8f70ae1d47",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=88",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2023-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.750216+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Qa3eca54480a460e9ca",
+        "Qe157ee7bf1d7381d3a",
+        "Qd7ca1f491a238a2860",
+        "Qe35bb75e97ba987295",
+        "Q55a213c9fb5654d921"
+      ],
+      "statement_sha256": "2e511904224f04faaa8318be8776a1851824ef681a66b98ad683138228c9eafd",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=115",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2023-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.751854+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «защита данных».",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Qdc945e907466a17f7f",
+        "Qe157ee7bf1d7381d3a",
+        "Qd7ca1f491a238a2860",
+        "Qe35bb75e97ba987295",
+        "Q5b7b5442d06853353c"
+      ],
+      "statement_sha256": "8c4541b8f0c302600a4b92980d1fd61ba321d06d6b9a72765a443e9b82744d8d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=115",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2023-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.753678+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Qa3eca54480a460e9ca",
+        "Qe157ee7bf1d7381d3a",
+        "Qd7ca1f491a238a2860",
+        "Qe35bb75e97ba987295",
+        "Q55a213c9fb5654d921"
+      ],
+      "statement_sha256": "25d28015a5f914b913fc86fa94397260dff0481d207a1882e195394f07e1effd",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=116",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2023-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.755432+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Qbc329465dbd7f7441d",
+        "Qbfa21d0919c6e31826",
+        "Qd7ca1f491a238a2860",
+        "Qe35bb75e97ba987295",
+        "Q751376d00b07f32114"
+      ],
+      "statement_sha256": "d5beeeb1a3db2eeb18d057091a515c5d33570bfebe81cfde77f7b30e434d92ef",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=123",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2023-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.757385+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 70, 2.",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "CQb85aee867e05015e2a",
+        "CQ2f7ea34d71d14d0313",
+        "CQ6c70a52e8edb3c5784",
+        "CQ22ea181dcc65657df3",
+        "CQd7ca1f491a238a2860",
+        "CQe35bb75e97ba987295",
+        "CQ82c6f51dda07996241"
+      ],
+      "statement_sha256": "227c4b6761695ae8c98bea77d0e63f254c5408e815635d582bfdf163ade1bd27",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=55",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "В 2024 году планируется сохранить долю перерабатываемых отходов не менее 70% от общей массы отходов Сохранение биоразнообразия Существенная тема 2 Сохранени",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "IRKN-2023-ИО, с. 55",
+        "pdf": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=55"
+      }
+    },
+    "IRKN-2023-ИО-1de770b05c9558": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.761881+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 27,6.",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q8777ef98c1e4bf0503",
+        "Q22ea181dcc65657df3",
+        "Qd7ca1f491a238a2860",
+        "Qe35bb75e97ba987295",
+        "Qe101540fd8f2ca40ef"
+      ],
+      "statement_sha256": "3a208a4465096286a54457a3809ff906b8c35939ebc8c94f191c9f0bf393abb8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=52",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2023-ИО-70c575ce18feba": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.767566+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000016",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Qbc329465dbd7f7441d",
+        "Qbfa21d0919c6e31826",
+        "Qd7ca1f491a238a2860",
+        "Qe35bb75e97ba987295",
+        "Q751376d00b07f32114"
+      ],
+      "statement_sha256": "ff4d70cc83007a736c954e16072eda444d946680790fef2ae45ac8814da00fc7",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=98",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2023-ИО-db6c01933aa6d0": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.764977+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 53.",
+      "related": [],
+      "response": "C000015",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Qb85aee867e05015e2a",
+        "Q22ea181dcc65657df3",
+        "Qd7ca1f491a238a2860",
+        "Qe35bb75e97ba987295",
+        "Q82c6f51dda07996241"
+      ],
+      "statement_sha256": "1cc57e06429f887b7a55cfee661f11b243c7e4a83f23709c876e9adab3a82f89",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=54",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2023-ИО-fd50eb8038ee40": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.759341+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 7.",
+      "related": [],
+      "response": "C000013",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Qd03da6acb0d8ec96a0",
+        "Q22ea181dcc65657df3",
+        "Qd7ca1f491a238a2860",
+        "Qe35bb75e97ba987295",
+        "Qee92d5deab2c487624"
+      ],
+      "statement_sha256": "56937b4d5b31cd37d91f01d7f041b1e497983e04bc2e57f047d191a3b0b76036",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2023-io.pdf#page=47",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2024-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.775005+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "IRKN-2023-ИО, PDF с. 21, блок 21.11",
+        "IRKN-2025-ИО, PDF с. 147, блок 147.22"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q4472e78eb3039e8839",
+        "Qea52a747cac8652fd4",
+        "Q4375e790b9644004f8",
+        "Q7cf5ce5d4c62009a14",
+        "Q394392d6411091e10b"
+      ],
+      "statement_sha256": "4e6eaaf596643242e2703efb1945ee473f17845a4611eb15447e4732215ccc18",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2024-io.pdf#page=24",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2024-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.776167+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q9873dc664daf276daf",
+        "Qf5f056a8a3c7e94e52",
+        "Q4375e790b9644004f8",
+        "Q7cf5ce5d4c62009a14",
+        "Q2a6e45ab552f2b6c2d"
+      ],
+      "statement_sha256": "fd3af4960f207ef81d81b397e0b9ea77ad235000f5caeb1a5ec571b8c19af9a5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2024-io.pdf#page=47",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2024-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.777433+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q9873dc664daf276daf",
+        "Qf5f056a8a3c7e94e52",
+        "Q4375e790b9644004f8",
+        "Q7cf5ce5d4c62009a14",
+        "Q2a6e45ab552f2b6c2d"
+      ],
+      "statement_sha256": "5fb9ef9ffa67f56c4027602857ca245224ec0e9e07a491080b23c054cc1233a3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2024-io.pdf#page=84",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2024-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.780023+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 1, 13.",
+      "related": [
+        "IRKN-2025-ИО, PDF с. 196, блок 196.3"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q4111d78f48482ae0f3",
+        "Qea52a747cac8652fd4",
+        "Q4375e790b9644004f8",
+        "Q7cf5ce5d4c62009a14",
+        "Qdad03c90b147f8bc3b"
+      ],
+      "statement_sha256": "b3cee4fc4f3c4dba41aebd6edad3268462574f6eb998ebb8bbb1a3b3ab692a31",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2024-io.pdf#page=95",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2024-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.781256+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «выбросы».",
+      "related": [
+        "IRKN-2025-ИО, PDF с. 164, блок 164.31",
+        "IRKN-2025-ИО, PDF с. 164, блок 164.21"
+      ],
+      "response": "C000005",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q4111d78f48482ae0f3",
+        "Qea52a747cac8652fd4",
+        "Q4375e790b9644004f8",
+        "Q7cf5ce5d4c62009a14",
+        "Qdad03c90b147f8bc3b"
+      ],
+      "statement_sha256": "8d83d1b5e45c01f6ecf514fbed91c5101a6b32de3c962b5453441103370c9e82",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2024-io.pdf#page=96",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2024-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.782666+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q4472e78eb3039e8839",
+        "Qea52a747cac8652fd4",
+        "Q4375e790b9644004f8",
+        "Q7cf5ce5d4c62009a14",
+        "Q394392d6411091e10b"
+      ],
+      "statement_sha256": "84c344a539fc540740766ecce70945051c691355b72ce4d1619aa92e4ff106a6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2024-io.pdf#page=106",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2024-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.784176+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q763557e56902b9d13c",
+        "Q3b1879a5093617e1ff",
+        "Q4375e790b9644004f8",
+        "Q7cf5ce5d4c62009a14",
+        "Q06ea91e06403f68e5a"
+      ],
+      "statement_sha256": "6824cb4b5cc375cdd3a1b254c52f856969ece8e65f52ea0c4bfe539e04698ca9",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2024-io.pdf#page=126",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2024-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.785714+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q25f3268b82e2c142a5",
+        "Qf5f056a8a3c7e94e52",
+        "Q4375e790b9644004f8",
+        "Q7cf5ce5d4c62009a14",
+        "Qc0e96fffc778266f70"
+      ],
+      "statement_sha256": "165b2abe91ee060110da6c53fc32fc3d2e43ba1ca1a51fe94d873833ca6baacd",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2024-io.pdf#page=132",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2024-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.787836+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Qeba84708e77ce4845c",
+        "Q3b1879a5093617e1ff",
+        "Q4375e790b9644004f8",
+        "Q7cf5ce5d4c62009a14",
+        "Qd5504fb45f068559d2"
+      ],
+      "statement_sha256": "bb778d03486d582b307b920c1e8ce3ca8edf030502939ba928b46b20c6a0d435",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2024-io.pdf#page=134",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2024-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.790298+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q9873dc664daf276daf",
+        "Qf5f056a8a3c7e94e52",
+        "Q4375e790b9644004f8",
+        "Q7cf5ce5d4c62009a14",
+        "Q2a6e45ab552f2b6c2d"
+      ],
+      "statement_sha256": "7d8c291535e27fb3218bef66f855b85e53bbbd3a0dcf92b38dbc97df3ac0a5e3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2024-io.pdf#page=134",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2024-ИО-211fbe35e2ee0e": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.792448+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 2,5.",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q2220f00fda52798738",
+        "Qea52a747cac8652fd4",
+        "Q4375e790b9644004f8",
+        "Q7cf5ce5d4c62009a14",
+        "Qe085ebcb366166d80a"
+      ],
+      "statement_sha256": "53e8f7cee41265e93fcd2993211aa508f3b0d2e562e24fa9d15ce2f1a525ff1f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2024-io.pdf#page=108",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2024-ИО-69fb611a5cb90e": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.794616+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 1,64.",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q2220f00fda52798738",
+        "Qea52a747cac8652fd4",
+        "Q4375e790b9644004f8",
+        "Q7cf5ce5d4c62009a14",
+        "Qe085ebcb366166d80a"
+      ],
+      "statement_sha256": "e44cff11d34a73d24873a626b724e5c06e2ab313e67299186d62fce4eaf35e6f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2024-io.pdf#page=108",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.696526+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q94487133f1298d484b",
+        "Qbb2084b344ca887c0c",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Qdeff436de134a4688b"
+      ],
+      "statement_sha256": "9d2a05e685e5ba4f9965d31abfe9e740a18cd8a7918888e787c228e318ddcb35",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=20",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.697920+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 38.",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Qcc680f4691d2d34cf5",
+        "Q3b9a2a5d7cae1000c7",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Q0d1894befdab0d59c3"
+      ],
+      "statement_sha256": "fbbd2ab428f9fbb7010e7c86c5af26a2752fa716395a9dc2f6ef2e83d7faf2ca",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=30",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.699177+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 100.",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Qf2a50b6fc5d3eb4097",
+        "Q3b9a2a5d7cae1000c7",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Q5422d9f2a488fdd151"
+      ],
+      "statement_sha256": "e873d4f43f711068d1121df009745c0924fe560c0c5b3d09310da868259c3f5b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=30",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.700375+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 87, 92, 94, 97.",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q9ea91589a4c0e766b4",
+        "Qb65d704977b5ed18f8",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Qa84d7e6e01435f670b"
+      ],
+      "statement_sha256": "39d24a1f4fdbd1bbc65f33a9b89306e510123d097d42708acbf0380935e5b06d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=40",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.701611+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q4efce60b6c534083af",
+        "Qb65d704977b5ed18f8",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Qd79a7a765ae08167f7"
+      ],
+      "statement_sha256": "dcbe780d7a02fed18bd5eeb5001f05b79a9e8d354ff3f5d0d7aced8bba94f031",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=57",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.702872+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q8e5b3ab716c43c2ac6",
+        "Qb65d704977b5ed18f8",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Q350e23bf7cfe8e5030"
+      ],
+      "statement_sha256": "a377d4d0efdaf242917467fff4e4a074fc5f2b5959a3d1b57e8dcc3692067343",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=59",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.704515+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 3.",
+      "related": [
+        "IRKN-2024-ИО, PDF с. 80, блок 80.4"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q9ea91589a4c0e766b4",
+        "Qb65d704977b5ed18f8",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Qa84d7e6e01435f670b"
+      ],
+      "statement_sha256": "8d019903932d79faad5af218ab513fd63a2eb9f277c6e524ef56b8174b4418c9",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=116",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.706277+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q8e5b3ab716c43c2ac6",
+        "Qb65d704977b5ed18f8",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Q350e23bf7cfe8e5030"
+      ],
+      "statement_sha256": "1348235308332b3f928a5b41f2663b4e1ae2bc46c659e8fe27cd4046b1c94937",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=122",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.708394+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q8e5b3ab716c43c2ac6",
+        "Qb65d704977b5ed18f8",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Q350e23bf7cfe8e5030"
+      ],
+      "statement_sha256": "89f167bb540dc68a3679965a24c03658adb5ff0af0571f12ce96627741086aa3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=133",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.710402+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q9ea91589a4c0e766b4",
+        "Qb65d704977b5ed18f8",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Qa84d7e6e01435f670b"
+      ],
+      "statement_sha256": "c016cdc1b54e8da95bed4db68b4866e31f7bef8a89ad8cea9b441fa5b437c208",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=142",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.712362+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «выбросы».",
+      "related": [
+        "IRKN-2024-ИО, PDF с. 94, блок 94.5"
+      ],
+      "response": "C000011",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Qfe68ea805816eb432a",
+        "Qbb2084b344ca887c0c",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Q60e037197d0aacb29e"
+      ],
+      "statement_sha256": "4bd323b11c8d7f29fc24e6fc42f23aeeba788157d7a2c3fce9b55f30cdf68ec5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=143",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-012": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.714471+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «отходы».",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Qf15d517dec965c1847",
+        "Qbb2084b344ca887c0c",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Q6461dc9042e5f06979"
+      ],
+      "statement_sha256": "d6c85d534d1cee6077c5a02e466c154c6f9ecb82a106a889b5756f662c111da3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=156",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-013": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.716568+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000013",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q9ea91589a4c0e766b4",
+        "Qb65d704977b5ed18f8",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Qa84d7e6e01435f670b"
+      ],
+      "statement_sha256": "a257a4ac592df8404785f134661d3da98fa245a2f506927326b436e06e7d63e3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=172",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-ИО-28354838f6d9f5": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.729185+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 46,6.",
+      "related": [],
+      "response": "C000018",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Qf15d517dec965c1847",
+        "Qbb2084b344ca887c0c",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Q6461dc9042e5f06979"
+      ],
+      "statement_sha256": "0d089974f0a679250001f171d00cfef0f059ab09f2d40e3db67610c2b6befe01",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=156",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-ИО-64d92f1b639fe7": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.726547+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 12,7.",
+      "related": [],
+      "response": "C000017",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Qc395a31cbd51c4ef66",
+        "Qbb2084b344ca887c0c",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Q361f2e673626a000f3"
+      ],
+      "statement_sha256": "6f2054f2922c3d2c47227b341b22592d4f852d647ac476dadb806b6dfc709438",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=155",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-ИО-827e5729fcdd95": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.721046+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000015",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q94487133f1298d484b",
+        "Qbb2084b344ca887c0c",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Qdeff436de134a4688b"
+      ],
+      "statement_sha256": "2dfc495b4210fa83489d3ea4378f23daf9a708efc95e58a13404cca9aab16082",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=113",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-ИО-8b01d0d7093504": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.731863+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 1, 12,2.",
+      "related": [],
+      "response": "C000019",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Qfe68ea805816eb432a",
+        "Qbb2084b344ca887c0c",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Q60e037197d0aacb29e"
+      ],
+      "statement_sha256": "0a24b8fad4be7c139bde4a1fc9e1775f4f9fe17dda4e919aad9eccb310177aac",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=165",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-ИО-b9f11117dfdf67": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.723984+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 2,5.",
+      "related": [],
+      "response": "C000016",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q4efce60b6c534083af",
+        "Qb65d704977b5ed18f8",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Qd79a7a765ae08167f7"
+      ],
+      "statement_sha256": "b02e9f8dd9e2e5418c8e732da420833905f61a1bf196fcad2088d11bb6f178cd",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=123",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "IRKN-2025-ИО-df5c40b7d8f7ed": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:07.718768+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 1,7.",
+      "related": [],
+      "response": "C000014",
+      "searches": [
+        "Q6c70a52e8edb3c5784",
+        "Q2f7ea34d71d14d0313",
+        "Q8e5b3ab716c43c2ac6",
+        "Qb65d704977b5ed18f8",
+        "Qd8b5e8e1227002137e",
+        "Q15d3c2f9001a447bea",
+        "Q350e23bf7cfe8e5030"
+      ],
+      "statement_sha256": "5fb668c92e7f1004909689da86838f1a0a2a7523e2ea1ddc062166b7b1451f5e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/IRKN-2025-io.pdf#page=84",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    }
+  },
+  "key": "0718e14d967f630e0fd81e1e5935b3c31a5e83b61e3e64aa60cbf61e2822b37c",
+  "searches": {
+    "CQ22ea181dcc65657df3": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "CQ22ea181dcc65657df3",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:37.812844+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "CQ2f7ea34d71d14d0313": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQ2f7ea34d71d14d0313",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:14:29.797159+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "CQ6c70a52e8edb3c5784": {
+      "direction": "support",
+      "id": "CQ6c70a52e8edb3c5784",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "иркутская нефтяная компания",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:14:33.547852+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F"
+    },
+    "CQ82c6f51dda07996241": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQ82c6f51dda07996241",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:40.618220+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "CQb85aee867e05015e2a": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQb85aee867e05015e2a",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:14:29.742052+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "CQd7ca1f491a238a2860": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/v_deyatelnosti_ooo_irkutskaya_neftyanaya_kompaniya_vyyavleno_81_narushenie_trebovaniy_zakonodatelstv/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "CQd7ca1f491a238a2860",
+      "opened": [
+        "https://rpn.gov.ru/press/news/v_deyatelnosti_ooo_irkutskaya_neftyanaya_kompaniya_vyyavleno_81_narushenie_trebovaniy_zakonodatelstv/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:38.280756+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023",
+      "unavailable": []
+    },
+    "CQe35bb75e97ba987295": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "CQe35bb75e97ba987295",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:39.811334+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Q06ea91e06403f68e5a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q06ea91e06403f68e5a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:26.608880+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q0d1894befdab0d59c3": {
+      "candidates": [
+        "https://www.interfax.ru/business/1029164",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q0d1894befdab0d59c3",
+      "opened": [
+        "https://www.interfax.ru/business/1029164",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания совет директоров нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:23.939134+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q15d3c2f9001a447bea": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q15d3c2f9001a447bea",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:22.610618+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    },
+    "Q1d9fcec4dda99bfe97": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q1d9fcec4dda99bfe97",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:03.711125+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q2220f00fda52798738": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q2220f00fda52798738",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2024 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:18.066831+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2024+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q22ea181dcc65657df3": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q22ea181dcc65657df3",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:13.297943+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q25f3268b82e2c142a5": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q25f3268b82e2c142a5",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:15.443896+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q2a6e45ab552f2b6c2d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q2a6e45ab552f2b6c2d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:26.174342+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q2f7ea34d71d14d0313": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q2f7ea34d71d14d0313",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:02:54.851026+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q350e23bf7cfe8e5030": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q350e23bf7cfe8e5030",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:24.165043+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q361f2e673626a000f3": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q361f2e673626a000f3",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:24.503856+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q394392d6411091e10b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q394392d6411091e10b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:26.108312+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q3b1879a5093617e1ff": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q3b1879a5093617e1ff",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:07.902126+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q3b9a2a5d7cae1000c7": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q3b9a2a5d7cae1000c7",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2025 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:19.228277+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q4111d78f48482ae0f3": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q4111d78f48482ae0f3",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2024 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:14.757440+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2024+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q4375e790b9644004f8": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q4375e790b9644004f8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:19.893138+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2024",
+      "unavailable": []
+    },
+    "Q4472e78eb3039e8839": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q4472e78eb3039e8839",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2024 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:11.797762+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2024+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q4efce60b6c534083af": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/press/event/?id=2649"
+      ],
+      "direction": "support",
+      "id": "Q4efce60b6c534083af",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/press/event/?id=2649"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2025 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:58.521214+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2025+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q4f29def35fbb620673": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q4f29def35fbb620673",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:25.105637+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q5422d9f2a488fdd151": {
+      "candidates": [
+        "https://www.interfax.ru/business/1029049",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q5422d9f2a488fdd151",
+      "opened": [
+        "https://www.interfax.ru/business/1029049",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:24.075204+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q55a213c9fb5654d921": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q55a213c9fb5654d921",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:25.181228+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q5b7b5442d06853353c": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q5b7b5442d06853353c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания защита данных нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:27.427571+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q60e037197d0aacb29e": {
+      "candidates": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q60e037197d0aacb29e",
+      "opened": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:24.326661+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q6461dc9042e5f06979": {
+      "candidates": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6461dc9042e5f06979",
+      "opened": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:24.404111+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q68279eda4c6769a62d": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q68279eda4c6769a62d",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:03.555408+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q6c70a52e8edb3c5784": {
+      "direction": "support",
+      "id": "Q6c70a52e8edb3c5784",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "иркутская нефтяная компания",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:02:53.399367+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F"
+    },
+    "Q751376d00b07f32114": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q751376d00b07f32114",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:25.480376+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q763557e56902b9d13c": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q763557e56902b9d13c",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2024 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:15.024188+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2024+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q7cf5ce5d4c62009a14": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q7cf5ce5d4c62009a14",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:22.547454+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Q82c6f51dda07996241": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q82c6f51dda07996241",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:25.504469+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q8777ef98c1e4bf0503": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q8777ef98c1e4bf0503",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:11.812395+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q8e5b3ab716c43c2ac6": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q8e5b3ab716c43c2ac6",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2025 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:58.047139+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2025+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q94487133f1298d484b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q94487133f1298d484b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2025 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:55.247333+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2025+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q94bb9b8afb654fdfa6": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q94bb9b8afb654fdfa6",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:02.478941+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q9873dc664daf276daf": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q9873dc664daf276daf",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2024 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:11.795094+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2024+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q9ea91589a4c0e766b4": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q9ea91589a4c0e766b4",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2025 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:50.386964+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Qa3eca54480a460e9ca": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/press/event/?id=2649"
+      ],
+      "direction": "support",
+      "id": "Qa3eca54480a460e9ca",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/press/event/?id=2649"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:05.687930+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qa84d7e6e01435f670b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qa84d7e6e01435f670b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:25.775283+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qb65d704977b5ed18f8": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qb65d704977b5ed18f8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2025 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:00.179646+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qb85aee867e05015e2a": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qb85aee867e05015e2a",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:07.843363+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Qbb2084b344ca887c0c": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qbb2084b344ca887c0c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2025 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:59.725209+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qbc329465dbd7f7441d": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qbc329465dbd7f7441d",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:07.089316+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Qbfa21d0919c6e31826": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qbfa21d0919c6e31826",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:03:59.753860+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qc0e96fffc778266f70": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc0e96fffc778266f70",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:26.567708+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qc395a31cbd51c4ef66": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qc395a31cbd51c4ef66",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2025 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:01.075007+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2025+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qc6b6bf666e979e7428": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc6b6bf666e979e7428",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:24.799448+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qcc680f4691d2d34cf5": {
+      "candidates": [
+        "https://www.cbr.ru/press/pr/?file=04092019_090000if2019-09-03t19_19_08.htm",
+        "https://www.cbr.ru/press/event/?id=2847"
+      ],
+      "direction": "support",
+      "id": "Qcc680f4691d2d34cf5",
+      "opened": [
+        "https://www.cbr.ru/press/pr/?file=04092019_090000if2019-09-03t19_19_08.htm",
+        "https://www.cbr.ru/press/event/?id=2847"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2025 совет директоров",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:55.208984+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2025+%D1%81%D0%BE%D0%B2%D0%B5%D1%82+%D0%B4%D0%B8%D1%80%D0%B5%D0%BA%D1%82%D0%BE%D1%80%D0%BE%D0%B2",
+      "unavailable": []
+    },
+    "Qd03da6acb0d8ec96a0": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qd03da6acb0d8ec96a0",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023 энергосбережение",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:10.354331+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qd5504fb45f068559d2": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qd5504fb45f068559d2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:26.619971+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qd5bea18d96875842cf": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/press/event/?id=2649"
+      ],
+      "direction": "support",
+      "id": "Qd5bea18d96875842cf",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/press/event/?id=2649"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:04.186126+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Qd6759a0d168aa2aba8": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qd6759a0d168aa2aba8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:24.818082+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qd79a7a765ae08167f7": {
+      "candidates": [
+        "https://www.interfax.ru/interview/1013277",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qd79a7a765ae08167f7",
+      "opened": [
+        "https://www.interfax.ru/interview/1013277",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:27.005713+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qd7ca1f491a238a2860": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/v_deyatelnosti_ooo_irkutskaya_neftyanaya_kompaniya_vyyavleno_81_narushenie_trebovaniy_zakonodatelstv/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qd7ca1f491a238a2860",
+      "opened": [
+        "https://rpn.gov.ru/press/news/v_deyatelnosti_ooo_irkutskaya_neftyanaya_kompaniya_vyyavleno_81_narushenie_trebovaniy_zakonodatelstv/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:19.703300+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023",
+      "unavailable": []
+    },
+    "Qd8b5e8e1227002137e": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qd8b5e8e1227002137e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:19.929330+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2025",
+      "unavailable": []
+    },
+    "Qdad03c90b147f8bc3b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qdad03c90b147f8bc3b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:26.204718+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qdc945e907466a17f7f": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qdc945e907466a17f7f",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023 защита данных",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:07.507944+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
+      "unavailable": []
+    },
+    "Qdecacdab70fa82f893": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qdecacdab70fa82f893",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:24.679991+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qdeff436de134a4688b": {
+      "candidates": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qdeff436de134a4688b",
+      "opened": [
+        "https://www.interfax.ru/interview/1065629",
+        "https://www.interfax.ru/world/1138611"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:23.829606+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qe085ebcb366166d80a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe085ebcb366166d80a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:26.873001+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qe101540fd8f2ca40ef": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe101540fd8f2ca40ef",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:25.809558+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qe157ee7bf1d7381d3a": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qe157ee7bf1d7381d3a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:04.062089+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qe35bb75e97ba987295": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Qe35bb75e97ba987295",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:21.203551+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Qea52a747cac8652fd4": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qea52a747cac8652fd4",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:04.898906+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qeba84708e77ce4845c": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/press/event/?id=2649"
+      ],
+      "direction": "support",
+      "id": "Qeba84708e77ce4845c",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/press/event/?id=2649"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2024 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:15.436029+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2024+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qee92d5deab2c487624": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qee92d5deab2c487624",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания энергосбережение нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:25.805327+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qf15d517dec965c1847": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qf15d517dec965c1847",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2025 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:59.906985+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2025+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Qf2a50b6fc5d3eb4097": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/press/event/?id=2649"
+      ],
+      "direction": "support",
+      "id": "Qf2a50b6fc5d3eb4097",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/press/event/?id=2649"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2025 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:55.171210+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2025+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qf5f056a8a3c7e94e52": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qf5f056a8a3c7e94e52",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:05.064098+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qfe68ea805816eb432a": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qfe68ea805816eb432a",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "иркутская нефтяная компания 2025 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:02:58.035366+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%B8%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%B0%D1%8F+%D0%BD%D0%B5%D1%84%D1%82%D1%8F%D0%BD%D0%B0%D1%8F+%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F+2025+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    }
+  }
+}

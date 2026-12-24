@@ -1,0 +1,2124 @@
+{
+  "claims": {
+    "MINV-2023-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.691642+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q70dca634cb41efff52",
+        "Q4651cd726f99d62598",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q48d15fd64deb1223ad"
+      ],
+      "statement_sha256": "dd347fd00edee5bbd54ef0e47a8beed8dd7d7bceeab511dab3a96af7d95122f5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=25",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.697146+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 7.",
+      "related": [
+        "MINV-2025-ОУР, PDF с. 170, блок 170.8"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q93dd2ed540b006c502",
+        "Q91d64cc14daeeffa97",
+        "Qdc51d5193e6b039baf",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q1dff8331a47bffcfdd"
+      ],
+      "statement_sha256": "b59025a1a390315efbe4ad9914bf63b6c5b8fdb212abfc2b7b139e42b99ab470",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=26",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.699138+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q6e7b0c6664fed0e43c",
+        "Qb3cc1651be6553f443",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q9c290a2eda5896df43"
+      ],
+      "statement_sha256": "59239e1ce4150391aa71ee226c44124c2b2b023246beade737357dd8979f1ad3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=28",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.700795+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q5be39254cb2256e7bb",
+        "Qb3cc1651be6553f443",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q69a305325286befc62"
+      ],
+      "statement_sha256": "964e1b6fc1f41d90e81a42318f07db059f32b901704631b5175869c4fdb53198",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=48",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.702149+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «экология».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q3e0a09ff709df97c09",
+        "Qdc51d5193e6b039baf",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q8b9ebaee099a567e5d"
+      ],
+      "statement_sha256": "93e253d5a238fa1c010ab47dc69d4b56ad7f67167d7358a95334cd4620daaf41",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=98",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.703519+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q93dd2ed540b006c502",
+        "Q91d64cc14daeeffa97",
+        "Qdc51d5193e6b039baf",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q1dff8331a47bffcfdd"
+      ],
+      "statement_sha256": "19e4c4199b67f613c6de4bcaea4526222d0049a3799b5fa2f2846ebe020ff459",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=100",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.705040+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 5.",
+      "related": [
+        "MINV-2024-ОУР, PDF с. 88, блок 88.7",
+        "MINV-2024-ОУР, PDF с. 88, блок 88.5"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q70dca634cb41efff52",
+        "Q4651cd726f99d62598",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q48d15fd64deb1223ad"
+      ],
+      "statement_sha256": "7c38a0741ec5210c5daf6ca139d5b63e7bae502717414453e77500e67a686ac6",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=90",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.707615+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 100, 32.",
+      "related": [
+        "MINV-2024-ОУР, PDF с. 95, блок 95.130"
+      ],
+      "response": "C000008",
+      "searches": [
+        "CQ679bafd919860a3eac",
+        "CQ91d64cc14daeeffa97",
+        "CQ7c78d2aa62b2ed75b1",
+        "CQdc51d5193e6b039baf",
+        "CQd1e04cf57cfae1e6bc",
+        "CQb2e65f1a83ce34b6ad",
+        "CQ50867799ebb78408cc"
+      ],
+      "statement_sha256": "6609562e68d319f033ff0d3c3eebee8b546172b03d37d61a08b3469d1b49fd8e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=99",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "Достижение 100% переработки технологических отходов и материалов ОЭМК y Снижение на 32% объемов образования вскрыши на ЛГОКе и МГОКе за счет строительства конвейерных комплексов 2025 год 2025 год Ключевые показатели эффективности (КПЭ) Экологиче",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "MINV-2023-ОУР, с. 99",
+        "pdf": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=99"
+      }
+    },
+    "MINV-2023-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.710942+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 32.",
+      "related": [],
+      "response": "C000009",
+      "searches": [
+        "CQ3e0a09ff709df97c09",
+        "CQ91d64cc14daeeffa97",
+        "CQ7c78d2aa62b2ed75b1",
+        "CQdc51d5193e6b039baf",
+        "CQd1e04cf57cfae1e6bc",
+        "CQb2e65f1a83ce34b6ad",
+        "CQ8b9ebaee099a567e5d"
+      ],
+      "statement_sha256": "d9ff2bf7112a0d86cf3955ffdaf7c1b526c16da18b9c696d3ba5043bef37943f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=99",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "Снижение на 32% объемов образования вскрыши на ЛГОКе и МГОКе за счет строительства конвейерных комплексов 2025 год 2025 год Ключевые показатели эффективности (КПЭ) Экологической программы Статья затрат ЛГОК, мл",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "MINV-2023-ОУР, с. 99",
+        "pdf": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=99"
+      }
+    },
+    "MINV-2023-ОУР-20f2fe0589da71": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.729145+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 35,4, 0,96, 0,626.",
+      "related": [
+        "MINV-2025-ОУР, PDF с. 109, блок 109.47",
+        "MINV-2024-ОУР, PDF с. 87, блок 87.46"
+      ],
+      "response": "C000015",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q7b1957564f15cd7b11",
+        "Q4651cd726f99d62598",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Qc61cba3a26820cbdf8"
+      ],
+      "statement_sha256": "5273bf50ff265e8411dcb5eeb210c629e1da54a3bf0db448c68e175df6fb44aa",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=90",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-ОУР-429dc41976dac2": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.713170+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 4,7.",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q93dd2ed540b006c502",
+        "Q91d64cc14daeeffa97",
+        "Qdc51d5193e6b039baf",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q1dff8331a47bffcfdd"
+      ],
+      "statement_sha256": "9cceeac1a608cb067bf1ac648c21a2580549e9693a289df01a8297c3fb913b74",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=4",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-ОУР-8e4626dc81644a": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.758483+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "MINV-2024-ОУР, PDF с. 5, блок 5.127",
+        "MINV-2025-ОУР, PDF с. 38, блок 38.148"
+      ],
+      "response": "C000021",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q3e0a09ff709df97c09",
+        "Qdc51d5193e6b039baf",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q8b9ebaee099a567e5d"
+      ],
+      "statement_sha256": "18749d1775bad7e30e12c4aaf80c9b60c427d289175b2149b3ed51045024fe63",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=110",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-ОУР-990c8150bcddf9": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.721866+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 95.",
+      "related": [
+        "MINV-2025-ОУР, PDF с. 106, блок 106.131",
+        "MINV-2024-ОУР, PDF с. 84, блок 84.149"
+      ],
+      "response": "C000013",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q7b1957564f15cd7b11",
+        "Q4651cd726f99d62598",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Qc61cba3a26820cbdf8"
+      ],
+      "statement_sha256": "bbca95e97d24040a8c18656564af6880c9d00287a0ae5d0c1d4e7620e26480a5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=87",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-ОУР-9d45abf95439f7": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.734462+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 36, 76, 49.",
+      "related": [
+        "MINV-2025-ОУР, PDF с. 109, блок 109.60",
+        "MINV-2024-ОУР, PDF с. 87, блок 87.18"
+      ],
+      "response": "C000016",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q70dca634cb41efff52",
+        "Q4651cd726f99d62598",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q48d15fd64deb1223ad"
+      ],
+      "statement_sha256": "4eb5afd50a3626db1b64e6a33d0240132bf5f9b14f7b95b6c3b819b5ef182048",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=90",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-ОУР-a3c3ab9263f271": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.725512+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 2 000.",
+      "related": [
+        "MINV-2025-ОУР, PDF с. 106, блок 106.129",
+        "MINV-2025-ОУР, PDF с. 106, блок 106.100"
+      ],
+      "response": "C000014",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q70dca634cb41efff52",
+        "Q4651cd726f99d62598",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q48d15fd64deb1223ad"
+      ],
+      "statement_sha256": "8317e8bc8ebaaf72e81832a2829a24288a22caf1fea7a0583e43f37b1ad22690",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=87",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-ОУР-a5c5959265b5be": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.739666+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 32, 67, 46, 86.",
+      "related": [],
+      "response": "C000017",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q70dca634cb41efff52",
+        "Q4651cd726f99d62598",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q48d15fd64deb1223ad"
+      ],
+      "statement_sha256": "5f27d1714097bfc6c721762dca3165e265113ec0ae9e97bda68e29789d974043",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=90",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-ОУР-aa94c9e42f5f85": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.743690+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 64.",
+      "related": [],
+      "response": "C000018",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q70dca634cb41efff52",
+        "Q4651cd726f99d62598",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q48d15fd64deb1223ad"
+      ],
+      "statement_sha256": "6753c7127ea5a47b2385a78f067e4927d0190708884059be0d5953738a044cca",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=90",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-ОУР-c5631d878f6479": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.718680+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "MINV-2025-ОУР, PDF с. 131, блок 131.6",
+        "MINV-2024-ОУР, PDF с. 108, блок 108.80"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q3e0a09ff709df97c09",
+        "Qdc51d5193e6b039baf",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q8b9ebaee099a567e5d"
+      ],
+      "statement_sha256": "c235dd317be16bb8ae45fa79292d114160998cb96402fbd84ce4cde50d9973db",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=5",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-ОУР-d5b551747c1e2d": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.715625+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 15, 31.",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q679bafd919860a3eac",
+        "Qdc51d5193e6b039baf",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q50867799ebb78408cc"
+      ],
+      "statement_sha256": "be0d7f3e21e82f55de9528a33a58722f7fc6d757fa80c34a5a81c2db23aaa6e0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=4",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-ОУР-df4136fa241935": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.749576+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000019",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q70dca634cb41efff52",
+        "Q4651cd726f99d62598",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q48d15fd64deb1223ad"
+      ],
+      "statement_sha256": "97956e26affaede224a05229f99d96d41aecb263e253d954910e180b0bf12b9d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=90",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2023-ОУР-f7957e156491a9": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.754030+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "MINV-2025-ОУР, PDF с. 36, блок 36.347",
+        "MINV-2024-ОУР, PDF с. 97, блок 97.62"
+      ],
+      "response": "C000020",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q3e0a09ff709df97c09",
+        "Qdc51d5193e6b039baf",
+        "Qd1e04cf57cfae1e6bc",
+        "Qb2e65f1a83ce34b6ad",
+        "Q8b9ebaee099a567e5d"
+      ],
+      "statement_sha256": "2cd80edd0c1c0660ed9780dc34676d6ef493cdc916b65e7188100beabe2706c0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2023-our.pdf#page=101",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2024-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.773930+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 5.",
+      "related": [
+        "MINV-2025-ОУР, PDF с. 170, блок 170.8"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q26566ccbcaae836534",
+        "Q29a6832d5c4513331f",
+        "Q231cbd6957ffa84d26",
+        "Q5c999f7ce410fa9356",
+        "Q6cbba004ffc781c404"
+      ],
+      "statement_sha256": "54119649c747f1f22d2445e02c1c996a4e98075fc058332911a5d2fb761de874",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2024-our.pdf#page=25",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2024-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.775496+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [
+        "MINV-2023-ОУР, PDF с. 41, блок 41.105",
+        "MINV-2023-ОУР, PDF с. 41, блок 41.102"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q668660310ed03b55b9",
+        "Qa434d89121757fa7cb",
+        "Q231cbd6957ffa84d26",
+        "Q5c999f7ce410fa9356",
+        "Q10c69979cdc4a04aea"
+      ],
+      "statement_sha256": "9312b5cf200eef403180a943fd1b3684447efe11e0fa9fade2770d1e7adf9297",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2024-our.pdf#page=40",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2024-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.776730+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 100.",
+      "related": [
+        "MINV-2023-ОУР, PDF с. 97, блок 97.62",
+        "MINV-2023-ОУР, PDF с. 6, блок 6.8"
+      ],
+      "response": "C000003",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Qeb11f81cae080cf17b",
+        "Q464dfd2b3ac4f9deca",
+        "Q231cbd6957ffa84d26",
+        "Q5c999f7ce410fa9356",
+        "Qe5bb553db5542f2cf6"
+      ],
+      "statement_sha256": "162b251ced3411731d21bd1595ff7d4d46d4a246a698a46fa66f122219fb0a4c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2024-our.pdf#page=42",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2024-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.778243+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q668660310ed03b55b9",
+        "Qa434d89121757fa7cb",
+        "Q231cbd6957ffa84d26",
+        "Q5c999f7ce410fa9356",
+        "Q10c69979cdc4a04aea"
+      ],
+      "statement_sha256": "6b2ed93108a855e3fefc4bf4a67418ee7cd3ff3710285f11b18b0e41254c53aa",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2024-our.pdf#page=75",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2024-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.779574+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "MINV-2023-ОУР, PDF с. 98, блок 98.108",
+        "MINV-2023-ОУР, PDF с. 98, блок 98.109"
+      ],
+      "response": "C000005",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q89f9588cfb9616cd97",
+        "Q29a6832d5c4513331f",
+        "Q231cbd6957ffa84d26",
+        "Q5c999f7ce410fa9356",
+        "Qe0e0b340475424263a"
+      ],
+      "statement_sha256": "4edcb227680a1f1662c98ac4c1260124ae2dede845ec7f30ad8db0b1b3a0d270",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2024-our.pdf#page=95",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2024-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.781030+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «водопотребление».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Qe9b5dd47464151a124",
+        "Q29a6832d5c4513331f",
+        "Q231cbd6957ffa84d26",
+        "Q5c999f7ce410fa9356",
+        "Q328725d3db3fd8f0e9"
+      ],
+      "statement_sha256": "5bbe80c568ece666e8db81cf75e09ec1a8e5ba936e48b84ba693fdf336f29d82",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2024-our.pdf#page=95",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2024-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.782588+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q26566ccbcaae836534",
+        "Q29a6832d5c4513331f",
+        "Q231cbd6957ffa84d26",
+        "Q5c999f7ce410fa9356",
+        "Q6cbba004ffc781c404"
+      ],
+      "statement_sha256": "8f730f6636abc8ac9c41f28045178004d6fb9f9169b6e0b98a921cd08f72f73d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2024-our.pdf#page=96",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2024-ОУР-055d8246f5a175": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.784480+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 2,6, 26,5.",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q26566ccbcaae836534",
+        "Q29a6832d5c4513331f",
+        "Q231cbd6957ffa84d26",
+        "Q5c999f7ce410fa9356",
+        "Q6cbba004ffc781c404"
+      ],
+      "statement_sha256": "b8bfde6ff2f5378ccc67ba465b91b4723fc169cfe35496b6ad5c61dbc8a4c513",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2024-our.pdf#page=4",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2024-ОУР-8e4626dc81644a": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.793776+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "MINV-2025-ОУР, PDF с. 38, блок 38.148",
+        "MINV-2023-ОУР, PDF с. 138, блок 138.197"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q89f9588cfb9616cd97",
+        "Q29a6832d5c4513331f",
+        "Q231cbd6957ffa84d26",
+        "Q5c999f7ce410fa9356",
+        "Qe0e0b340475424263a"
+      ],
+      "statement_sha256": "18749d1775bad7e30e12c4aaf80c9b60c427d289175b2149b3ed51045024fe63",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2024-our.pdf#page=108",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2024-ОУР-93fc9e79e5bd4a": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.786492+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 77.",
+      "related": [
+        "MINV-2023-ОУР, PDF с. 87, блок 87.71",
+        "MINV-2025-ОУР, PDF с. 106, блок 106.131"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q668660310ed03b55b9",
+        "Qa434d89121757fa7cb",
+        "Q231cbd6957ffa84d26",
+        "Q5c999f7ce410fa9356",
+        "Q10c69979cdc4a04aea"
+      ],
+      "statement_sha256": "b731694b96058fb51133936528d67c557e7da76c388efaa6304488a6f33316db",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2024-our.pdf#page=84",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2024-ОУР-c9fd2e3ff31753": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.789040+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 38 713, 1 883.",
+      "related": [
+        "MINV-2023-ОУР, PDF с. 87, блок 87.82",
+        "MINV-2025-ОУР, PDF с. 106, блок 106.129"
+      ],
+      "response": "C000010",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Qf0882c5a038d6e82be",
+        "Qa434d89121757fa7cb",
+        "Q231cbd6957ffa84d26",
+        "Q5c999f7ce410fa9356",
+        "Qbe1076764d9d654372"
+      ],
+      "statement_sha256": "0a4fb7945be9d4bd637987bb17508d9d9e74aa142c733e64cf84f76da8bd4836",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2024-our.pdf#page=84",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2024-ОУР-f7957e156491a9": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.791341+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "MINV-2025-ОУР, PDF с. 36, блок 36.347",
+        "MINV-2023-ОУР, PDF с. 101, блок 101.58"
+      ],
+      "response": "C000011",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q89f9588cfb9616cd97",
+        "Q29a6832d5c4513331f",
+        "Q231cbd6957ffa84d26",
+        "Q5c999f7ce410fa9356",
+        "Qe0e0b340475424263a"
+      ],
+      "statement_sha256": "2cd80edd0c1c0660ed9780dc34676d6ef493cdc916b65e7188100beabe2706c0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2024-our.pdf#page=97",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2025-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.804343+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 6, 4, 5.",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q474fb2974597e0dabd",
+        "Q1c1b44f9ad268e2038",
+        "Qeecfc2fa99ee3dbffb",
+        "Qf6cd1a2610a5c2a89e",
+        "Q7b417242f6a1231891"
+      ],
+      "statement_sha256": "d862e41c92b83e33152c401e4ce75d53c2ca5f16e1422eaf33c778ed1e831a5f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2025-our.pdf#page=29",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2025-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.805309+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "MINV-2023-ОУР, PDF с. 28, блок 28.125",
+        "MINV-2024-ОУР, PDF с. 27, блок 27.72"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Qdccd0462a4db857b89",
+        "Q017d150e7ea7883f7c",
+        "Qeecfc2fa99ee3dbffb",
+        "Qf6cd1a2610a5c2a89e",
+        "Qc70860e6dcdf4ec75c"
+      ],
+      "statement_sha256": "3bdc53dba49d37f24e654019a8a35c011e782f9c923f5f00dbcff266260fe7c5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2025-our.pdf#page=96",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2025-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.806408+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 4, 11.",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q6423ccd3d01c35d404",
+        "Q1c1b44f9ad268e2038",
+        "Qeecfc2fa99ee3dbffb",
+        "Qf6cd1a2610a5c2a89e",
+        "Q9e86d662fd8167c4da"
+      ],
+      "statement_sha256": "5a87ef5d290b2e8cfb2a0a70de86ae0de60d93dc9f368f7c4912b7aaf154f2ce",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2025-our.pdf#page=118",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2025-ОУР-11674e0f796bee": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.816458+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 41 172, 65.",
+      "related": [
+        "MINV-2024-ОУР, PDF с. 84, блок 84.167",
+        "MINV-2024-ОУР, PDF с. 84, блок 84.165"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Qdccd0462a4db857b89",
+        "Q017d150e7ea7883f7c",
+        "Qeecfc2fa99ee3dbffb",
+        "Qf6cd1a2610a5c2a89e",
+        "Qc70860e6dcdf4ec75c"
+      ],
+      "statement_sha256": "3c81f6c6fb7bd38e78f8698dcdb816fa14530c5eabc057dd0dfbac77183bb076",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2025-our.pdf#page=106",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2025-ОУР-22f190d9279a77": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.827334+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 16, 38, 32, 20.",
+      "related": [
+        "MINV-2023-ОУР, PDF с. 90, блок 90.68",
+        "MINV-2024-ОУР, PDF с. 87, блок 87.24"
+      ],
+      "response": "C000011",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Qdccd0462a4db857b89",
+        "Q017d150e7ea7883f7c",
+        "Qeecfc2fa99ee3dbffb",
+        "Qf6cd1a2610a5c2a89e",
+        "Qc70860e6dcdf4ec75c"
+      ],
+      "statement_sha256": "65a1af7400ba37dfdbf2308eeb9b92168f75ea63eacc1c31efb1abb45bd86f71",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2025-our.pdf#page=109",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2025-ОУР-59a4e9943759c9": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.822837+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 16, 45, 38.",
+      "related": [
+        "MINV-2023-ОУР, PDF с. 90, блок 90.66",
+        "MINV-2024-ОУР, PDF с. 87, блок 87.18"
+      ],
+      "response": "C000010",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Qdccd0462a4db857b89",
+        "Q017d150e7ea7883f7c",
+        "Qeecfc2fa99ee3dbffb",
+        "Qf6cd1a2610a5c2a89e",
+        "Qc70860e6dcdf4ec75c"
+      ],
+      "statement_sha256": "36638eb01dcb8e4464d6338c2401f097ad6532f2c6c375af454484cf8ad8560a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2025-our.pdf#page=109",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2025-ОУР-6aa1b1de7c14dd": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.813395+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 27,4, 2,1.",
+      "related": [
+        "MINV-2024-ОУР, PDF с. 14, блок 14.131"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q6423ccd3d01c35d404",
+        "Q1c1b44f9ad268e2038",
+        "Qeecfc2fa99ee3dbffb",
+        "Qf6cd1a2610a5c2a89e",
+        "Q9e86d662fd8167c4da"
+      ],
+      "statement_sha256": "e7edf4ade5b63e261eae3ffd3ee5d00bfdbf8beaa1d9ea9a6257717a3b9dd123",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2025-our.pdf#page=19",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2025-ОУР-8e4626dc81644a": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.831342+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "MINV-2024-ОУР, PDF с. 5, блок 5.127",
+        "MINV-2024-ОУР, PDF с. 108, блок 108.81"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q6423ccd3d01c35d404",
+        "Q1c1b44f9ad268e2038",
+        "Qeecfc2fa99ee3dbffb",
+        "Qf6cd1a2610a5c2a89e",
+        "Q9e86d662fd8167c4da"
+      ],
+      "statement_sha256": "18749d1775bad7e30e12c4aaf80c9b60c427d289175b2149b3ed51045024fe63",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2025-our.pdf#page=131",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2025-ОУР-b4fb63dc4563ae": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.819666+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 14, 0,57, 0,49.",
+      "related": [
+        "MINV-2023-ОУР, PDF с. 90, блок 90.54"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q18666585b084afca0e",
+        "Q017d150e7ea7883f7c",
+        "Qeecfc2fa99ee3dbffb",
+        "Qf6cd1a2610a5c2a89e",
+        "Q6fc32e8b5206d1eaad"
+      ],
+      "statement_sha256": "37383ba254becd090e3cebd222095a35550b0f2ca679b9ed763e68f25e9097c7",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2025-our.pdf#page=109",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2025-ОУР-d366c7cd78c3e3": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.807640+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 14, 11.",
+      "related": [
+        "MINV-2024-ОУР, PDF с. 88, блок 88.5",
+        "MINV-2024-ОУР, PDF с. 88, блок 88.7"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Qdccd0462a4db857b89",
+        "Q017d150e7ea7883f7c",
+        "Qeecfc2fa99ee3dbffb",
+        "Qf6cd1a2610a5c2a89e",
+        "Qc70860e6dcdf4ec75c"
+      ],
+      "statement_sha256": "908f9a92ee20bcbcf013c5335354445df532ea39c189d0f14179597db716c975",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2025-our.pdf#page=3",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2025-ОУР-f1f40c33a191d5": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.810505+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 31,0, 0.",
+      "related": [
+        "MINV-2024-ОУР, PDF с. 14, блок 14.131"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q6423ccd3d01c35d404",
+        "Q1c1b44f9ad268e2038",
+        "Qeecfc2fa99ee3dbffb",
+        "Qf6cd1a2610a5c2a89e",
+        "Q9e86d662fd8167c4da"
+      ],
+      "statement_sha256": "c4cdfb65de6b1e5adb00559bba616c23c41093d60bc83fe33d59ee702584d8ca",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2025-our.pdf#page=19",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "MINV-2025-ОУР-f80c708a1e1dcf": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:10.809102+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 4,2.",
+      "related": [
+        "MINV-2023-ОУР, PDF с. 96, блок 96.37",
+        "MINV-2023-ОУР, PDF с. 108, блок 108.36"
+      ],
+      "response": "C000005",
+      "searches": [
+        "Q7c78d2aa62b2ed75b1",
+        "Q91d64cc14daeeffa97",
+        "Q474fb2974597e0dabd",
+        "Q1c1b44f9ad268e2038",
+        "Qeecfc2fa99ee3dbffb",
+        "Qf6cd1a2610a5c2a89e",
+        "Q7b417242f6a1231891"
+      ],
+      "statement_sha256": "5e0f7f20de094202d85c60039ce4e2f5a264c03af937afceba7caa6edd26827f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/MINV-2025-our.pdf#page=3",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    }
+  },
+  "key": "875c544acfbd336d0151e8f5ad5c2259e2510c5e64f6f72ce0cd291905a83e70",
+  "searches": {
+    "CQ3e0a09ff709df97c09": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQ3e0a09ff709df97c09",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2023 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:14:00.936881+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2023+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "CQ50867799ebb78408cc": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQ50867799ebb78408cc",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:15.725292+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "CQ679bafd919860a3eac": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQ679bafd919860a3eac",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2023 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:14:01.448864+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2023+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "CQ7c78d2aa62b2ed75b1": {
+      "direction": "support",
+      "id": "CQ7c78d2aa62b2ed75b1",
+      "outcome_note": "Нет доступа к читаемому документу или источник изменил формат.",
+      "query": "металлоинвест",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:14:12.356185+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82"
+    },
+    "CQ8b9ebaee099a567e5d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQ8b9ebaee099a567e5d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:15.730762+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "CQ91d64cc14daeeffa97": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/insidedko/doc?id=32668",
+        "https://www.cbr.ru/rbr/insidedko/doc?id=43469"
+      ],
+      "direction": "support",
+      "id": "CQ91d64cc14daeeffa97",
+      "opened": [
+        "https://www.cbr.ru/rbr/insidedko/doc?id=32668",
+        "https://www.cbr.ru/rbr/insidedko/doc?id=43469"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "металлоинвест",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:14:01.582318+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82",
+      "unavailable": []
+    },
+    "CQb2e65f1a83ce34b6ad": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "CQb2e65f1a83ce34b6ad",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:14.708850+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "CQd1e04cf57cfae1e6bc": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/metalloinvest_prisoedinilsya_k_eksperimentu_rosprirodnadzora_po_ekologicheskomu_konsultirovaniyu/",
+        "https://rpn.gov.ru/press/news/v_rosprirodnadzore_proydet_zasedanie_sektsii_po_voprosam_arktiki_i_sokhraneniya_bioraznoobraziya_pri/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "CQd1e04cf57cfae1e6bc",
+      "opened": [
+        "https://rpn.gov.ru/press/news/metalloinvest_prisoedinilsya_k_eksperimentu_rosprirodnadzora_po_ekologicheskomu_konsultirovaniyu/",
+        "https://rpn.gov.ru/press/news/v_rosprirodnadzore_proydet_zasedanie_sektsii_po_voprosam_arktiki_i_sokhraneniya_bioraznoobraziya_pri/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "металлоинвест 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:14.504654+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2023",
+      "unavailable": []
+    },
+    "CQdc51d5193e6b039baf": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "CQdc51d5193e6b039baf",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:14:14.040689+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q017d150e7ea7883f7c": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q017d150e7ea7883f7c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест 2025 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:06.781343+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q10c69979cdc4a04aea": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q10c69979cdc4a04aea",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:19.557471+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q18666585b084afca0e": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q18666585b084afca0e",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "металлоинвест 2025 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:32.609518+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2025+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q1c1b44f9ad268e2038": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q1c1b44f9ad268e2038",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест 2025 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:07.097827+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q1dff8331a47bffcfdd": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q1dff8331a47bffcfdd",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:18.982351+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q231cbd6957ffa84d26": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q231cbd6957ffa84d26",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:16.542211+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2024",
+      "unavailable": []
+    },
+    "Q26566ccbcaae836534": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q26566ccbcaae836534",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2024 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:23.355981+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2024+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q29a6832d5c4513331f": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q29a6832d5c4513331f",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:05.954084+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q328725d3db3fd8f0e9": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q328725d3db3fd8f0e9",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:19.822892+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q3e0a09ff709df97c09": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q3e0a09ff709df97c09",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2023 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:21.257565+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2023+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q464dfd2b3ac4f9deca": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q464dfd2b3ac4f9deca",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:05.835854+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Q4651cd726f99d62598": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q4651cd726f99d62598",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:14.642392+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q474fb2974597e0dabd": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q474fb2974597e0dabd",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2025 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:27.217365+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2025+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q48d15fd64deb1223ad": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q48d15fd64deb1223ad",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:18.935615+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q50867799ebb78408cc": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q50867799ebb78408cc",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:19.201976+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q5be39254cb2256e7bb": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q5be39254cb2256e7bb",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2023 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:31.585333+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2023+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q5c999f7ce410fa9356": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q5c999f7ce410fa9356",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:17.678280+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Q6423ccd3d01c35d404": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q6423ccd3d01c35d404",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2025 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:52.223880+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2025+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q668660310ed03b55b9": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q668660310ed03b55b9",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5063",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "металлоинвест 2024 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:23.828729+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2024+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q679bafd919860a3eac": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q679bafd919860a3eac",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2023 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:19.775000+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2023+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Q69a305325286befc62": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q69a305325286befc62",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:20.605500+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q6cbba004ffc781c404": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6cbba004ffc781c404",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:19.308695+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q6e7b0c6664fed0e43c": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q6e7b0c6664fed0e43c",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:51.135622+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q6fc32e8b5206d1eaad": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6fc32e8b5206d1eaad",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:20.219599+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q70dca634cb41efff52": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q70dca634cb41efff52",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:19.394261+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q7b1957564f15cd7b11": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q7b1957564f15cd7b11",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2023 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:21.415295+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2023+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q7b417242f6a1231891": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q7b417242f6a1231891",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:19.900347+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q7c78d2aa62b2ed75b1": {
+      "direction": "support",
+      "id": "Q7c78d2aa62b2ed75b1",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "металлоинвест",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:03:08.027056+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82"
+    },
+    "Q89f9588cfb9616cd97": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q89f9588cfb9616cd97",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2024 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:25.410594+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2024+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q8b9ebaee099a567e5d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q8b9ebaee099a567e5d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:20.599005+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q91d64cc14daeeffa97": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/insidedko/doc?id=32668",
+        "https://www.cbr.ru/rbr/insidedko/doc?id=43469"
+      ],
+      "direction": "support",
+      "id": "Q91d64cc14daeeffa97",
+      "opened": [
+        "https://www.cbr.ru/rbr/insidedko/doc?id=32668",
+        "https://www.cbr.ru/rbr/insidedko/doc?id=43469"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "металлоинвест",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:03:17.959825+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82",
+      "unavailable": []
+    },
+    "Q93dd2ed540b006c502": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q93dd2ed540b006c502",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:17.756188+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q9c290a2eda5896df43": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q9c290a2eda5896df43",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:19.049866+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q9e86d662fd8167c4da": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q9e86d662fd8167c4da",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:20.255426+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qa434d89121757fa7cb": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qa434d89121757fa7cb",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:15.602223+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qb2e65f1a83ce34b6ad": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Qb2e65f1a83ce34b6ad",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:17.258343+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Qb3cc1651be6553f443": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qb3cc1651be6553f443",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:05.337328+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qbe1076764d9d654372": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qbe1076764d9d654372",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:19.904758+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qc61cba3a26820cbdf8": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc61cba3a26820cbdf8",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:19.288148+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qc70860e6dcdf4ec75c": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qc70860e6dcdf4ec75c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:20.140149+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qd1e04cf57cfae1e6bc": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/metalloinvest_prisoedinilsya_k_eksperimentu_rosprirodnadzora_po_ekologicheskomu_konsultirovaniyu/",
+        "https://rpn.gov.ru/press/news/v_rosprirodnadzore_proydet_zasedanie_sektsii_po_voprosam_arktiki_i_sokhraneniya_bioraznoobraziya_pri/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qd1e04cf57cfae1e6bc",
+      "opened": [
+        "https://rpn.gov.ru/press/news/metalloinvest_prisoedinilsya_k_eksperimentu_rosprirodnadzora_po_ekologicheskomu_konsultirovaniyu/",
+        "https://rpn.gov.ru/press/news/v_rosprirodnadzore_proydet_zasedanie_sektsii_po_voprosam_arktiki_i_sokhraneniya_bioraznoobraziya_pri/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "металлоинвест 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:16.345094+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2023",
+      "unavailable": []
+    },
+    "Qdc51d5193e6b039baf": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qdc51d5193e6b039baf",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:15.876589+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qdccd0462a4db857b89": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qdccd0462a4db857b89",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2025 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:29.953877+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Qe0e0b340475424263a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe0e0b340475424263a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:19.572333+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qe5bb553db5542f2cf6": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe5bb553db5542f2cf6",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:19.636318+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qe9b5dd47464151a124": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qe9b5dd47464151a124",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2024 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:25.305242+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2024+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qeb11f81cae080cf17b": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qeb11f81cae080cf17b",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2024 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:23.330299+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2024+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qeecfc2fa99ee3dbffb": {
+      "candidates": [
+        "https://rpn.gov.ru/press/news/v_rosprirodnadzore_proydet_zasedanie_sektsii_po_voprosam_arktiki_i_sokhraneniya_bioraznoobraziya_pri/"
+      ],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qeecfc2fa99ee3dbffb",
+      "opened": [
+        "https://rpn.gov.ru/press/news/v_rosprirodnadzore_proydet_zasedanie_sektsii_po_voprosam_arktiki_i_sokhraneniya_bioraznoobraziya_pri/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:16.585965+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2025",
+      "unavailable": []
+    },
+    "Qf0882c5a038d6e82be": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qf0882c5a038d6e82be",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "металлоинвест 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:03:29.966799+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Qf6cd1a2610a5c2a89e": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Qf6cd1a2610a5c2a89e",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "металлоинвест Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:04:17.993919+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D0%BC%D0%B5%D1%82%D0%B0%D0%BB%D0%BB%D0%BE%D0%B8%D0%BD%D0%B2%D0%B5%D1%81%D1%82+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    }
+  }
+}

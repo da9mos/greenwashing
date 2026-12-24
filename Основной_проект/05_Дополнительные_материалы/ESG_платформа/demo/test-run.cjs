@@ -23,10 +23,11 @@ async function mockRun(page){
      if(endpoint===''){
        assert.equal(request.method(),'POST')
        const {name}=request.postDataJSON()
+       fixture.lastPayload=request.postDataJSON()
        fixture.names.push(name)
        fixture.name=name
        if(fixture.delay)await new Promise(r=>setTimeout(r,fixture.delay))
-       if(fixture.rejected)return route.fulfill({status:fixture.rejected,json:{error:'Уточните название компании.'}})
+       if(fixture.rejected)return route.fulfill({status:fixture.rejected,json:{message:fixture.rejected===429?'Слишком много запусков. Повторите позже.':'Уточните название компании.'}})
      }else if(endpoint==='/'+id+'/cancel'){
        assert.equal(request.method(),'POST')
        assert.deepEqual(request.postDataJSON(),{})
@@ -148,6 +149,32 @@ async function test(engine,width,height){
    assert.match(await $('#runReport').innerText(),/Индекс риска · 0,000/)
    assert.equal(await $('.runItems a,.runItems b').count(),0)
    assert.equal(mock.names.length,1)
+   mock.data={...result,warnings:['Дневной лимит DeepSeek исчерпан.'],summary:{...result.summary,
+     claims:61,reviewed:50,confirmed:0,conflicts:0,declarations:0,open:61}}
+   await page.reload({waitUntil:'domcontentloaded'})
+   await $('#rerunLimited').waitFor()
+   const values=()=>$('.runColumns section:first-child dd').evaluateAll(els=>els.map(e=>+e.firstChild.nodeValue))
+   assert.deepEqual(await values(),[0,0,0,50,11])
+   assert.equal(mock.names.length,1)
+   await capture('limited',true)
+   mock.data={...result,reused_at:Date.now()/1000,summary:{...result.summary,score:.011,
+     model_packets:4,model_cached:4,model_ok:4,model_complete:true,confirmed_tables:2,
+     pending:1,unfinished:2,insufficient:2,items:[{...result.summary.items[0],statement:'Измерение за 2024 год',
+     status:'Подтверждено',support:url+'#page=123',reason:'Сверка по таблицам.'}]}}
+   await page.reload({waitUntil:'domcontentloaded'})
+   await $('.runCoverage').waitFor()
+   assert.deepEqual(await values(),[2,1,2,2,1,2])
+   assert.match(await $('.runCoverage').innerText(),/PDF не изменились.+4 из 4/)
+   assert.equal(await $('.runItems a').last().getAttribute('href'),url+'#page=123')
+   await click('.runItems summary')
+   assert.match(await $('.runItems details').innerText(),/Сверка по таблицам/)
+   await capture('cached',true)
+   const original=await $('#runTitle').innerText()
+   mock.data=result
+   await click('#runFresh')
+   await $('#runFresh').waitFor({state:'hidden'})
+   await $('#runTitle').waitFor()
+   assert.deepEqual(mock.lastPayload,{name:original,refresh:true})
    await click('#runHome')
    await $('#home').waitFor()
    mock.data={status:'queued',message:'Ожидаем свободное место',progress:0}
@@ -164,7 +191,7 @@ async function test(engine,width,height){
    assert.equal(new URL(page.url()).hash,'#CHMF')
    await page.goBack()
    await $('#pending.liveRun #prior').waitFor()
-   assert.equal(mock.names.length,2)
+   assert.equal(mock.names.length,3)
    mock.failedCancel=true
    await click('#cancel')
    await $('#loadingNote:not(:empty)').waitFor()

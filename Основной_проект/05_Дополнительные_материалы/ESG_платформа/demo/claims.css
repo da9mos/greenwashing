@@ -80,3 +80,14 @@ header :focus-visible{outline-color:#a1ee82}
  .resultHead{padding-block:8px;font-size:.88rem}.resultHead button{font-size:.88rem}
  #pager{gap:12px}#pager button{padding:0 15px}
 }
+
+.journal{margin:10px 0 26px calc((100% - 96px)/4.52 + 24px);max-width:72ch}
+.journal button{color:var(--green);background:#e9f8f1;border:0;border-radius:12px;padding:10px 16px;font-size:1rem}
+.journal>div{padding:18px 0}
+.journal p{margin:0 0 8px}
+.journal ol{padding-inline-start:24px}
+.journal li{padding:4px 0 14px;border-bottom:1px solid #dfebea}
+.journal small{color:var(--muted);display:block;font-size:.94rem}
+.journal li>a{margin-right:18px}
+.journal li>a+small{display:inline}
+@media(max-width:900px){.journal{margin-left:0}}

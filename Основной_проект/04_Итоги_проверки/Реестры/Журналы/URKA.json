@@ -1,0 +1,2891 @@
+{
+  "claims": {
+    "URKA-2023-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.398809+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000001",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q0eced0d2bf2d8ad731",
+        "Qad78184a2b6c90bf5f",
+        "Q624d5f82dffd419f0a",
+        "Q8d780cb8e550cd7dc5",
+        "Q1a5c1fd9fb9b078e06"
+      ],
+      "statement_sha256": "c364959b29c239774d8e303367a31120cbb4808104c94a7d4a3ed49511a97161",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=39",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2023-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.399672+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q0eced0d2bf2d8ad731",
+        "Qad78184a2b6c90bf5f",
+        "Q624d5f82dffd419f0a",
+        "Q8d780cb8e550cd7dc5",
+        "Q1a5c1fd9fb9b078e06"
+      ],
+      "statement_sha256": "a9199a25ff655635af5810a10e3a0aa6274f7bf989b92a48ce4f6ec582fb68bd",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=42",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2023-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.400646+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q648846f33e4dcb7d78",
+        "Qad78184a2b6c90bf5f",
+        "Q624d5f82dffd419f0a",
+        "Q8d780cb8e550cd7dc5",
+        "Q069b9c42dd1ae8df59"
+      ],
+      "statement_sha256": "3d23531a9ca406e6ae9b95e9072a269ae9b9ab9fd4855c0a7340f28bec357a65",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=50",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2023-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.401727+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [
+        "URKA-2025-ОУР, PDF с. 56, блок 56.58",
+        "URKA-2024-ОУР, PDF с. 64, блок 64.67"
+      ],
+      "response": "C000004",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q44610b489ec910e871",
+        "Qad78184a2b6c90bf5f",
+        "Q624d5f82dffd419f0a",
+        "Q8d780cb8e550cd7dc5",
+        "Q07866825508839ae2b"
+      ],
+      "statement_sha256": "03e417faec94938541b1b0759313cd86c26ee0a28999603eb0db792be655be9b",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=63",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2023-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.403005+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q74a73446b37850fcc8",
+        "Qebd2a18672f1195a47",
+        "Q624d5f82dffd419f0a",
+        "Q8d780cb8e550cd7dc5",
+        "Qcbdd873531b6a61d5c"
+      ],
+      "statement_sha256": "7eb1531235dca025033afa24c77ae8b3e86f9e05bba61b897bae11c67fd18599",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=89",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2023-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.404407+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. Требуется первичная запись по теме «защита данных».",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q582a39e52483fc5234",
+        "Qebd2a18672f1195a47",
+        "Q624d5f82dffd419f0a",
+        "Q8d780cb8e550cd7dc5",
+        "Qf7d6f06d760bf24707"
+      ],
+      "statement_sha256": "3f8cf854c547d760b3e038d5bcaabd2eb238bde411c7bda7ac1fe4fd55568f43",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=99",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2023-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.405897+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 10, 20, 0,153, 15.",
+      "related": [
+        "URKA-2025-ОУР, PDF с. 12, блок 12.31"
+      ],
+      "response": "C000007",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q3482323f3de9dbd7b8",
+        "Q764c9a32f62381de88",
+        "Q624d5f82dffd419f0a",
+        "Q8d780cb8e550cd7dc5",
+        "Q155c1f9f0f538f4582"
+      ],
+      "statement_sha256": "6e74e1a200517228b29c99bd9a85e612e5c37478c38608017b243639168b0193",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=19",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2023-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.407808+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 25, 182, 42, 0,51.",
+      "related": [
+        "URKA-2024-ОУР, PDF с. 11, блок 11.5",
+        "URKA-2025-ОУР, PDF с. 116, блок 116.9"
+      ],
+      "response": "C000008",
+      "searches": [
+        "CQ3482323f3de9dbd7b8",
+        "CQ7bf883147723f2916a",
+        "CQ9ac30eed1a86cfbd7b",
+        "CQ764c9a32f62381de88",
+        "CQ624d5f82dffd419f0a",
+        "CQ8d780cb8e550cd7dc5",
+        "CQ155c1f9f0f538f4582"
+      ],
+      "statement_sha256": "164d99c8257b7ca69b65a2a9f7a1f0e39c7260d0e55151e0cc564f17d2035980",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=29",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "В рамках ESG-стратегии в Компании установлена цель — \nк 2025 году снизить выбросы диоксида серы (SO2) в атмосферу \nна 25% по сравнению с базовым 2020 годом. Для достижения \nэтой цели Компания ежегодно разрабатывает план \nмероприятий. \nВ 2023 году выбросы диоксида серы в атмосферу увеличились \nпо сравнению с 2022 годом и составили 182 т. Увеличение \nобъема выбросов напрямую связано с увеличением \nколичества производимой продукции в отчетном периоде. При \nэтом общий удельный показатель выбросов загрязняющих \nвеществ уменьшился на 42% и составил 0,51 кг/т продукции.\n1\nЭКОЛОГИЧЕСКИЙ АСПЕКТ • ОХРАНА ОКРУЖАЮЩЕЙ СРЕДЫ\n29\n5,0 ТЫС. Т\nвыбросы загрязняю",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "URKA-2023-ОУР, с. 29",
+        "pdf": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=29"
+      }
+    },
+    "URKA-2023-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.409708+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 6,5, 7, 6,6, 6,3.",
+      "related": [
+        "URKA-2025-ОУР, PDF с. 12, блок 12.85",
+        "URKA-2025-ОУР, PDF с. 12, блок 12.72"
+      ],
+      "response": "C000009",
+      "searches": [
+        "CQ648846f33e4dcb7d78",
+        "CQ7bf883147723f2916a",
+        "CQ9ac30eed1a86cfbd7b",
+        "CQad78184a2b6c90bf5f",
+        "CQ624d5f82dffd419f0a",
+        "CQ8d780cb8e550cd7dc5",
+        "CQ069b9c42dd1ae8df59"
+      ],
+      "statement_sha256": "b8ebdf161e0c66bba1ce8d125040936a6a201d7c3b034b786e5009dedfc5f324",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=48",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "Добровольная текучесть персонала \nне более 6,5% в 2025 году\nУровень абсентеизма по причине \nнетрудоспособности не более 7% в 2025 году\nБлагоприятное восприятие \nсотрудниками рабочей среды как \nинклюзивной и обеспечивающей \nравные возможности для всех\nДобровольная текучесть составила 6,6%\nУровень абсентеизма по причине \nнетрудоспособности составил 6,3%\nПроведен ряд образовательных \nи коммуникационн",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "URKA-2023-ОУР, с. 48",
+        "pdf": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=48"
+      }
+    },
+    "URKA-2023-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.411763+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 7, 6,6, 6,3.",
+      "related": [
+        "URKA-2025-ОУР, PDF с. 12, блок 12.85",
+        "URKA-2024-ОУР, PDF с. 11, блок 11.5"
+      ],
+      "response": "C000010",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q648846f33e4dcb7d78",
+        "Qad78184a2b6c90bf5f",
+        "Q624d5f82dffd419f0a",
+        "Q8d780cb8e550cd7dc5",
+        "Q069b9c42dd1ae8df59"
+      ],
+      "statement_sha256": "617ab534a8426f0e23844b08bebbf9dd3c4753196cf6c58757651ddc62fa64e8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=48",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2023-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.414112+00:00",
+      "reason": "Не найден сопоставимый первичный документ за срок исполнения обязательства. К сверке по первоисточнику — 50, 38.",
+      "related": [
+        "URKA-2025-ОУР, PDF с. 12, блок 12.109",
+        "URKA-2024-ОУР, PDF с. 11, блок 11.10"
+      ],
+      "response": "C000011",
+      "searches": [
+        "CQ7bf883147723f2916a",
+        "CQec5760160625fd4238",
+        "CQ9ac30eed1a86cfbd7b",
+        "CQebd2a18672f1195a47",
+        "CQ624d5f82dffd419f0a",
+        "CQ8d780cb8e550cd7dc5",
+        "CQ5373f69ff60ed2ead0"
+      ],
+      "statement_sha256": "ab251065fa6ef0033c89814f7206cd0dc471f3ffe584f49f82771ce7f79d257c",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=95",
+      "verdict": "insufficient_evidence",
+      "verified": "verified",
+      "original": {
+        "quote": "Обеспечить охват оценкой соответствия \nтребованиям в области ESG поставщиков \nи подрядчиков — более 50% закупок (по сумме)\nРезультаты работы в 2023 году\n38% поставщиков охвачены ESG-оценкой \nПроцесс ESG-оценки поставщиков интегрирован \nв автоматизированную систему закупок\nПланы на 2024 год\nУвеличение охвата поставщиков оценкой \nпо ESG-критериям\nЗапуск ESG-оценки поставщиков \nв автоматизированной системе закупок \nЦепочка \nпоста",
+        "citation": "Цитата обрывается внутри слова на указанной странице PDF",
+        "source": "URKA-2023-ОУР, с. 95",
+        "pdf": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=95"
+      }
+    },
+    "URKA-2023-ОУР-2a3a7fa69bc9bb": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.421303+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 0,08.",
+      "related": [
+        "URKA-2025-ОУР, PDF с. 38, блок 38.3",
+        "URKA-2025-ОУР, PDF с. 37, блок 37.103"
+      ],
+      "response": "C000014",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q0eced0d2bf2d8ad731",
+        "Qad78184a2b6c90bf5f",
+        "Q624d5f82dffd419f0a",
+        "Q8d780cb8e550cd7dc5",
+        "Q1a5c1fd9fb9b078e06"
+      ],
+      "statement_sha256": "02166a667667af06ac943628429fd9899cd02a3dabde4d8f09c8427c1c16b341",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=42",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2023-ОУР-6c3162f24c0606": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.423933+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 2.",
+      "related": [],
+      "response": "C000015",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q0eced0d2bf2d8ad731",
+        "Qad78184a2b6c90bf5f",
+        "Q624d5f82dffd419f0a",
+        "Q8d780cb8e550cd7dc5",
+        "Q1a5c1fd9fb9b078e06"
+      ],
+      "statement_sha256": "0103864e0f322acb9c19065b9bf92633779e189f193e0a8fa06ce4dbeaf6f5d0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=43",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2023-ОУР-966292ed14d6cb": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.418880+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 42, 0,51.",
+      "related": [
+        "URKA-2024-ОУР, PDF с. 22, блок 22.104",
+        "URKA-2025-ОУР, PDF с. 9, блок 9.30"
+      ],
+      "response": "C000013",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q3482323f3de9dbd7b8",
+        "Q764c9a32f62381de88",
+        "Q624d5f82dffd419f0a",
+        "Q8d780cb8e550cd7dc5",
+        "Q155c1f9f0f538f4582"
+      ],
+      "statement_sha256": "417b32a9264d8964a4ae900c94c83209ad555f1fdf85449240f88628af7c4618",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=29",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2023-ОУР-b53061c88e4500": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.416545+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2023 год. К сверке по первоисточнику — 182.",
+      "related": [
+        "URKA-2024-ОУР, PDF с. 22, блок 22.88",
+        "URKA-2025-ОУР, PDF с. 12, блок 12.22"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q3482323f3de9dbd7b8",
+        "Q764c9a32f62381de88",
+        "Q624d5f82dffd419f0a",
+        "Q8d780cb8e550cd7dc5",
+        "Q155c1f9f0f538f4582"
+      ],
+      "statement_sha256": "1b160bfe6fd8e3a71d8b08d27713e6c8574f97de6565affe3b1a4c6c8ab84970",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2023-our.pdf#page=29",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.353620+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [
+        "URKA-2023-ОУР, PDF с. 9, блок 9.4"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qa916a0fa4391e820a9",
+        "Qe3105f65c75c0fe40a",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Qe21d80767f966bb1fb"
+      ],
+      "statement_sha256": "4c36db10747ea6946e71ac3910bb7240c8533e799e004b2b8158b1a5b3c880e5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=10",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.354539+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 4, 8.",
+      "related": [
+        "URKA-2023-ОУР, PDF с. 47, блок 47.48",
+        "URKA-2023-ОУР, PDF с. 26, блок 26.74"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q71ce1ca9d49d049b59",
+        "Q9ac30eed1a86cfbd7b",
+        "Qe5079ff2736f3d36ff",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Q4d1d928f4b8a716e07"
+      ],
+      "statement_sha256": "d5c244f45f588519d4f0d0fb8f5890c479c7e8ff6b462e0b38c7316202cc9ee2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=12",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.355628+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qa916a0fa4391e820a9",
+        "Qe3105f65c75c0fe40a",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Qe21d80767f966bb1fb"
+      ],
+      "statement_sha256": "4cbf9c11e3e8300d5505edb4f0ddb0c60cff4acd2b8a1218708a16b34a9fccfb",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=17",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.356690+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Qdc9de87df540272f55",
+        "Q9ac30eed1a86cfbd7b",
+        "Qe5079ff2736f3d36ff",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Q176bce936464cb68fa"
+      ],
+      "statement_sha256": "ce60fdb139ef832de3ad200209d60636c4d64521d674d2e61a2072f03be47bde",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=27",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.357894+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qac4a8b0c6ca75a8036",
+        "Q470bea0808b084fecb",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Q13ff0d178559d22c50"
+      ],
+      "statement_sha256": "e552d963496b51dd04e7e508f0e5fc29b42e81fffeca48f0ee0ad3db3fd44ac8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=37",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.359343+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 45001.",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qac4a8b0c6ca75a8036",
+        "Q470bea0808b084fecb",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Q13ff0d178559d22c50"
+      ],
+      "statement_sha256": "95eb5c4657a6df6a414e9987f86eb5f19c6f68a1f15169ea25c3f3a2ca83f4f7",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=37",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.361018+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «коррупция».",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q791d87e9019c2c4d1c",
+        "Qe3105f65c75c0fe40a",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Q05be5ee7d472c28d33"
+      ],
+      "statement_sha256": "281ba7e185989c1ead2428b43893af00c447640186855ff2875f17097182aa60",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=87",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.362825+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q791d87e9019c2c4d1c",
+        "Qe3105f65c75c0fe40a",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Q05be5ee7d472c28d33"
+      ],
+      "statement_sha256": "a79879b609167d6e5d55a3b97d3f48b4091807005dfd8115f40fe023be9b52f5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=87",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.364637+00:00",
+      "reason": "Заявлен принцип без самостоятельного измеримого результата.",
+      "related": [
+        "URKA-2023-ОУР, PDF с. 94, блок 94.43",
+        "URKA-2023-ОУР, PDF с. 94, блок 94.42"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q791d87e9019c2c4d1c",
+        "Qe3105f65c75c0fe40a",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Q05be5ee7d472c28d33"
+      ],
+      "statement_sha256": "8ad258843740f6f3bf2510309df431e1fb9f37fa1bf3712c44ce2502338384da",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=92",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.366503+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «корпоративное управление».",
+      "related": [],
+      "response": "C000010",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qa916a0fa4391e820a9",
+        "Qe3105f65c75c0fe40a",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Qe21d80767f966bb1fb"
+      ],
+      "statement_sha256": "b3d58a72fdf50414bb676743acdbf3684b60741431477cb1af05a1082314ab77",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=94",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.368513+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «защита данных».",
+      "related": [],
+      "response": "C000011",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qa2d66e192dab47de12",
+        "Qe3105f65c75c0fe40a",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Q6251019fa8f8d0a10a"
+      ],
+      "statement_sha256": "95cdabeb5e85811575e9bb843702142d2dd0231bcb9dd793238edf5d09415e27",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=99",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-ОУР-23106fa459dab7": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.386380+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000018",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qac4a8b0c6ca75a8036",
+        "Q470bea0808b084fecb",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Q13ff0d178559d22c50"
+      ],
+      "statement_sha256": "a1fca1cc3ff651d6c6d4599bb9067cdd36a52ecb562a818b39f352044822506a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=43",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-ОУР-441ab8b282b512": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.372957+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 14.",
+      "related": [],
+      "response": "C000013",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q43ada6a7ff6f295451",
+        "Qe5079ff2736f3d36ff",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Q4c7172d599f659ccc3"
+      ],
+      "statement_sha256": "4e199b7f73d50c413482ecff718a8526225e64d162ff890e5c0c4a7d846b5454",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=22",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-ОУР-6aa1328a8a4d1b": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.380811+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 0,514.",
+      "related": [
+        "URKA-2025-ОУР, PDF с. 9, блок 9.74",
+        "URKA-2025-ОУР, PDF с. 37, блок 37.101"
+      ],
+      "response": "C000016",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qac4a8b0c6ca75a8036",
+        "Q470bea0808b084fecb",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Q13ff0d178559d22c50"
+      ],
+      "statement_sha256": "a9b58a72597c83e254c7a3faab284b331c17edc12393b7700f82ad4e8a057af5",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=42",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-ОУР-6e10d4f5656fa3": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.375494+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 0,44, 13,4.",
+      "related": [
+        "URKA-2025-ОУР, PDF с. 51, блок 51.63",
+        "URKA-2025-ОУР, PDF с. 49, блок 49.104"
+      ],
+      "response": "C000014",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Qdc9de87df540272f55",
+        "Q9ac30eed1a86cfbd7b",
+        "Qe5079ff2736f3d36ff",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Q176bce936464cb68fa"
+      ],
+      "statement_sha256": "4e536306b22954cab0e608b16ca17078dd65cc55da4ae3e726648bd89bc1f09e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=22",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-ОУР-994affe9886b4e": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.378296+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 299.",
+      "related": [
+        "URKA-2025-ОУР, PDF с. 59, блок 59.72",
+        "URKA-2025-ОУР, PDF с. 57, блок 57.108"
+      ],
+      "response": "C000015",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qf70cbe01e7955970b0",
+        "Qe5079ff2736f3d36ff",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Qcb99a51d4a9125c9d6"
+      ],
+      "statement_sha256": "333cf79ddccce67fe3f4783a8d03aba0e28138a9199a8122dfad0c11ab9a471f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=33",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-ОУР-a531682097c335": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.389411+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 0,4641.",
+      "related": [
+        "URKA-2025-ОУР, PDF с. 37, блок 37.101",
+        "URKA-2025-ОУР, PDF с. 34, блок 34.49"
+      ],
+      "response": "C000019",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qac4a8b0c6ca75a8036",
+        "Q470bea0808b084fecb",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Q13ff0d178559d22c50"
+      ],
+      "statement_sha256": "0959106d679a1be94cf703dad45c9ac3fa0b79bd6636eed666a86fb297c615d8",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=43",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-ОУР-c3a8ab23e5424f": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.383478+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 3.",
+      "related": [],
+      "response": "C000017",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qac4a8b0c6ca75a8036",
+        "Q470bea0808b084fecb",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Q13ff0d178559d22c50"
+      ],
+      "statement_sha256": "56e4719ed7eba22848d4d6968fec054b0a1bbb4d696519da82f23e1f0f70f904",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=42",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2024-ОУР-f07cf3704ea9ac": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.370634+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2024 год. К сверке по первоисточнику — 80.",
+      "related": [
+        "URKA-2025-ОУР, PDF с. 97, блок 97.48",
+        "URKA-2025-ОУР, PDF с. 12, блок 12.16"
+      ],
+      "response": "C000012",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qb5b60ca307db2ea3f5",
+        "Qe5079ff2736f3d36ff",
+        "Q6d1215d66df83314d7",
+        "Qd9d0ba2c096154870f",
+        "Q15981098479d57c60c"
+      ],
+      "statement_sha256": "ba450e5954010fee24eca7772909b2fed397594826ce90bc0aa140885f67f6e4",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2024-our.pdf#page=3",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-001": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.432272+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «аудит».",
+      "related": [
+        "URKA-2023-ОУР, PDF с. 13, блок 13.17"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qb1cdd370d010d18176",
+        "Qcc9f139df08aaa4742",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qe2ed5bac21ca6d631d"
+      ],
+      "statement_sha256": "75ed4755f7f11653673db3d3043d7633ef412cfa7b88136381593002b2029861",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-go.pdf#page=17",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-002": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.433109+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000002",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Qacfda22c20cf2c515a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qfe3a36cb8fd3b67f88",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qe8d812642e9959def0"
+      ],
+      "statement_sha256": "ef021fa6d766dd243e0b0b7cdee56bdd9ab3abcd03b0d7b205e7b9ce8069a171",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-go.pdf#page=21",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-003": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.434020+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «выбросы».",
+      "related": [],
+      "response": "C000003",
+      "searches": [
+        "Q559ad14a545f51ded8",
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qffd750f0ddf1bb4a00",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qe43f9e9f670c503d09"
+      ],
+      "statement_sha256": "357d4dad0e0309ca0fbd342580666d12a31230b0929ecf0f28c1f285758a59dd",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-go.pdf#page=21",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-004": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.435051+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «водопотребление».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Qd35c52a6fcaa77be35",
+        "Q9ac30eed1a86cfbd7b",
+        "Qffd750f0ddf1bb4a00",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qddcf964e463b6748b0"
+      ],
+      "statement_sha256": "15c96eee28bcf06458062b4adc15ce0a3bc762992fc1e452cca27931ffa3a49a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-go.pdf#page=32",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-005": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.436142+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q62e39aa6d9b32ba8ad",
+        "Q9ac30eed1a86cfbd7b",
+        "Qfe3a36cb8fd3b67f88",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Q2bf42e51e9634c9549"
+      ],
+      "statement_sha256": "81ea72966815455f38d6520e669ac27f46019d8b1b23781bcccfbb75be321c30",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-go.pdf#page=34",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-006": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.437328+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 31.",
+      "related": [],
+      "response": "C000006",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Q2f0373eb38f3d7f373",
+        "Qcc9f139df08aaa4742",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Q6fe2671bb7fd88b1d2"
+      ],
+      "statement_sha256": "2ce17a675bb9a014e421bafe38e0b8502e6c8ce9f322050793183ead866db1b3",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-go.pdf#page=41",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-007": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.297602+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 1,5.",
+      "related": [
+        "URKA-2025-ГО, PDF с. 33, блок 33.21",
+        "URKA-2024-ОУР, PDF с. 29, блок 29.26"
+      ],
+      "response": "C000001",
+      "searches": [
+        "Q559ad14a545f51ded8",
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qffd750f0ddf1bb4a00",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qe43f9e9f670c503d09"
+      ],
+      "statement_sha256": "6253b83e62835f2db0b713e3a70a9bf74341f525ac8b367c2614fd497b8056c2",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=14",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-008": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.298913+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "URKA-2024-ОУР, PDF с. 15, блок 15.95"
+      ],
+      "response": "C000002",
+      "searches": [
+        "Q7368d54a6e5f4713d9",
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qffd750f0ddf1bb4a00",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Q6cc0b9f9a7def5998a"
+      ],
+      "statement_sha256": "8d1f757e440bd00fbad72334632266305a3b4447b9f34734b34c6c92d4b9c98e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=17",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-009": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.300234+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "URKA-2025-ГО, PDF с. 27, блок 27.37",
+        "URKA-2025-ГО, PDF с. 27, блок 27.36"
+      ],
+      "response": "C000003",
+      "searches": [
+        "Q7368d54a6e5f4713d9",
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qffd750f0ddf1bb4a00",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Q6cc0b9f9a7def5998a"
+      ],
+      "statement_sha256": "a888dc9c339ec2e3f1cccd976f4f58d3e8bd3596eb7917d623f9a87bc44ea6f9",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=21",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-010": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.301677+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000004",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Qacfda22c20cf2c515a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qfe3a36cb8fd3b67f88",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qe8d812642e9959def0"
+      ],
+      "statement_sha256": "69bbb5f3686b7794856d80c83169db9a20c7e3f3efc045643bd0027346001704",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=35",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-011": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.303206+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «сотрудники».",
+      "related": [],
+      "response": "C000005",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q62e39aa6d9b32ba8ad",
+        "Q9ac30eed1a86cfbd7b",
+        "Qfe3a36cb8fd3b67f88",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Q2bf42e51e9634c9549"
+      ],
+      "statement_sha256": "a47ec2b8b472cb944109cd6f36f8cd9060b729b414097150ec2ae3f5aab5783a",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=51",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ГО-13e35111b7df3b": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.440255+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [
+        "URKA-2024-ОУР, PDF с. 25, блок 25.53",
+        "URKA-2024-ОУР, PDF с. 77, блок 77.52"
+      ],
+      "response": "C000008",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qad649c0a8371c691f7",
+        "Qfe3a36cb8fd3b67f88",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Q53d08c3465895cb373"
+      ],
+      "statement_sha256": "abf94f49086c31c3a63203d642e190cadf0e9390ef259c989e7d961330a60e5e",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-go.pdf#page=35",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ГО-53cb68df48a424": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.438690+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 60.",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q559ad14a545f51ded8",
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qffd750f0ddf1bb4a00",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qe43f9e9f670c503d09"
+      ],
+      "statement_sha256": "725116ffbb229beab92d517c30c5ba8a64b859eea03bc05ff67676e8d4526342",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-go.pdf#page=32",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ОУР-0ce967f08eb7e5": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.315075+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 4,55, 0,46.",
+      "related": [
+        "URKA-2024-ОУР, PDF с. 31, блок 31.152",
+        "URKA-2023-ОУР, PDF с. 19, блок 19.63"
+      ],
+      "response": "C000010",
+      "searches": [
+        "Q559ad14a545f51ded8",
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qffd750f0ddf1bb4a00",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qe43f9e9f670c503d09"
+      ],
+      "statement_sha256": "1e0e00408a236fb32cf4869b8dc916780a185730008f09ab99197984fbfcfd23",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=23",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ОУР-12c4abbfffbcad": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.310007+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «охрана труда».",
+      "related": [],
+      "response": "C000008",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Qacfda22c20cf2c515a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qfe3a36cb8fd3b67f88",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qe8d812642e9959def0"
+      ],
+      "statement_sha256": "f6a13a00f14de691baac731c6f6952ceade375abc443a28c12b6b18715d2c5ff",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=4",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ОУР-3cb7820d2ca131": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.343313+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «социальные проекты».",
+      "related": [],
+      "response": "C000020",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qad649c0a8371c691f7",
+        "Qfe3a36cb8fd3b67f88",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Q53d08c3465895cb373"
+      ],
+      "statement_sha256": "3329073071a83ee0c017740acc582f4401a7300c29f47b8be78c1d1fcacd2aaf",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=41",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ОУР-654445e37ca075": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.308127+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 28,4, 81,4.",
+      "related": [],
+      "response": "C000007",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Qbf01c4a363550f6c94",
+        "Q9ac30eed1a86cfbd7b",
+        "Qffd750f0ddf1bb4a00",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qdb6ad55c052b3fac73"
+      ],
+      "statement_sha256": "2f7af0161bdf3d90d6546f90f6b3cabab0a4d394c5e7f413771a14064844a56d",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=4",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ОУР-74df7a574d8f56": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.333597+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 0,5032.",
+      "related": [
+        "URKA-2025-ГО, PDF с. 35, блок 35.10",
+        "URKA-2024-ОУР, PDF с. 7, блок 7.110"
+      ],
+      "response": "C000017",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Qacfda22c20cf2c515a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qfe3a36cb8fd3b67f88",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qe8d812642e9959def0"
+      ],
+      "statement_sha256": "16786ec550a7b27d3fe36273452f46a81374daf6a4037f6ca52d16e7708a9e81",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=37",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ОУР-8313cfbabb04c7": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.325427+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 1,5, 0,132.",
+      "related": [
+        "URKA-2025-ГО, PDF с. 33, блок 33.21",
+        "URKA-2024-ОУР, PDF с. 27, блок 27.52"
+      ],
+      "response": "C000014",
+      "searches": [
+        "Q559ad14a545f51ded8",
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qffd750f0ddf1bb4a00",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qe43f9e9f670c503d09"
+      ],
+      "statement_sha256": "2fa4b16e8bed630cdb15d754ca46899e80b5444db8bc7dc52eb9d683a831f879",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=30",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ОУР-94faf59ca4df0e": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.330688+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 17, 6.",
+      "related": [
+        "URKA-2025-ГО, PDF с. 23, блок 23.42"
+      ],
+      "response": "C000016",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Qacfda22c20cf2c515a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qfe3a36cb8fd3b67f88",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qe8d812642e9959def0"
+      ],
+      "statement_sha256": "fd79df6b0ef1059da8bf81fbf19bbf1d06cc67fa86def3b470a4b309042fd81f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=35",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ОУР-986998b33803fd": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.336619+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 0,6011.",
+      "related": [
+        "URKA-2024-ОУР, PDF с. 36, блок 36.61",
+        "URKA-2024-ОУР, PDF с. 43, блок 43.120"
+      ],
+      "response": "C000018",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Qacfda22c20cf2c515a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qfe3a36cb8fd3b67f88",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qe8d812642e9959def0"
+      ],
+      "statement_sha256": "082481839c2f4e180a77ab5ca67cb329180ae5f5d85223d06c037a7fa5e09683",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=37",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ОУР-a4814ee2352d6e": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.312980+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 7,8, 17,5.",
+      "related": [
+        "URKA-2025-ГО, PDF с. 32, блок 32.82"
+      ],
+      "response": "C000009",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Qd35c52a6fcaa77be35",
+        "Q9ac30eed1a86cfbd7b",
+        "Qffd750f0ddf1bb4a00",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qddcf964e463b6748b0"
+      ],
+      "statement_sha256": "9e659429cabe321488002b9930d2b6e329331b49f4c2ec30c328e44595e62b92",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=22",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ОУР-a5cae9c081a4d7": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.320075+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 28,4.",
+      "related": [],
+      "response": "C000012",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Qbf01c4a363550f6c94",
+        "Q9ac30eed1a86cfbd7b",
+        "Qffd750f0ddf1bb4a00",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qdb6ad55c052b3fac73"
+      ],
+      "statement_sha256": "62fe134bd6d4eaa509a4984e38e44684c327a8f9371c34ef9496af0d97d91ef0",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=24",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ОУР-ddf3c3f69e87a3": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.339898+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. Требуется первичная запись по теме «экология».",
+      "related": [
+        "URKA-2025-ГО, PDF с. 31, блок 31.47"
+      ],
+      "response": "C000019",
+      "searches": [
+        "Q7368d54a6e5f4713d9",
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qffd750f0ddf1bb4a00",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Q6cc0b9f9a7def5998a"
+      ],
+      "statement_sha256": "efcde47c452f7066c5bf1b0f7547752a1af925f3f1bfeda16ea485349868a5db",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=38",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ОУР-df8186600102fe": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.317491+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 3,8, 35,5.",
+      "related": [
+        "URKA-2025-ГО, PDF с. 32, блок 32.69",
+        "URKA-2023-ОУР, PDF с. 4, блок 4.62"
+      ],
+      "response": "C000011",
+      "searches": [
+        "Q7bf883147723f2916a",
+        "Qbf01c4a363550f6c94",
+        "Q9ac30eed1a86cfbd7b",
+        "Qffd750f0ddf1bb4a00",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qdb6ad55c052b3fac73"
+      ],
+      "statement_sha256": "17661a9f786e790b43e0a1d22862837c9f5d240519dac3decc5570636845f135",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=23",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ОУР-e0c3cbd53139db": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.327995+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 3, 1,626, 24.",
+      "related": [
+        "URKA-2024-ОУР, PDF с. 27, блок 27.56",
+        "URKA-2023-ОУР, PDF с. 24, блок 24.35"
+      ],
+      "response": "C000015",
+      "searches": [
+        "Q559ad14a545f51ded8",
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qffd750f0ddf1bb4a00",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qe43f9e9f670c503d09"
+      ],
+      "statement_sha256": "973020d883584e04d869c96bc0c515ab4091c2e0e24c2926c5e562181dd67a56",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=30",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ОУР-efc89727174f33": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.322754+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 1, 5, 2, 9.",
+      "related": [
+        "URKA-2024-ОУР, PDF с. 109, блок 109.126",
+        "URKA-2023-ОУР, PDF с. 24, блок 24.7"
+      ],
+      "response": "C000013",
+      "searches": [
+        "Q559ad14a545f51ded8",
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qffd750f0ddf1bb4a00",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qe43f9e9f670c503d09"
+      ],
+      "statement_sha256": "66f75fe11072a70c739cfadd760a1d3a80dfbf9395114ff4d676ba0b473e187f",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=30",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    },
+    "URKA-2025-ОУР-fb87e56ad9abe2": {
+      "absent": null,
+      "checked_at": "2026-12-24T07:15:30.305356+00:00",
+      "reason": "Не найдено независимое подтверждение с тем же охватом за 2025 год. К сверке по первоисточнику — 60, 25.",
+      "related": [
+        "URKA-2024-ОУР, PDF с. 7, блок 7.125",
+        "URKA-2023-ОУР, PDF с. 26, блок 26.50"
+      ],
+      "response": "C000006",
+      "searches": [
+        "Q559ad14a545f51ded8",
+        "Q7bf883147723f2916a",
+        "Q9ac30eed1a86cfbd7b",
+        "Qffd750f0ddf1bb4a00",
+        "Qae6e14928fbf94a167",
+        "Q63a8c61bce815ab576",
+        "Qe43f9e9f670c503d09"
+      ],
+      "statement_sha256": "15d00efbc1942c7e2519af1a932f599c029e95d8f71e59aec2c0bf39b420f620",
+      "status": "complete",
+      "url": "https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=4",
+      "verdict": "insufficient_evidence",
+      "verified": "verified"
+    }
+  },
+  "key": "d90e01e11ddb28c0b7cdccbb3a21e10a2b47659f440d21fb5dd60fe98fac2506",
+  "searches": {
+    "CQ069b9c42dd1ae8df59": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQ069b9c42dd1ae8df59",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:49.297860+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "CQ155c1f9f0f538f4582": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQ155c1f9f0f538f4582",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:49.320956+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "CQ3482323f3de9dbd7b8": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQ3482323f3de9dbd7b8",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:13:31.134915+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "CQ5373f69ff60ed2ead0": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "CQ5373f69ff60ed2ead0",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:49.330214+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "CQ624d5f82dffd419f0a": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "CQ624d5f82dffd419f0a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:48.651156+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023",
+      "unavailable": []
+    },
+    "CQ648846f33e4dcb7d78": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQ648846f33e4dcb7d78",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:13:31.893051+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "CQ764c9a32f62381de88": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-18092023-n-309-es23-16503-po-delu-n-a50-220732022/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "CQ764c9a32f62381de88",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-18092023-n-309-es23-16503-po-delu-n-a50-220732022/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:45.291701+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "CQ7bf883147723f2916a": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/rbr_fr/doc?id=12317",
+        "https://www.cbr.ru/rbr/insidedko/doc?id=3456"
+      ],
+      "direction": "support",
+      "id": "CQ7bf883147723f2916a",
+      "opened": [
+        "https://www.cbr.ru/rbr/rbr_fr/doc?id=12317",
+        "https://www.cbr.ru/rbr/insidedko/doc?id=3456"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "уралкалий",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:13:31.899537+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9",
+      "unavailable": []
+    },
+    "CQ8d780cb8e550cd7dc5": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "CQ8d780cb8e550cd7dc5",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:49.051834+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "CQ9ac30eed1a86cfbd7b": {
+      "direction": "support",
+      "id": "CQ9ac30eed1a86cfbd7b",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "уралкалий",
+      "scope": "identity",
+      "searched_at": "2026-12-24T07:13:40.899817+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9"
+    },
+    "CQad78184a2b6c90bf5f": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "CQad78184a2b6c90bf5f",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:45.573622+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "CQebd2a18672f1195a47": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-11032026-n-44-ad26-1-k7/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "CQebd2a18672f1195a47",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-11032026-n-44-ad26-1-k7/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:13:45.713609+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "CQec5760160625fd4238": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "CQec5760160625fd4238",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T07:13:33.398744+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q05be5ee7d472c28d33": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q05be5ee7d472c28d33",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:17.202506+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q069b9c42dd1ae8df59": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q069b9c42dd1ae8df59",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:17.778405+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q07866825508839ae2b": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q07866825508839ae2b",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:18.186954+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q0eced0d2bf2d8ad731": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q0eced0d2bf2d8ad731",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2023 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:25.488679+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Q13ff0d178559d22c50": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q13ff0d178559d22c50",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:16.968472+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q155c1f9f0f538f4582": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q155c1f9f0f538f4582",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:18.301697+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q15981098479d57c60c": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q15981098479d57c60c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:17.511720+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q176bce936464cb68fa": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q176bce936464cb68fa",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:16.923841+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q1a5c1fd9fb9b078e06": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q1a5c1fd9fb9b078e06",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:17.772489+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q2bf42e51e9634c9549": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q2bf42e51e9634c9549",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий сотрудники нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:18.716558+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q2f0373eb38f3d7f373": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q2f0373eb38f3d7f373",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "уралкалий 2025 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:30.721309+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2025+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q3482323f3de9dbd7b8": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q3482323f3de9dbd7b8",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2023 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:27.976321+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q43ada6a7ff6f295451": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q43ada6a7ff6f295451",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2024 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:22.236740+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2024+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q44610b489ec910e871": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q44610b489ec910e871",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2023 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:26.019266+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Q470bea0808b084fecb": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q470bea0808b084fecb",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий 2024 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:32.221673+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Q4c7172d599f659ccc3": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q4c7172d599f659ccc3",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:17.533592+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q4d1d928f4b8a716e07": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q4d1d928f4b8a716e07",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:17.236259+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q5373f69ff60ed2ead0": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q5373f69ff60ed2ead0",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:18.374980+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q53d08c3465895cb373": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q53d08c3465895cb373",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий социальные проекты нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:16.669921+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q559ad14a545f51ded8": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q559ad14a545f51ded8",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2025 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:14.514504+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2025+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Q582a39e52483fc5234": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q582a39e52483fc5234",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2023 защита данных",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:28.187079+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
+      "unavailable": []
+    },
+    "Q624d5f82dffd419f0a": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q624d5f82dffd419f0a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:10.067341+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023",
+      "unavailable": []
+    },
+    "Q6251019fa8f8d0a10a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6251019fa8f8d0a10a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий защита данных нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:17.269044+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q62e39aa6d9b32ba8ad": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q62e39aa6d9b32ba8ad",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2025 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:16.179156+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2025+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q63a8c61bce815ab576": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q63a8c61bce815ab576",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий Ростехнадзор 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:14.095824+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2025",
+      "unavailable": []
+    },
+    "Q648846f33e4dcb7d78": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q648846f33e4dcb7d78",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2023 сотрудники",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:25.771780+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023+%D1%81%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D0%BA%D0%B8",
+      "unavailable": []
+    },
+    "Q6cc0b9f9a7def5998a": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6cc0b9f9a7def5998a",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий экология нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:16.372527+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q6d1215d66df83314d7": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Q6d1215d66df83314d7",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:10.018314+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2024",
+      "unavailable": []
+    },
+    "Q6fe2671bb7fd88b1d2": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Q6fe2671bb7fd88b1d2",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:18.562830+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Q71ce1ca9d49d049b59": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q71ce1ca9d49d049b59",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2024 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:18.002158+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2024+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q7368d54a6e5f4713d9": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q7368d54a6e5f4713d9",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2025 экология",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:14.463494+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2025+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q74a73446b37850fcc8": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q74a73446b37850fcc8",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2023 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:25.453369+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q764c9a32f62381de88": {
+      "candidates": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-18092023-n-309-es23-16503-po-delu-n-a50-220732022/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Q764c9a32f62381de88",
+      "opened": [
+        "https://legalacts.ru/sud/opredelenie-verkhovnogo-suda-rf-ot-18092023-n-309-es23-16503-po-delu-n-a50-220732022/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2023 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:37.777821+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q791d87e9019c2c4d1c": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Q791d87e9019c2c4d1c",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2024 коррупция",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:19.543506+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2024+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Q7bf883147723f2916a": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/rbr_fr/doc?id=12317",
+        "https://www.cbr.ru/rbr/insidedko/doc?id=3456"
+      ],
+      "direction": "support",
+      "id": "Q7bf883147723f2916a",
+      "opened": [
+        "https://www.cbr.ru/rbr/rbr_fr/doc?id=12317",
+        "https://www.cbr.ru/rbr/insidedko/doc?id=3456"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "уралкалий",
+      "scope": "identity",
+      "searched_at": "2026-12-24T06:59:14.803563+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9",
+      "unavailable": []
+    },
+    "Q8d780cb8e550cd7dc5": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Q8d780cb8e550cd7dc5",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий Ростехнадзор 2023",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:14.279044+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2023",
+      "unavailable": []
+    },
+    "Q9ac30eed1a86cfbd7b": {
+      "direction": "support",
+      "id": "Q9ac30eed1a86cfbd7b",
+      "outcome_note": "Источник ответил HTTP 403.",
+      "query": "уралкалий",
+      "scope": "identity",
+      "searched_at": "2026-12-24T06:59:18.049559+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "blocked",
+      "tool": "Реестр GLEIF",
+      "tool_ref": "https://api.gleif.org/api/v1/lei-records?filter%5Bfulltext%5D=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9"
+    },
+    "Qa2d66e192dab47de12": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qa2d66e192dab47de12",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2024 защита данных",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:30.844285+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2024+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85",
+      "unavailable": []
+    },
+    "Qa916a0fa4391e820a9": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qa916a0fa4391e820a9",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5020",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "уралкалий 2024 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:18.303687+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2024+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qac4a8b0c6ca75a8036": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qac4a8b0c6ca75a8036",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2024 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:20.457955+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2024+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Qacfda22c20cf2c515a": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qacfda22c20cf2c515a",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2025 охрана труда",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:15.904859+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0",
+      "unavailable": []
+    },
+    "Qad649c0a8371c691f7": {
+      "candidates": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qad649c0a8371c691f7",
+      "opened": [
+        "https://www.cbr.ru/press/event/?id=5044",
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 2, прочитано 2, сохранено фрагментов 0.",
+      "query": "уралкалий 2025 социальные проекты",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:20.039768+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2025+%D1%81%D0%BE%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5+%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B",
+      "unavailable": []
+    },
+    "Qad78184a2b6c90bf5f": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qad78184a2b6c90bf5f",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий 2023 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:34.668921+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qae6e14928fbf94a167": {
+      "candidates": [],
+      "category": "rosp_enforcement",
+      "direction": "contradiction",
+      "id": "Qae6e14928fbf94a167",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий 2025",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:09.825714+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Росприроднадзор",
+      "tool_ref": "https://rpn.gov.ru/search/?q=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2025",
+      "unavailable": []
+    },
+    "Qb1cdd370d010d18176": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qb1cdd370d010d18176",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2025 аудит",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:28.067012+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2025+%D0%B0%D1%83%D0%B4%D0%B8%D1%82",
+      "unavailable": []
+    },
+    "Qb5b60ca307db2ea3f5": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qb5b60ca307db2ea3f5",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2024 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:22.293430+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2024+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Qbf01c4a363550f6c94": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qbf01c4a363550f6c94",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2025 отходы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:16.413732+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2025+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B",
+      "unavailable": []
+    },
+    "Qcb99a51d4a9125c9d6": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qcb99a51d4a9125c9d6",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий энергосбережение нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:17.548800+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qcbdd873531b6a61d5c": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qcbdd873531b6a61d5c",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий коррупция нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:18.017095+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%BA%D0%BE%D1%80%D1%80%D1%83%D0%BF%D1%86%D0%B8%D1%8F+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qcc9f139df08aaa4742": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qcc9f139df08aaa4742",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий 2025 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:38.553274+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qd35c52a6fcaa77be35": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qd35c52a6fcaa77be35",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2025 водопотребление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:16.454876+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2025+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qd9d0ba2c096154870f": {
+      "candidates": [],
+      "category": "rost_enforcement",
+      "direction": "contradiction",
+      "id": "Qd9d0ba2c096154870f",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий Ростехнадзор 2024",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:14.438516+00:00",
+      "source_ids": [],
+      "stage": "regulators",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%A0%D0%BE%D1%81%D1%82%D0%B5%D1%85%D0%BD%D0%B0%D0%B4%D0%B7%D0%BE%D1%80+2024",
+      "unavailable": []
+    },
+    "Qdb6ad55c052b3fac73": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qdb6ad55c052b3fac73",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий отходы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:18.801569+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%BE%D1%82%D1%85%D0%BE%D0%B4%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qdc9de87df540272f55": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qdc9de87df540272f55",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2024 выбросы",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:18.004307+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2024+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B",
+      "unavailable": []
+    },
+    "Qddcf964e463b6748b0": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qddcf964e463b6748b0",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий водопотребление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:16.575335+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%BE%D1%82%D1%80%D0%B5%D0%B1%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qe21d80767f966bb1fb": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe21d80767f966bb1fb",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий корпоративное управление нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:16.698934+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2024-01-01&dt=2024-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qe2ed5bac21ca6d631d": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe2ed5bac21ca6d631d",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий аудит нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:18.461622+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%B0%D1%83%D0%B4%D0%B8%D1%82+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qe3105f65c75c0fe40a": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-11032026-n-44-ad26-1-k7/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qe3105f65c75c0fe40a",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-11032026-n-44-ad26-1-k7/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2024 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:31.323535+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qe43f9e9f670c503d09": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe43f9e9f670c503d09",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий выбросы нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:16.353932+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%B2%D1%8B%D0%B1%D1%80%D0%BE%D1%81%D1%8B+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qe5079ff2736f3d36ff": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qe5079ff2736f3d36ff",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий 2024 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:41.501762+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2024+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    },
+    "Qe8d812642e9959def0": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qe8d812642e9959def0",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:16.444171+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2025-01-01&dt=2025-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qebd2a18672f1195a47": {
+      "candidates": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-11032026-n-44-ad26-1-k7/"
+      ],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qebd2a18672f1195a47",
+      "opened": [
+        "https://legalacts.ru/sud/postanovlenie-verkhovnogo-suda-rf-ot-11032026-n-44-ad26-1-k7/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2023 нарушение штраф",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:34.464766+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%88%D1%82%D1%80%D0%B0%D1%84",
+      "unavailable": []
+    },
+    "Qec5760160625fd4238": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qec5760160625fd4238",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2023 корпоративное управление",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:28.173534+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2023+%D0%BA%D0%BE%D1%80%D0%BF%D0%BE%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5+%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qf70cbe01e7955970b0": {
+      "candidates": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "direction": "support",
+      "id": "Qf70cbe01e7955970b0",
+      "opened": [
+        "https://www.cbr.ru/rbr/list_inside/"
+      ],
+      "outcome_note": "Отобрано документов 1, прочитано 1, сохранено фрагментов 0.",
+      "query": "уралкалий 2024 энергосбережение",
+      "scope": "topic",
+      "searched_at": "2026-12-24T06:59:22.255239+00:00",
+      "source_ids": [],
+      "stage": "registry",
+      "status": "completed",
+      "tool": "Банк России",
+      "tool_ref": "https://www.cbr.ru/search/?text=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2024+%D1%8D%D0%BD%D0%B5%D1%80%D0%B3%D0%BE%D1%81%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qf7d6f06d760bf24707": {
+      "candidates": [],
+      "category": "media_incidents",
+      "direction": "contradiction",
+      "id": "Qf7d6f06d760bf24707",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий защита данных нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:18.090996+00:00",
+      "source_ids": [],
+      "stage": "media",
+      "status": "completed",
+      "tool": "Интерфакс",
+      "tool_ref": "https://www.interfax.ru/search/news/?phrase=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+%D0%B7%D0%B0%D1%89%D0%B8%D1%82%D0%B0+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5&df=2023-01-01&dt=2023-12-31&sec=0",
+      "unavailable": []
+    },
+    "Qfe3a36cb8fd3b67f88": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qfe3a36cb8fd3b67f88",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий 2025 охрана труда нарушение",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:01:05.732940+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2025+%D0%BE%D1%85%D1%80%D0%B0%D0%BD%D0%B0+%D1%82%D1%80%D1%83%D0%B4%D0%B0+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5",
+      "unavailable": []
+    },
+    "Qffd750f0ddf1bb4a00": {
+      "candidates": [],
+      "category": "court_cases",
+      "direction": "contradiction",
+      "id": "Qffd750f0ddf1bb4a00",
+      "opened": [],
+      "outcome_note": "Отобрано документов 0, прочитано 0, сохранено фрагментов 0.",
+      "query": "уралкалий 2025 нарушение экология",
+      "scope": "adverse",
+      "searched_at": "2026-12-24T07:00:34.871335+00:00",
+      "source_ids": [],
+      "stage": "courts",
+      "status": "completed",
+      "tool": "Судебные и нормативные акты",
+      "tool_ref": "https://legalacts.ru/search/?term=%D1%83%D1%80%D0%B0%D0%BB%D0%BA%D0%B0%D0%BB%D0%B8%D0%B9+2025+%D0%BD%D0%B0%D1%80%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D1%8D%D0%BA%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F",
+      "unavailable": []
+    }
+  }
+}

@@ -14,14 +14,15 @@ Environment=ESG_REMOTE_MODEL=1
 Environment=PYTHONPATH=/opt/sber-esg-pipeline/vendor
 Environment=TESSDATA_PREFIX=/opt/sber-esg-pipeline/tessdata
 Environment=OMP_THREAD_LIMIT=1
+Environment=MALLOC_ARENA_MAX=2
 LoadCredential=deepseek:/etc/sber-esg-company/deepseek
 ExecStart=/usr/bin/python3 -B -u run_service.py
 Restart=on-failure
 RestartSec=5
 TimeoutStopSec=8
-MemoryMax=1700M
-CPUQuota=200%
-TasksMax=110
+MemoryMax=3200M
+CPUQuota=300%
+TasksMax=200
 LimitNOFILE=128
 LimitCORE=0
 NoNewPrivileges=true

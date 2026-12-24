@@ -9,7 +9,8 @@ const esbuild = require('esbuild')
 const factorsFor = require('./factors.cjs')
 const read = f => fs.readFileSync(path.join(__dirname, f),'utf8')
 const output = path.resolve(process.argv[2] || path.join(__dirname,'dist'))
-const dataset = JSON.parse(execFileSync('python3',[path.join(__dirname,'claims_data.py')],{encoding:'utf8',maxBuffer:8*1024*1024}))
+const retained=process.env.ESG_RETAIN_CLAIMS_PAGE&&fs.readFileSync(process.env.ESG_RETAIN_CLAIMS_PAGE,'utf8')
+const dataset=JSON.parse(retained?retained.match(/<script type="application\/json" id="dataset">([\s\S]*?)<\/script>/)[1]:execFileSync('python3',[path.join(__dirname,'claims_data.py')],{encoding:'utf8',maxBuffer:16*1024*1024}))
 const publicJSON = value => JSON.stringify(value).replaceAll('<','\\u003c')
 const notes = 'catalogue/'
 const source = read(notes+'Сводка_9_компаний.csv').trim().split(/\r?\n/).slice(1).map(row=>row.split(';'))
@@ -181,7 +182,14 @@ const html=read('index.html').replace('/* WELCOME_CSS */',()=>min(read('welcome.
 fs.mkdirSync(output,{recursive:true})
 const release=id(html+read('sw.js'))
 const sw=min(`(()=>{const files=${JSON.stringify(files)},release="${release}";${read('sw.js')}\n})()`)
-const claimsPage=read('claims.html').replace('/* CLAIMS_DATA */',()=>publicJSON(dataset))
+if(!retained)for(const [code,info] of Object.entries(dataset.journals)){
+ assert(/^[A-Z]{4}$/.test(code))
+ const content=publicJSON(info)
+ const name='journal-'+code+'-'+id(content)+'.json'
+ fs.writeFileSync(path.join(output,name),content)
+ dataset.journals[code]=name
+}
+const claimsPage=retained||read('claims.html').replace('/* CLAIMS_DATA */',()=>publicJSON(dataset))
  .replace('<!-- BRAND -->',()=>brand)
  .replace('/* FONTS */',()=>html.match(/<style id="sberFonts"[^>]*>([\s\S]*?)<\/style>/)[1])
  .replace('/* CLAIMS_CSS */',()=>min(read('claims.css'),'css'))
