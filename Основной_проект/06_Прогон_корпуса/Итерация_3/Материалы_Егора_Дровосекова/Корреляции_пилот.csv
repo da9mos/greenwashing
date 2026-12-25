@@ -1,10 +1,16 @@
-﻿agency;year;n;spearman;kendall_tau_b;status
-АКРА;2023;1;;;insufficient_or_constant
-АКРА;2024;0;;;insufficient_or_constant
-АКРА;2025;1;;;insufficient_or_constant
-Эксперт РА;2023;2;;;insufficient_or_constant
-Эксперт РА;2024;3;0.8660254037844387;0.8164965809277261;diagnostic
-Эксперт РА;2025;2;;;insufficient_or_constant
-RAEX;2023;9;-0.10540925533894598;-0.0629940788348712;diagnostic
-RAEX;2024;4;-0.2581988897471611;-0.23570226039551587;diagnostic
-RAEX;2025;4;-0.8944271909999159;-0.8164965809277261;diagnostic
+﻿agency;year;n;spearman;kendall_tau_b;status;scope;ids
+RAEX;2023;9;0.158114;0.188982;оценочно;9;GAZP,ROSN,LKOH,TATN,NORN,RUAL,CHMF,SIBR,PHOR
+RAEX;2024;4;0.258199;0.235702;оценочно;9;ROSN,NORN,CHMF,PHOR
+RAEX;2025;4;-0.447214;-0.408248;оценочно;9;ROSN,NORN,CHMF,PHOR
+АКРА;2023;1;;;нет вариации или пар;9;NORN
+АКРА;2024;0;;;нет вариации или пар;9;
+АКРА;2025;1;;;нет вариации или пар;9;CHMF
+RAEX;2023;10;0.117182;0.12975;оценочно;11;GAZP,ROSN,LKOH,TATN,NORN,RUAL,CHMF,SIBR,PHOR,MAGN
+RAEX;2024;5;-0.223607;-0.119523;оценочно;11;ROSN,NORN,CHMF,PHOR,MAGN
+RAEX;2025;5;-0.57735;-0.516398;оценочно;11;ROSN,NORN,CHMF,PHOR,MAGN
+АКРА;2023;1;;;нет вариации или пар;11;NORN
+АКРА;2024;0;;;нет вариации или пар;11;
+АКРА;2025;1;;;нет вариации или пар;11;CHMF
+E vs D;;9;0.983333;0.944444;оценочно;9;GAZP,ROSN,LKOH,TATN,NORN,RUAL,CHMF,SIBR,PHOR
+E vs A;;9;0.6;0.5;оценочно;9;GAZP,ROSN,LKOH,TATN,NORN,RUAL,CHMF,SIBR,PHOR
+D vs A;;9;0.566667;0.444444;оценочно;9;GAZP,ROSN,LKOH,TATN,NORN,RUAL,CHMF,SIBR,PHOR
