@@ -3,7 +3,8 @@
 import csv
 import json
 import sys
-from collections import Counter
+import re
+from collections import Counter, defaultdict
 from pathlib import Path
 from statistics import median
 
@@ -33,7 +34,6 @@ FACT_FIELDS = (
     "company_id", "year", "row_num", "claim_text", "source_ref", "esg_block",
     "old_status", "raw_status", "tz_class", "basis", "evidence_url", "rationale",
 )
-DASHES = str.maketrans("\u2010\u2011\u2012\u2013\u2014\u2015\u2212", "-------")
 COMPONENTS = (
     "contradiction_rate", "declaration_rate", "missed_goals_rate",
     "external_facts_pressure", "disclosure_and_assurance_flag",
@@ -47,11 +47,9 @@ def read_csv(path, delimiter=";"):
 
 def write_csv(name, rows, fields=None):
     with (HERE / name).open("w", encoding="utf-8-sig", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=fields or list(rows[0]), delimiter=";")
+        writer = csv.DictWriter(stream, fieldnames=fields or list(rows[0]), delimiter=";", lineterminator="\n")
         writer.writeheader()
-        writer.writerows({key: "\n".join(line.rstrip() for line in value.translate(DASHES).split("\n"))
-                          if isinstance(value, str) else
-                          round(value, 9) if isinstance(value, float) else value
+        writer.writerows({key: round(value, 9) if isinstance(value, float) else value
                           for key, value in row.items()} for row in rows)
 
 
@@ -60,7 +58,7 @@ def read_json(path):
 
 
 def registry_quote(text):
-    return " ".join(text.translate(str.maketrans("\uf0b7\uf06e", "••")).split())
+    return " ".join(text.translate(str.maketrans("\uf0b7\uf06e\uf0a7", "•••")).split())
 
 
 def load_claims():
@@ -85,15 +83,11 @@ def load_claims():
     return all_rows
 
 
-def evaluate_claims(assurance, evidence):
+def new_claims(evidence):
     all_claims = load_claims()
     journals = {
         company: read_json(REGISTRY / "Журналы" / f"{company}.json")
         for company in EXPECTED
-    }
-    assurance_by_report = {
-        row["report_id"]: row for row in assurance
-        if row["assurance_type"] == "professional" and row["status"] == "yes"
     }
     claim_ids = {row["id"] for _, row in all_claims}
     if evidence.keys() - claim_ids:
@@ -114,18 +108,6 @@ def evaluate_claims(assurance, evidence):
                 raise ValueError(f"{claim_id}: неверный статус или идентификатор отчёта")
             if raw in CLASSES and not url.startswith("https://"):
                 raise ValueError(f"{claim_id}: категорический вывод без ссылки")
-            if basis == "assured_primary_report":
-                if report_id not in assurance_by_report:
-                    raise ValueError(f"{claim_id}: неверная привязка заверения")
-                accepted = bridge.evaluate_claim_hybrid(
-                    {"id": claim_id, "company_id": company, "report_id": report_id,
-                     "year": original["year"], "quote": quote, "type": "результат",
-                     "quantitative": True},
-                    web_factcheck={"verdict": "insufficient_evidence"},
-                    assurance_rows=[assurance_by_report[report_id]],
-                )
-                if accepted["source_layer"] != basis or accepted["raw_status"] != raw:
-                    raise ValueError(f"{claim_id}: правило заверения не сработало")
         elif row["Общая проверка"] == "Общая декларация":
             raw, basis, url = "declarative_pre_filter", "declaration", source_ref
             reason = row["Комментарий"]
@@ -133,13 +115,11 @@ def evaluate_claims(assurance, evidence):
             raw, url = "insufficient_evidence", ""
             basis = "archived_search" if archived.get("searches") else "pending_search"
             reason = row["Комментарий"] or archived["reason"]
-            if report_id in assurance_by_report:
-                reason += " Точный охват этого тезиса заключением аудитора не установлен."
         output = dict(zip(FACT_FIELDS, (
             company, original["year"], row["№"], quote, source_ref, row["E/S/G"],
             row["Общая проверка"], raw, CLASSES.get(raw, "declarative"), basis, url, reason,
         ), strict=True))
-        result.append(output)
+        result.append(dict(output, claim_id=claim_id, cohort="новый"))
         trace.append({
             "company_id": company, "year": original["year"], "row_num": row["№"],
             "claim_id": claim_id, "report_id": report_id, "raw_status": raw,
@@ -147,10 +127,167 @@ def evaluate_claims(assurance, evidence):
             "search_ids": "|".join(archived.get("searches", ())),
             "source_review": original.get("source_review", ""),
         })
-    for company in EXPECTED:
-        write_csv(f"factcheck_{company}.csv", [r for r in result if r["company_id"] == company], FACT_FIELDS)
-    write_csv("Покрытие_поиска.csv", trace)
+    return result, trace
+
+
+def legacy_claims(registry):
+    """Пилот хранит ID. Номер строки контрольной тройки не является ID реестра."""
+    for row in read_csv(PILOT / "Пилот_295_полный_прогон.csv"):
+        yield dict(row, cohort="пилот", raw_status=row["new_raw_status"], claim_text=row["quote"],
+                   basis=row["basis"] or row["source_layer"],
+                   rationale=row["reason"], evidence_url=row["evidence_source"])
+    by_source = defaultdict(list)
+    for item in registry.values():
+        by_source[item["code"], str(item["year"]), item["pdf"], registry_quote(item["quote"])].append(item["id"])
+    for path in sorted(CONTROL.glob("factcheck_*.csv")):
+        for row in read_csv(path):
+            key = row["company_id"], row["year"], row["source_ref"], registry_quote(row["claim_text"])
+            ids = by_source[key]
+            if len(ids) != 1:
+                raise ValueError(f"{key[:3]}: найдено {len(ids)} строк реестра")
+            yield dict(row, cohort="контроль", claim_id=ids[0])
+
+
+def read_unique(name):
+    rows = read_csv(HERE / name)
+    result = {row["claim_id"]: row for row in rows}
+    if len(rows) != len(result):
+        raise ValueError(f"{name}: повтор ID")
     return result
+
+
+def quantitative(text):
+    # В основном реестре нет числового флага. Исключаем отдельно стоящие годы.
+    return bool(re.search(r"(?<!\w)\d", re.sub(r"(?<!\d)(?:19|20)\d{2}(?!\d)", "", text)))
+
+
+def check_scope(original, numeric, opinions, entry):
+    """Сверка по конкретной строке заключения, независимо от наличия аудита отчёта."""
+    cid = original["id"]
+    report = original["source"].split(",", 1)[0]
+    if (entry["original_quote"] != original["quote"] or entry["claim_pdf"] != original["pdf"]
+            or entry["report_id"] != report or report not in opinions):
+        raise ValueError(f"{cid}: исходное заявление или заключение изменилось")
+    if (not re.fullmatch(r"p[1-9]\d*", entry["locator"])
+            or entry["source_url"] != entry["claim_pdf"].split("#")[0] + "#page=" + entry["locator"][1:]
+            or not entry["note"]):
+        raise ValueError(f"{cid}: нет проверяемой страницы заключения")
+    if entry["verified_quote"] != entry["original_quote"]:
+        # Сноска из PDF иногда склеена с числом. Не допускаем иных правок проверяемого текста.
+        number = entry["value"]
+        footnote = entry.get("footnote", "")
+        if (not re.fullmatch(r"\d{1,2}", footnote) or not entry["note"]
+                or entry["original_quote"].replace(number + footnote, number, 1) != entry["verified_quote"]):
+            raise ValueError(f"{cid}: недопустимая правка исходной цитаты")
+    if entry["scope_status"] in {"outside", "partial", "unit_mismatch"}:
+        return entry["note"]
+    if entry["scope_status"] != "matched":
+        raise ValueError(f"{cid}: неизвестный итог проверки охвата")
+    claim = dict(id=cid, company_id=original["code"], year=original["year"], report_id=report,
+                 type=original["kind"], quantitative=numeric, pdf=original["pdf"],
+                 quote=entry["verified_quote"], **{k: entry[k] for k in ("metric", "unit", "perimeter", "value")})
+    verdict = bridge.evaluate_claim_hybrid(
+        claim, web_factcheck={"verdict": "insufficient_evidence"},
+        assurance_rows=[dict(opinions[report], **entry, scope_verified=True)])
+    if verdict["source_layer"] != "assured_primary_report":
+        raise ValueError(f"{cid}: утверждение не прошло проверку охвата")
+    return verdict["reason"] + " " + entry["note"]
+
+
+def evaluate_claims(assurance, evidence):
+    registry_rows = read_json(REGISTRY / "Реестр.json")
+    registry = {r["id"]: r for r in registry_rows}
+    fresh, trace = new_claims(evidence)
+    all_rows = [*legacy_claims(registry), *fresh]
+    by_id = {r["claim_id"]: r for r in all_rows}
+    if len(registry) != len(registry_rows) or len(registry) != 1874 or len(by_id) != len(all_rows) or by_id.keys() - registry.keys():
+        raise ValueError("Потеря, дублирование или незарегистрированная строка в карте решений")
+    reviewed = read_unique("Разбор_сигналов.csv")
+    entries = read_unique("Проверка_охвата.csv")
+    if reviewed.keys() != {r["claim_id"] for r in all_rows if r["tz_class"] == "contradicted"}:
+        raise ValueError("Не все исходные сигналы рассмотрены ровно один раз")
+    if entries.keys() - {r["claim_id"] for r in all_rows if r["basis"] == "assured_primary_report"}:
+        raise ValueError("В таблице охвата лишние ID")
+    opinions = {r["report_id"]: r for r in assurance
+                if r["assurance_type"] == "professional" and r["status"] == "yes"}
+    archive = {r["claim_id"]: r["has_number"] == "да"
+               for r in read_csv(PILOT / "Архивные_заявления_9_компаний.csv")}
+    decisions, signals, events = [], [], set()
+    for cid, original in registry.items():
+        company = original["code"]
+        year = original["year"]
+        row = by_id.get(cid)
+        numeric = archive.get(cid, quantitative(original["quote"]))
+        decision = dict(company_id=company, year=year, claim_id=cid, report_id=original["source"].split(",")[0],
+                        source_ref=original["pdf"], kind=original["kind"], esg_block=original["theme"],
+                        quantitative=int(numeric), included=int(row is not None), original_id="", cohort="",
+                        previous_status="", previous_class="", previous_basis="", raw_status="", tz_class="", basis="",
+                        signal="", event_id="", reason="", verified_quote="", evidence_url="",
+                        company=original["company"], quote=registry_quote(original["quote"]), supporting_fact="",
+                        model_confidence=original.get("model_confidence", ""))
+        decisions.append(decision)
+        if row is None:
+            if original["origin"] == "register" and company == "GAZP":
+                decision["reason"] = "Пересказ Газпрома из расширенного реестра, вне пилота с проверенными цитатами."
+            elif original["origin"] == "local":
+                decision["reason"] = "Дополнительная строка реестра вне зафиксированной выборки пилота 9 компаний."
+            else:
+                raise ValueError(f"{cid}: неизвестная причина исключения")
+            continue
+        if company != row["company_id"] or year != int(row["year"]) or original["theme"] != row["esg_block"]:
+            raise ValueError(f"{cid}: разошлись компания, год или тема")
+        row["previous_class"] = row["tz_class"]
+        old_id = f"{company}-{year}-{int(row['row_num']):03}" if "row_num" in row else cid
+        decision.update(original_id=old_id, cohort=row["cohort"], previous_status=row["raw_status"],
+                        previous_class=row["tz_class"], previous_basis=row["basis"])
+        if row["basis"] == "assured_primary_report":
+            entry = entries.get(cid)
+            if entry:
+                reason = check_scope(original, numeric, opinions, entry)
+                row.update(rationale=reason, claim_text=entry["verified_quote"], evidence_url=entry["source_url"])
+                decision["verified_quote"] = entry["verified_quote"]
+                if entry["scope_status"] != "matched":
+                    row.update(raw_status="partial" if entry["scope_status"] == "partial" else "insufficient_evidence",
+                               basis="scope_" + entry["scope_status"])
+            else:
+                if original["kind"] != "результат":
+                    reason = "Заверение показателя не подтверждает обязательство или декларацию."
+                elif not numeric:
+                    reason = "Нет подтверждённого числового показателя с проверенным охватом."
+                else:
+                    reason = "Нет проверенной привязки к показателю, единице и периметру в заключении."
+                row.update(raw_status="insufficient_evidence", basis="scope_unverified", rationale=reason, evidence_url="")
+        if cid in reviewed:
+            item = reviewed[cid]
+            event = item["event_id"]
+            code = item["raw_status"]
+            if code not in {"false", "partial", "not_due", "insufficient_evidence"} or (
+                    row["raw_status"] == "partial" and code != "partial"):
+                raise ValueError(f"{cid}: недопустимый пересмотр")
+            if code == "false":
+                if not event or event in events or (item["signal"] == "missed_goal" and original["kind"] != "обязательство"):
+                    raise ValueError(f"{cid}: повтор или неверная привязка события")
+                events.add(event)
+                signals.append(dict(cohort=row["cohort"], company_id=company, claim_ref=cid,
+                                    claim_text=registry_quote(original["quote"]), source_ref=original["pdf"],
+                                    evidence_url=item["check_url"], detail=item["detail"],
+                                    signal=item["signal"], event_id=event))
+            row.update(raw_status=code, basis=item["signal"], rationale=item["detail"], evidence_url=item["check_url"])
+            decision.update(signal=item["signal"], event_id=event)
+        row["tz_class"] = CLASSES.get(row["raw_status"], "declarative")
+        if row["raw_status"] in CLASSES:
+            decision["supporting_fact"] = row["rationale"]
+        decision.update(raw_status=row["raw_status"], tz_class=row["tz_class"], basis=row["basis"],
+                        reason=row["rationale"], evidence_url=row["evidence_url"])
+    for item in trace:
+        item["raw_status"] = by_id[item["claim_id"]]["raw_status"]
+    for company in EXPECTED:
+        chunk = [{key: r[key] for key in FACT_FIELDS} for r in fresh if r["company_id"] == company]
+        write_csv(f"factcheck_{company}.csv", chunk, FACT_FIELDS)
+    write_csv("Покрытие_поиска.csv", trace)
+    write_csv("Карта_решений.csv", decisions)
+    write_csv("Противоречия_30_компаний.csv", signals)
+    return all_rows
 
 
 def legacy_summary():
@@ -172,83 +309,81 @@ def build_summary(claims, headcount, assurance, goals, events, rating_rows):
     staff = {row["company_id"]: float(row["h_avg"]) for row in headcount if row["h_avg"]}
     observed_median = median(staff.values())
     full_median = observed_median if len(staff) == 30 else None
-    predictions = [{"company_id": r["company_id"], "label": r["tz_class"]} for r in claims]
     cards = {}
     table = []
+    goals = goals + read_csv(PILOT / "dynamics.csv")
+    events = events + read_csv(PILOT / "external_facts.csv")
+    reviews = read_unique("Разбор_сигналов.csv")
+    goal_ids = {goal.get("goal_id") or goal.get("claim_id"): goal for goal in goals}
+    if len(goal_ids) != len(goals):
+        raise ValueError("Повтор цели в расчёте C3")
+    for item in reviews.values():
+        event = item["event_id"]
+        if item["signal"] == "missed_goal" and goal_ids.get(event, {}).get("status") != "missed":
+            raise ValueError(f"{event}: не найдено сопоставимое невыполненное обязательство")
+        if item["signal"] == "base_change":
+            goal_ids[event]["status"] = "open"
 
-    def run(company, reference):
+    def run(company, reference, label="tz_class"):
         size = staff.get(company)
-        observed_events = [event for event in events if event["company_id"] == company]
+        observations = [event for event in events if event["company_id"] == company]
         return scorecard.compute_company_scorecard(
-            company, predictions=predictions, dynamics_rows=goals,
-            external_facts=observed_events if size and observed_events else None,
+            company, predictions=[{"label": row[label]} for row in claims if row["company_id"] == company],
+            dynamics_rows=goals, external_facts=observations if size and observations else None,
             assurance_rows=assurance, headcount=size, reference_headcount=reference,
             weights=scorecard.EXPERT_WEIGHTS, scale_mode="sqrt", min_verified_claims=3,
         )
 
-    def scaled_legacy(company, components, reference):
-        # C1, C2, C3 и C5 берутся из опубликованного среза. Меняется только масштаб C4.
-        n = round(5 * components["external_facts_pressure"])
-        external = [{"company_id": company, "fact_id": str(i)} for i in range(n)]
-        return scorecard._compute_external_facts_component(
-            external, company, headcount=staff[company], reference_headcount=reference,
-            scale_mode="sqrt",
-        )["value"]
-
-    def weighted(components):
-        weights = scorecard.EXPERT_WEIGHTS
-        observed = {key: value for key, value in components.items() if value is not None}
-        return sum(observed[k] * weights[k] for k in observed) / sum(weights[k] for k in observed)
-
-    def add(company, cohort, coverage, components, c4_pilot, c4_observed, first, second, published=None):
-        table.append({
-            "company_id": company, "cohort": cohort, "total_claims": coverage["total_claims"],
-            "supported": coverage["supported"], "contradicted": coverage["contradicted"],
-            "declarative": coverage["declarative"],
-            "verified_claims": coverage["supported"] + coverage["contradicted"],
-            "status": "ok" if first is not None else "insufficient_data",
-            "component_count": sum(value is not None for value in (
-                components[COMPONENTS[0]], components[COMPONENTS[1]],
-                components[COMPONENTS[2]], c4_pilot, components[COMPONENTS[4]])),
-            "h_avg": staff.get(company), "h_med_pilot": PILOT_MEDIAN,
-            "h_med_30": full_median, "h_med_observed": observed_median, "n_headcount": len(staff),
-            "C1": components[COMPONENTS[0]], "C2": components[COMPONENTS[1]],
-            "C3": components[COMPONENTS[2]], "C4_raw": components[COMPONENTS[3]],
-            "C4_pilot": c4_pilot, "C4_observed": c4_observed, "C5": components[COMPONENTS[4]],
-            "index_e_published": published, "index_e_pilot": first,
-            "index_e_h_med_30": second if full_median else None,
-            "index_e_observed": second,
-        })
-        cards[company] = (first, second)
-
-    for row, index, c4, cohort, components in legacy_summary():
+    # Восстановление прежней версии для сравнения. Её агрегаты не участвуют в новом расчёте.
+    previous = {}
+    for row, index, c4, cohort, values in legacy_summary():
         company = row["Компания"]
-        coverage = {key: int(row[column]) for key, column in (
-            ("total_claims", "Всего заявлений"), ("supported", "Подтверждено"),
-            ("contradicted", "Противоречит"), ("declarative", "Декларативно"),
-        )}
-        components[COMPONENTS[0]] = coverage["contradicted"] / (coverage["supported"] + coverage["contradicted"])
-        components[COMPONENTS[1]] = coverage["declarative"] / coverage["total_claims"]
-        pilot = scaled_legacy(company, components, PILOT_MEDIAN)
-        scaled = scaled_legacy(company, components, observed_median)
+        supported, contradicted = int(row["Подтверждено"]), int(row["Противоречит"])
+        values[COMPONENTS[0]] = contradicted / (supported + contradicted)
+        values[COMPONENTS[1]] = int(row["Декларативно"]) / int(row["Всего заявлений"])
         published = float(row[index]) if row[index] else None
-        first = weighted({**components, COMPONENTS[3]: pilot}) if published is not None else None
-        second = weighted({**components, COMPONENTS[3]: scaled}) if published is not None else None
-        if first is not None and (round(first, 3) != published or round(pilot, 3) != float(row[c4])):
-            raise ValueError(f"{company}: расчёт отличается от опубликованного")
-        add(company, cohort, coverage, components, pilot, scaled, first, second, published)
+        values[COMPONENTS[3]] = min(1, values[COMPONENTS[3]] * (observed_median / staff[company]) ** 0.5)
+        weights = scorecard.EXPERT_WEIGHTS
+        used = [k for k, v in values.items() if v is not None]
+        old_score = (sum(values[k] * weights[k] for k in used) / sum(weights[k] for k in used)
+                     if published is not None else None)
+        previous[company] = (cohort, published, old_score)
 
-    for company in EXPECTED:
+    for company in [*previous, *EXPECTED]:
+        if company in previous:
+            cohort, published, old_score = previous[company]
+        else:
+            cohort, published = "новый", None
+            old_score = run(company, observed_median, "previous_class")["index_score"]
         pilot = run(company, PILOT_MEDIAN)
         updated = run(company, observed_median)
-        components = {key: item["value"] for key, item in pilot["components"].items()}
-        external = pilot["components"][COMPONENTS[3]]
-        event_rows = [event for event in events if event["company_id"] == company]
-        components[COMPONENTS[3]] = scorecard._compute_external_facts_component(
-            event_rows or None, company,
-        )["raw_value"]
-        add(company, "новый", pilot["coverage"], components, external["value"],
-            updated["components"][COMPONENTS[3]]["value"], pilot["index_score"], updated["index_score"])
+        cov = updated["coverage"]
+        components = updated["components"]
+        c1, c2, c3, c4, c5 = [components[k]["value"] for k in COMPONENTS]
+        first, second = pilot["index_score"], updated["index_score"]
+        count = updated["available_components"]
+        reasons = []
+        if cov["verified_claims"] < updated["min_verified_claims"]:
+            reasons.append(f"Проверено S+C {cov['verified_claims']} из необходимых 3")
+        if count < updated["min_components_required"]:
+            reasons.append(f"Доступно компонентов {count} из необходимых 3")
+        missed = sum(r["company_id"] == company and r["basis"] == "missed_goal" for r in claims)
+        table.append({
+            "company_id": company, "cohort": cohort, "total_claims": cov["total_claims"],
+            "supported": cov["supported"], "contradicted": cov["contradicted"],
+            "declarative": cov["declarative"], "verified_claims": cov["verified_claims"],
+            "status": updated["status"], "component_count": count,
+            "h_avg": staff.get(company), "h_med_pilot": PILOT_MEDIAN,
+            "h_med_30": full_median, "h_med_observed": observed_median, "n_headcount": len(staff),
+            "C1": c1, "C2": c2, "C3": c3, "C4_raw": components[COMPONENTS[3]]["raw_value"],
+            "C4_pilot": pilot["components"][COMPONENTS[3]]["value"], "C4_observed": c4, "C5": c5,
+            "index_e_published": published, "index_e_pilot": first,
+            "index_e_h_med_30": second if full_median else None,
+            "index_e_observed": second, "index_e_previous": old_score,
+            "reason": ". ".join(reasons), "missed_goals": missed,
+            "fact_conflicts": cov["contradicted"] - missed,
+        })
+        cards[company] = (first, second)
 
     if len(table) != 30 or sum(r["total_claims"] for r in table) != 1281:
         raise ValueError("Ожидалось 30 компаний и 1 281 заявление")
@@ -266,7 +401,7 @@ def build_summary(claims, headcount, assurance, goals, events, rating_rows):
     }]
     for position, denominator in enumerate(("h_med_pilot", basis)):
         inputs = [{"company_id": cid, "index_score": values[position]} for cid, values in cards.items()]
-        for agency in ("RAEX", "АКРА"):
+        for agency in ("RAEX", "АКРА", "Эксперт РА"):
             for year in (2023, 2024, 2025, None):
                 matched = scorecard.validate_index_against_ratings(
                     inputs, rating_rows, agency=agency, year=year,
@@ -275,54 +410,81 @@ def build_summary(claims, headcount, assurance, goals, events, rating_rows):
                     "series": agency, "year": year or "последняя из 2023-2025",
                     "index_basis": denominator, "n": matched["n"],
                     "companies": ",".join(item["company_id"] for item in matched["pairs"]),
-                    "spearman": matched["spearman"], "kendall_tau_b": matched["kendall_tau_b"],
+                    "spearman": matched["spearman"] if matched["n"] >= 3 else None,
+                    "kendall_tau_b": matched["kendall_tau_b"] if matched["n"] >= 3 else None,
                 })
     write_csv("Корреляции_30_компаний.csv", correlation)
+    return table
 
 
-def export_contradictions(claims, evidence):
-    rows = []
-    for row in read_csv(PILOT / "Пилот_295_полный_прогон.csv"):
-        if row["tz_class"] == "contradicted":
-            rows.append(dict(
-                cohort="пилот", company_id=row["company_id"], claim_ref=row["claim_id"],
-                claim_text=row["quote"], source_ref=f"{row['report_id']}, с. {row['page']}",
-                evidence_url=row["evidence_source"], detail=row["reason"],
-            ))
-    for path in sorted(CONTROL.glob("factcheck_*.csv")):
-        for row in read_csv(path):
-            if row["tz_class"] == "contradicted":
-                rows.append(dict(
-                    cohort="контроль", company_id=row["company_id"],
-                    claim_ref=f"{row['company_id']}-{row['year']}-{int(row['row_num']):03d}",
-                    claim_text=row["claim_text"], source_ref=row["source_ref"],
-                    evidence_url=row["evidence_url"], detail=row["rationale"],
-                ))
-    ids = {x["claim_id"]: (x["company_id"], x["year"], x["row_num"]) for x in
-           read_csv(HERE / "Покрытие_поиска.csv")}
-    new = {(str(row["company_id"]), str(row["year"]), str(row["row_num"])): row for row in claims}
-    for claim_id, item in evidence.items():
-        if item["raw_status"] == "false":
-            row = new[ids[claim_id]]
-            rows.append(dict(
-                cohort="новый", company_id=row["company_id"], claim_ref=claim_id,
-                claim_text=row["claim_text"], source_ref=row["source_ref"],
-                evidence_url=row["evidence_url"], detail=row["rationale"],
-            ))
-    write_csv("Противоречия_30_компаний.csv", rows)
+def classification_metrics(sample, reference, predictions):
+    labels = ("supported", "contradicted", "declarative")
+    codes = dict(zip(("подтверждено", "противоречит фактам", "декларативно"), labels, strict=True))
+    if len({r["claim_id"] for r in sample}) != len(sample):
+        raise ValueError("Повтор в контрольной выборке")
+    matrix = Counter((codes[r[reference]], predictions[r["claim_id"]]) for r in sample)
+    if not sample or any(pred not in labels for _, pred in matrix):
+        raise ValueError("Неполная классификация")
+    metrics = {"Accuracy": sum(matrix[k, k] for k in labels) / len(sample)}
+    f1 = []
+    for k in labels:
+        actual = sum(matrix[k, j] for j in labels)
+        predicted = sum(matrix[j, k] for j in labels)
+        tp = matrix[k, k]
+        metrics[f"Precision ({k})"] = tp / predicted if predicted else None
+        metrics[f"Recall ({k})"] = tp / actual if actual else None
+        metrics[f"F1 ({k})"] = 2 * tp / (actual + predicted) if actual + predicted else None
+        f1.append(metrics[f"F1 ({k})"])
+        metrics[f"Матрица ({k}), прогноз S/C/D"] = "/".join(str(matrix[k, j]) for j in labels)
+    metrics["Macro-F1"] = sum(f1) / len(labels) if None not in f1 else None
+    return metrics
+
+
+def quality(claims, table):
+    """Сравнение сохранённых решений, без восстановления предсказаний по эталонным меткам."""
+    humans = ITERATION / "Материалы_Егора_Дровосекова"
+    samples = [
+        ("Модельная разметка 150", ITERATION / "Оценка_эталона_150" / "gold_150_v2.csv", "gold_label", 150),
+        ("Одна человеческая оценка на строку, 80", humans / "Проверка_80_заявлений_люди.csv", "оценка_человека", 80),
+        ("Большинство трёх людей, 30", humans / "Межэкспертная_каппа_3_человека_30.csv", "итог_люди_3", 30),
+    ]
+    output = []
+
+    def record(section, group, key, value, note):
+        output.append({"раздел": section, "срез": group, "показатель": key, "значение": value, "комментарий": note})
+
+    for version, field in (("Текущая", "tz_class"), ("Архив 25451259", "previous_class")):
+        predictions = {r["claim_id"]: r[field] for r in claims}
+        for group, path, reference, expected in samples:
+            sample = read_csv(path)
+            if len(sample) != expected:
+                raise ValueError(f"{path.name}: изменился объём выборки")
+            for key, value in classification_metrics(sample, reference, predictions).items():
+                record(version, group, key, value, "Диагностика. Независимая двойная разметка 150 строк отсутствует.")
+    for theme in ["E", "S", "G", "Всего"]:
+        rows = [r for r in claims if theme == "Всего" or r["esg_block"] == theme]
+        counts = Counter(r["tz_class"] for r in rows)
+        record("Корпус", theme, "Всего / S / C / D",
+               f"{len(rows)} / {counts['supported']} / {counts['contradicted']} / {counts['declarative']}",
+               "D включает неустановленные статусы. Подробности в Карта_решений.csv.")
+    for code, n in sorted(Counter(r["raw_status"] for r in claims).items()):
+        record("Корпус", "Статусы", code, n, "До приведения к трём классам.")
+    for key in ("missed_goals", "fact_conflicts"):
+        record("Корпус", "Класс C", key, sum(r[key] for r in table), "По отдельным заявлениям, повтор цели снят.")
+    for field in ("index_e_observed", "index_e_previous"):
+        values = [r[field] for r in table if r[field] is not None]
+        record("Индекс", field, "Компаний с индексом", len(values), "Минимум три S+C и три доступных компонента.")
+        record("Индекс", field, "Медиана", median(values) if values else None, "Только компании с индексом.")
+    write_csv("Метрики_качества_и_статистика_30_компаний.csv", output)
 
 
 def main():
     assurance = scorecard.load_assurance(HERE / "assurance_30_companies.csv")
-    evidence_rows = read_csv(HERE / "Доказательства_заявлений.csv")
-    evidence = {row["claim_id"]: row for row in evidence_rows}
-    if len(evidence) != len(evidence_rows):
-        raise ValueError("Дубли в таблице новых доказательств")
-    claims = evaluate_claims(assurance, evidence)
-    export_contradictions(claims, evidence)
-    build_summary(claims, read_csv(HERE / "headcount_30_companies.csv"), assurance,
-                  read_csv(HERE / "Динамика_целей.csv"), read_csv(HERE / "Внешние_события.csv"),
-                  scorecard.load_ratings(HERE / "ratings_30_companies.csv"))
+    claims = evaluate_claims(assurance, read_unique("Доказательства_заявлений.csv"))
+    table = build_summary(claims, read_csv(HERE / "headcount_30_companies.csv"), assurance,
+                          read_csv(HERE / "Динамика_целей.csv"), read_csv(HERE / "Внешние_события.csv"),
+                          scorecard.load_ratings(HERE / "ratings_30_companies.csv"))
+    quality(claims, table)
 
 
 if __name__ == "__main__":

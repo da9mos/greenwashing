@@ -9,7 +9,8 @@ const base=process.argv[2]||'http://127.0.0.1:19687/'
 const out=process.argv[3]||path.resolve(__dirname,'../.impeccable/review')
 const suite=process.argv[4]||'full'
 const profiles=require('./catalogue/profiles.json')
-const scores={CHMF:'0,271',ROSN:'0,460'}
+const summary=require('./factors.cjs').snapshot()
+const scores=Object.fromEntries(summary.rows.map(r=>[r.code,r.score]))
 const errors=[]
 const norm=str=>str.replace(/\s+/g,' ').trim()
 
@@ -311,7 +312,7 @@ async function walk(browser,width,height,engine='cr',code='CHMF'){
          assert.match(text,/\b30\b/)
        }
        if(i===6){
-         for(const n of ['0,48','0,59','0,271'])assert(text.includes(n),'Missing '+n+' in '+text)
+         for(const n of ['0,48','0,59',scores.CHMF])assert(text.includes(n),'Missing '+n+' in '+text)
          for(const hash of ['#pdf/CHMF-2023-our/66','#pdf/CHMF-2025-io/90']){
            assert(await scene.locator('a[href="'+hash+'"]').first().isVisible(),'Missing '+hash)
          }
@@ -344,7 +345,7 @@ async function walk(browser,width,height,engine='cr',code='CHMF'){
    })))
    assert.equal(cards.length,30)
    assert.equal(new Set(cards.map(c=>c.code)).size,30)
-   assert.equal(cards.filter(c=>c.unscored).length,21)
+   assert.equal(cards.filter(c=>c.unscored).length,30-summary.count)
    for(const c of cards){
      const ref=directory.find(x=>x.code===c.code)
      assert.equal(c.label,ref.name+(c.unscored?', без индекса':''))
@@ -361,7 +362,7 @@ async function walk(browser,width,height,engine='cr',code='CHMF'){
        await shot('method-end',false)
      }
      assert.deepEqual(failures,[])
-     console.log('PASS',label,'hero, 30 logos, 21 marks, font sizes',sizes.join('/'))
+     console.log('PASS',label,'hero, 30 logos, coverage, font sizes',sizes.join('/'))
      return
    }
    await click('#search .primary')
@@ -448,7 +449,7 @@ async function walk(browser,width,height,engine='cr',code='CHMF'){
      assert.equal(await $('#pending').isVisible(),false)
    }
    await click('#showRank')
-   assert.equal(await $('#ranking li').count(),9)
+   assert.equal(await $('#ranking li').count(),summary.count)
    assert.equal(await $('#ranking .selected strong').innerText(),name)
    assert.equal(await $('#ranking .selected b').innerText(),scores[code])
    await shot('ranking',false)
@@ -458,7 +459,7 @@ async function walk(browser,width,height,engine='cr',code='CHMF'){
      await click(selector+' summary')
      await wait(selector+' .math')
      assert((await $(selector+' .math').innerText()).length>40)
-     assert.match(await $(selector+' .math a').getAttribute('href'),/^https:\/\/github\.com\//)
+     assert.equal(await $(selector+' .math a').getAttribute('href'),'./'+summary.src)
      if(i===0){
        await shot('detail',false)
        await fit(selector)
@@ -475,12 +476,12 @@ async function walk(browser,width,height,engine='cr',code='CHMF'){
    assert.equal(await $('#prompts button').count(),3)
    assert.equal(await $('#submitQ').isDisabled(),true)
    await shot('chat-start',false)
-   for(const [i,pattern] of [new RegExp(scores[code]),/Вклад в индекс/,/Недостаточно данных/].entries()){
+   for(const [i,pattern] of [new RegExp(scores[code]),/Вклад в индекс/,/Класс D/].entries()){
      if(i)await click('#togglePrompts')
      await act($('#prompts button').nth(i))
      assert.equal(await $('.mine').count(),i+1)
      assert.match(await last(),pattern)
-     assert.match(await $('.theirs a').last().getAttribute('href'),/^https:\/\//)
+     assert.equal(await $('.theirs a').last().getAttribute('href'),'./'+summary.src)
    }
    await chatClose()
    await click('.factor:first-of-type summary')
@@ -491,7 +492,7 @@ async function walk(browser,width,height,engine='cr',code='CHMF'){
      await send('Почему именно 50%?')
      assert.match(await last(),/2\s*\/\s*4.*50%/)
      await send('А каков вклад в индекс?',true)
-     assert.match(await last(),/20%.*0,100/)
+     assert.match(await last(),/30%.*0,150/)
    }
    await chatClose()
    await act($('.case [data-ask]').last())
@@ -546,7 +547,7 @@ async function deepLink(browser){
    assert.equal(r.status(),200)
    await p.waitForSelector('#progress')
    await p.waitForSelector('#score')
-   assert.equal(await p.locator('#score').innerText(),'0,271')
+   assert.equal(await p.locator('#score').innerText(),scores.CHMF)
    await p.locator('.talk').tap()
    await p.locator('#question').fill('Почему по выбросам недостаточно данных?')
    await p.locator('#question').press('Enter')
@@ -556,7 +557,7 @@ async function deepLink(browser){
    await p.locator('#again').tap()
    await p.waitForSelector('#q')
    assert.equal(p.url(),base)
-   console.log('PASS #CHMF, timer, 0,271, emissions, back')
+   console.log('PASS #CHMF, timer, Variant E, emissions, back')
  }finally{await p.close()}
 }
 if(require.main===module)(async()=>{

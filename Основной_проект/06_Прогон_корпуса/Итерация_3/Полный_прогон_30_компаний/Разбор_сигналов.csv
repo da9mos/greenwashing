@@ -1,0 +1,22 @@
+claim_id;signal;event_id;raw_status;detail;check_url
+CHMF-2023-011;missed_goal;CHMF-2023-011;false;Сотрудники и подрядчики, LTIFR в 2025 году 0,59 при пороге 0,48. Срок 2030 года не оценивался.;https://synapt.tech/esg/reports/CHMF-2025-io.pdf#page=90
+CHMF-2023-012;missed_goal;CHMF-2023-012;false;В 2025 году три погибших при цели ноль в периметре с подрядчиками.;https://synapt.tech/esg/reports/CHMF-2025-io.pdf#page=90
+SIBR-2024-008;deadline_change;;not_due;Срок для двух предприятий перенесён с 2029 на 2030 год. Исходный срок ещё не наступил.;https://synapt.tech/esg/reports/SIBR-2025-io.pdf#page=160
+SIBR-2024-011;metric_change;;insufficient_evidence;Сравнение с порогом 0,21 не проверяет годовой темп снижения на 5%. Позднее применён ориентир IOGP.;https://synapt.tech/esg/reports/SIBR-2024-io.pdf#page=163
+TATN-2023-013;base_change;TATN-2023-013;partial;Факт 0,25 выше исходного порога 0,238, но ниже 0,308 при другой базе. Часть о тяжести травм требует отдельной проверки.;https://synapt.tech/esg/reports/TATN-2025-io.pdf#page=39
+KMAZ-2023-009;perimeter;;insufficient_evidence;Факт гибели сотрудника сам по себе не устанавливает нарушение ПАО. Нужны акт расследования и работодатель.;https://synapt.tech/esg/reports/KMAZ-2023-our.pdf#page=104
+MAGN-2023-015;metric_scope;;insufficient_evidence;Два вещества не охватывают весь перечень опасных выбросов. Нужны сопоставимые массы за 2017 и 2025 годы.;https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=105
+MAGN-2024-002;partial;;partial;Не подтверждено совпадение охвата дочерних предприятий и методики LTIFR. В первичной оценке partial.;https://synapt.tech/esg/reports/MAGN-2025-io.pdf#page=151
+MAGN-2024-007;partial;;partial;Данные постов наблюдения и сведения об ущербе от другого юрлица несопоставимы. В первичной оценке partial.;https://synapt.tech/esg/reports/MAGN-2024-io.pdf#page=107
+TRNF-2023-ИО-d66b4c1e035df8;materiality;;insufficient_evidence;Судебный акт о разливе не устанавливает применённый в отчёте порог существенного ущерба.;https://base.garant.ru/66918581/
+URKA-2023-007;missed_goal;URKA-G01;false;В 2025 году 0,132 т CO₂-экв./т при пороге 0,1206 к базе 2020 года. Срок 2030 года не оценивался.;https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=12
+URKA-2023-009;missed_goal;URKA-G03;false;Добровольная текучесть в 2025 году 7,60% при пределе 6,5%. Абсентеизм оценивается отдельно.;https://synapt.tech/esg/reports/URKA-2025-our.pdf#page=12
+ALRS-2023-009;missed_goal;ALRS-G04;false;LTIFR за 2025 год 0,211 выше 0,16. Условие ежегодного снижения тоже не выполнено из-за роста в 2024 году. Новый срок 2030 года не оценивался.;https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=94
+ALRS-2023-010;missed_goal;ALRS-G05;false;Коэффициент ДТП по группе в 2025 году 0,74 на 1 млн км при пороге 0,5. Верхний индекс 2 обозначает сноску.;https://synapt.tech/esg/reports/ALRS-2025-our.pdf#page=94
+MINV-2023-007;missed_goal;MINV-G01;false;В 2025 году два смертельных случая среди работников при целевом нуле для работников и подрядчиков.;https://synapt.tech/esg/reports/MINV-2025-our.pdf#page=182
+SGZH-2023-008;missed_goal;SGZH-G03;false;В 2024 году при нулевом пороге зарегистрировано три тяжёлые травмы. Смертельных случаев не было.;https://synapt.tech/esg/reports/SGZH-2024-io.pdf#page=97
+URCH-2023-003;missed_goal;URCH-G04;false;В 2025 году один смертельный случай среди сотрудников при нулевом пороге. Вывод относится только к этому обязательству.;https://synapt.tech/esg/reports/URCH-2025-our.pdf#page=12
+SGZH-2024-001;cutoff_date;;partial;Второе КЭР выдано в феврале 2025 года. Нужно сверить дату среза в отчёте и обе карточки разрешений.;https://rpn.gov.ru/regions/51/gov-services/complex-eco-approval/
+URCH-2023-007;duplicate;URCH-G04;partial;То же событие, что в URCH-2023-003. Отдельного подтверждения остальных частей составной цитаты нет.;https://synapt.tech/esg/reports/URCH-2025-our.pdf#page=12
+RASP-2023-010;milestone;;partial;Завершение разработки политики в 2024 году и её утверждение в 2025 году относятся к разным стадиям.;https://files.raspadskaya.com/iblock/2d0/2d046323df4618b59325c6ae6af177c0/Politika%20PAO%20Raspadskaya%20po%20pravam%20cheloveka_15.12.2025_final.pdf#page=1
+MVDK-2024-001;metric_scope;;insufficient_evidence;Превышение нормативов после очистки не доказывает сброс без очистки. Требуются протоколы по тем же выпускам в 2024 году.;https://synapt.tech/esg/reports/MVDK-2024-go.pdf#page=9

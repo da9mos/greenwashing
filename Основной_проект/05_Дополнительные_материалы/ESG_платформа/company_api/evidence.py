@@ -467,6 +467,12 @@ def eligible(row, other):
             or any(len(x['quote']) > 1300 or SENSITIVE.search(x['quote']) or len(quantities(x['quote'])) != 1
                    for x in (row, other))):
         return False
+    # interpret_pair requires a literal common boundary naming the issuer.
+    # A generic mention of a plant or subsidiary cannot pass that test.
+    if any(short(row['company']) not in short(x['quote']) for x in (row,other)):
+        return False
+    if other.get('type') != 'результат':
+        return False
     if row['type'] == 'обязательство':
         return other['year'] > row['year'] and str(other['year']) in row['quote']
     return (compact(row['quote']).casefold() != compact(other['quote']).casefold()
@@ -517,7 +523,7 @@ def interpret_pair(item, row, other, longitudinal):
             return
         status, evidence, _ = longitudinal.attainment(
             dict(deadline=year, operator=op, target=values[0], unit=unit), obs[1:], datetime.now(timezone.utc).year-1)
-        if not evidence:
+        if not evidence or status not in ('Порог достигнут', 'Порог не достигнут — к сверке'):
             return
         equal = status == 'Порог достигнут'
     else:
@@ -528,6 +534,14 @@ def interpret_pair(item, row, other, longitudinal):
     return dict(period=year, metric=metric, unit=unit, boundary=boundary,
                 first=values[0], second=values[1], operator=op,
                 relation='supports' if equal else 'contradicts', goal=goal)
+
+
+def agent_pairs(path):
+    """Only references to already validated report spans are accepted."""
+    review = json.loads(path.read_bytes())
+    rows = review['rows']
+    return {(tuple(rows[item['left']-1][:2]),tuple(rows[item['right']-1][:2])):item
+            for item in review.get('pairs', [])}
 
 
 def compare(rows, links, model, warnings):
@@ -556,11 +570,26 @@ def compare(rows, links, model, warnings):
                 pairs.append((row, sid, other))
     if not pairs:
         return found
+    if isinstance(model, dict):
+        pending = 0
+        for row, sid, other in pairs:
+            key = ((row['report_id'],row['refs'][0]),(other['report_id'],other['refs'][0]))
+            part = model.get(key)
+            match = (interpret_pair(part, row, other, longitudinal)
+                     if part and isinstance(part.get('operator'), str) else None)
+            if match and all(amount(match[k]) is not None for k in ('first','second')):
+                found[row['id']].append(dict(match, source=sid))
+            else:
+                found[row['id']].append(dict(relation='context', source=sid, needs_review=True))
+                pending += 1
+        if pending:
+            warnings.append(f'Нужна сверка пар между годами — {pending}. См. comparisons.json.')
+        return found
     if not model:
         warnings.append('Смысловая сверка чисел между годами недоступна.')
         return found
     offset = 0
-    for _ in range(2):
+    while offset < len(pairs):
         payload = []
         while offset + len(payload) < len(pairs) and len(payload) < 20:
             idx = offset + len(payload)
@@ -594,7 +623,7 @@ def compare(rows, links, model, warnings):
                 found[row['id']].append(dict(match, source=sid))
         offset += len(payload)
     if offset < len(pairs):
-        warnings.append(f'За пределами двух пакетов смысловой сверки осталось пар {len(pairs)-offset}.')
+        warnings.append(f'Не поместилось в запросы смысловой сверки пар {len(pairs)-offset}.')
     return found
 
 
@@ -647,6 +676,9 @@ def comparison_text(matches, refs, sources):
         parts = []
         for m in matches:
             source = sources[m['source']]
+            if m.get('needs_review'):
+                parts.append(f"Сверить показатель и границы по источнику {source['locator']}.")
+                continue
             if m.get('different_periods'):
                 parts.append(f"Периоды различаются. Для сравнения см. {source['locator']}.")
                 continue
@@ -702,9 +734,10 @@ def assess(fc, plan, claim, row, queries, sources, matches, cross_year, revision
                   boundary='Периметр требует уточнения',
                   assessment_object='principle' if declaration else 'promise_fulfillment' if goal else 'reported_fact')
     evidence = []
+    pending_pair = any(m.get('needs_review') for m in matches)
     matches = [m for m in matches if m['relation'] != 'context'] + registry_matches(row, queries, sources)
     candidates = {m['source']: m for m in matches}
-    unresolved = bool(missing or not verified or not matches or declaration or row.get('table_ambiguous'))
+    unresolved = bool(pending_pair or missing or not verified or not matches or declaration or row.get('table_ambiguous'))
     conflicted = any(m['relation'] == 'contradicts' for m in matches)
     if matches:
         first = matches[0]
@@ -885,7 +918,7 @@ def native_exports(rows, folder, out, queries, sources, links, matched, progress
 
 def verify(reports, records, folder: Path, progress, model):
     """Update selected rows after native queue validation, preserving extraction fields."""
-    from iteration3_scorecard import compute_company_scorecard
+    from iteration3_scorecard import APPROVED_INDEX_CONFIG, compute_company_scorecard
     out = folder / 'Проверка'
     out.mkdir(parents=True, exist_ok=True)
     company_id = reports[0]['company_id']
@@ -911,6 +944,7 @@ def verify(reports, records, folder: Path, progress, model):
     progress('Сравниваю показатели и цели из отчётов разных лет')
     local, sources, links = disclosures(rows, all_rows)
     matched = compare(rows, links, model, warnings)
+    cross_year_incomplete = bool(warnings)
     queries, docs, jobs = research(rows, company, progress)
     sources.update(docs)
     for cid, query_row in local.items():
@@ -966,6 +1000,7 @@ def verify(reports, records, folder: Path, progress, model):
             goals.append(dict(claim_id=cid, status=status, cross_year=row['cross_year']))
     assurances = assurance(reports, folder)
     card = compute_company_scorecard(company_id, predictions=predictions, dynamics_rows=goals,
+                                     weights=APPROVED_INDEX_CONFIG['weights'], scale_mode=APPROVED_INDEX_CONFIG['scale_mode'],
                                      external_facts=None, assurance_rows=assurances or None)
     coverage = card['coverage']
     if not rows:
@@ -984,7 +1019,7 @@ def verify(reports, records, folder: Path, progress, model):
         warnings.append('Для индекса нужно минимум три однозначно проверенных заявления и три доступных показателя.')
     if rows:
         warnings.append('События без проверенной даты, последствий и периметра исключены из индекса.')
-    summary = dict(claims=len(rows), confirmed=coverage['supported'], conflicts=coverage['contradicted'],
+    summary = dict(cross_year_incomplete=cross_year_incomplete, claims=len(rows), confirmed=coverage['supported'], conflicts=coverage['contradicted'],
                    confirmed_tables=sum(bool(p['table']) and p['native_verdict']=='true' for p in presentation),
                    unfinished=sum(p['verdict']=='Проверка не завершена' for p in presentation),
                    pending=sum(p['verdict']=='Требуется ручная сверка' for p in presentation),

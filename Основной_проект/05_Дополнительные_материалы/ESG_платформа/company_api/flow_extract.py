@@ -3,6 +3,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from functools import lru_cache
 import json
+import os
 import re
 import pymupdf
 
@@ -180,7 +181,9 @@ def decode(answer,ids):
     output={}
     rejected=0
     invalid=set()
-    for item in entries[:max(20,len(ids)*2)]:
+    limit=max(20,len(ids)*2)
+    rejected+=max(0,len(entries)-limit)
+    for item in entries[:limit]:
         if not isinstance(item,list) or len(item)!=3:
             rejected+=1
             continue
@@ -201,7 +204,7 @@ def decode(answer,ids):
                 continue
             num=matches[0]
         key=ids[num][:2]
-        if num in invalid or (key in output and output[key][0]!=tag):
+        if num in invalid or key in output:
             output.pop(key,None)
             invalid.add(num)
             rejected+=1
@@ -210,16 +213,66 @@ def decode(answer,ids):
     return output,rejected
 
 
-def classify(reports, proof, reviews, job, model, progress, requested_form=''):
+def agent_review(reports, bundles, system, output, review):
+    # The agent can only label existing spans. It cannot supply text for the register or a verdict.
+    fingerprints=[(r['report_id'],r['pdf_source_sha256'],r['packaged_md_sha256']) for r in reports]
+    binding=rc.digest(json.dumps([fingerprints,system,[rc.digest(text) for text,_ in bundles]]))
+    rows=[[rid,key,quote,''] for _,ids in bundles for rid,key,quote in ids.values()]
+    if review is None:
+        write_json(output,dict(sha256=binding,rows=rows,pairs=[]))
+        return {}
+    answer=json.loads(review.read_bytes())
+    if (not isinstance(answer,dict) or answer.get('sha256')!=binding
+            or not isinstance(answer.get('rows'),list) or len(answer['rows'])!=len(rows)):
+        raise RunError('Разметка устарела или неполна. Проверьте состав отчётов и все строки.')
+    accepted={}
+    for expected,actual in zip(rows,answer['rows'],strict=True):
+        if (not isinstance(actual,list) or actual[:-1]!=expected[:-1]
+                or not isinstance(actual[-1],str) or not re.fullmatch('[ESG][RTD]|X',actual[-1])):
+            raise RunError(f'Проверьте источник и код для {expected[0]}, фрагмент {expected[1]}.')
+        rid,key,quote,tag=actual
+        anchor=max(quote.split('[скрыто]'),key=len).strip()[:160]
+        if len(folded(anchor))<7:
+            raise RunError('Нет дословной опоры для метки агента.')
+        accepted[rid,key]=(tag,anchor)
+    # No free-form verdicts. Cross-year alignments refer to positions in the verified rows.
+    pairs=answer.get('pairs',[])
+    if not isinstance(pairs,list):
+        raise RunError('Неверный формат сопоставлений по годам.')
+    seen=set()
+    for pair in pairs:
+        if not isinstance(pair,dict) or any(type(pair.get(k)) is not int or not 1<=pair[k]<=len(rows)
+                                           for k in ('left','right')):
+            raise RunError('Укажите номера сопоставляемых строк, начиная с 1.')
+        key=pair['left'],pair['right']
+        if key[0]==key[1] or key in seen:
+            raise RunError('Повтор пары или сравнение с той же строкой.')
+        seen.add(key)
+    write_json(output,answer)
+    return accepted
+
+
+def classify(reports, proof, reviews, job, model, progress, requested_form='', *, review=None):
     groups,bundles=packets(reports)
-    if len(bundles)>6:
-        raise RunError('Объём отчётов превышает лимит одного прогона. Результат не сформирован.')
+    if not bundles:
+        raise RunError('Нет страниц для проверки.')
     sys_prompt=instructions()
     picked={}
     metadata={}
     requests=[]
     recoveries=max(0,6-len(bundles))
-    cached=flow_cache.annotations(reports,bundles,sys_prompt,decode)
+    if review or (os.getenv('ESG_LOCAL_CHECKOUT')=='1' and os.getenv('ESG_REMOTE_MODEL')!='1'):
+        picked=agent_review(reports,bundles,sys_prompt,job/'review.json',review)
+    cached={} if review or os.getenv('ESG_REFRESH')=='1' else flow_cache.annotations(reports,bundles,sys_prompt,decode)
+    if review:
+        for i,(text,ids) in enumerate(bundles):
+            response=[picked[rid,key] for rid,key,_ in ids.values()]
+            item=dict(packet=i+1,blocks=len(ids),model_ids=len(ids),rejected=0,retried=False,
+                      model_ok=True,candidates_without_anchor=0,prompt_sha256=rc.digest(sys_prompt+'\n'+text),
+                      response_sha256=rc.digest(json.dumps(response,ensure_ascii=False)))
+            metadata[i]=item
+            requests.append(item)
+            model.calls.append(dict(kind='extraction',model='agent',status='ok',packet=i+1))
     for i,(subset,item) in cached.items():
         picked.update(subset)
         metadata[i]=item
@@ -229,7 +282,7 @@ def classify(reports, proof, reviews, job, model, progress, requested_form=''):
     progress(f'Проверяем разметку по PDF. Сохранённых пакетов — {len(cached)} из {len(bundles)}',0)
     with ThreadPoolExecutor(max_workers=min(len(bundles),4)) as pool:
         jobs={pool.submit(model.request,sys_prompt,text,extraction=True):i for i,(text,ids) in enumerate(bundles)
-              if i not in cached}
+              if i not in metadata}
         # A worker owns one run. Keep MuPDF on this thread while HTTPS requests are in flight.
         tables={}
         by_page={(r['report_id'],n):lines for r,group,_ in groups for n,lines in group.items()}
@@ -263,7 +316,7 @@ def classify(reports, proof, reviews, job, model, progress, requested_form=''):
             picked.update(subset)
             metadata[i]=dict(packet=i+1,blocks=len(ids),model_ids=len(subset),rejected=invalid,
                              retried=retried,
-                             model_ok=bool(answer) and len(subset)>=.85*len(ids) and invalid<=len(subset),
+                             model_ok=bool(answer) and len(subset)==len(ids) and not invalid,
                              candidates_without_anchor=len(ids)-len(subset),
                              prompt_sha256=rc.digest(sys_prompt+'\n'+text),
                              response_sha256=rc.digest(json.dumps(answer,ensure_ascii=False)))
@@ -273,6 +326,7 @@ def classify(reports, proof, reviews, job, model, progress, requested_form=''):
     workspace=job/'batches'
     tasks=[]
     matches={}
+    duplicates={}
     batches_meta={}
     for i,(report,group,index) in enumerate(groups):
         rid=report['report_id']
@@ -288,6 +342,8 @@ def classify(reports, proof, reviews, job, model, progress, requested_form=''):
                 chosen,anchor=picked.get((rid,key),(None,None))
                 rule=independent(quote,int(report['year']))
                 if chosen=='X':
+                    if review:
+                        continue
                     # Preserve a second opinion for clear quantified impacts and explicit incidents.
                     if not (rule and ((rules.IMPACT.search(quote) and rules.CHANGE.search(quote)
                             and rules.MEASURE.search(quote)) or (rules.EVENT.search(quote)
@@ -302,9 +358,13 @@ def classify(reports, proof, reviews, job, model, progress, requested_form=''):
                     continue
                 statement=quote.lstrip(' +-−=—•·–@*›‣\t').replace('|','¦')
                 if not statement or statement.startswith(('=', '+','-','@')):continue
-                if any(local.duplicate(statement,prior.split('|',3)[-1]) for prior in decisions):continue
-                tag=restore_category(quote,chosen or rule,int(report['year']))
-                if rule and rule[1]=='T' and chosen and chosen[1]!='T':
+                prior = next((line.split('|',1)[0] for line in decisions
+                              if local.duplicate(statement,line.split('|',3)[-1])),None)
+                if prior:
+                    duplicates[rid,key]=prior
+                    continue
+                tag=chosen if review and chosen else restore_category(quote,chosen or rule,int(report['year']))
+                if not review and rule and rule[1]=='T' and chosen and chosen[1]!='T':
                     if re.search(r'к 20\d\d году|обязуемся|планируем|целевой показатель',quote,re.I):
                         tag=tag[0]+'T'
                 decisions.append(f'{key}|{tag[0]}|{FORMS[tag[1]]}|{statement}')
@@ -324,7 +384,7 @@ def classify(reports, proof, reviews, job, model, progress, requested_form=''):
         tasks.append((report,group,path,prompt))
         batches_meta[rid,min(group)]=metadata[index]
     progress('Проверяем цитаты и числовые значения по оригиналам',.8)
-    method=('deepseek-flash + ' if picked else '')+'PDF cross-check'
+    method=('agent + ' if review else 'deepseek-flash + ' if picked else '')+'PDF cross-check'
     records=rc.assemble(reports,tasks,method)
     reader=rc.pdf_numbers
     try:
@@ -366,9 +426,26 @@ def classify(reports, proof, reviews, job, model, progress, requested_form=''):
             counts['table' if 'table' in c else 'model' if chosen else 'added']+=1
             counts['literal_matches']+=int(c['review']['literal_pdfium'])
         record['manifest']['review_counts']=dict(counts)
-    write_json(job/'decisions.json',[
-        {'report_id':rid,'ref':key,'code':tag,'anchor':anchor}
-        for (rid,key),(tag,anchor) in sorted(picked.items())])
+    # Reconcile each labelled span, including exclusions and repeated text.
+    rc.workbook_input(reports,records)
+    claims={(rid,c['refs'][0]):c for rid,record in records.items() for c in record['claims']}
+    audit=[]
+    for (rid,key),(tag,anchor) in sorted(picked.items()):
+        entry=dict(report_id=rid,ref=key,code=tag,anchor=anchor)
+        claim=claims.get((rid,key))
+        if claim:
+            entry.update(claim_id=claim['id'],row=claim['row_number'],basis=claim['decision']['basis'],
+                         outcome=claim['decision']['action'])
+        elif (rid,key) in duplicates:
+            entry.update(outcome='duplicate',same_page_ref=duplicates[rid,key])
+        elif tag=='X':
+            entry.update(outcome='excluded')
+        else:
+            entry.update(outcome='filtered')
+            if review:
+                raise RunError(f'Разметка {rid}, {key} не прошла проверку исходного текста.')
+        audit.append(entry)
+    write_json(job/'decisions.json',audit)
     write_json(job/'calls.json',{'requests':[metadata[i] for i in sorted(metadata)],'usage':model.calls})
     progress('Нумерация страниц, цитаты и числа сверены',1)
     return records,requests

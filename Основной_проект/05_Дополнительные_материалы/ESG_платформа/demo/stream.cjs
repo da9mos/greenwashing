@@ -1,3 +1,5 @@
+const scoreRows=require('./factors.cjs').snapshot().rows.filter(r=>r.score!==null)
+const indexByCode=Object.fromEntries(scoreRows.map(r=>[r.code,r.score]))
 // Hold the real HTML immediately after the search script, before the job UI exists.
 const fs=require('node:fs'), path=require('node:path'), http=require('node:http')
 const {chromium}=require('playwright'), assert=require('node:assert/strict')
@@ -118,7 +120,7 @@ async function early(browser,method) {
    await $('#pending:not(.liveRun)').waitFor()
    await checkProgress(page)
    await $('#score').waitFor()
-   assert.equal(await $('#score').innerText(),'0,271')
+   assert.equal(await $('#score').innerText(),indexByCode.CHMF)
    assert.equal(await $('#progress').evaluate(el=>el.value),100)
    assert.equal(fetches,1)
    assert.equal(page.url(),url+'#CHMF')
@@ -126,7 +128,7 @@ async function early(browser,method) {
    await $('#q').waitFor()
    assert.equal(page.url(),url)
    assert.deepEqual(errors,[])
-   console.log('PASS early',method,'before HTML end, one job, archive, seven stages, 0,271, back')
+   console.log('PASS early',method,'before HTML end, one job, archive, seven stages, index, back')
  }finally{
    release?.()
    await page.close()

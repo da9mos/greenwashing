@@ -1,3 +1,5 @@
+const scoreRows=require('./factors.cjs').snapshot().rows.filter(r=>r.score!==null)
+const indexByCode=Object.fromEntries(scoreRows.map(r=>[r.code,r.score]))
 // No external API calls unless a public base URL and "live" are passed explicitly.
 const {chromium,webkit}=require('playwright')
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict')
@@ -30,7 +32,7 @@ async function run(engine,width){
     const q=route.request().postDataJSON().question
     if(/погод/.test(q))return route.fulfill({json:{status:'unrelated'}})
     if(/индекс|сильнее|хватает|рассчитан/.test(q))return route.fulfill({json:{
-      status:'answered',engine:'deepseek',answer:'Ответ модели по расчёту. Индекс риска равен 0,271.',sources:[{id:'S',pages:[]},{id:'F0',pages:[]}]
+      status:'answered',engine:'deepseek',answer:'Ответ модели по расчёту. Индекс риска равен '+indexByCode.CHMF+'.',sources:[{id:'S',pages:[]},{id:'F0',pages:[]}]
     }})
     const sources=behavior==='bad'?[{id:'P1',pages:[['GAZP-2023-our',100]]}]:
       [{id:'C0',pages:[['CHMF-2023-our',66],['CHMF-2025-io',90]]}]
@@ -113,7 +115,7 @@ async function run(engine,width){
    await send('Почему такой индекс?')
    await ready()
    assert.match(await last.innerText(),/Готовый расчёт/)
-   assert.match(await last.innerText(),/0,271/)
+   assert.match(await last.innerText(),new RegExp(indexByCode.CHMF))
    behavior='bad'
    await send('Расскажи о заборе воды в 2025 году на ЧерМК')
    await ready()

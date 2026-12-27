@@ -100,9 +100,18 @@ class TestReportChat(unittest.TestCase):
 
     @unittest.skipUnless(os.environ.get('ESG_CHAT_INDEX'), 'Set ESG_CHAT_INDEX to the staged database')
     def test_corpus(self):
-        for code in ('CHMF','SIBR','NORN','GAZP','TATN','RUAL','LKOH','PHOR','ROSN'):
+        import sqlite3
+        from contextlib import closing
+        with closing(sqlite3.connect(os.environ['ESG_CHAT_INDEX'])) as db:
+            companies = [json.loads(r[0]) for r in db.execute('select payload from companies')]
+        self.assertIn('CHMF', [r['code'] for r in companies])
+        for row in companies:
+            code = row['code']
+            self.assertEqual(row['ratedCount'],len(companies))
+            self.assertAlmostEqual(sum(f['contribution'] for f in row['factors']),row['index'],places=6)
             _, pool=chat.retrieve(request(code=code))
-            self.assertIn('C0',pool)
+            self.assertEqual('C0' in pool,bool(row['cases']))
+            self.assertIn(row['score'],pool['S'][0])
             self.assertIn('F4',pool)
             self.assertLess(sum(len(text) for text,_ in pool.values()),9500)
             for _,pages in pool.values():

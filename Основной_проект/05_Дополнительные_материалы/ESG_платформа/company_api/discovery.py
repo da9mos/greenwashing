@@ -7,7 +7,9 @@ import http.client
 import io
 import ipaddress
 import json
+import os
 import re
+import shutil
 import socket
 import ssl
 import subprocess
@@ -33,6 +35,10 @@ _SENSITIVE = re.compile(
     r"(?:^|[-_])(?:key|api_?key|token|password|passwd|authorization|access_?token|secret|"
     r"signature|credential|session|sessionid|auth|sig|jwt|bearer)(?:$|[-_])", re.I
 )
+
+
+class DiscoveryError(ValueError):
+    """A public explanation, without remote response text or private paths."""
 
 
 def _remaining(deadline):
@@ -93,7 +99,7 @@ def _abort(sock):
         sock.shutdown(socket.SHUT_RDWR)
 
 
-def _receive(url, stream, limit, deadline, *, pdf=False):
+def _receive(url, stream, limit, deadline, *, pdf=False, cache=None):
     """Stream a single bounded body, revalidating all redirect targets."""
     if not 0 < limit <= _PDF_LIMIT:
         raise ValueError("Недопустимый предел загрузки")
@@ -110,10 +116,13 @@ def _receive(url, stream, limit, deadline, *, pdf=False):
                 connection.sock = sock
                 try:
                     sock.settimeout(min(12, _remaining(deadline)))
-                    connection.request("GET", path, headers={
+                    headers = {
                         "User-Agent": "Mozilla/5.0 (compatible; ESG-Research/1.0; +https://synapt.tech/esg/)",
                         "Accept-Encoding": "identity", "Connection": "close",
-                    })
+                    }
+                    if pdf and cache and cache.url == final:
+                        headers["If-None-Match"] = cache.etag
+                    connection.request("GET", path, headers=headers)
                     with connection.getresponse() as response:
                         if response.status in _REDIRECT:
                             location = response.getheader("Location")
@@ -121,6 +130,11 @@ def _receive(url, stream, limit, deadline, *, pdf=False):
                                 raise ValueError("Некорректное перенаправление")
                             url = urljoin(final, location)
                             continue
+                        if response.status == 304 and "If-None-Match" in headers:
+                            if response.getheader("ETag", cache.etag) != cache.etag:
+                                raise ValueError("Источнику соответствует другая версия файла")
+                            cache.copy_to(stream)
+                            return "application/pdf", final
                         if response.status != 200:
                             raise ValueError(f"Источник ответил HTTP {response.status}")
                         mime = response.headers.get_content_type()
@@ -143,6 +157,10 @@ def _receive(url, stream, limit, deadline, *, pdf=False):
                         _remaining(deadline)
                         if not total or (length is not None and int(length) != total):
                             raise ValueError("Загрузка не завершена")
+                        if pdf and cache:
+                            cache.etag = response.getheader("ETag", "")
+                            if "no-store" in response.getheader("Cache-Control", "").lower():
+                                cache.etag = ""
                         return mime, final
                 finally:
                     timer.cancel()
@@ -163,6 +181,7 @@ def fetch_public(url: str, *, max_bytes: int = 4_000_000, timeout: float = 15) -
 _RSPP = "https://rspp.ru/v12/assets/rspp-sd-data.js"
 _AKM = "https://akmrating.ru/kompaniyesg/"
 _INION = "https://reportcollection.inion.ru/reports/"
+_MIRROR = "https://synapt.tech/esg/reports/"
 _TITLES = {"ОУР": "Отчёт об устойчивом развитии", "ИО": "Интегрированный отчёт",
            "ГО": "Годовой отчёт", "ЭО": "Экологический отчёт"}
 _SEED = json.loads(Path(__file__).with_name("reports_seed.json").read_text(encoding="utf-8"))
@@ -185,7 +204,20 @@ _NAMES = {_key(value): company for company, variants in _SEED["companies"].items
 
 
 def _company(name):
-    return _NAMES.get(_key(name), _FORMS.sub("", name).strip(' «»"()'))
+    clean = _FORMS.sub("", name).strip()
+    if (clean[:1], clean[-1:]) in (('«', '»'), ('"', '"'), ('(', ')')):
+        clean = clean[1:-1].strip()
+    return _NAMES.get(_key(name), clean)
+
+
+def _form(name):
+    match = _FORMS.match(_words(name))
+    if not match:
+        return ""
+    form = match[0]
+    return {"pjsc": "пао", "jsc": "ао", "акционерное общество": "ао",
+            "общество с ограниченной ответственностью": "ооо"}.get(
+        form, "".join(word[0] for word in form.split()) if " " in form else form)
 
 
 @dataclass(frozen=True)
@@ -195,6 +227,54 @@ class _Source:
     kind: str
     url: str
     origin: str
+    form: str = ""
+    requested_form: str = ""
+    sha256: str = ""
+
+
+def _mirrors():
+    """Mirrors are local CLI fallbacks, pinned to the project's audited originals."""
+    names = {v[0]: k for k, v in _SEED["companies"].items()}
+    kinds = {"our": "ОУР", "io": "ИО", "go": "ГО", "eo": "ЭО"}
+    for slug, sha in _SEED["mirror_sha256"].items():
+        code, year, kind = slug.split("-")
+        yield _Source(names[code], int(year), kinds[kind], _MIRROR + slug + ".pdf", _MIRROR, sha256=sha)
+
+
+def _previous_links(name):
+    """Only recover public addresses. Even --refresh downloads and inspects them again."""
+    if not os.getenv("STATE_DIRECTORY"):
+        return
+    root = Path(os.environ["STATE_DIRECTORY"]) / "runs"
+    company = _company(name)
+    previous = {}
+    for run in root.glob("*"):
+        if not re.fullmatch("[a-f0-9]{32}", run.name) or run.is_symlink():
+            continue
+        path = run / "state.json"
+        try:
+            if path.is_symlink() or path.stat().st_size > 2_000_000:
+                continue
+            state = json.loads(path.read_bytes())
+            if state["status"] not in ("prepared", "done") or _key(_company(state["query"])) != _key(company):
+                continue
+            if _form(name) and _form(state["query"]) not in ("", _form(name)):
+                continue
+            for report in state["reports"]:
+                issuer = report["title"].split(" · ", 1)[0]
+                if _key(_company(issuer)) != _key(company):
+                    continue
+                year, kind = report["year"], report["type"]
+                url = _target(report["url"])[-1]
+                if year not in _YEARS or kind not in _TITLES or url.startswith(_MIRROR):
+                    continue
+                started = float(state["started"])
+                if started > previous.get((year, kind), (0,))[0]:
+                    previous[year, kind] = started, _Source(issuer, year, kind, url, url)
+        except (OSError, ValueError, TypeError, KeyError, AttributeError, RecursionError):
+            continue
+    for _, source in previous.values():
+        yield source
 
 
 def _rspp(js):
@@ -230,7 +310,7 @@ def _rspp(js):
         kind = {"0": "ИО", "1": "ОУР", "3": "ЭО"}[code]
         if company == "Сбербанк" and "sber-ar-" in path.lower():
             kind = "ИО"
-        yield _Source(company, year, kind, "https://rspp.ru" + path, _RSPP)
+        yield _Source(company, year, kind, "https://rspp.ru" + path, _RSPP, _form(names[position]))
 
 
 def _akm(html):
@@ -238,7 +318,8 @@ def _akm(html):
     sections = re.split(r"(?is)<h2\b[^>]*>(.*?)</h2\s*>", html)
     issuers = {}
     for heading, block in zip(sections[1::2], sections[2::2]):
-        company = _company(unescape(re.sub(r"<[^>]+>", "", heading)))
+        issuer = unescape(re.sub(r"<[^>]+>", "", heading))
+        company = _company(issuer)
         for link in re.findall(r"""(?i)\bhref\s*=\s*["']([^"']+\.pdf)["']""", block):
             url = unescape(link)
             match = re.fullmatch(
@@ -257,7 +338,7 @@ def _akm(html):
                 company == "Сбербанк" and url.lower().endswith("sber-sustainability-report_2023.pdf")
             ):
                 kind = "ИО"
-            yield _Source(company, year, kind, url, _AKM)
+            yield _Source(company, year, kind, url, _AKM, _form(issuer))
 
 
 def _inion(html):
@@ -279,7 +360,7 @@ def _inion(html):
         kind = types[title]
         if kind == "ГО" and int(year) in _SEED["integrated"].get(company, []):
             kind = "ИО"
-        yield _Source(company, int(year), kind, _INION + "download/?reportId=" + report_id, _INION)
+        yield _Source(company, int(year), kind, _INION + "download/?reportId=" + report_id, _INION, _form(issuer))
 
 
 def _catalog(url, parser):
@@ -290,11 +371,28 @@ def _catalog(url, parser):
     return rows
 
 
-def _sources(name, progress):
+def _catalog_retry(url, parser):
+    try:
+        return _catalog(url, parser)
+    except ValueError:
+        time.sleep(.25)
+        return _catalog(url, parser)
+
+
+def _sources(name, progress, *, extra=(), local=False):
     """Match full names or explicit aliases. Do not query URLs inferred from user input."""
     key = _key(_company(name))
     if not key or len(name) > 180 or re.search(r"[:/@\\?#]|[\x00-\x1f]", name):
         return {}
+    supplied = []
+    for year, kind, url in extra:
+        if not local or type(year) is not int or year not in _YEARS or kind not in _TITLES:
+            raise DiscoveryError("Неверный год или тип дополнительного отчёта")
+        try:
+            url = _target(url)[-1]
+        except (ValueError, TypeError):
+            raise DiscoveryError("Нужна публичная ссылка HTTPS на отчёт без параметров доступа") from None
+        supplied.append(_Source(_company(name), year, kind, url, url))
     progress("Ищу отчёты за 2023–2025 годы в библиотеках РСПП, AK&M и ИНИОН РАН")
     # Keep the preferred order independent of which HTTP request finishes first.
     rows = []
@@ -302,8 +400,9 @@ def _sources(name, progress):
     for category in ("Annual", "SustainableDevelopment", "Environmental"):
         url = _INION + "?YearFrom=2023&YearTo=2025&PageSize=240&TypeId=" + category
         catalogs.append(("ИНИОН РАН", url, _inion))
-    with ThreadPoolExecutor(max_workers=4) as pool:
-        queries = [(label, pool.submit(_catalog, url, parser)) for label, url, parser in catalogs]
+    with ThreadPoolExecutor(max_workers=5 if local else 4) as pool:
+        load = _catalog_retry if local else _catalog
+        queries = [(label, pool.submit(load, url, parser)) for label, url, parser in catalogs]
         failed = set()
         for label, query in queries:
             try:
@@ -312,29 +411,40 @@ def _sources(name, progress):
                 if label not in failed:
                     progress(f"Есть недоступные страницы в каталоге {label}. Проверяю другие источники")
                     failed.add(label)
-    # Supplement public catalogues with known source URLs, never previously stored PDF files.
+    # Supplements supply addresses only. The origin still validates every download.
     supplemental = [_Source(_company(company), year, kind, url, url)
                     for company, year, kind, url in _SEED["reports"]]
     groups = {}
     seen = set()
     # Prefer links already verified in the project to alternate INION editions.
     display = None
-    for row in sorted([*rows, *supplemental], key=lambda row: row.origin == _INION):
+    requested = _form(name)
+    forms = {r.form for r in rows if _key(r.company) == key and r.form}
+    if not requested and len(forms) > 1:
+        raise DiscoveryError("В каталогах несколько одноимённых организаций. Укажите юридическую форму.")
+    candidates = sorted([*supplied, *rows, *supplemental], key=lambda row: row.origin == _INION)
+    if local:
+        candidates.extend(_previous_links(name))
+        candidates.extend(_mirrors())
+    for row in candidates:
         if _key(row.company) != key or row.year not in _YEARS or row.kind not in _TITLES:
+            continue
+        if requested and row.form and requested != row.form:
             continue
         try:
             url = _target(row.url)[-1]
         except ValueError:
             continue
-        if url in seen:
+        identity = (row.year, row.kind, url)
+        if identity in seen or (url.startswith(_MIRROR) and not row.sha256):
             continue
-        seen.add(url)
+        seen.add(identity)
         display = display or row.company
         group = groups.setdefault((row.year, row.kind), [])
-        if len(group) < 3:
-            group.append(replace(row, company=display, url=url))
+        if local or len(group) < 3:
+            group.append(replace(row, company=display, url=url, requested_form=requested))
     if not groups and not rows:
-        raise ValueError("Каталоги отчётов недоступны. Повторите поиск позже.")
+        raise DiscoveryError("Каталоги отчётов недоступны. Повторите поиск позже.")
     return groups
 
 
@@ -351,7 +461,8 @@ def _match_report(company, year, pages):
     if not re.search(rf"(?<!\d){year}(?!\d)", front):
         raise ValueError("Год отчёта не подтверждён")
     if not years or len(years) > 1:
-        heading = re.search(r"(?:годов\w+ отчет\w*|отчет\w* об устойчивом развитии|"
+        heading = re.search(r"охватывает период с 1 января по 31 декабря (20\d\d)\b", front[:500])
+        heading = heading or re.search(r"(?:годов\w+ отчет\w*|отчет\w* об устойчивом развитии|"
                             r"отчетн\w+ период\w*|annual report|sustainability report)"
                             r"[^0-9]{0,100}(?:\d )?(20\d\d)\b", front)
         if heading and int(heading[1]) != year:
@@ -362,6 +473,10 @@ def _match_report(company, year, pages):
         front = re.sub(r"\b(?:газпром|gazprom) (?:нефт\w*|банк\w*|neft|bank)\b", "", front)
     elif company == "Сбербанк":
         front = re.sub(r"\b(?:сбер(?:банк)?|sber(?:bank)?) (?:страхован\w*|insurance)\b", "", front)
+    elif _key(company) == "интеррао":
+        front = re.sub(r"\bинтер рао электрогенерация\b", "", front)
+    elif _key(company) == "россетицентр":
+        front = re.sub(r"\bроссети центр и приволжье\b", "", front)
     aliases = [_words(value) for value in variants if _words(value)]
     if not any(f" {alias} " in f" {front} " for alias in aliases):
         raise ValueError("Название компании в отчёте не совпало")
@@ -369,13 +484,32 @@ def _match_report(company, year, pages):
     if not any(f" {alias} " in cover for alias in aliases):
         # Reject a different known issuer on the cover even if this company
         # appears later as a customer, counterparty or supplier.
-        if any(f" {_words(issuer)} " in cover for issuer in _SEED["companies"]
-               if issuer != company and len(issuer) >= 4):
+        if (re.search(_FORMS.pattern + r'\s*[«"][^»"\n]{2,120}[»"]', pages[0], re.I)
+                or any(f" {_words(issuer)} " in cover for issuer in _SEED["companies"]
+                       if issuer != company and len(issuer) >= 4)):
             raise ValueError("На титульной странице другая компания")
     return front
 
 
-def _inspect(path, company, year, kind):
+def _issuer_form(front, company, catalog_form="", requested_form=""):
+    # A bare name may refer to an issuer and its namesake. Only forms immediately
+    # before the issuer matter; a report also mentions partners and subsidiaries.
+    names = [_words(s) for s in [company, *_SEED["companies"].get(company, [])[1:]] if _words(s)]
+    front += " "
+    forms = {_form(m[0]) for m in _FORMS.finditer(front)
+             if any(front.startswith(" " + name + " ", m.end()) for name in names)}
+    if len(forms) > 1:
+        # A group report can also name a subsidiary or a predecessor. Do not
+        # infer an issuer form from those mentions without catalogue support.
+        forms = {catalog_form} if catalog_form in forms else set()
+    if catalog_form:
+        forms.add(catalog_form)
+    if len(forms) > 1 or (requested_form and requested_form not in forms):
+        raise ValueError("Юридическая форма компании не подтверждена")
+    return next(iter(forms), "")
+
+
+def _inspect(path, company, year, kind, catalog_form="", requested_form=""):
     import pymupdf
 
     pymupdf.TOOLS.mupdf_display_errors(False)
@@ -384,16 +518,13 @@ def _inspect(path, company, year, kind):
         if not doc.is_pdf or doc.needs_pass or doc.is_repaired or not 5 <= len(doc) <= 1500:
             raise ValueError("Формат, целостность или число страниц вне допустимых пределов")
         front = _match_report(company, year, [doc[i].get_text("text")[:16000] for i in range(5)])
+        form = _issuer_form(front, company, catalog_form, requested_form)
         if kind in ("ГО", "ОУР") and re.search(
             r"\b(?:интегрированный (?:годовой )?отчет|единый годовой отчет|integrated annual report)\b",
             front[:1300],
         ):
             kind = "ИО"
-        # A publisher and an archive may use different PDF metadata or compression.
-        # Compare actual page text as well as file bytes to avoid double counting.
-        sample = [front, *(doc[idx].get_text("text")[:10000] for idx in (len(doc) // 2, len(doc) - 1))]
-        fingerprint = hashlib.sha256(_words(" ".join(sample)).encode()).hexdigest()
-        return len(doc), kind, fingerprint
+        return len(doc), kind, form
 
 
 def _verify(path, row, deadline):
@@ -402,23 +533,26 @@ def _verify(path, row, deadline):
     try:
         result = subprocess.run(
             [sys.executable, "-IB", str(Path(__file__).resolve()), str(path)],
-            input=json.dumps([row.company, row.year, row.kind]), text=True,
+            input=json.dumps([row.company, row.year, row.kind, row.form, row.requested_form]), text=True,
             stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
             timeout=min(15, _remaining(deadline)), check=True,
         )
-        pages, kind, fingerprint = json.loads(result.stdout)
+        pages, kind, form = json.loads(result.stdout)
         if not 5 <= pages <= 1500 or kind not in _TITLES:
             raise ValueError("Некорректный результат проверки")
-        return pages, kind, fingerprint
+        return pages, kind, form
     except (subprocess.SubprocessError, OSError, json.JSONDecodeError) as exc:
         raise ValueError("Не удалось подтвердить содержимое PDF") from exc
 
 
 class _Budget:
-    def __init__(self):
+    def __init__(self, local=False):
         self.lock = threading.Lock()
         self.left = 384 * 1024 * 1024
-        self.deadline = time.monotonic() + 120
+        self.deadline = time.monotonic() + (300 if local else 120)
+        self.attempt = 120 if local else 45
+        self.cache = (Path(os.environ["STATE_DIRECTORY"]) / "downloads"
+                      if local and os.getenv("STATE_DIRECTORY") else None)
 
     def charge(self, n):
         with self.lock:
@@ -439,6 +573,52 @@ class _Sink:
         self.stream.write(data)
 
 
+class _CachedPDF:
+    """CLI only. A strong ETag validates the exact URL, SHA-256 validates the bytes."""
+    tag = re.compile(r'"[!#-~]{1,256}"')
+
+    def __init__(self, directory, url):
+        self.path = directory / (hashlib.sha256(url.encode()).hexdigest() + ".cache")
+        self.url, self.etag, self.reused = None, "", False
+        if os.getenv("ESG_REFRESH") == "1" or self.path.is_symlink():
+            return
+        try:
+            if not 0 < self.path.stat().st_size <= _PDF_LIMIT + 8192:
+                return
+            with self.path.open("rb") as f:
+                final, etag, digest = json.loads(f.readline(8192))
+                if (not self.tag.fullmatch(etag) or not isinstance(final, str)
+                        or hashlib.file_digest(f, "sha256").hexdigest() != digest):
+                    return
+            self.url, self.etag, self.digest = final, etag, digest
+        except (OSError, ValueError, TypeError):
+            return
+
+    def copy_to(self, sink):
+        with self.path.open("rb") as f:
+            f.readline(8192)
+            shutil.copyfileobj(f, sink, length=128 * 1024)
+        if sink.sha.hexdigest() != self.digest:
+            raise ValueError("Сохранённый PDF изменился во время проверки")
+        self.reused = True
+
+    def save(self, source, final, digest):
+        if self.reused or not self.tag.fullmatch(self.etag):
+            return
+        temporary = None
+        try:
+            self.path.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
+            with source.open("rb") as f, NamedTemporaryFile(dir=self.path.parent, delete=False) as out:
+                temporary = Path(out.name)
+                out.write(json.dumps([final, self.etag, digest]).encode() + b"\n")
+                shutil.copyfileobj(f, out)
+            temporary.replace(self.path)
+        except OSError:
+            if temporary:
+                with suppress(OSError):
+                    temporary.unlink(missing_ok=True)
+
+
 def _download(group, folder, progress, budget):
     for row in group:
         if budget.left <= 0 or time.monotonic() >= budget.deadline:
@@ -449,20 +629,28 @@ def _download(group, folder, progress, budget):
             sink = _Sink(out, budget)
             keep = False
             try:
-                _, url = _receive(row.url, sink, _PDF_LIMIT, min(budget.deadline, time.monotonic() + 45), pdf=True)
+                cache = _CachedPDF(budget.cache, row.url) if budget.cache else None
+                _, url = _receive(row.url, sink, _PDF_LIMIT, min(budget.deadline, time.monotonic() + budget.attempt),
+                                  pdf=True, cache=cache)
                 out.flush()
                 if out.tell() < 1024:
                     raise ValueError("Файл слишком мал")
                 out.seek(-1024, 2)
                 if b"%%EOF" not in out.read():
                     raise ValueError("Отсутствует конец PDF")
-                pages, kind, fingerprint = _verify(path, row, budget.deadline)
+                if row.sha256 and sink.sha.hexdigest() != row.sha256:
+                    raise ValueError("Резервная копия отличается от проверенного PDF")
+                pages, kind, form = _verify(path, row, budget.deadline)
+                if cache:
+                    cache.save(path, url, sink.sha.hexdigest())
+                    if cache.reused:
+                        progress(f"Источник подтвердил неизменность PDF · {row.year} · {kind}")
                 result = {
                     "year": row.year, "type": kind, "url": url, "origin_url": row.origin,
                     "title": f"{row.company} · {_TITLES[kind]} за {row.year} год",
                     "path": str(path), "pages": pages, "company": row.company,
                     "code": _SEED["companies"].get(row.company, [""])[0],
-                    "sha256": sink.sha.hexdigest(), "_sample": fingerprint,
+                    "sha256": sink.sha.hexdigest(), "_form": form,
                 }
                 keep = True
                 return result
@@ -474,36 +662,60 @@ def _download(group, folder, progress, budget):
     return None
 
 
-def discover(name: str, folder: Path, progress) -> list[dict]:
+def discover(name: str, folder: Path, progress, *, extra=(), local=False, omissions=None) -> list[dict]:
     """Download only verified reports into this job's private directory."""
-    groups = _sources(name, progress)
+    groups = _sources(name, progress, extra=extra, local=local)
     if not groups:
         return []
     folder = Path(folder).resolve()
     folder.mkdir(mode=0o700, parents=True, exist_ok=True)
-    budget = _Budget()
+    budget = _Budget(local)
     checked = []
+    missing = set()
     with ThreadPoolExecutor(max_workers=3, thread_name_prefix="report") as pool:
-        # At most 3 years x 4 types x 3 sources; one document per type and year.
-        tasks = [pool.submit(_download, groups[key], folder, progress, budget) for key in sorted(groups)]
+        # Spread available time across the three years before additional editions.
+        ordered = sorted(groups)
+        first = {}
+        for key in ordered:
+            first.setdefault(key[0], key)
+        ordered.sort(key=lambda k: first[k[0]] != k)
+        tasks = {pool.submit(_download, groups[key], folder, progress, budget): key for key in ordered}
         for task in as_completed(tasks):
             item = task.result()
             if item is None:
+                missing.add(tasks[task])
                 continue
             checked.append(item)
             progress(f"Проверено · {item['year']} · {item['type']} · {item['pages']} стр.")
+    # A ГО or ОУР may have been verified as ИО, even if the ИО link failed.
+    for year, kind in sorted(missing - {(r["year"], r["type"]) for r in checked}):
+        reason = "Не удалось проверить PDF"
+        progress(f"{reason} · {year} · {kind}")
+        if omissions is not None:
+            omissions.append(dict(year=year, type=kind, reason=reason))
     if not checked:
-        raise ValueError("Ссылки найдены, но ни один PDF не удалось скачать и проверить.")
+        raise DiscoveryError("Ссылки найдены, но ни один PDF не удалось скачать и проверить.")
+    if len({item.pop("_form") for item in checked} - {""}) > 1:
+        for item in checked:
+            Path(item["path"]).unlink(missing_ok=True)
+        raise DiscoveryError("В отчётах разные юридические формы. Укажите полное название организации.")
     found = {}
     digests = set()
     for item in sorted(checked, key=lambda r: (r["origin_url"] == _INION, r["url"])):
         key = item["year"], item["type"]
-        signature = (item["pages"], item.pop("_sample"))
-        if item["sha256"] in digests or signature in digests or key in found:
+        if item["sha256"] in digests:
+            progress(f"Исключён повтор PDF · {key[0]} · {key[1]}")
             Path(item["path"]).unlink(missing_ok=True)
             continue
+        if key in found:
+            # Preserve both distinct PDFs for review. A shared cover is not proof
+            # of identical figures or an identical assurance scope on later pages.
+            reason = "Нужна сверка разных редакций отчёта"
+            if omissions is not None:
+                omissions.append(dict(year=key[0], type=key[1], reason=reason))
+            raise DiscoveryError(f"{reason} · {key[0]} · {key[1]}")
         found[key] = item
-        digests.update([item["sha256"], signature])
+        digests.add(item["sha256"])
     return [found[key] for key in sorted(found)]
 
 

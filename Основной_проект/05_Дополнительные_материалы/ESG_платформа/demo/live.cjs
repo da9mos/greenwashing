@@ -1,3 +1,5 @@
+const scoreRows=require('./factors.cjs').snapshot().rows.filter(r=>r.score!==null)
+const indexByCode=Object.fromEntries(scoreRows.map(r=>[r.code,r.score]))
 // Real public endpoint. No fixtures, no time manipulation and no credentials.
 const {chromium,webkit}=require('playwright')
 const assert=require('node:assert/strict')
@@ -40,7 +42,7 @@ async function verify(engine,width){
    assert.equal(new Set(phases).size,7)
    await $('#score').waitFor()
    assert.equal(await $('#progress').evaluate(el=>el.value),100)
-   assert.equal(await $('#score').textContent(),'0,271')
+   assert.equal(await $('#score').textContent(),indexByCode.CHMF)
    await screen()
    await click('.talk')
    await $('#question').fill('Какое место в рейтинге?')

@@ -12,7 +12,7 @@ from urllib.parse import parse_qs, urlsplit
 
 import evidence
 
-if os.getenv('ESG_ENGINE') or (Path(__file__).parent / 'engine/sources.json').is_file():
+if os.getenv('ESG_LOCAL_CHECKOUT') == '1' or os.getenv('ESG_ENGINE') or (Path(__file__).parent / 'engine/sources.json').is_file():
     from flow_engine import rc
 else:
     sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'greenwashing/Основной_проект/06_Прогон_корпуса'))
@@ -224,8 +224,29 @@ class EvidenceTest(unittest.TestCase):
                               for i,_,_,line,_,other in json.loads(body) if line.split(' ПАО')[0] in other]}
         s,_=self.run_check({2023:source,2024:later},model)
         self.assertEqual((s['confirmed'],s['declarations'],s['open']),(3,1,0))
-        self.assertAlmostEqual(s['score'],(0+1/4+0)/3)
+        self.assertAlmostEqual(s['score'],(.10/4)/(.30+.10+.15))
         self.assertEqual([f['value'] for f in s['factors']],[0,.25,None,None,0])
+
+    def test_agent_pairs_require_same_literal_measurement(self):
+        left = 'Водопотребление ПАО Сбербанк составило 44 м³.'
+        right = 'За 2023 год Водопотребление ПАО Сбербанк составило 44 м³.'
+        years={2023:[claim('s',left,refs=['2.1'])],2024:[claim('l',right,row=None,refs=['2.1'])]}
+        review=self.folder/'review.json'
+        evidence.dump(review,dict(rows=[['SBER-2023-ИО','2.1',left,'ER'],['SBER-2024-ИО','2.1',right,'ER']],
+            pairs=[dict(left=1,right=2,metric='Водопотребление',unit='м³',boundary='ПАО Сбербанк',
+                        period=2023,first='44',second='44',operator='=')]))
+        summary,_=self.run_check(years,evidence.agent_pairs(review))
+        self.assertEqual(summary['confirmed'],1)
+        self.assertFalse(summary['cross_year_incomplete'])
+
+    def test_unresolved_agent_pair_is_visible(self):
+        left = 'Водопотребление ПАО Сбербанк составило 44 м³.'
+        right = 'За 2023 год Водопотребление ПАО Сбербанк составило 44 м³.'
+        years={2023:[claim('s',left,refs=['2.1'])],2024:[claim('l',right,row=None,refs=['2.1'])]}
+        summary,_=self.run_check(years,{})
+        self.assertEqual(summary['confirmed'],0)
+        self.assertTrue(summary['cross_year_incomplete'])
+        self.assertTrue(self.read('comparisons.json')['s'][0]['needs_review'])
 
     def test_fabricated_measurement_rejected(self):
         a=claim('a','Объём отходов ПАО Сбербанк достиг 44 тонн.')

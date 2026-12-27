@@ -7,8 +7,7 @@ const fmt=n=>n.toFixed(3).replace('.',',')
 const ext=(url,caption)=>`<a target="_blank" rel="noopener noreferrer" href="${url}">${caption}<svg aria-hidden="true" class="icon external"><use href="#arrow"/></svg></a>`
 const icon=id=>`<svg aria-hidden="true" class="icon"><use href="#${id}"/></svg>`
 const logo=code=>`<svg class="logo" aria-hidden="true"><use href="#logo${code}"/></svg>`
-const source='https://github.com/da9mos/greenwashing/blob/188603036fb855111deea31dae9bdd48bef688b0/Основной_проект/06_Прогон_корпуса/'
-const pilot=source+'Итерация_3/Пилот_9_компаний/'
+const summaryFolder='./'
 const raexUrl='https://raexpert.eu/media/uploads/rankings/ESG_Ranking_01.12.2023_eng_WLqo0mq.pdf'
 const closeBtn=`<button type="button" class="square" aria-label="Закрыть" autofocus>${icon('close')}</button>`
 const ask=(i,txt='Обсудить в чате')=>`<button data-ask="${i}" class="link">${icon('chat')}${txt}</button>`
@@ -20,8 +19,8 @@ function factorRow(f,i,count){
     <b>${present?fmt(f.value):'Нет данных'}</b>${icon('next')}</summary>
    <div class="math">
     <p>${f.explain}</p>
-    ${present?`<div class="parts"><span>Расчёт<b>${f.formula}</b></span><span>Вес<b>${100/count}%</b></span><span>Вклад<b>${fmt(f.value/count)}</b></span></div>`:''}
-    <div class="sources">${ext(pilot+f.src,'Источник')}${ask(i,'Спросить об оценке')}</div>
+    ${present?`<div class="parts"><span>Расчёт<b>${f.formula}</b></span><span>Вес<b>${pc(f.weight)}</b></span><span>Вклад<b>${fmt(f.contribution)}</b></span></div>`:''}
+    <div class="sources">${ext(summaryFolder+f.src,'Источник')}${ask(i,'Спросить об оценке')}</div>
    </div></details>`
 }
 // Exact case figures, with different scopes kept separate instead of a spurious delta.
@@ -34,7 +33,7 @@ const facts={
  'RUAL-2025-002':[['2024','26,151'],['2025','25,188'],['Изменение','−3,68%'],'Млн т CO₂-эквивалента. После округления снижение совпадает с заявленными 3,7%.'],
  'CHMF-2023-011':[['Цель','≤ 0,48'],['Факт','0,59'],['Превышение','+0,11'],'Травм с потерей трудоспособности на миллион рабочих часов. Сотрудники и подрядчики, 2025 год.'],
  'CHMF-2023-007':[['Цель группы','−13%'],['Итог комбината','−30,3%'],'За 2017–2025 годы опубликован результат Череповецкого комбината. Для проверки цели нужны данные всей группы.'],
- 'SIBR-2024-008':[['План в 2024 году','2029'],['План в 2025 году','2030'],'Срок сдвинулся на год. Смена срока учтена как противоречие.'],
+ 'SIBR-2024-008':[['План в 2024 году','2029'],['План в 2025 году','2030'],'Срок сдвинулся на год. Смена срока не доказывает срыв цели.'],
  'PHOR-DYN-003':[['2024','3,25'],['Цель','≤ 2,60'],['2025','2,95'],'Расход воды в кубометрах на тонну продукции.']
 }
 function caseBlock(item,i){
@@ -53,17 +52,17 @@ function rankings(code){
    <div class="row dialogHead"><h2 id="rankTitle">Рейтинг по риску</h2>${closeBtn}</div>
    <ol>${rows.map((r,i)=>`<li class="${r.code===code?'selected':''}"><button data-code="${r.code}" ${r.code===code?'aria-current="true"':''}><span>${i+1}</span>${logo(r.code)}<strong>${r.name}</strong>
      <span class="track"><i style="width:${100*Number(r.score.replace(',','.'))}%"></i></span><b>${r.score}</b></button></li>`).join('')}</ol>
-   ${ext(pilot+'Сводка_9_компаний.csv','Сводная таблица')}</dialog>`
+   ${ext(summaryFolder+'Сводка_30_компаний.csv','Сводная таблица')}</dialog>`
 }
 window.drawReport=(selected,back,switchCompany,viewProfile,openChat)=>{
  const rank=rows.findIndex(r=>r.code===selected.code)
  const c=rows[rank]
  const {name,code,score,raex,factors,total,confirmed,conflicts,declarations,open}=c
  const active=factors.filter(f=>f.value!==null)
- const count=active.length,main=active.reduce((p,n)=>p.value>=n.value?p:n)
- const labels=['Подтверждено','Противоречия','Декларации','Недостаточно данных']
- const counts=[confirmed,conflicts,declarations,open]
- const record=`${code==='GAZP'?'4 отчёта':'3 отчёта'} · 2023–2025`
+ const count=active.length,main=active.reduce((p,n)=>p.contribution>=n.contribution?p:n)
+ const labels=['Подтверждено','Цель не достигнута','Факт опровергнут','Класс D']
+ const counts=[confirmed,c.missed,c.facts,declarations]
+ const record=`${c.documentCount} отчёта · 2023–2025`
  $('report').innerHTML=`
  <div class="row reportNav">
    <button id="again" class="link">${icon('arrow')}Новый поиск</button>
@@ -85,33 +84,34 @@ window.drawReport=(selected,back,switchCompany,viewProfile,openChat)=>{
     <p class="grade"><strong id="score">${score}</strong> из 1</p>
    </div>
    <div class="scaleLabel"><span>0 · Меньше риск</span><span>1 · Больше риск</span></div>
-   <div class="leader">Наибольший вклад <b>${main.name} <span>+${fmt(main.value/count)}</span></b></div>
-   <button id="showRank">Рейтинг по риску <b>${rank+1} из 9</b> ${icon('next')}</button>
+   <div class="leader">Наибольший вклад <b>${main.name} <span>+${fmt(main.contribution)}</span></b></div>
+   <button id="showRank">Рейтинг по риску <b>${rank+1} из ${rows.length}</b> ${icon('next')}</button>
   </section>
   <section class="breakdown">
     <h2>Из чего сложился индекс</h2>
     ${factors.map((f,i)=>factorRow(f,i,count)).join('')}
     <details class="calc"><summary>Как получили ${score} ${icon('next')}</summary>
-      <div class="math"><p class="formula">(${active.map(f=>fmt(f.value)).join(' + ')}) / ${count} ≈ ${score}</p>
-      <p>Вес каждого из ${count} показателей — ${100/count}%. Округление до трёх знаков.</p></div>
+      <div class="math"><p class="formula">${active.map(f=>fmt(f.contribution)).join(' + ')} ≈ ${score}</p>
+      <p>Вариант E. Складываем вклады доступных показателей. Их веса в сумме дают 100%. Вклады округлены до тысячных.</p></div>
     </details>
   </section>
  </div>
  <div class="lower"><div>
     <section class="coverage">
-      <h2>Заявления <span>${total}</span></h2>
+      <h2>Заявления в расчёте <span>${total}</span></h2>
       <div class="stack" aria-hidden="true">${counts.map((v,i)=>`<i class="c${i}" style="flex:${v}"></i>`).join('')}</div>
       <dl>${counts.map((v,i)=>`<div><dt><i class="c${i}"></i>${labels[i]}</dt><dd>${v}<span>${pc(v/total)}</span></dd></div>`).join('')}</dl>
-      ${ext(pilot+'Сводка_9_компаний.csv','Сводка по компаниям')}
+      <p>Класс D включает заявления, для которых недостаточно доказательств. В реестре сохранены исходные статусы.</p>
+      ${ext(summaryFolder+'Сводка_30_компаний.csv','Сводка по компаниям')}
     </section>
-    <section class="externalRating">
+    ${raex?`<section class="externalRating">
        <h2>ESG-рейтинг RAEX</h2>
        <p><strong>${raex}</strong> на 1 декабря 2023 года</p>
        <p class="ref">По отчётности за 2022 год. В индекс не входит.</p>
        ${ext(raexUrl,'Рейтинг RAEX (PDF)')}
-    </section>
+    </section>`:''}
   </div>
-  <section class="examples"><h2>${c.cases.length>1?'Примеры проверки':'Пример проверки'}</h2>${c.cases.map(caseBlock).join('')}</section>
+  <section class="examples"><h2>${c.cases.length>1?'Примеры проверки':c.cases.length?'Пример проверки':'Источники'}</h2>${c.cases.map(caseBlock).join('')}<p><a href="claims.html">Открыть реестр заявлений</a></p></section>
  </div>
  ${rankings(code)}`
  $('chatPage').innerHTML=chatWindow(c,rank)

@@ -1,3 +1,5 @@
+const scoreRows=require('./factors.cjs').snapshot().rows.filter(r=>r.score!==null)
+const indexByCode=Object.fromEntries(scoreRows.map(r=>[r.code,r.score]))
 // Test the URLs people share, including restore from a methodology citation.
 const {chromium,webkit}=require('playwright')
 const assert=require('node:assert/strict')
@@ -34,7 +36,7 @@ async function test(engine,width,height){
   const detail=scene.locator('details.methodRow')
   if(!await detail.evaluate(el=>el.open))await activate(detail.locator('summary'))
   assert(await detail.evaluate(el=>el.open))
-  for(const value of ['0,48','0,59','0,271'])assert((await scene.innerText()).includes(value),value)
+  for(const value of ['0,48','0,59',indexByCode.CHMF])assert((await scene.innerText()).includes(value),value)
   // A long, expanded example must bring its citations into view on a phone.
   if(phone)await p.waitForFunction(sel=>{
     const part=document.querySelector(sel)
@@ -79,7 +81,7 @@ async function test(engine,width,height){
   assert.equal(await p.locator('#skipRun').count(),0)
   await checkProgress(p)
   await p.locator('#score').waitFor()
-  assert.equal(await p.locator('#score').innerText(),'0,271')
+  assert.equal(await p.locator('#score').innerText(),indexByCode.CHMF)
   assert.equal(await p.locator('#progress').evaluate(el=>el.value),100)
   assert.equal(await p.locator('#pct').textContent(),'100%')
   assert.equal(await p.locator('#time').textContent(),'Осталось 00:00')
@@ -98,7 +100,7 @@ async function test(engine,width,height){
   await p.click('#brandHome')
   await p.waitForSelector('#q')
   assert.deepEqual(errors,[])
-  console.log('PASS',engine.name(),width,'welcome, branded hero, methodology, links to original claims and actuals, #method/6, seven steps to 0,271, shared URLs, reload, back')
+  console.log('PASS',engine.name(),width,'welcome, branded hero, methodology, links to original claims and actuals, #method/6, seven steps to index, shared URLs, reload, back')
  }finally{await browser.close()}
 }
 ;(async()=>{await test(chromium,1440,820);await test(webkit,390,844)})().catch(err=>{console.error(err);process.exitCode=1})

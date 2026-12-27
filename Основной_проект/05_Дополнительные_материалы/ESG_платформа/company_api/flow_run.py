@@ -1,5 +1,6 @@
 """One fresh job. All inputs except the company name are obtained on the server."""
 import json
+import os
 import re
 import threading
 import time
@@ -18,7 +19,7 @@ import catalog
 STEPS=(1,14,30,58,81,88,96,100)
 
 
-def run(name, job, target, save, refresh=False):
+def run(name, job, target, save, refresh=False, *, extra=(), review=None, prepare=False):
     since=time.monotonic()
     current=0
     phase=since
@@ -41,8 +42,14 @@ def run(name, job, target, save, refresh=False):
         phase=now
         note(message)
     note('Ищем годовые и нефинансовые отчёты')
+    omissions=[]
     try:
-        found=discovery.discover(name,job/'download',note)
+        options = dict(omissions=omissions)
+        if os.getenv('ESG_LOCAL_CHECKOUT')=='1':
+            options.update(extra=extra,local=True)
+        found=discovery.discover(name,job/'download',note,**options)
+    except discovery.DiscoveryError as exc:
+        raise RunError(str(exc)) from None
     except ValueError:
         raise RunError('Не удалось получить проверенные PDF из каталогов. Попробуйте позже.') from None
     if not found:
@@ -54,14 +61,18 @@ def run(name, job, target, save, refresh=False):
     form=catalog.RU_FORM.match(catalog.norm(name))
     requested_form=form[0].strip() if form else ''
     fingerprint=flow_cache.fingerprint(found,requested_form)
-    recent=None if refresh else flow_cache.recent(company,fingerprint,target,found)
+    recent=None if refresh or review or prepare or omissions else flow_cache.recent(company,fingerprint,target,found)
     if recent:
         return recent
     advance('Сверяем страницы, текст и контрольные суммы PDF')
     registry,proof,reviews=flow_pdf.process(found,company,job,note,refresh=refresh)
     advance('Разбиваем документы на страницы и абзацы')
+    if prepare:
+        _,bundles=flow_extract.packets(registry)
+        flow_extract.agent_review(registry,bundles,flow_extract.instructions(),job/'review.json',None)
+        return dict(reports=reports,omissions=omissions,candidates=sum(len(ids) for _,ids in bundles))
     model=Reviewer()
-    records,requests=flow_extract.classify(registry,proof,reviews,job,model,note,requested_form)
+    records,requests=flow_extract.classify(registry,proof,reviews,job,model,note,requested_form,review=review)
     del proof
     advance('Составляем реестр для проверки фактов')
     folder=flow_export.publish(registry,records,job)
@@ -71,7 +82,8 @@ def run(name, job, target, save, refresh=False):
             fraction=(.76 if 'отчёт' in msg else 0)+(.20 if 'отчёт' in msg else .75)*int(match[1])/int(match[2])
         note(msg,fraction)
     with flow_local.index_during_research(job):
-        summary=evidence.verify(registry,records,folder,factcheck,model.request)
+        summary=evidence.verify(registry,records,folder,factcheck,
+                                evidence.agent_pairs(job/'review.json') if review else model.request)
     warnings=summary.pop('warnings')
     count=sum(q['model_ok'] for q in requests)
     summary.update(text_pages_reused=sum(len(r["pages"]) for r in reviews.values() if r["reused_text"]),
@@ -80,7 +92,11 @@ def run(name, job, target, save, refresh=False):
                    model_complete=bool(requests) and count==len(requests)
                        and all(q['model_ids']==q['blocks'] and not q['rejected'] for q in requests)
                        and all(c['status'] in ('ok','cached') for c in model.calls))
-    if count < len(requests):
+    if review:
+        summary['review_source']='agent'
+    if any(c['status']=='disabled' and c['kind']=='extraction' for c in model.calls):
+        warnings.insert(0,'Автоматическая разметка моделью отключена. Отбор выполнен по правилам, нужна смысловая проверка.')
+    elif count < len(requests):
         warnings.insert(0,f'Разметка прошла проверку для {count} из {len(requests)} пакетов. '
                         'Для остальных использованы правила отбора по PDF.')
     if any(c['status']=='quota' for c in model.calls):
@@ -96,8 +112,12 @@ def run(name, job, target, save, refresh=False):
     missing=sorted({2023,2024,2025}-{d['year'] for d in reports})
     if missing:
         warnings.append('Не найдены проверенные PDF за '+', '.join(map(str,missing))+' г.')
+    for item in omissions:
+        warnings.append(f"{item['year']} · {item['type']} — {item['reason']}")
+    summary.update(missing_years=missing, omissions=omissions, pages=sum(len(r['pages']) for r in reviews.values()))
     weak=sum(p['review'] for r in reviews.values() for p in r['pages'])
     if weak: warnings.append(f'Страниц со слабым текстовым слоем или распознаванием — {weak}.')
+    summary['weak_pages']=weak
     advance('Собираем годовые листы, ссылки и комментарии')
     book=flow_export.checked(registry,records,folder,job,warnings)
     advance('Сверяем отобранные строки и источники')
@@ -130,6 +150,9 @@ def run(name, job, target, save, refresh=False):
     advance('Проверяем условия расчёта индекса и контрольные суммы архива')
     card=json.loads((folder/'Проверка'/'scorecard.json').read_text())
     if card['index_score']!=summary['score']: raise ValueError('Score mismatch')
+    summary['needs_review']=bool(not summary['model_complete'] or missing or omissions or weak or unmatched
+        or summary['cross_year_incomplete']
+        or summary['reviewed']!=summary['claims'] or summary['open'] or not summary['claims'])
     metrics=dict(company=company,seconds_by_stage=timing,progress=log,
                  discovery=[{k:v for k,v in d.items() if k!='path'} for d in found])
     flow_export.archive(registry,job,folder,book,summary,warnings,metrics,target)

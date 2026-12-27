@@ -178,13 +178,13 @@ function profile(s,pop=false,checked=false){
 const chatFile=()=>location.pathname.endsWith('/chat.html')
 function openChat(s,id=-1,fromHistory=false){
  stop();closeDialogs()
- const address='./chat.html#'+s.code
+ const address=(location.protocol==='file:'?'#chat/':'./chat.html#')+s.code
  if(!fromHistory)push(address,{done:true})
  else if(!chatFile())history.replaceState(history.state,'',address)
  page('chatPage','Чат по отчёту · '+s.name)
  $('chatBack').onclick=()=>{
     if(history.state?.from==='report'&&history.state.depth>0&&history.length>1)return history.back()
-    history.replaceState({done:true},'','./#'+s.code)
+    history.replaceState({done:true},'',(location.protocol==='file:'?'#':'./#')+s.code)
     restoreReport(s)
  }
  chatUI.show(id)
@@ -310,8 +310,8 @@ function step(index,title){
     plural(docs,'отчёт','отчёта','отчётов')+' · 2023–2025',
     plural(pages,'страница','страницы','страниц')+' в документах',
     plural(total,'заявление','заявления','заявлений')+' в проверке',
-    'Подтверждено — '+yes+' · Противоречий — '+no,
-    'Мало данных по '+open+' из '+total,
+    'Подтверждено — '+yes+' · Класс C — '+no,
+    'Класс D — '+(total-yes-no)+' из '+total,
     'Тест моделей · '+overview.tested+' из '+overview.tested+' проверено · '+overview.agreed+' совпадения',
     'Индекс риска — '+risk
   ][index]

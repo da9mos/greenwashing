@@ -65,14 +65,15 @@ def check(archive,excel,node=False,pdf=None):
         assert {c['id'] for c in rows}=={p['atom_id'] for p in displayed}
         assert len(rows)==len(displayed)==load(audit/'summary.json')['claims']
         assert load(audit/'scorecard.json')['index_score']==load(audit/'summary.json')['score']
-        from iteration3_scorecard import compute_company_scorecard
+        from iteration3_scorecard import APPROVED_INDEX_CONFIG, compute_company_scorecard
         labels={'Подтверждено':'supported','Противоречит фактам':'contradicted','Декларация':'declarative'}
         preds=[dict(id=p['atom_id'],label=labels.get(p['verdict'],'open')) for p in displayed]
         goals=[dict(claim_id=p['atom_id'],cross_year=p['cross_year'],
                     status={'Подтверждено':'achieved','Противоречит фактам':'missed'}.get(p['verdict'],'open'))
                for p in displayed if p['type']=='обязательство']
         recalculated=compute_company_scorecard(registry[0]['company_id'],predictions=preds,dynamics_rows=goals,
-                    external_facts=None,assurance_rows=load(audit/'assurance.json') or None)
+                    weights=APPROVED_INDEX_CONFIG['weights'], scale_mode=APPROVED_INDEX_CONFIG['scale_mode'],
+                                     external_facts=None,assurance_rows=load(audit/'assurance.json') or None)
         assert json.loads(json.dumps(recalculated))==load(audit/'scorecard.json')
         if pdf:
             import pymupdf
@@ -113,8 +114,22 @@ def check(archive,excel,node=False,pdf=None):
         from flow_pdf import folded
         blocks={rid:{k:v for batch in rc.batches(r) for page in batch.values() for k,v in page.items()}
                 for rid,r in lookup.items()}
-        for item in load(orig/'decisions.json'):
-            assert folded(item['anchor']) in folded(blocks[item['report_id']][item['ref']])
+        decisions=load(orig/'decisions.json')
+        assert len(decisions)==len({(d['report_id'],d['ref']) for d in decisions})
+        assert len(decisions)==sum(r['model_ids'] for r in load(orig/'calls.json')['requests'])
+        positions={(rid,c['refs'][0]):c for rid,record in records.items() for c in record['claims']}
+        for item in decisions:
+            rid,ref=item['report_id'],item['ref']
+            assert folded(item['anchor']) in folded(blocks[rid][ref])
+            if item.get('outcome') in ('archive','review'):
+                claim=positions[rid,ref]
+                assert item['claim_id']==claim['id'] and item['row']==claim['row_number']
+                assert item['outcome']==claim['decision']['action'] and item['basis']==claim['decision']['basis']
+            elif item.get('outcome')=='duplicate':
+                prior=item['same_page_ref']
+                assert (rid,prior) in positions and prior.split('.')[0]==ref.split('.')[0]
+            elif item.get('outcome')=='excluded':
+                assert item['code']=='X'
         for info in (folder,audit/'Заключения'):
             if not info.exists():continue
             book=load_workbook(info/(folder.name+'.xlsx'))

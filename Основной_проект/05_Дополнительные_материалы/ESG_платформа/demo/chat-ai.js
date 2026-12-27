@@ -48,10 +48,10 @@ function showSources(outer,result,row){
    for(const [doc,n] of source.pages){
      link(doc.split('-')[1]+' · с. '+n,'#pdf/'+doc+'/'+n)
    }
-   if(source.id==='S')link('Сводная таблица ↗',pilot+'Сводка_9_компаний.csv')
+   if(source.id==='S')link('Сводная таблица ↗',summaryFolder+'Сводка_30_компаний.csv')
    if(source.id[0]==='F'){
     const f=row.factors[Number(source.id[1])]
-    link(f.name+' ↗',pilot+f.src)
+    link(f.name+' ↗',summaryFolder+f.src)
    }
  }
  outer.append(actions)

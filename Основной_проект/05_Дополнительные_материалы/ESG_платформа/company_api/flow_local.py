@@ -17,7 +17,7 @@ from flow_engine import local,rc,write_json
 @contextmanager
 def index_during_research(job):
     """Prime this run's own page index in parallel with public HTTP searches."""
-    env={k:os.environ[k] for k in ('PATH','LANG','PYTHONPATH','ESG_ENGINE','TMPDIR') if k in os.environ}
+    env={k:os.environ[k] for k in ('PATH','LANG','PYTHONPATH','ESG_ENGINE','ESG_LOCAL_CHECKOUT','TMPDIR') if k in os.environ}
     process=subprocess.Popen([sys.executable,'-B',__file__,str(job)],env=env,
                              stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
     try:

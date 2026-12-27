@@ -5,7 +5,8 @@ const originals=path.resolve(process.env.ESG_ORIGINALS||path.join(__dirname,'../
 const ext={io:'ИО',our:'ОУР',go:'ГО',eo:'ЭО'}
 http.createServer((req,res)=>{
  const pathname=new URL(req.url,'http://localhost').pathname
- const name=pathname==='/'?'index.html':pathname.slice(1)
+ const csv='Сводка_30_компаний.csv'
+ const name=pathname==='/'?'index.html':pathname==='/'+encodeURIComponent(csv)?csv:pathname.slice(1)
  const reject=()=>res.writeHead(404).end()
  if(!['GET','HEAD'].includes(req.method))return reject()
  const page=name.match(/^pages\/([A-Z]{4}-20\d\d-(?:our|io|go|eo))\/\d{1,3}(?:-hd)?\.webp$/)
@@ -27,10 +28,10 @@ http.createServer((req,res)=>{
    if(req.method==='HEAD')return res.end()
    return fs.createReadStream(file,{start,end}).pipe(res)
  }
- if(!/^((?:journal-[A-Z]{4}|lines)-[a-f0-9]{12}\.json|sw\.js|(?:index|claims|chat)\.html|(?:report|marks|library|guide)-[a-f0-9]{12}\.js|(?:art|covers)\/[\w-]+\.webp)$/.test(name)||!fs.existsSync(path.join(root,name)))return reject()
+ if(name!==csv&&!/^((?:journal-[A-Z]{4}|lines)-[a-f0-9]{12}\.json|sw\.js|(?:index|claims|chat)\.html|(?:report|marks|library|guide)-[a-f0-9]{12}\.js|(?:art|covers)\/[\w-]+\.webp)$/.test(name)||!fs.existsSync(path.join(root,name)))return reject()
  const bytes=fs.readFileSync(path.join(root,name))
  const gzip=!name.endsWith('.webp')&&/\bgzip\b/.test(req.headers['accept-encoding']||'')
  const data=gzip?gzipSync(bytes):bytes
- res.writeHead(200,{'Content-Type':({json:'application/json; charset=utf-8',html:'text/html; charset=utf-8',js:'application/javascript; charset=utf-8',webp:'image/webp'}[name.split('.').pop()]),'Content-Encoding':gzip?'gzip':'identity','Content-Length':data.length,'Cache-Control':'no-cache','Vary':'Accept-Encoding'})
+ res.writeHead(200,{'Content-Type':({csv:'text/csv; charset=utf-8',json:'application/json; charset=utf-8',html:'text/html; charset=utf-8',js:'application/javascript; charset=utf-8',webp:'image/webp'}[name.split('.').pop()]),'Content-Encoding':gzip?'gzip':'identity','Content-Length':data.length,'Cache-Control':'no-cache','Vary':'Accept-Encoding'})
  res.end(data)
 }).listen(Number(process.env.ESG_PREVIEW_PORT||19686),'127.0.0.1',()=>console.log('Preview on 127.0.0.1'))

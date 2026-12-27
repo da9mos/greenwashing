@@ -8,6 +8,8 @@ import csv
 from functools import lru_cache
 import importlib.util
 import json
+import re
+from urllib.parse import urlsplit
 from pathlib import Path
 from typing import Any
 
@@ -284,32 +286,36 @@ def _find_professional_assurance(
     claim: dict[str, Any],
     assurance_rows: list[dict[str, Any]] | None,
 ) -> dict[str, Any] | None:
-    """Return matching professional assurance record (ISAE 3000) for claim's report_id or company+year."""
-    if not assurance_rows:
+    """An assurance opinion covers named indicators, not all claims in a report."""
+    if (_claim_type(claim) != "результат" or claim.get("quantitative") is not True
+            or not _clean(claim.get("report_id")) or not _clean(claim.get("company_id"))
+            or not claim.get("year")):
         return None
-    report_id = _clean(claim.get("report_id"))
-    company_id = _clean(claim.get("company_id"))
-    year = _clean(str(claim.get("year") or ""))
-    if not year and report_id:
-        parts = report_id.split("-")
-        if len(parts) >= 2 and parts[1].isdigit():
-            year = parts[1]
-    if not company_id and report_id:
-        company_id = report_id.split("-")[0]
-
-    for row in assurance_rows:
-        if not isinstance(row, dict):
+    quote = _clean(claim.get("quote") or claim.get("statement"))
+    source = urlsplit(_clean(claim.get("pdf")))
+    if source.scheme != "https" or not source.hostname or not re.fullmatch(r"page=[1-9]\d*", source.fragment):
+        return None
+    for row in assurance_rows or []:
+        if (not isinstance(row, dict) or row.get("assurance_type") != "professional"
+                or row.get("status") != "yes" or row.get("scope_verified") is not True
+                or row.get("claim_id") != _claim_id(claim)
+                or row.get("report_id") != claim["report_id"]
+                or row.get("company_id") != claim["company_id"]
+                or str(row.get("year")) != str(claim["year"])
+                or row.get("claim_pdf") != claim["pdf"] or row.get("verified_quote") != quote):
             continue
-        if _clean(row.get("assurance_type")).lower() != "professional":
+        # Each reviewed entry is tied to a specific edition, page and literal assertion.
+        if any(not _clean(claim.get(key)) or claim[key] != row.get(key)
+               for key in ("metric", "unit", "perimeter", "value")):
             continue
-        if _clean(row.get("status")).lower() != "yes":
+        scope = _clean(row.get("scope_quote"))
+        if (not all(row[k] in scope for k in ("metric", "unit", "perimeter"))
+                or row["metric"] not in quote or not re.search(r"\d", row["value"])
+                or not re.search(r"(?<![\d.,])" + re.escape(row["value"]) + r"(?!\d|[.,]\d)", quote)):
             continue
-        row_report = _clean(row.get("report_id"))
-        row_company = _clean(row.get("company_id"))
-        row_year = _clean(str(row.get("year") or ""))
-        if report_id and row_report and row_report == report_id:
-            return row
-        if company_id and year and row_company == company_id and row_year == year:
+        locator = _clean(row.get("locator"))
+        if re.fullmatch(r"p[1-9]\d*", locator) and row.get("source_url") == (
+                source._replace(fragment="page=" + locator[1:]).geturl()):
             return row
     return None
 
@@ -452,23 +458,16 @@ def evaluate_claim_hybrid(
             if label == "insufficient_evidence" and not is_pure_declaration(claim):
                 prof_assurance = _find_professional_assurance(claim, assurance_rows)
                 if prof_assurance is not None:
-                    assurer = _clean(prof_assurance.get("assurer")) or "independent auditor (ISAE 3000)"
-                    assur_src = (
-                        _clean(prof_assurance.get("source_url"))
-                        or _clean(prof_assurance.get("report_id"))
-                        or _clean(claim.get("report_id"))
-                        or "assurance.csv"
-                    )
-                    assur_loc = _clean(prof_assurance.get("locator")) or _claim_page_locator(claim)
-                    evidence.append({"source": assur_src, "locator": assur_loc})
+                    evidence.append({"source": prof_assurance["source_url"], "locator": prof_assurance["locator"]})
                     return {
                         "claim_id": cid,
                         "label": "supported",
                         "raw_status": "true",
                         "tz_code": "verified_true",
                         "reason": (
-                            f"Подтверждено независимым профессиональным заверением ISAE 3000 ({assurer}) "
-                            "при отсутствии внешних опровержений."
+                            f"В перечне заключения, с. {prof_assurance['locator'][1:]}, указан "
+                            f"{prof_assurance['metric']} ({prof_assurance['perimeter']}, {prof_assurance['unit']}). "
+                            f"Значение в отчёте {claim['value']}. Уверенность ограниченная."
                         ),
                         "source_layer": "assured_primary_report",
                         "pdf_raster_required": False,

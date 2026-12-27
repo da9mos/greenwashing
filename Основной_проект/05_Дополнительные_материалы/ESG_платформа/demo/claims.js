@@ -37,6 +37,7 @@ function pageLink(row,bench){
 const geometry=new Map()
 function loadLines(row){
   const url=data.lines[row.pdf.split('/')[2]]
+  if(typeof url==='object')return Promise.resolve(url)
   if(!geometry.has(url))geometry.set(url,fetch(url,{signal:AbortSignal.timeout?.(6000)})
     .then(r=>{if(!r.ok)throw Error();return r.json()})
     .catch(()=>{geometry.delete(url);return null}))
@@ -49,7 +50,7 @@ function prime(key){
     const img=new Image()
     img.fetchPriority='low'
     img.onerror=()=>previews.delete(key)
-    img.src='./pages/'+key+'.webp'
+    img.src=(location.protocol==='file:'?'https://synapt.tech/esg/':'./')+'pages/'+key+'.webp'
     previews.set(key,img)
     if(previews.size>3)previews.delete(previews.keys().next().value)
   }
@@ -162,7 +163,7 @@ function addJournal(card,row){
     list.textContent='Открываем журнал…'
     try{
       const url=data.journals[row.code]
-      if(!journals.has(url))journals.set(url,fetch(url).then(r=>{
+      if(!journals.has(url))journals.set(url,typeof url==='object'?Promise.resolve(url):fetch(url).then(r=>{
         if(!r.ok)throw Error()
         return r.json()
       }))
@@ -239,7 +240,12 @@ function render() {
     } else {
       card.append(element('p', `${row.kind[0].toUpperCase()+row.kind.slice(1)} · ${row.theme}. ${row.citation}`))
     }
-    if (row.reason) card.append(element('p', row.reason))
+    if (!bench) {
+      const decision={excluded:'За пределами расчёта',supported:'S · Подтверждено',missed:'C · Цель не достигнута',
+                      contradicted:'C · Факт опровергнут',declarative:'D · Декларация или недостаточно доказательств'}
+      card.append(element('p','Вариант E · '+decision[row.decision]))
+    }
+    if (row.reason) card.append(element('p', (bench?'':'Первичная проверка · ')+row.reason))
     if(row.pdf)addReport(card,row,bench)
     else addSource(card,'',row.source)
     if(location.hash.startsWith('#claim/')&&results.length===1&&get('query').value===row.id)card.open=true
@@ -260,9 +266,9 @@ function setSection() {
   document.title = get('title').textContent + ' · Детектор гринвошинга'
   const percentage = (100 * overview.agreed / overview.tested).toFixed(1).replace('.', ',')
   get('intro').textContent = bench
-    ? `Две модели проверили ${overview.tested} из ${overview.tested} заявлений. До арбитража оценки совпали по ${overview.agreed} строкам из ${overview.tested} (${percentage}%).`
-    : `В реестре ${countText(overview.claims)} заявления из ${overview.reports} отчётов ${overview.companies} компаний за 2023–2025 годы. Внешний поиск проведён по ${countText(overview.packets)} заявлениям. Раскройте строку, чтобы посмотреть вывод, отчёт и журнал поиска.`
-  get('statusTitle').textContent = bench ? 'Итоговый класс' : 'Статус проверки'
+    ? `Две модели проверили ${overview.tested} из ${overview.tested} заявлений. Это модельный эталон. До арбитража оценки совпали по ${overview.agreed} строкам из ${overview.tested} (${percentage}%).`
+    : `В реестре ${countText(overview.claims)} заявления из ${overview.reports} отчётов ${overview.companies} компаний за 2023–2025 годы. Для расчёта по варианту E отобрали ${countText(overview.analysed)}. Раскройте строку, чтобы увидеть её роль в расчёте, исходный статус и журнал поиска.`
+  get('statusTitle').textContent = bench ? 'Итоговый класс' : 'Первичный статус'
   get('corpusLink').setAttribute('aria-current', !bench ? 'page' : 'false')
   get('benchmarkLink').setAttribute('aria-current', bench ? 'page' : 'false')
   options('company', source.map(row => row.company), 'Все компании')

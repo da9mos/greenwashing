@@ -2,6 +2,7 @@
 
 import hashlib
 import io
+import json
 import os
 from pathlib import Path
 import tempfile
@@ -146,6 +147,8 @@ class CatalogTests(unittest.TestCase):
         d._match_report("Сбербанк", 2023, ["", "Годовой отчет ПАО Сбербанк России за 2023 год"])
         with self.assertRaises(ValueError):
             d._match_report("Яндекс", 2023, ["Годовой отчет X5 Group 2023", "Наш партнер Яндекс"])
+        with self.assertRaises(ValueError):
+            d._match_report("Партнёр", 2024, ["Годовой отчет ООО «Другой эмитент» 2024", "При участии АО «Партнёр»"])
         for company, year, page in [
             ("Яндекс", 2023, "Годовой отчёт X5 Group за 2023 год"),
             ("Газпром", 2023, "Годовой отчёт Газпром нефть за 2023 год"),
@@ -153,9 +156,87 @@ class CatalogTests(unittest.TestCase):
             ("Сбербанк", 2025, "Годовой отчет Сбербанка за 2024 год"),
             ("Яндекс", 2023, "Годовой отчет Яндекс за 2024 год. Сравнение с 2023 годом"),
             ("Яндекс", 2023, "Яндекс 2023. Каталог услуг"),
+            ("Россети Центр", 2025, "Годовой отчёт Россети Центр и Приволжье за 2025 год"),
+            ("Интер РАО", 2024, "Годовой отчёт Интер РАО — Электрогенерация 2024"),
         ]:
             with self.subTest(page=page), self.assertRaises(ValueError):
                 d._match_report(company, year, [page])
+
+    def test_local_supplement_keeps_catalogs_and_rechecks_targets(self):
+        url = "https://issuer.org/annual.pdf"
+        entries = [d._Source("За пределами", 2024, "ГО", f"https://example.org/{i}", d._AKM)
+                   for i in range(4)]
+        with patch.object(d, "_catalog", return_value=entries):
+            public = d._sources("За пределами", lambda _: None)
+            self.assertEqual(len(public[2024, "ГО"]), 3)
+            local = d._sources("За пределами", lambda _: None, local=True, extra=[
+                (2025, "ОУР", url), (2025, "ОУР", url), (2024, "ГО", url)])
+            self.assertEqual(len(local[2024, "ГО"]), 5)
+            self.assertEqual([r.url for r in local[2025, "ОУР"]], [url])
+            self.assertEqual(local[2024, "ГО"][0].url, url)
+        with patch.object(d, "_catalog", side_effect=ValueError):
+            self.assertEqual(set(d._sources("За пределами", lambda _: None, local=True,
+                                            extra=[(2023, "ГО", url)])), {(2023, "ГО")})
+        for local, row in [(False, (2023, "ГО", url)), (True, (2022, "ГО", url)),
+                           (True, (2023, "ГО", "http://issuer.org/report.pdf")),
+                           (True, (2024, "XXX", url)), (True, (2025, "ИО", "https://127.0.0.1/"))]:
+            with self.subTest(row=row), self.assertRaises(d.DiscoveryError):
+                d._sources("За пределами", lambda _: None, local=local, extra=[row])
+
+    def test_legal_form_is_never_used_as_an_alias(self):
+        rows = list(d._akm("""
+          <h2>ПАО «Тест»</h2><a href="https://www.akm.ru/upload/akmrating/T-annual-report_2023.pdf"></a>
+          <h2>ООО «Тест»</h2><a href="https://www.akm.ru/upload/akmrating/T-annual-report_2024.pdf"></a>
+        """))
+        with patch.object(d, "_catalog", return_value=rows):
+            with self.assertRaises(d.DiscoveryError):
+                d._sources("Тест", lambda _: None)
+            self.assertEqual(set(d._sources("Публичное акционерное общество Тест", lambda _: None)), {(2023, "ГО")})
+        self.assertEqual(d._issuer_form("отчет пао тест за 2023", "Тест", "", "пао"), "пао")
+        with self.assertRaises(ValueError):
+            d._issuer_form("отчет пао тест за 2023", "Тест", "", "ооо")
+        with self.assertRaises(ValueError):
+            d._issuer_form("отчет пао тест за 2023", "Тест", "ооо")
+
+    def test_cli_mirrors_match_the_entire_native_register(self):
+        project = Path(d.__file__).resolve().parents[3]
+        if not (project / "00_Отчёты/manifest.json").is_file():
+            self.skipTest("The public service does not package local corpus files")
+        manifest = json.loads((project / "00_Отчёты/manifest.json").read_text())
+        library = json.loads((Path(d.__file__).resolve().parents[1] / "demo/catalogue/library.json").read_text())
+        mirrors = {r.url.split("/")[-1][:-4]: r for r in d._mirrors()}
+        self.assertEqual(len(mirrors), 92)
+        self.assertEqual({*mirrors}, {*library})
+        self.assertEqual(len({s.company for s in mirrors.values()}), 30)
+        self.assertEqual({(s.company, s.year, s.kind) for s in mirrors.values()},
+                         {(r["company"], int(r["year"]), r["report_type"]) for r in manifest})
+        for slug, row in mirrors.items():
+            self.assertEqual(d._company(slug.split("-")[0]), row.company)
+            self.assertRegex(row.sha256, "^[a-f0-9]{64}$")
+        with patch.object(d, "_catalog", return_value=[]):
+            aliases = d._sources("GAZP", lambda _: None, local=True)
+            self.assertTrue(all(group[-1].origin == d._MIRROR for group in aliases.values()))
+            self.assertEqual(len(aliases), 4)
+
+    def test_local_retry_and_prev_links_for_same_issuer_only(self):
+        with patch.object(d, "_catalog", side_effect=[ValueError("offline"), ["ok"]]) as fetch, \
+                patch.object(d.time, "sleep"):
+            self.assertEqual(d._catalog_retry(d._RSPP, d._rspp), ["ok"])
+            self.assertEqual(fetch.call_count, 2)
+        with tempfile.TemporaryDirectory() as work, patch.dict(os.environ, {"STATE_DIRECTORY": work, "ESG_REFRESH": "1"}):
+            folder = Path(work) / "runs" / ("a" * 32)
+            folder.mkdir(parents=True)
+            old = dict(year=2024, type="ГО", title="Компания · Отчёт", url="https://example.org/new.pdf")
+            state = dict(status="done", query="Компания", started=100, reports=[
+                old, dict(old, title="Компания Сервис · Отчёт", year=2025),
+                dict(old, year=2023, url="http://localhost/x")])
+            (folder / "state.json").write_text(json.dumps(state))
+            self.assertEqual([r.url for r in d._previous_links("Компания")], [old["url"]])
+            self.assertFalse(list(d._previous_links("Одноимённая компания")))
+            with patch.object(d, "_catalog_retry", side_effect=ValueError):
+                results = d._sources("Компания", lambda _: None, local=True)
+            self.assertEqual(set(results), {(2024, "ГО")})
+            self.assertEqual(results[2024, "ГО"][0].url, old["url"])
 
 
 class DownloadTests(unittest.TestCase):
@@ -178,7 +259,8 @@ class DownloadTests(unittest.TestCase):
             (2024, "ЭО"): [source("ЭО", "c", d._RSPP)],
             (2024, "ОУР"): [source("ОУР", "short", d._RSPP)],
         }
-        bodies = {"broken": b"%PDF-1.4", "a": self.pdf(), "b": self.pdf(),
+        original = self.pdf()
+        bodies = {"broken": b"%PDF-1.4", "a": original, "b": original,
                   "c": self.pdf(7), "short": self.pdf(2)}
 
         def receive(url, sink, *_args, **_kwargs):
@@ -187,7 +269,9 @@ class DownloadTests(unittest.TestCase):
 
         with tempfile.TemporaryDirectory() as work, patch.object(d, "_sources", return_value=groups), \
                 patch.object(d, "_receive", side_effect=receive):
-            rows = d.discover("Example Group", Path(work), lambda _: None)
+            missing = []
+            rows = d.discover("Example Group", Path(work), lambda _: None, omissions=missing)
+            self.assertEqual(missing, [dict(year=2024, type="ОУР", reason="Не удалось проверить PDF")])
             self.assertEqual([(r["year"], r["type"]) for r in rows], [(2024, "ИО"), (2024, "ЭО")])
             self.assertEqual(len(list(Path(work).iterdir())), 2)
             for row in rows:
@@ -195,6 +279,85 @@ class DownloadTests(unittest.TestCase):
                 self.assertEqual(path.parent, Path(work).resolve())
                 self.assertTrue(path.is_absolute())
                 self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), row["sha256"])
+
+    def test_only_identical_files_deduplicated_and_reclassifications_resolve_omissions(self):
+        import pymupdf
+
+        first = self.pdf(12)
+        with pymupdf.open(stream=first, filetype="pdf") as doc:
+            doc[8].insert_text((50, 100), "Corrected emissions: 87 t")
+            second = doc.tobytes()
+        groups = {(2024, k): [d._Source("Example Group", 2024, k, "https://example.org/" + key, d._AKM)]
+                  for k, key in [("ГО", "annual"), ("ИО", "combined")]}
+        bodies = {"annual": first, "combined": second}
+
+        def receive(url, sink, *_args, **_kwargs):
+            sink.write(bodies[url.rsplit("/", 1)[-1]])
+            return "application/pdf", url
+
+        with tempfile.TemporaryDirectory() as work, patch.object(d, "_sources", return_value=groups), \
+                patch.object(d, "_receive", side_effect=receive):
+            missing = []
+            rows = d.discover("Example Group", Path(work) / "both", lambda _: None, omissions=missing)
+            self.assertEqual({a["type"] for a in rows}, {"ГО", "ИО"})
+            self.assertEqual(len({a["sha256"] for a in rows}), 2)
+            self.assertEqual(missing, [])
+            bodies["annual"] = self.pdf(12, issuer="Example Group integrated")
+            with self.assertRaisesRegex(d.DiscoveryError, "редакций"):
+                d.discover("Example Group", Path(work) / "different", lambda _: None, omissions=missing)
+            self.assertEqual(len(list((Path(work) / "different").glob("*.pdf"))), 2)
+            self.assertEqual([v["type"] for v in missing], ["ИО"])
+            missing.clear()
+            bodies["combined"] = b"invalid"
+            rows = d.discover("Example Group", Path(work) / "alternative", lambda _: None, omissions=missing)
+            self.assertEqual([a["type"] for a in rows], ["ИО"])
+            self.assertEqual(missing, [])
+
+    def test_cli_download_cache_needs_sha_and_server_revalidation(self):
+        url = "https://example.org/report"
+        row = d._Source("Example Group", 2024, "ГО", url, d._AKM)
+        data = self.pdf()
+        fresh = (b'HTTP/1.1 200 OK\r\nContent-Type: application/pdf\r\nETag: "v1"\r\n\r\n' + data)
+        unchanged = b'HTTP/1.1 304 Not Modified\r\nETag: "v1"\r\n\r\n'
+
+        def fetch(body, label, conditional):
+            sock = TransportTests.response(body)
+            with patch.object(d, "_connect", return_value=sock):
+                result = d.discover("Example Group", Path(work) / label, lambda _: None, local=True)
+            wire = b"".join(c.args[0] for c in sock.sendall.call_args_list)
+            self.assertEqual(b'If-None-Match: "v1"' in wire, conditional)
+            self.assertEqual(Path(result[0]["path"]).read_bytes(), data)
+
+        with tempfile.TemporaryDirectory() as work, patch.dict(os.environ, {"STATE_DIRECTORY": work, "ESG_REFRESH": ""}), \
+                patch.object(d, "_sources", return_value={(2024, "ГО"): [row]}):
+            fetch(fresh, "first", False)
+            fetch(unchanged, "second", True)
+            path, = (Path(work) / "downloads").iterdir()
+            path.write_bytes(path.read_bytes() + b"corrupted")
+            fetch(fresh, "third", False)
+            with patch.dict(os.environ, {"ESG_REFRESH": "1"}):
+                fetch(fresh, "refresh", False)
+            fetch(fresh.replace(b'"v1"', b'W/"v1"'), "weak", True)
+            with patch.dict(os.environ, {"STATE_DIRECTORY": work + "/uncached"}):
+                fetch(fresh.replace(b'"v1"', b'W/"v1"'), "weak2", False)
+                fetch(fresh, "weak3", False)
+
+    def test_missing_year_and_kind_are_reported(self):
+        row = d._Source("Example Group", 2024, "ГО", "https://example.org/report", d._AKM)
+        notes = []
+        with tempfile.TemporaryDirectory() as work, patch.object(d, "_sources", return_value={(2024, "ГО"): [row]}), \
+                patch.object(d, "_receive", side_effect=ValueError("broken")), self.assertRaises(d.DiscoveryError):
+            d.discover(row.company, Path(work), notes.append)
+        self.assertIn("Не удалось проверить PDF · 2024 · ГО", notes)
+
+    def test_changed_mirror_rejected_before_reading_pdf(self):
+        row = next(d._mirrors())
+        with tempfile.TemporaryDirectory() as work, patch.object(d, "_verify") as verify, \
+                patch.object(d, "_receive", side_effect=lambda url, sink, *a, **kw: (
+                    sink.write(self.pdf()), url)):
+            self.assertIsNone(d._download([row], Path(work), lambda _: None, d._Budget()))
+            verify.assert_not_called()
+            self.assertEqual(list(Path(work).iterdir()), [])
 
     @unittest.skipUnless(os.getenv("DISCOVERY_LIVE") == "1", "real network and PDF downloads")
     def test_public_sber(self):

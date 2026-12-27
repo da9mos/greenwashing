@@ -34,8 +34,9 @@ def build(path, data):
     db.execute('CREATE VIRTUAL TABLE excerpts USING fts5(body, code UNINDEXED, doc UNINDEXED, page UNINDEXED, claim UNINDEXED)')
     rows, library = data['rows'], data['library']
     codes = {r['code'] for r in rows}
-    assert len(codes) == 9
+    assert 0 < len(codes) == len(rows) <= 30
     for rank, row in enumerate(rows, 1):
+        assert row['rank'] == rank and row['ratedCount'] == len(rows)
         for case in row['cases']:
             for key, n in case['links']:
                 assert key.startswith(row['code']+'-') and 1 <= n <= library[key]['pages']
@@ -53,6 +54,8 @@ def build(path, data):
         if code not in codes:
             continue
         path_pdf = ORIGINALS / f'{code}-{year}-{TYPES[suffix]}.pdf'
+        if not path_pdf.exists():
+            path_pdf = ORIGINALS / f'{key}.pdf'
         assert path_pdf.stat().st_size == info['size'], key
         with pymupdf.open(path_pdf) as pdf:
             assert len(pdf) == info['pages']
@@ -63,7 +66,8 @@ def build(path, data):
                 covered += bool(fragments)
                 db.executemany('INSERT INTO excerpts VALUES(?,?,?,?,?)',
                                [(part,code,key,n,'') for part in fragments])
-    assert (docs,pages) == (28,4990) and covered > 3500
+    expected = [v for k,v in library.items() if k.split('-')[0] in codes]
+    assert docs == len(expected) and pages == sum(v['pages'] for v in expected) and covered > .7*pages
     db.execute("INSERT INTO excerpts(excerpts) VALUES('optimize')")
     db.commit()
     assert db.execute('PRAGMA integrity_check').fetchone()[0] == 'ok'

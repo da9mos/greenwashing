@@ -20,7 +20,7 @@ function answerQuestion(text, company, focus = -1) {
   const link = /^(а|в|на|у|с|к|за|и|о|об|по|из|при|для|от|до|их|она|они|без|или|же|ли|ей|его|не|ни|про|но|esg|есг|пао|что|чем|чего|почему|зачем|откуда|кто|где|как|так|сколько|каков|всего|то|который|мы|мне|вы|можно|здесь|еще|уже|именно|тут|только|сейчас|пока|нет|да|все|подробнее|пожалуйста|год|лет|есть|\d+)$/;
   const terms = /^(как[оаиу]|эт[оаиу]|так[оиуа]|ваш|наш|сам[ыоа]|компани|внешн|производственн|углеродн|газ(а|у|ом|е|ы|ов)?$|независим|сравн|разниц|отлич|свер|заявл|факт|строк|данн|общ|высок|низк|нул|статус|год[ауоы]|процент|частот|остальн|срок|дол[ияюей]|критери|цифр|числ|средн|сумм|разбор|анализ|документ|конкретн|прошл|сильн|наибол|выше|ниже|исходн|финальн|максимал|главн|больш|основн|важне|экологич|сопостав|кажд|много|мало|сведени|ответ|значени|шкал|период|основани|уров(ень|н)|мест[оае]$|сказан|количеств|занима|позиц)/;
   const verbs = /^(провер|счит|рассчит|посчит|получ|сложил|складыв|состои|завис|объясни|поясни|покажи|разбер|расскажи|значит|означа|связа|причин|выстав|стави|присво|постав|вычисл|вход|вош|помеч|учт|учитыв|учел|учли|использ|брали|взя|нашл|найд|видн|достиг|закрыт|закрыл|был|повысил|снизил|добавил|дал|обосно|опреде|опира|строит|объясня)/;
-  const name = company.name.toLowerCase().replace(/ь$/, '');
+  const name = company.name.toLowerCase().replace('ё','е').replace(/ь$/, '');
   const known = w => link.test(w) || terms.test(w) || verbs.test(w) || subjects.some(re => re.test(w)) ||
     w === company.code.toLowerCase() || (w.startsWith(name) && /^(ь|а|у|е|и|ом|ю|ью)?$/.test(w.slice(name.length)));
   const followUp = /^(почему|поясни(те)?|объясни(те)?|подробнее)( так)?[?!. ]*$/.test(q.trim());
@@ -38,15 +38,14 @@ function answerQuestion(text, company, focus = -1) {
 
   const active = factors.filter(f => f.value != null);
   if (!active.length) return refuse;
-  const strongest = active.reduce((a, b) => a.value >= b.value ? a : b);
-  const weight = 100 / active.length;
+  const strongest = active.reduce((a, b) => a.contribution >= b.contribution ? a : b);
   const pct = v => String(percent(v)).replace('.', ',') + '%';
-  const contribution = f => (f.value / active.length).toFixed(3).replace('.', ',');
+  const contribution = f => f.contribution.toFixed(3).replace('.', ',');
   const reply = (index, str) => ({
     ok: true, focus: index,
     text: str.replace(/(^|\s)([авикосуя]) /gi, '$1$2\u00a0').replace(/ —/g,'\u00a0—').replace(/(\d) (год|декабря|компан|отчёт)/g,'$1\u00a0$2')
   });
-  if (match(/^(мест[оае]$|позиц)/) && !hits[6] && company.rank) return reply(-1, `Место по риску — ${company.rank} из 9. Индекс — ${score}. Первой идёт компания с самым высоким риском.`);
+  if (match(/^(мест[оае]$|позиц)/) && !hits[6] && company.rank) return reply(-1, `Место по риску — ${company.rank} из ${company.ratedCount}. Индекс — ${score}. Первой идёт компания с самым высоким риском.`);
   const byFactor = hits.slice(0, 5).indexOf(true);
   const general = exactScore || match(/^(индекс|методик|формул|проект|риск|гринвошинг|итог|вывод|фактор|общ|вес|кажд)/);
   const share = match(/^вклад/);
@@ -63,12 +62,12 @@ function answerQuestion(text, company, focus = -1) {
   if (target >= 0 && target < 5) {
     const f = factors[target];
     const label = `«${f.name}»`;
-    if (f.value == null) return reply(target, `${label}. Итоги по целям неизвестны, поэтому показатель не вошёл в индекс.`);
+    if (f.value == null) return reply(target, `${label}. ${f.explain}`);
     const value = `${label} — ${pct(f.value)}.`;
     const reason = f.explain.split(/\.\s+/, target === 3 || (target === 4 && f.value === 1) ? 2 : 1).join('. ').replace(/\.?$/, '.');
     const formula = f.formula.replace(/\.$/, '');
     if (!share && subscore === target) return reply(target, `${reason} ${formula}${formula.includes('%') ? '' : `, или ${pct(f.value)}`}.`);
-    const calc = share ? `Вес показателя — ${weight}%.` : `${reason} ${formula}.`;
+    const calc = share ? `Вес показателя — ${pct(f.weight)}.` : `${reason} ${formula}.`;
     return reply(target, `${value} ${calc} Вклад в индекс — ${contribution(f)}.`);
   }
   if (target === 5) {
@@ -79,19 +78,17 @@ function answerQuestion(text, company, focus = -1) {
     const reason = item.reason.replace(/В\s+\S+\s+смену срока/, 'Смену срока');
     return reply(5, `${item.title}. ${reason} ${item.ref}.`);
   }
-  if (target === 6) return reply(6, `Индекс риска компании «${company.name}» — ${score}. ${company.rank && !hits[6] ? `Место по риску — ${company.rank} из 9. ` : ''}Рейтинг RAEX — ${company.raex} на 1 декабря 2023 года по отчётности за 2022 год. Рейтинг не входит в индекс.`);
+  if (target === 6) return reply(6, `Индекс риска компании «${company.name}» — ${score}. ${company.rank && !hits[6] ? `Место по риску — ${company.rank} из ${company.ratedCount}. ` : ''}${company.raex ? `Рейтинг RAEX — ${company.raex} на 1 декабря 2023 года по отчётности за 2022 год. Рейтинг не входит в индекс.` : 'Данных RAEX в карточке нет.'}`);
   if (target === 7) {
     const count = n => `${n} (${pct(n/total)})`;
-    return reply(7, `Всего заявлений — ${total}. Недостаточно данных — ${count(open)}. Подтверждено — ${count(confirmed)}. Противоречия — ${count(conflicts)}. Декларации — ${count(declarations)}.`);
+    return reply(7, `Всего заявлений — ${total}. Подтверждено — ${count(confirmed)}. Противоречия — ${count(conflicts)}, из них срывов целей — ${company.missed}. Класс D — ${count(declarations)}, включая случаи с недостатком доказательств.`);
   }
   if (match(/^гринвошинг/) && !match(/^(риск|индекс|балл|оцен)/)) return reply(-1, 'Гринвошинг — расхождение между экологическими заявлениями компании и фактами. По индексу нельзя судить о намерениях компании.');
-  if (match(/^(проект|отчет)/) && !match(/^(индекс|методик|риск|оцен|вывод|результат|итог)/)) return reply(-1, 'Сравниваем заявления компаний с фактами. В выборке 92 отчёта 30 компаний за 2023–2025 годы. Индекс рассчитан для девяти компаний.');
-  const count = active.length === 5 ? 'пяти' : 'четырёх';
-  const skipped = active.length === 5 ? '' : ' Итоги по целям неизвестны, поэтому их исключили из расчёта.';
-  const base = `Индекс ${score} — среднее ${count} показателей. Вес каждого — ${weight}%.`;
+  if (match(/^(проект|отчет)/) && !match(/^(индекс|методик|риск|оцен|вывод|результат|итог)/)) return reply(-1, `Сравниваем заявления компаний с фактами. В выборке 92 отчёта 30 компаний за 2023–2025 годы. Индекс получили ${company.ratedCount} из 30.`);
+  const base = `Индекс ${score} — сумма взвешенных показателей по варианту E.`;
   if (match(/^(вес|кажд|фактор|методик|формул|складыв|состои)/)) {
-    const names = active.map(f => `«${f.name}»`).join(', ');
-    return reply(-1, `${base} В расчёт входят ${names}.${skipped}`);
+    const names = active.map(f => `«${f.name}» ${pct(f.weight)}`).join(', ');
+    return reply(-1, `${base} В расчёт входят ${names}.`);
   }
-  return reply(-1, `${base} Наибольший вклад у показателя «${strongest.name}» — ${contribution(strongest)}.${skipped}`);
+  return reply(-1, `${base} Наибольший вклад у показателя «${strongest.name}» — ${contribution(strongest)}.`);
 }

@@ -54,7 +54,7 @@ class PipelineTest(unittest.TestCase):
         self.assertEqual(decode({'items':[[1,'ER','энергопотребление снизилось на 8%']]},ids)[0],{})
 
     @staticmethod
-    def new_report(name,folder,progress):
+    def new_report(name,folder,progress,**kwargs):
         folder.mkdir()
         pdf=folder/'discovered.pdf'
         with pymupdf.open() as doc:
@@ -117,12 +117,85 @@ class PipelineTest(unittest.TestCase):
             self.assertIsNone(data['summary']['score'])
             check(root/'result.zip',root/'result.xlsx')
             with ZipFile(root/'result.zip') as z:
+                card=json.loads(z.read('Тест/Проверка/scorecard.json'))
+                self.assertEqual(card['scale_mode'],'sqrt')
+                self.assertEqual(card['weights_used']['missed_goals_rate'],.30)
+                self.assertEqual(card['weights_used']['declaration_rate'],.10)
                 calls=json.loads(z.read('Тест/Источники/calls.json'))['requests'][0]
                 self.assertTrue(calls['retried'] and calls['model_ok'])
                 self.assertEqual(calls['model_ids'],1)
                 self.assertEqual(calls['candidates_without_anchor'],0)
                 self.assertIn('Тест/Проверка/Заключения/Тест.xlsx',z.namelist())
                 self.assertEqual(len(json.loads(z.read('Тест/Источники/decisions.json'))),1)
+
+    def test_agent_labels_require_exact_pdf_and_complete_set(self):
+        from flow_extract import agent_review
+        reports=[dict(report_id='A',pdf_source_sha256='abc',packaged_md_sha256='def')]
+        bundles=[('prompt',{1:('A','1.1','В 2024 году объём выбросов снизился на 20 %.')})]
+        with tempfile.TemporaryDirectory() as tmp:
+            output=Path(tmp)/'review.json'
+            agent_review(reports,bundles,'rules',output,None)
+            blank=json.loads(output.read_bytes())
+            for invalid in (blank, dict(blank,rows=[]),
+                            dict(blank,rows=[['A','1.1','новая цитата','ER']])):
+                output.write_text(json.dumps(invalid))
+                with self.assertRaises(RunError):
+                    agent_review(reports,bundles,'rules',output,output)
+            blank['rows'][0][-1]='ER'
+            output.write_text(json.dumps(blank))
+            labels=agent_review(reports,bundles,'rules',output,output)
+            self.assertEqual(labels['A','1.1'][0],'ER')
+            reports[0]['pdf_source_sha256']='changed'
+            with self.assertRaises(RunError):
+                agent_review(reports,bundles,'rules',output,output)
+
+    def test_more_than_six_packets_without_paid_access(self):
+        import flow_extract
+        import flow_model
+        import os
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(os.environ,ESG_REMOTE_MODEL='0'):
+            job=Path(tmp)
+            found=self.new_report('Тест',job/'download',None)
+            reports,proof,reviews=flow_run.flow_pdf.process(found,'Тест',job,lambda *_:None)
+            original=flow_extract.packets(reports)
+            bundles=original[1]+[('empty',{})]*7
+            with patch('flow_extract.packets',return_value=(original[0],bundles)):
+                records,requests=flow_extract.classify(reports,proof,reviews,job,flow_model.Reviewer(),lambda *_:None)
+            self.assertEqual(len(requests),len(bundles))
+            self.assertEqual(len(records),1)
+            self.assertFalse(any(item['model_ok'] for item in requests))
+
+    def test_prepare_and_agent_review_preserve_explicit_label_and_missing_type(self):
+        import shutil
+        import os
+        def documents(name,folder,progress,**kwargs):
+            folder.mkdir()
+            pdf=folder/'copy.pdf'
+            shutil.copyfile(original['path'],pdf)
+            kwargs['omissions'].append(dict(year=2024,type='ОУР',reason='Нет доступа'))
+            return [dict(original,path=str(pdf))]
+        with tempfile.TemporaryDirectory() as work, patch.dict(os.environ, ESG_LOCAL_CHECKOUT='1'), \
+                patch('discovery.discover',documents), patch('evidence.fetch_public',side_effect=ValueError()), \
+                patch.object(flow_run.Reviewer,'request',side_effect=AssertionError('No paid model')):
+            root=Path(work).resolve()
+            original=self.new_report('Тест',root/'original',None)[0]
+            first,second=root/'first',root/'second'
+            first.mkdir()
+            second.mkdir()
+            args=flow_run.run('Тест',first,first,lambda **_:None,prepare=True)
+            self.assertEqual(args['candidates'],1)
+            self.assertFalse((first/'result.xlsx').exists())
+            source=first/'review.json'
+            review=json.loads(source.read_bytes())
+            review['rows'][0][-1]='SR'
+            source.write_text(json.dumps(review))
+            result=flow_run.run('Тест',second,second,lambda **_:None,review=source)
+            self.assertEqual(result['summary']['omissions'][0]['type'],'ОУР')
+            self.assertTrue(result['summary']['needs_review'])
+            with ZipFile(second/'result.zip') as z:
+                records=json.loads(z.read('Тест/Данные/TST-2024-ГО.json'))
+                self.assertEqual(records['claims'][0]['review']['accepted'],'SR')
+            check(second/'result.zip',second/'result.xlsx',pdf=second/'pdf')
 
     def test_missing(self):
         with tempfile.TemporaryDirectory() as work, patch('discovery.discover',return_value=[]), \

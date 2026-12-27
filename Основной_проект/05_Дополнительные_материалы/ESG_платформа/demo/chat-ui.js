@@ -56,19 +56,20 @@ function evidence(row,focus,item){
    return values(data.slice(0,-1))+`<div class="plotNote">${data[data.length-1]}</div>
     <div class="chatPages">${item.links.map(([stem,n])=>`<a href="#pdf/${stem}/${n}">${icon('doc')}${stem.split('-')[1]} · с. ${n}</a>`).join('')}</div>`
  }
+ if(focus===6&&!row.raex)return values([['Индекс риска',row.score]])
  if(focus===6)return values([['Индекс риска',row.score],['Рейтинг RAEX',row.raex]])+'<div class="plotNote">У рейтинга RAEX своя шкала. Сравнивать его с индексом напрямую нельзя.</div>'
  if(focus===7){
-  const groups=[['Подтверждено',row.confirmed],['Противоречия',row.conflicts],['Декларации',row.declarations],['Недостаточно данных',row.open]]
+  const groups=[['Подтверждено',row.confirmed],['Цель не достигнута',row.missed],['Факт опровергнут',row.facts],['Класс D',row.declarations]]
   return plot('Доля заявлений в каждой группе',groups.map(([title,n])=>[title,n/row.total,pc(n/row.total)]))
  }
  if(focus>=0){
    const f=row.factors[focus]
    if(f.value===null)return `<div>${f.explain}</div>`
-   return `<b class="plotTitle">${f.formula}</b>`+values([['Значение',fmt(f.value)],['Вес',pc(1/active.length)],['Вклад',fmt(f.value/active.length)]])
+   return `<b class="plotTitle">${f.formula}</b>`+values([['Значение',fmt(f.value)],['Вес',pc(f.weight)],['Вклад',fmt(f.contribution)]])
  }
- const sum=active.reduce((n,f)=>n+f.value,0)
- return plot('Из чего складывается индекс',active.map(f=>[f.name,sum?f.value/sum:0,fmt(f.value/active.length)]))+
-   `<div class="plotTotal">Индекс риска<b>${row.score}</b></div><div class="plotNote">Каждый показатель имеет вес ${pc(1/active.length)}. Вклады округлены до тысячных.</div>`
+ const sum=active.reduce((n,f)=>n+f.contribution,0)
+ return plot('Из чего складывается индекс',active.map(f=>[f.name,sum?f.contribution/sum:0,fmt(f.contribution)]))+
+   `<div class="plotTotal">Индекс риска<b>${row.score}</b></div><div class="plotNote">Вариант E. Вклады округлены до тысячных.</div>`
 }
 function connectChat(row){
  row.rank=rows.indexOf(row)+1
@@ -167,9 +168,9 @@ function connectChat(row){
    context=result.focus
    const item=row.cases.find(x=>result.text.includes(x.title))
    refs=localRefs(row,context,item)
-   const src=context>=0&&context<5?pilot+row.factors[context].src:
+   const src=context>=0&&context<5?summaryFolder+row.factors[context].src:
     context===5?item?.url:
-    context===6?raexUrl:pilot+'Сводка_9_компаний.csv'
+    context===6&&row.raex?raexUrl:summaryFolder+'Сводка_30_компаний.csv'
    const details=/^(Гринвошинг|Сравниваем)/.test(result.text)?'':evidence(row,context,item)
    const outer=say('theirs',result.text,src,details,detail)
    const note=document.createElement('span')

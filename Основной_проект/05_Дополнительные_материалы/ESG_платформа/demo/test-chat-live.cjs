@@ -4,8 +4,8 @@ const fs=require('node:fs'),path=require('node:path')
 const {chromium}=require('playwright')
 const base='https://synapt.tech/esg/'
 const vendor=/deep[ -]?seek|дип[ -]?с[ие]к/i
-const companies=fs.readFileSync(path.join(__dirname,'catalogue','Сводка_9_компаний.csv'),'utf8')
-  .trim().split(/\r?\n/).slice(1).map(line=>line.split(';'))
+const companies=require('./factors.cjs').snapshot().rows.filter(r=>r.score!==null)
+ .sort((a,b)=>Number(b.code==='GAZP')-Number(a.code==='GAZP')).slice(0,9)
 async function main(){
  assert.equal(process.argv[2],'live','Use live to authorize the 12 public requests')
  assert.equal(companies.length,9)
@@ -14,12 +14,12 @@ async function main(){
  try{
   async function open(row){
    const p=await browser.newPage({locale:'ru-RU',viewport:{width:1366,height:768}})
-   const code=row[0],posts=[]
+   const code=row.code,posts=[]
    p.on('pageerror',e=>errors.push(e.message))
    p.on('request',r=>{if(r.method()==='POST')posts.push(r)})
    await p.goto(base+'chat.html#'+code,{waitUntil:'domcontentloaded',timeout:60000})
    await p.locator('#chatPage:not([hidden]) #chatWindow').waitFor({timeout:50000})
-   const score=Number(row[17]).toFixed(3).replace('.',',')
+   const score=row.score
    assert.equal(await p.locator('.chatScore b').innerText(),score)
    async function ask(n){
     const count=posts.length
@@ -45,7 +45,7 @@ async function main(){
     assert.ok(result.sources.length>0)
     assert.ok((await p.locator('.theirs').last().innerText()).includes(result.answer))
     if(n<=0)assert.ok(result.answer.replaceAll('.',',').includes(score),'Expected '+score)
-    if(n===2)assert.ok(result.answer.includes(row[5]))
+    if(n===2)assert.ok(result.answer.includes(String(row.declarations)))
     if(n===1)assert.ok(result.sources.some(s=>/^F/.test(s.id)))
    }
    return {ask,code}

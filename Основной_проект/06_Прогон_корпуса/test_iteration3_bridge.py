@@ -582,7 +582,7 @@ class Iteration3BridgeTests(unittest.TestCase):
             self.assertEqual(len(written_preds), 3)
             self.assertEqual([p["label"] for p in written_preds], ["supported", "declarative", "contradicted"])
 
-    def test_isae3000_assurance_closes_insufficient_evidence_only_when_assured(self):
+    def test_isae3000_requires_exact_claim_and_audited_indicator(self):
         assured_claim = {
             "claim_id": "SIBR-2024-010",
             "company_id": "SIBR",
@@ -623,9 +623,35 @@ class Iteration3BridgeTests(unittest.TestCase):
         ]
         web_insuff = {"verdict": "insufficient_evidence", "reason": "Внешний пресс-релиз не найден."}
 
-        res_assured = iteration3_bridge.evaluate_claim_hybrid(
-            assured_claim, web_factcheck=web_insuff, assurance_rows=assurance_rows
-        )
+        assured_claim.update(year=2024, pdf="https://example.org/SIBR.pdf#page=88",
+                             metric="Объём обучения", perimeter="сотрудников",
+                             value="5,3", unit="млн человеко-часов")
+
+        def evaluate(claim, opinion, verdict=web_insuff):
+            return iteration3_bridge.evaluate_claim_hybrid(
+                claim, web_factcheck=verdict, assurance_rows=[opinion]
+            )
+
+        self.assertEqual(evaluate(assured_claim, assurance_rows[0])["label"], "insufficient_evidence")
+        opinion = dict(assurance_rows[0], claim_id=assured_claim["claim_id"],
+                       claim_pdf=assured_claim["pdf"], verified_quote=assured_claim["quote"],
+                       source_url="https://example.org/SIBR.pdf#page=210", scope_verified=True,
+                       scope_quote="Объём обучения сотрудников, млн человеко-часов.",
+                       metric="Объём обучения", perimeter="сотрудников", value="5,3", unit="млн человеко-часов")
+        for delta in [{"type": "обязательство"}, {"type": "декларация"}, {"quantitative": False},
+                      {"perimeter": "подрядчиков"}, {"unit": "тыс. человеко-часов"},
+                      {"value": "5,32"}, {"year": 2025}, {"report_id": "SIBR-2024-ОУР"},
+                      {"pdf": "https://example.org/other.pdf#page=88"}]:
+            with self.subTest(claim=delta):
+                self.assertEqual(evaluate(dict(assured_claim, **delta), opinion)["label"], "insufficient_evidence")
+        for delta in [{"claim_id": "other"}, {"assurance_type": "public"}, {"scope_verified": False},
+                      {"status": "unknown"}, {"scope_quote": "Объём обучения подрядчиков, млн человеко-часов."},
+                      {"locator": ""}, {"source_url": "https://example.org/SIBR.pdf#page=12"}]:
+            with self.subTest(opinion=delta):
+                self.assertEqual(evaluate(assured_claim, dict(opinion, **delta))["label"], "insufficient_evidence")
+        for verdict in ("partial", "not_due", "false"):
+            self.assertEqual(evaluate(assured_claim, opinion, {"verdict": verdict})["raw_status"], verdict)
+        res_assured = evaluate(assured_claim, opinion)
         self.assertEqual(res_assured["label"], "supported")
         self.assertEqual(res_assured["source_layer"], "assured_primary_report")
 

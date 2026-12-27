@@ -1,3 +1,5 @@
+const scoreRows=require('./factors.cjs').snapshot().rows.filter(r=>r.score!==null)
+const indexByCode=Object.fromEntries(scoreRows.map(r=>[r.code,r.score]))
 const {chromium}=require('playwright')
 const assert=require('node:assert/strict')
 const {checkProgress,openGuide,jumpToScene,checkCoverage}=require('./verify.cjs')
@@ -23,7 +25,7 @@ async function catalogueCheck(page,code,name,score){
   const c=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true})
   const p=await c.newPage()
   assert.equal((await p.goto(base,{waitUntil:'domcontentloaded'})).status(),200)
-  await catalogueCheck(p,'CHMF','Северсталь','0,271')
+  await catalogueCheck(p,'CHMF','Северсталь',indexByCode.CHMF)
   await p.waitForFunction(()=>navigator.serviceWorker.controller!=null,null,{timeout:25000})
   const {keys,bundles}=await p.evaluate(async()=>{
     const names=(await caches.keys()).filter(name=>name.startsWith('sber-esg-assets-'))
@@ -97,11 +99,11 @@ async function catalogueCheck(page,code,name,score){
   assert(releases.includes(new URL(bundles.find(f=>f.startsWith('guide-')),base).href),'The offline guide was not served by the active worker')
   await off.locator('#topSearch').tap()
   await off.waitForFunction(()=>scrollY<2)
-  await catalogueCheck(off,'ROSN','Роснефть','0,460')
+  await catalogueCheck(off,'ROSN','Роснефть',indexByCode.ROSN)
   await off.locator('.talk').tap()
   await off.locator('#question').fill('Почему такой индекс?')
   await off.locator('#question').press('Enter')
-  assert.match(await off.locator('.theirs').last().innerText(),/0,460/)
+  assert.match(await off.locator('.theirs').last().innerText(),new RegExp(indexByCode.ROSN))
   console.log('PASS five cached assets, offline guide → another company → seven stages → chat')
  } finally {await b.close()}
 })().catch(e=>{console.error(e);process.exitCode=1})

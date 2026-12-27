@@ -6,14 +6,21 @@ const {gzipSync}=require('node:zlib')
 const {execFileSync}=require('node:child_process')
 const assert = require('node:assert/strict')
 const esbuild = require('esbuild')
-const factorsFor = require('./factors.cjs')
+const summary=require('./factors.cjs').snapshot()
 const read = f => fs.readFileSync(path.join(__dirname, f),'utf8')
 const output = path.resolve(process.argv[2] || path.join(__dirname,'dist'))
+const portable=process.env.ESG_PORTABLE==='1'
 const retained=process.env.ESG_RETAIN_CLAIMS_PAGE&&fs.readFileSync(process.env.ESG_RETAIN_CLAIMS_PAGE,'utf8')
 const dataset=JSON.parse(retained?retained.match(/<script type="application\/json" id="dataset">([\s\S]*?)<\/script>/)[1]:execFileSync('python3',[path.join(__dirname,'claims_data.py')],{encoding:'utf8',maxBuffer:16*1024*1024}))
+if(retained){
+ assert(!portable,'Build portable claims from the source registry')
+ assert.deepEqual(dataset.overview.quality,summary.quality,'Rebuild the claims page for this scorecard')
+ assert.equal(dataset.overview.example.index,summary.rows.find(r=>r.code==='CHMF').index)
+ assert(dataset.claims.every(c=>c.decision===summary.decisions[c.id]),'Stale claim decisions')
+}
 const publicJSON = value => JSON.stringify(value).replaceAll('<','\\u003c')
 const notes = 'catalogue/'
-const source = read(notes+'Сводка_9_компаний.csv').trim().split(/\r?\n/).slice(1).map(row=>row.split(';'))
+const groups=JSON.parse(read(notes+'companies.json'))
 const cases = JSON.parse(read(notes+'cases.json').replace('В пилоте смену срока','Смену срока').replace('В пилоте смену срока','Смену срока'))
 const casePages=JSON.parse(read('catalogue/casePages.json'))
 const library=JSON.parse(read('catalogue/library.json'))
@@ -25,8 +32,9 @@ for(const [code,items] of Object.entries(cases))for(const item of items){
    assert(stem.startsWith(code+'-')&&Number.isInteger(n)&&n>0&&n<=library[stem].pages)
    return stem.split('-')[1]+' г., с. '+n
  }).join(' · ')
+ if(['TATN-2023-013','CHMF-2023-011'].includes(item.id))item.status='Исходная цель не достигнута'
  if(item.id==='NORN-2025-006')item.reason='Ориентир по повторному использованию воды составляет не менее 80%. В 2025 году доля достигла 80,1%. В расчёте выполнения целей этот результат остаётся промежуточным.'
- if(item.id==='SIBR-2024-008')item.reason='В отчёте за 2024 год компания указала срок до 2029 года, в следующем — 2030 год. Смену срока учли как противоречие. Срок исполнения ещё не наступил.'
+ if(item.id==='SIBR-2024-008')item.reason='В отчёте за 2024 год компания указала срок до 2029 года, в следующем — 2030 год. Смена срока не доказывает срыв цели.'
 }
 const meta = {
  GAZP:['Газпром','gazprom','Нефть и газ','BBB'],
@@ -39,21 +47,23 @@ const meta = {
  RUAL:['РУСАЛ','rusal','Металлургия','A'],
  TATN:['Татнефть','tatneft','Нефть и газ','AA']
 }
-const rows = source.map(r=>{
- const [code]=r
- const [name,asset,industry,raex]=meta[code]
- const [total,confirmed,conflicts,declarations,open,met,missed,unknown]=r.slice(1,9).map(Number)
- const events=Number(r[12].split('/')[0]),assurance=Number(r[13]),expected=Number(r[17])
- assert.equal(total,confirmed+conflicts+declarations+open)
- const verified=confirmed+conflicts
- const components=[conflicts/verified,declarations/total,missed/(met+missed),Math.min(events/5,1),assurance].filter(Number.isFinite)
- assert(verified>=3 && components.length>=3)
- assert.equal(Number((components.reduce((a,b)=>a+b)/components.length).toFixed(3)),expected)
- assert(cases[code].every(c=>c.id.startsWith(code+'-') && c.url.startsWith('https://github.com/da9mos/greenwashing/blob/188603036f')))
- return {code,name,industry,asset,raex,total,confirmed,conflicts,declarations,open,met,missed,unknown,events,assurance,score:expected.toFixed(3).replace('.',','),cases:cases[code]}
-}).sort((a,b)=>b.score.localeCompare(a.score))
-assert.equal(new Set(rows.map(c=>c.code)).size,9)
-assert.deepEqual(['total','confirmed','conflicts','declarations','open'].map(k=>rows.reduce((n,r)=>n+r[k],0)),[295,28,5,38,224])
+const rows=summary.rows.filter(r=>r.score!==null)
+for(const r of rows){
+ r.raex=meta[r.code]?.[3]||null
+ r.cases=cases[r.code]||[]
+ assert(r.cases.every(c=>c.id.startsWith(r.code+'-') && c.url.startsWith('https://github.com/da9mos/greenwashing/blob/188603036f')))
+}
+const example=summary.rows.find(r=>r.code==='CHMF')
+Object.assign(dataset.overview,{rated:rows.length,analysed:summary.total,example,quality:summary.quality})
+assert.deepEqual(new Set(dataset.claims.map(c=>c.id)),new Set(Object.keys(summary.decisions)))
+for(const c of dataset.claims)c.decision=summary.decisions[c.id]
+for(const r of summary.rows){
+ const claims=dataset.claims.filter(c=>c.code===r.code&&c.decision!=='excluded')
+ const count=label=>claims.filter(c=>c.decision===label).length
+ assert.deepEqual([claims.length,count('supported'),count('missed'),count('contradicted'),count('declarative')],
+                  [r.total,r.confirmed,r.missed,r.facts,r.declarations],r.code)
+}
+
 const min = (str,loader='js')=>esbuild.transformSync(str,{loader,minify:true,target:'es2020',charset:'utf8',legalComments:'none'}).code.trim()
 const bytes=f=>fs.readFileSync(path.join(__dirname,f))
 const id=b=>createHash('sha256').update(b).digest('hex').slice(0,12)
@@ -70,12 +80,11 @@ for(const [stem,item] of Object.entries(library)){
 }
 // Only resolve cover URLs here. The three thumbnails load when the chat opens.
 for(const row of rows){
- row.factors=factorsFor(row)
  row.books=[2023,2024,2025].map(year=>{
    const stem=Object.keys(library).find(k=>k.startsWith(`${row.code}-${year}-`))
-   assert(stem,`Missing cover ${row.code} ${year}`)
-   return [stem,thumbs[stem]]
- })
+   return stem&&[stem,thumbs[stem]]
+ }).filter(Boolean)
+ row.documentCount=Object.keys(library).filter(k=>k.startsWith(row.code+"-")).length
 }
 const data=JSON.stringify(rows).replaceAll('<','\\u003c')
 const js = min(`(()=>{const rows=${data},styles=${JSON.stringify(min(read('report.css')+'\n'+read('chat-ui.css'),'css'))};\n${read('chat.js')}\n${read('chat-ai.js')}\n${read('chat-ui.js')}\n${read('report.js')}\n})()`)
@@ -90,7 +99,6 @@ function compactMark(original,code){
  return optimize(sampled,{floatPrecision:2,plugins:['preset-default',{name:'prefixIds',params:{prefix:code}}]}).data
 }
 const registry=JSON.parse(read('../data/registry.json'))
-const groups=JSON.parse(read('catalogue/companies.json'))
 assert.equal(registry.length,92);assert.equal(groups.length,30)
 assert.deepEqual(new Set(groups.map(c=>c.code)),new Set(registry.map(r=>r.company_id)))
 const rank=Object.keys(meta)
@@ -123,9 +131,10 @@ const directory=groups.map(({code,name,aliases})=>{
    assert(item&&item.pages===r.physical_pages&&item.size>10000)
    return {key:stem,year:r.year,pages:item.pages,mb:Number((item.size/1048576).toFixed(1)),w:item.w,h:item.h,title:title(r),version:item.cover,thumb:thumbs[stem]}
  }).sort((a,b)=>b.year-a.year||a.title.localeCompare(b.title,'ru'))
- documents[code]={about:profile.about,docs}
+ const result=summary.rows.find(r=>r.code===code)
+ documents[code]={about:profile.about,docs,reason:result.reason}
  assert(docs.length>=2&&docs.length<=4)
- return [code,name,aliases,rows.find(row=>row.code===code)?.score||null]
+ return [code,name,aliases,result.score,result.rank]
 })
 assert.equal(Object.keys(pictures).length,2*registry.length)
 const bookScript=min(`(()=>{const books=${JSON.stringify(documents).replaceAll('<','\\u003c')},styles=${JSON.stringify(min(read('library.css'),'css'))};\n${read('library.js')}\n})()`)
@@ -153,18 +162,18 @@ assert.equal(paths.length,13)
 const defs=brandSvg.match(/<defs>[\s\S]*?<\/defs>/)[0]
 const lettering=paths.slice(0,4).join('').replace(/fill:rgb\(.*?\);/g,'fill:currentColor;')
 const brand=optimize(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 171 48">${defs}${paths.slice(6).join('')}${paths[5]}${lettering}</svg>`,{floatPrecision:2,plugins:['preset-default',{name:'prefixIds',params:{prefix:'sb'}}]}).data.replace(/<svg\b[^>]*>/,'<symbol id="wordmark" viewBox="0 0 171 48">').replace('</svg>','</symbol>')
-const figures=Object.fromEntries(rows.map(r=>{
+const figures=Object.fromEntries(summary.rows.map(r=>{
  const docs=documents[r.code].docs
  return [r.code,[docs.length,docs.reduce((n,d)=>n+d.pages,0),r.total,r.confirmed,r.conflicts,r.open,r.score]]
 }))
-assert.equal(Object.values(figures).reduce((n,f)=>n+f[0],0),28)
-assert.equal(Object.values(figures).reduce((n,f)=>n+f[1],0),4990)
+assert.equal(Object.values(figures).reduce((n,f)=>n+f[0],0),92)
+assert.equal(Object.values(figures).reduce((n,f)=>n+f[1],0),14731)
 // Optional, private full-text index. Never write it into a public build.
 if(process.env.ESG_CHAT_INDEX){
  const target=path.resolve(process.env.ESG_CHAT_INDEX)
  assert(![output,path.resolve(__dirname,'dist')].some(root=>target.startsWith(root+path.sep)))
- const claims=dataset.claims.filter(c=>c.origin==='archive' && meta[c.id.split('-')[0]])
- assert.equal(claims.length,295)
+ const claims=dataset.claims.filter(c=>rows.some(r=>r.code===c.code))
+ assert.equal(new Set(claims.map(c=>c.code)).size,rows.length)
  execFileSync('python3',[path.join(__dirname,'../company_api/build_index.py'),target],{
    input:JSON.stringify({rows,claims,library}),stdio:['pipe','inherit','inherit']
  })
@@ -198,9 +207,10 @@ const html=read('index.html').replace('/* WELCOME_CSS */',()=>min(read('welcome.
  .replace('/* TIMER_JS */',()=>min('(()=>{const figures='+JSON.stringify(figures)+',overview='+publicJSON(dataset.overview)+';'+read('run.js')+'\n'+read('search.js')+'\n})()'))
  .replace(/>\s+</g,'><')
 fs.mkdirSync(output,{recursive:true})
+fs.writeFileSync(path.join(output,summary.src),'\ufeff'+summary.source)
 const release=id(html+read('sw.js'))
 const sw=min(`(()=>{const files=${JSON.stringify(files)},release="${release}";${read('sw.js')}\n})()`)
-if(!retained)for(const [code,info] of Object.entries(dataset.journals)){
+if(!retained&&!portable)for(const [code,info] of Object.entries(dataset.journals)){
  assert(/^[A-Z]{4}$/.test(code))
  const content=publicJSON(info)
  const name='journal-'+code+'-'+id(content)+'.json'
@@ -220,6 +230,7 @@ if(!retained){
  }
  dataset.lines={}
  for(const [key,records] of byBook){
+   if(portable){dataset.lines[key]=records;continue}
    const json=publicJSON(records)
    const name='lines-'+id(json)+'.json'
    fs.writeFileSync(path.join(output,name),json)
@@ -246,4 +257,4 @@ for(const [name,data] of Object.entries(pictures)){
  fs.mkdirSync(path.dirname(path.join(output,name)),{recursive:true})
  fs.writeFileSync(path.join(output,name),data)
 }
-console.log('Checked 30 companies, 92 reports and nine scores.')
+console.log(`Checked 30 companies, 92 reports, ${summary.total} scored claims, ${summary.count} indices.`)

@@ -15,7 +15,7 @@ history.scrollRestoration='manual'
 window.scrollTo(0,0)
 const glyph=(id,cls='icon')=>`<svg class="${cls}" aria-hidden="true"><use href="#${id}"/></svg>`
 const logo=c=>glyph('logo'+c.code,'logo')
-const catalogue=directory.map(([code,name,aliases,rated])=>({code,name,rated,keys:[name,code,...aliases].map(norm)}))
+const catalogue=directory.map(([code,name,aliases,rated,rank])=>({code,name,rated,rank,keys:[name,code,...aliases].map(norm)}))
 const shortNames={SHLZ:'ЩЛЗ',IRKN:'ИНК'}
 const item=(c,compact=false)=>`${logo(c)}<span>${compact&&shortNames[c.code]?`<span class="lengthy">${esc(c.name)}</span><span class="abbr">${shortNames[c.code]}</span>`:esc(c.name)}</span>${c.rated?'':'<i class="unscored" aria-hidden="true"></i>'}`
 function loadReport(){
@@ -123,7 +123,7 @@ window.esgSearch={q,lite,norm,esc,glyph,logo,catalogue,files,filter,loadReport,r
 }}
 performance.mark('search-ready')
 const filters=$('catalogue-filters').querySelectorAll('button')
-const rated=catalogue.filter(c=>c.rated).sort((a,b)=>b.rated.localeCompare(a.rated))
+const rated=catalogue.filter(c=>c.rated).sort((a,b)=>a.rank-b.rank)
 function renderList(list,ranked){
  const title=$('catalogue-title')
  title.firstChild.textContent=ranked?'Рейтинг по риску ':list===catalogue?'Компании выборки ':'Компании без индекса '

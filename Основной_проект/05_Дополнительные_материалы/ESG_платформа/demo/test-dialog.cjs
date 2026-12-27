@@ -1,3 +1,5 @@
+const scoreRows=require('./factors.cjs').snapshot().rows.filter(r=>r.score!==null)
+const indexByCode=Object.fromEntries(scoreRows.map(r=>[r.code,r.score]))
 // Change the viewport and test the same route that a shared report link uses.
 const {simulateChatOutage,answered}=require('./verify.cjs')
 const {chromium,webkit}=require('playwright')
@@ -47,7 +49,7 @@ async function run(browser,prefix,width,height){
    await $('#chatPage:not([hidden]) #chatWindow').waitFor()
    await page.waitForFunction(()=>[...document.querySelectorAll('.chatBooks img')].every(i=>i.complete&&i.naturalWidth>0))
    await page.waitForTimeout(700)
-   assert.equal(await $('.chatScore b').innerText(),'0,271')
+   assert.equal(await $('.chatScore b').innerText(),indexByCode.CHMF)
    assert(!await $('.plush').getAttribute('src'),'premature main image')
    assert.equal(page.url(),base+'chat.html#CHMF')
    assert.equal(await $('#chatWindow').evaluate(el=>el.closest('dialog')===null),true)
@@ -60,7 +62,7 @@ async function run(browser,prefix,width,height){
    assert.equal(await $('.chatData:visible').count(),0)
    await click('.answerActions button[aria-expanded]')
    assert.equal(await $('.chatData:visible .chatBar').count(),5)
-   assert.equal(await $('.plotTotal b').innerText(),'0,271')
+   assert.equal(await $('.plotTotal b').innerText(),indexByCode.CHMF)
    await shot('index')
    await click('#answerMode button:nth-child(2)')
    await send('Как проверили это заявление?')
@@ -105,17 +107,17 @@ async function run(browser,prefix,width,height){
    await click('#down')
    await page.waitForTimeout(950)
    const filter=$('#catalogue-filters button')
-   for(const [n,count] of [[1,9],[2,21],[0,30]]){
+   for(const [n,count] of [[1,scoreRows.length],[2,30-scoreRows.length],[0,30]]){
      await click(filter.nth(n))
      assert.equal(await $('.co:visible').count(),count)
      if(n===1){
        assert.equal(await $('.co:visible .unscored').count(),0)
-       assert.deepEqual(await $('#companies.riskList b').allInnerTexts(),['0,460','0,303','0,271','0,239','0,209','0,196','0,181','0,157','0,063'])
+       assert.deepEqual(await $('#companies.riskList b').allInnerTexts(),scoreRows.map(r=>r.score))
        await shot('rated')
        await click('.co[data-code=CHMF]')
        await click('#profileBack')
        await $('#catalogue-title').waitFor()
-       assert.equal(await $('.co:visible').count(),9)
+       assert.equal(await $('.co:visible').count(),scoreRows.length)
      }
    }
    await shot('all')

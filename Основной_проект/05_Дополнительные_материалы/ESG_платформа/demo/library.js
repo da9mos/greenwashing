@@ -4,7 +4,8 @@ style.textContent=styles
 document.head.append(style)
 const $=id=>document.getElementById(id)
 const cover=(d,hash=d.version)=>'./covers/'+d.key+'-'+hash+'.webp'
-const pdf=d=>'./reports/'+d.key+'.pdf'
+const reportRoot=location.protocol==='file:'?'https://synapt.tech/esg/':'./'
+const pdf=d=>reportRoot+'reports/'+d.key+'.pdf'
 const pages=d=>d.pages+' стр.'
 const mb=d=>String(d.mb).replace('.',',')+' МБ'
 const symbolPrefix=$('dataset')?'book-':''
@@ -14,7 +15,7 @@ let life
 function release(){life?.abort();life=null}
 function company(c,{back,check,open,checked,fromReport}){
  release()
- const {docs,about}=books[c.code]
+ const {docs,about,reason}=books[c.code]
  const out=$('company')
  // Returning from the reader keeps the decoded covers, including any full-size retries.
  const profile=[c.code,!!checked,!!fromReport].join('-')
@@ -24,7 +25,7 @@ function company(c,{back,check,open,checked,fromReport}){
  <section class="business">
   <div class="bizLogo" aria-hidden="true"><div><svg class="logo"><use href="#logo${c.code}"/></svg></div></div>
   <h1 class="${c.name.length>16?'longName':''}" id="profileTitle" tabindex="-1">${c.name}</h1><p class="about">${about}</p>
-  <div class="profileAction">${checked?`<p class="reason" role="status">Индекс не рассчитан</p><button id="resetProfile">Новый поиск</button>`:'<button id="checkCompany">Проверить</button>'}</div>
+  <div class="profileAction">${checked?`<p class="reason" role="status">Индекс не рассчитан. ${reason.replaceAll("&","&amp;").replaceAll("<","&lt;")}</p><button id="resetProfile">Новый поиск</button>`:'<button id="checkCompany">Проверить</button>'}</div>
  </section>
  <section aria-labelledby="booksTitle" class="editions">
   <div class="booksHeading"><h2 id="booksTitle">Отчёты <span>${docs.length}</span></h2><span>${docs.at(-1).year}–${docs[0].year}</span></div>
@@ -182,7 +183,7 @@ function reader(c,stem,n,back,citation=history.state?.citation){
          if(signal.aborted||ticket!==key||document.hidden)return
          const ahead=new Image()
          ahead.fetchPriority='low'
-         ahead.src='./pages/'+stem+'/'+next+'.webp'
+         ahead.src=reportRoot+'pages/'+stem+'/'+next+'.webp'
        },550)
      }
    }
@@ -191,7 +192,7 @@ function reader(c,stem,n,back,citation=history.state?.citation){
      waiting=false
      if(!upgrade){sheet.hidden=true;$('paperWait').hidden=true;$('pageError').hidden=false}
    }
-   big.src=`./pages/${stem}/${pos}${target?'-hd':''}.webp`
+   big.src=`${reportRoot}pages/${stem}/${pos}${target?'-hd':''}.webp`
  }
  function zoomToText(){
    if(pos===cited&&kind&&stage.clientWidth<700){

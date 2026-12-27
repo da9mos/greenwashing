@@ -5,7 +5,7 @@ import json
 import subprocess
 import sys
 
-REVISION = '2c8d418b0ef34048f921864697134060d2bb2eb4'
+REVISION = '254512591058c63ec508534e8dd77e77aa5ee538'
 ROOT = 'Основной_проект'
 REPO = Path(__file__).resolve().parents[4]
 PARTS = {

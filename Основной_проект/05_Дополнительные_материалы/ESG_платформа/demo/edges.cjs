@@ -1,17 +1,17 @@
-// Validate all nine results and the 21 records with sources but without scores.
+// Validate each result and each company with sources but without a score.
 const {chromium}=require('playwright')
 const assert=require('node:assert/strict'), fs=require('node:fs'), path=require('node:path')
 const {openGuide,jumpToScene,checkProgress,simulateChatOutage,answered}=require('./verify.cjs')
 const base=process.argv[2]||'http://127.0.0.1:19687/'
-const expected={GAZP:'0,181',CHMF:'0,271',SIBR:'0,239',LKOH:'0,196',NORN:'0,063',PHOR:'0,209',ROSN:'0,460',RUAL:'0,157',TATN:'0,303'}
+const snapshot=require('./factors.cjs').snapshot()
+const expected=Object.fromEntries(snapshot.rows.filter(r=>r.score!==null).map(r=>[r.code,r.score]))
 const {createHash}=require('node:crypto')
 const library=require('./catalogue/library.json')
 const profiles=require('./catalogue/profiles.json')
 const registry=require('../data/registry.json')
 const catalogue=require('./catalogue/companies.json')
-const csv=fs.readFileSync(path.resolve(__dirname,'catalogue/Сводка_9_компаний.csv'),'utf8').trim().split(/\r?\n/).slice(1).map(s=>s.split(';'))
-const fields=Object.fromEntries(csv.map(row=>[row[0],row]))
-const rank=Object.keys(expected).sort((a,b)=>expected[b].localeCompare(expected[a]))
+const fields=Object.fromEntries(snapshot.rows.map(r=>[r.code,r]))
+const rank=Object.keys(expected)
 const fmt=n=>n.toFixed(3).replace('.',',')
 const suffix={ОУР:'our',ЭО:'eo',ИО:'io',ГО:'go'}
 function reportFiles(code){
@@ -46,7 +46,7 @@ function capture(p){
  return {errors,requests}
 }
 async function check(b,code,i){
- const context=await b.newContext({serviceWorkers:'block',viewport:{width:[375,390,430,360,768,1366,1024,1536,1920][i],height:830},reducedMotion:'reduce',isMobile:i<4,hasTouch:i<4,locale:'ru-RU'})
+ const context=await b.newContext({serviceWorkers:'block',viewport:{width:[375,390,430,360,768,1366,1024,1536,1920][i%9],height:830},reducedMotion:'reduce',isMobile:i<4,hasTouch:i<4,locale:'ru-RU'})
  const p=await context.newPage(), $=s=>p.locator(s)
  await simulateChatOutage(p)
  const {errors,requests}=capture(p)
@@ -59,7 +59,7 @@ async function check(b,code,i){
  try{
    assert.equal((await p.goto(base)).status(),200)
    assert.equal(await $('.co').count(),30)
-   assert.equal(await $('.co .unscored').count(),21)
+   assert.equal(await $('.co .unscored').count(),30-rank.length)
    await $('#welcome').waitFor({state:'hidden'})
    assert.equal(await $('.skipIntro,#skipRun').count(),0)
    if(i===0){
@@ -93,20 +93,20 @@ async function check(b,code,i){
    assert.equal(await $('#companyTitle').innerText(),catalogue.find(x=>x.code===code).name)
    assert.equal(await $('#score').innerText(),expected[code])
    assert.equal(await $('.factor').count(),5)
-   assert.equal(await $('.case').count(),code==='CHMF'?2:1)
+   assert.equal(await $('.case').count(),require('./catalogue/cases.json')[code]?.length||0)
    assert.equal(await $('#progress').evaluate(p=>p.value),100)
    assert.equal(await $('#pct').textContent(),'100%')
-   assert.equal(await $('#showRank b').innerText(),(rank.indexOf(code)+1)+' из 9')
+   assert.equal(await $('#showRank b').innerText(),(rank.indexOf(code)+1)+' из '+rank.length)
    assert.deepEqual(await $('#ranking li button').evaluateAll(bs=>bs.map(b=>b.dataset.code)),rank)
    assert.deepEqual(await $('#ranking li b').allTextContents(),rank.map(k=>expected[k]))
    assert.equal(await $('#ranking [aria-current=true]').getAttribute('data-code'),code)
-   const row=fields[code], total=+row[1], counts=row.slice(2,6).map(Number)
+   const row=fields[code], total=row.total, counts=[row.confirmed,row.missed,row.facts,row.declarations]
    assert.equal(await $('.coverage h2 span').innerText(),String(total))
-   assert.deepEqual(await $('.coverage dt').allTextContents(),['Подтверждено','Противоречия','Декларации','Недостаточно данных'])
+   assert.deepEqual(await $('.coverage dt').allTextContents(),['Подтверждено','Цель не достигнута','Факт опровергнут','Класс D'])
    assert.deepEqual(await $('.coverage dd').evaluateAll(els=>els.map(e=>[+e.firstChild.nodeValue,e.querySelector('span').innerText])),counts.map(n=>[n,String(+(100*n/total).toFixed(1)).replace('.',',')+'%']))
-   const values=row.slice(9,14).map(f=>{const [a,b=1]=f.split('/').map(Number);return f?a/b:null})
-   const active=values.filter(v=>v!==null)
-   assert.equal(fmt(active.reduce((sum,x)=>sum+x,0)/active.length),expected[code])
+   const values=row.factors.map(f=>f.value)
+   const active=row.factors.filter(f=>f.value!==null)
+   assert.equal(fmt(active.reduce((sum,x)=>sum+x.contribution,0)),expected[code])
    if(i===0||i===5)await axe('dashboard')
    if(i===1){
      await $('#showRank').tap()
@@ -115,10 +115,11 @@ async function check(b,code,i){
    }
    await $('.talk').click()
    await p.waitForFunction(()=>[...document.querySelectorAll('.chatBooks img')].every(img=>img.complete&&img.naturalWidth>0))
-   assert.equal(await $('.chatBooks img').count(),3)
+   const years=[...new Set(reportFiles(code).map(k=>k.split('-')[1]))]
+   assert.equal(await $('.chatBooks img').count(),years.length)
    assert.equal(await $('.chatScore b').innerText(),expected[code])
-   assert.equal(await $('.chatScore span').innerText(),(rank.indexOf(code)+1)+'-е место из 9')
-   for(const year of [2023,2024,2025]){
+   assert.equal(await $('.chatScore span').innerText(),(rank.indexOf(code)+1)+'-е место из '+rank.length)
+   for(const year of years){
      const anchor=$('.chatBooks a[href^="#pdf/'+code+'-'+year+'-"]')
      assert.equal(await anchor.count(),1)
    }
@@ -137,13 +138,13 @@ async function check(b,code,i){
      const v=values[f], answer=detail.locator('.math')
      assert.equal(await detail.locator('summary b').innerText(),v===null?'Нет данных':fmt(v))
      assert((await answer.locator('p').innerText()).length>15)
-     assert.match(await answer.locator('a').getAttribute('href'),/^https:\/\/github\.com\//)
+     assert.equal(await answer.locator('a').getAttribute('href'),'./'+snapshot.src)
      if(v===null)assert.equal(await answer.locator('.parts').count(),0)
      else {
        const parts=await answer.locator('.parts b').allTextContents()
        assert.equal(parts.length,3)
        assert(parts[0].includes(fmt(v)),parts[0])
-       assert.deepEqual(parts.slice(1),[100/active.length+'%',fmt(v/active.length)])
+       assert.deepEqual(parts.slice(1),[String(+(100*row.factors[f].weight).toFixed(1)).replace('.',',')+'%',fmt(row.factors[f].contribution)])
      }
      await detail.locator('[data-ask]').click();await answered(p)
      assert((await $('.theirs').last().innerText()).includes(name),name)
@@ -233,7 +234,7 @@ async function profileChecks(browser){
      assert.equal(await $('#q').inputValue(),'')
    }
    assert.equal(results.size,92)
-   assert.equal(unscored,21)
+   assert.equal(unscored,30-rank.length)
    const first=catalogue.find(c=>!expected[c.code])
    await p.goto(base+'#'+first.code)
    await $('#company .reason').waitFor()
@@ -246,7 +247,7 @@ async function profileChecks(browser){
    assert(requests.some(([,url])=>url.startsWith(base+'library-')))
    assert(!requests.some(([,url])=>/\/api\/|\/report-|\/reports\/|\/pages\//.test(url)),'Profile views should not request full reports')
    assert.deepEqual(errors,[])
-   console.log('PASS 30 profiles, 21 without index, 92 covers, 92 PDF and 92 reader links checked against registry')
+   console.log('PASS 30 profiles, all score omissions, 92 covers, 92 PDF and 92 reader links checked against registry')
  }finally{await p.close()}
 }
 ;(async()=>{
