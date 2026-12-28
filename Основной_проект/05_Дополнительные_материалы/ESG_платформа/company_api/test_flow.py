@@ -189,7 +189,11 @@ class PipelineTest(unittest.TestCase):
             review=json.loads(source.read_bytes())
             review['rows'][0][-1]='SR'
             source.write_text(json.dumps(review))
-            result=flow_run.run('Тест',second,second,lambda **_:None,review=source)
+            with patch.object(flow_run.flow_local.local,'prior_rows',
+                              side_effect=AssertionError('Historical rows mixed into current job')) as archive:
+                result=flow_run.run('Тест',second,second,lambda **_:None,review=source)
+                self.assertIs(flow_run.flow_local.local.prior_rows,archive)
+                archive.assert_not_called()
             self.assertEqual(result['summary']['omissions'][0]['type'],'ОУР')
             self.assertTrue(result['summary']['needs_review'])
             with ZipFile(second/'result.zip') as z:

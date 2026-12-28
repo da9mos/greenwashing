@@ -111,7 +111,12 @@ def export(reports, records, folder, job):
                 if local.safe_source(url) and len(url)<=255 and '"' not in url:
                     row['external']=url
         return rows
-    saved=(rc.REGISTRY,rc.RESULTS,rc.write_book,local.records_for)
+    def current_run_only(*args):
+        # A known report ID can also occur in the historical review_v3 sample.
+        # Its statements do not belong to this job, even for an identical PDF.
+        return {}, dict(research={}, linked_live_packets=0)
+
+    saved=(rc.REGISTRY,rc.RESULTS,rc.write_book,local.records_for,local.prior_rows)
     try:
         # CLI's batch registry uses string years for cross-year joins.
         rc.REGISTRY=job/'batch-registry.json'
@@ -119,10 +124,11 @@ def export(reports, records, folder, job):
         rc.RESULTS=folder.parent
         rc.write_book=annual_book
         local.records_for=with_evidence
+        local.prior_rows=current_run_only
         local.run(SimpleNamespace(company=[reports[0]['company_id']],output=output,pdf_dir=job/'pdf',
                                   cache=job/'index',research=[],library=None,data_only=False))
     finally:
-        rc.REGISTRY,rc.RESULTS,rc.write_book,local.records_for=saved
+        rc.REGISTRY,rc.RESULTS,rc.write_book,local.records_for,local.prior_rows=saved
     summary=json.loads((output/'Сводка.json').read_text())
     summary.update(reviewed_by_job=len(checked), model_checks='../Источники/calls.json',
                    open_verdicts=sum(c['verdict'] in ('Недостаточно данных','Требуется ручная сверка','Проверка не завершена')
