@@ -97,7 +97,9 @@ def main(argv=None):
     if summary.get('needs_review'):
         print('Есть открытые вопросы. См. «Проверка/questions.json» в архиве.')
     print('Повторно использовано страниц —', summary.get('text_pages_reused', 0))
-    print(f"Подтверждено {summary['confirmed']}, противоречий {summary['conflicts']}, "
+    independent = summary.get('confirmed_external', 0)
+    print(f"Независимых подтверждений {independent}, сверено по отчётам компании "
+          f"{summary['confirmed'] - independent}, противоречий {summary['conflicts']}, "
           f"деклараций {summary['declarations']}, открыто {summary['open']}.")
     if summary['score'] is not None:
         print(f"Индекс по доступным данным — {summary['score']:.3f}")

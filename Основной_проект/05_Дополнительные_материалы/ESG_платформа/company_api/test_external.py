@@ -117,3 +117,14 @@ class RegistryPagesTest(unittest.TestCase):
         self.assertTrue(url.isascii())
         self.assertNotIn(' ', url)
         self.assertNotIn('%2520', url)
+
+    def test_mixed_name_uses_distinctive_token_and_full_card(self):
+        issuer = 'эл5 энерго'
+        self.assertEqual(e.issuer_terms(issuer), 'эл5')
+        self.assertEqual(e.issuer_terms('восток 2024'), 'восток 2024')
+        url = 'https://bo.nalog.gov.ru/advanced-search/organizations/search?query=test'
+        other = dict(id=1, shortName='ООО «ЭЛ5 Финанс»', statusCode='ACTIVE')
+        exact = dict(id=2, shortName='ПАО «<strong>ЭЛ5</strong>-Энерго»', statusCode='ACTIVE')
+        self.assertEqual(e.listing(url, dict(content=[other], totalElements=1), issuer), [])
+        self.assertEqual(e.listing(url, dict(content=[other, exact], totalElements=2), issuer),
+                         ['https://bo.nalog.gov.ru/nbo/organizations/2'])

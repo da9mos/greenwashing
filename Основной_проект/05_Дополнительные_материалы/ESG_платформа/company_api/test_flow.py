@@ -108,7 +108,8 @@ class PipelineTest(unittest.TestCase):
             patch('evidence.fetch_public',side_effect=ValueError('unavailable')), \
             patch.object(flow_run.Reviewer,'request',side_effect=model_answers) as model:
             root=Path(work).resolve()
-            data=flow_run.run('Тест',root,root,update)
+            with patch('flow_export.REVISION', 'local'):
+                data=flow_run.run('Тест',root,root,update)
             self.assertEqual(sorted(set(stages)),list(range(7)))
             self.assertEqual(stages,sorted(stages))
             self.assertEqual(model.call_count,2)
@@ -117,6 +118,16 @@ class PipelineTest(unittest.TestCase):
             self.assertIsNone(data['summary']['score'])
             check(root/'result.zip',root/'result.xlsx')
             with ZipFile(root/'result.zip') as z:
+                import re
+                from urllib.parse import unquote
+                guide = z.read('Тест/README.md').decode()
+                self.assertNotIn('/blob/local/', guide)
+                self.assertIn('Независимых подтверждений', guide)
+                self.assertIn('Итоговый Excel', guide)
+                links = re.findall(r'\]\(([^)]+)\)', guide)
+                self.assertTrue(links[0].startswith('Реестры/'))
+                for link in links:
+                    self.assertIn('Тест/' + unquote(link), z.namelist())
                 card=json.loads(z.read('Тест/Проверка/scorecard.json'))
                 self.assertEqual(card['scale_mode'],'sqrt')
                 self.assertEqual(card['weights_used']['missed_goals_rate'],.30)

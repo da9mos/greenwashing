@@ -176,6 +176,12 @@ def issuer_terms(name):
     # FNS search treats words as alternatives. A generic "компания" alone
     # can exceed the public results window. Only narrow the discovery query.
     # The exact legal-name comparison in listing() always uses the full name.
+    # A distinctive alphanumeric token avoids thousands of unrelated hits
+    # for a generic second word. Matching the complete name remains mandatory.
+    for token in name.split():
+        if (len(token) >= 3 and token.isalnum() and any(c.isalpha() for c in token)
+                and any(c.isdigit() for c in token)):
+            return token
     words = [w for w in name.split() if w.casefold() != 'компания']
     return ' '.join(words) if len(words) >= 2 else name
 

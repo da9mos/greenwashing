@@ -138,6 +138,52 @@ def checked(reports,records,folder,job,warnings):
     return path
 
 
+def write_guide(folder, book, reports, summary, warnings):
+    """Lead with the verified workbook. Keep ZIP downloads usable outside Git."""
+    name = quote(book.name)
+    independent = summary.get('confirmed_external', 0)
+    internal = summary['confirmed'] - independent
+    lines = [
+        f'# {folder.name}. Проверка заявлений',
+        '',
+        f'[Итоговый Excel по годам](Реестры/{quote(folder.name)}/{name}) · '
+        '[Все строки CSV](Проверка/claims.csv) · [Открытые вопросы](Проверка/questions.json)',
+        '',
+        f"Проверено страниц — {sum(r['physical_pages'] for r in reports)}. В Excel — {summary['claims']} строк.",
+        f"Независимых подтверждений — {independent}. Сверено по отчётам компании — {internal}.",
+        f"Противоречий — {summary['conflicts']}. Деклараций — {summary['declarations']}. "
+        f"Открытых вопросов по заявлениям — {summary['open']}.",
+        '',
+        'Сопоставление отчётов показывает, согласуются ли публикации компании между собой. '
+        'Заверение отчёта распространяется только на указанную в нём область проверки.',
+        '',
+        '[Расчёт индекса](Проверка/scorecard.json) · [Основания выводов](Проверка/presentation.json) · '
+        '[Поисковые запросы](Проверка/searches.json) · [Источники](Проверка/sources.json)',
+        '',
+        '## Отчёты',
+        '',
+        '| Документ | Страниц | Текст |',
+        '| --- | ---: | --- |',
+    ]
+    for r in reports:
+        md = quote(Path(r['repository_path']).name)
+        lines.append(f"| [{r['report_id']}](Данные/{quote(r['report_id'])}.json) | "
+                     f"{r['physical_pages']} | [По страницам](Источники/{md}) |")
+    lines.extend(['', 'Адреса PDF и контрольные суммы сохранены в [реестре](Источники/reports.json).',
+                  '[Решения отбора](Источники/decisions.json) содержат привязку к фрагментам. X означает исключение.',
+                  'В корне архива лежит промежуточная таблица до фактчекинга. Итоговая книга находится в папке «Реестры».',
+                  '', '[Версия и контрольные суммы обработчика](Источники/engine.json)'])
+    if len(REVISION) == 40 and all(c in '0123456789abcdef' for c in REVISION):
+        base = f'https://github.com/da9mos/greenwashing/blob/{REVISION}/Основной_проект/'
+        lines.append(f'[Правила отбора]({base}02_Аналитика_заявлений/Агент/agent/iteration3.md) · '
+                     f'[Как повторить обработку]({base}Новая_компания.md)')
+    if (folder/'Проверка'/'Заключения'/book.name).is_file():
+        lines.append(f'[Краткая версия для проверки](Проверка/Заключения/{name})')
+    if warnings:
+        lines += ['', '## Ограничения', '', *['- '+m for m in warnings]]
+    (folder/'README.md').write_text('\n'.join(lines)+'\n', encoding='utf-8')
+
+
 def archive(reports,job,folder,book,summary,warnings,metrics,target):
     src=folder/'Источники'
     src.mkdir()
@@ -152,21 +198,7 @@ def archive(reports,job,folder,book,summary,warnings,metrics,target):
     for name in ('pages.json','calls.json','decisions.json'):
         shutil.copyfile(job/name,src/name)
     write_json(folder/'Проверка'/'summary.json',dict(summary,warnings=warnings))
-    name=quote(book.name)
-    readme=folder/'README.md'
-    github='https://github.com/da9mos/greenwashing/blob/'+REVISION+'/Основной_проект/'
-    raw=readme.read_text().replace('?raw=true','').replace(' · [Все компании](../README.md)','')
-    raw=raw.replace('](../../',']('+github)
-    lines=[f'## [Результаты сверки](Реестры/{quote(folder.name)}/{name})','',
-           'В корне находится исходный реестр отбора. В «Реестры» находятся годовые листы с выводами, сводка и общий реестр. В «Проверка» сохранены подробные материалы и ссылки.',
-           'В файле «Проверка/scorecard.json» приведены компоненты индекса. В «Проверка/questions.json» перечислены открытые вопросы.',
-           '«Источники» содержит тексты по страницам, адреса оригиналов, контрольные суммы и журнал обращений к модели.',
-           'Реестр reports.json указывает пути от корня этой папки. При пересборке в проекте укажите в repository_path полный путь к каждому файлу Markdown. Контрольные суммы текстов сохраните.',
-           'Файл «Источники/decisions.json» содержит решения модели с привязкой к фрагментам. X означает исключение. Для спорных решений в JSON реестра есть поле review.',
-           f'[Версия обработчика]({github}06_Прогон_корпуса/run_company.py) · [Проверенные строки](Проверка/claims.csv)','']
-    if (folder/'Проверка'/'Заключения').exists():
-        lines.append(f'[Краткая версия для проверки](Проверка/Заключения/{name})\n')
-    readme.write_text(raw+'\n'+'\n'.join(lines+['- '+m for m in warnings])+'\n',encoding='utf-8')
+    write_guide(folder, book, reports, summary, warnings)
     files={}
     for path in sorted(folder.rglob('*')):
         if path.is_symlink(): raise ValueError('Unexpected symlink')
