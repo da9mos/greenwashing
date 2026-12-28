@@ -250,6 +250,24 @@ class DownloadTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             d._declared_issuer_form(doc, "Северсталь", front, requested_form="ооо")
 
+    def test_unified_report_discovered_under_two_headings(self):
+        import pymupdf
+
+        doc = MagicMock(is_pdf=True, needs_pass=False, is_repaired=False)
+        doc.__len__.return_value = 6
+        pages = [MagicMock() for _ in range(6)]
+        doc.__getitem__.side_effect = pages.__getitem__
+        for page in pages:
+            page.get_text.return_value = "ПАО «Пример» 2023"
+        pages[0].get_text.return_value = "Единый\nотчёт 2023 ПАО «Пример»"
+        with patch.object(pymupdf, "open") as opened:
+            opened.return_value.__enter__.return_value = doc
+            for kind in ("ГО", "ОУР"):
+                self.assertEqual(d._inspect("file", "Пример", 2023, kind)[1], "ИО")
+            pages[0].get_text.return_value = "Годовой отчёт 2023 ПАО «Пример»"
+            pages[1].get_text.return_value = "См. единый отчёт за 2022 год"
+            self.assertEqual(d._inspect("file", "Пример", 2023, "ГО")[1], "ГО")
+
     def test_registered_replay_requires_local_complete_matching_set(self):
         sources = [d._Source("Demo", year, "ГО", "https://example.org/r", "mirror", sha256=digest * 64)
                    for year, digest in [(2023, "a"), (2024, "b")]]
@@ -346,6 +364,19 @@ class DownloadTests(unittest.TestCase):
                 d.discover("Example Group", Path(work) / "different", lambda _: None, omissions=missing)
             self.assertEqual(len(list((Path(work) / "different").glob("*.pdf"))), 2)
             self.assertEqual([v["type"] for v in missing], ["ИО"])
+            pin = d._Source("Example Group", 2024, "ИО", "https://example.org/combined",
+                            d._MIRROR, sha256=hashlib.sha256(second).hexdigest())
+            with patch.object(d, "_mirrors", return_value=[pin]):
+                picked = []
+                rows = d.discover("Example Group", Path(work) / "local", lambda _: None,
+                                  local=True, omissions=picked)
+                self.assertEqual([r["sha256"] for r in rows], [pin.sha256])
+                self.assertIn(hashlib.sha256(bodies["annual"]).hexdigest(), picked[0]["reason"])
+                self.assertIn("https://example.org/annual", picked[0]["reason"])
+                self.assertEqual(len(list((Path(work) / "local").glob("*.pdf"))), 2)
+                for options in ({}, {"local": True, "extra": [(2024, "ГО", "https://example.org/annual")]}):
+                    with self.assertRaisesRegex(d.DiscoveryError, "редакций"):
+                        d.discover("Example Group", Path(work) / "manual", lambda _: None, **options)
             missing.clear()
             bodies["combined"] = b"invalid"
             rows = d.discover("Example Group", Path(work) / "alternative", lambda _: None, omissions=missing)

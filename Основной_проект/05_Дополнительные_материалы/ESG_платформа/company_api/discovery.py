@@ -540,10 +540,11 @@ def _inspect(path, company, year, kind, catalog_form="", requested_form=""):
             raise ValueError("Формат, целостность или число страниц вне допустимых пределов")
         front = _match_report(company, year, [doc[i].get_text("text")[:16000] for i in range(5)])
         form = _declared_issuer_form(doc, company, front, catalog_form, requested_form)
-        if kind in ("ГО", "ОУР") and re.search(
+        unified = re.search(r"\bединый отчет\b", _words(doc[0].get_text("text")[:16000]))
+        if kind in ("ГО", "ОУР") and (unified or re.search(
             r"\b(?:интегрированный (?:годовой )?отчет|единый годовой отчет|integrated annual report)\b",
             front[:1300],
-        ):
+        )):
             kind = "ИО"
         return len(doc), kind, form
 
@@ -721,6 +722,12 @@ def discover(name: str, folder: Path, progress, *, extra=(), local=False, omissi
             if item is None:
                 missing.add(tasks[task])
                 continue
+            # A pinned replay retains the original registry IDs, including
+            # historical ОУР entries with «Единый отчёт» on the cover.
+            if (registered_only and item["type"] != tasks[task][1]
+                    and item["sha256"] == groups[tasks[task]][0].sha256):
+                item["type"] = tasks[task][1]
+                item["title"] = f"{item['company']} · {_TITLES[item['type']]} за {item['year']} год"
             checked.append(item)
             progress(f"Проверено · {item['year']} · {item['type']} · {item['pages']} стр.")
     # A ГО or ОУР may have been verified as ИО, even if the ИО link failed.
@@ -737,7 +744,14 @@ def discover(name: str, folder: Path, progress, *, extra=(), local=False, omissi
         raise DiscoveryError("В отчётах разные юридические формы. Укажите полное название организации.")
     found = {}
     digests = set()
-    for item in sorted(checked, key=lambda r: (r["origin_url"] == _INION, r["url"])):
+    pinned = set()
+    if local and not (extra or registered_only):
+        pinned = {(s.company, s.year, s.sha256) for s in _mirrors() if s.sha256}
+
+    def registered(item):
+        return (item.get("company"), item["year"], item["sha256"]) in pinned
+
+    for item in sorted(checked, key=lambda r: (not registered(r), r["origin_url"] == _INION, r["url"])):
         key = item["year"], item["type"]
         if item["sha256"] in digests:
             progress(f"Исключён повтор PDF · {key[0]} · {key[1]}")
@@ -746,6 +760,14 @@ def discover(name: str, folder: Path, progress, *, extra=(), local=False, omissi
         if key in found:
             # Preserve both distinct PDFs for review. A shared cover is not proof
             # of identical figures or an identical assurance scope on later pages.
+            if registered(found[key]) and not registered(item):
+                reason = ("Выбрана редакция из реестра по SHA-256. Другая редакция "
+                          f"не включена в расчёт ({item['sha256']}) · {item['url']}")
+                progress(f"{key[0]} · {key[1]} — {reason}")
+                if omissions is not None:
+                    omissions.append(dict(year=key[0], type=key[1], reason=reason))
+                digests.add(item["sha256"])
+                continue
             reason = "Нужна сверка разных редакций отчёта"
             if omissions is not None:
                 omissions.append(dict(year=key[0], type=key[1], reason=reason))
