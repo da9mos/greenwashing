@@ -6,6 +6,7 @@ import csv
 import hashlib
 import json
 import re
+import subprocess
 import time
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -16,6 +17,8 @@ from urllib.parse import urldefrag, urlencode, urljoin, urlsplit
 
 from catalog import short
 from discovery import fetch_public
+import flow_external
+from flow_external import public_assurance
 
 # Only public subject terms are sent to search engines. Neither arbitrary PDF
 # text nor URLs supplied by a language model become network requests.
@@ -31,7 +34,7 @@ SUBJECTS = {
 }
 GENERAL = {'E': 'экология', 'S': 'социальные проекты', 'G': 'корпоративное управление'}
 RISK = {'E': 'нарушение экология', 'S': 'охрана труда нарушение', 'G': 'нарушение штраф'}
-NAMES = {'api.gleif.org': 'Реестр GLEIF', 'legalacts.ru': 'Судебные и нормативные акты',
+NAMES = {'bo.nalog.gov.ru': 'ГИР БО ФНС России', 'rspp.ru': 'РСПП', 'api.gleif.org': 'Реестр GLEIF', 'legalacts.ru': 'Судебные и нормативные акты',
          'www.cbr.ru': 'Банк России', 'rpn.gov.ru': 'Росприроднадзор',
          'www.interfax.ru': 'Интерфакс'}
 FACTORS = {'contradiction_rate': 'Противоречия', 'declaration_rate': 'Декларации',
@@ -128,6 +131,13 @@ def interrupted(exc):
             str(exc) in {'Истекло время загрузки', 'Источник недоступен', 'Загрузка не завершена'})
 
 
+def public_error(err):
+    if interrupted(err):
+        return TRANSPORT_ERROR
+    code = re.search(r'HTTP [1-5]\d\d', str(err))
+    return 'Источник ответил ' + code[0] + '.' if code else 'Нет доступа к читаемому документу или источник изменил формат.'
+
+
 def read_public(url, *, retry=True, timeout=None):
     try:
         host = urlsplit(url).hostname
@@ -141,6 +151,11 @@ def read_public(url, *, retry=True, timeout=None):
             body, mime, final = fetch_public(url, timeout=6, max_bytes=2_000_000)
         if urlsplit(final).hostname != host or host not in NAMES or 'captcha' in final.lower():
             raise ValueError('Перенаправление за пределы источника или CAPTCHA')
+        if host == 'bo.nalog.gov.ru':
+            data = json.loads(body)
+            if not isinstance(data, dict) or mime != 'application/json':
+                raise ValueError('Не получена запись ФНС')
+            return data, now(), None
         if host == 'api.gleif.org':
             data = json.loads(body)['data']
             if not isinstance(data, (list, dict)):
@@ -154,16 +169,62 @@ def read_public(url, *, retry=True, timeout=None):
             raise ValueError('Источник не предоставил текст')
         return page, now(), None
     except (ValueError, KeyError, TypeError, OSError, AssertionError, RecursionError) as err:
-        if interrupted(err):
-            return None, now(), TRANSPORT_ERROR
-        code = re.search(r'HTTP [1-5]\d\d', str(err))
-        note = 'Источник ответил ' + code[0] + '.' if code else 'Нет доступа к читаемому документу или источник изменил формат.'
-        return None, now(), note
+        return None, now(), public_error(err)
+
+
+def issuer_terms(name):
+    # FNS search treats words as alternatives. A generic "компания" alone
+    # can exceed the public results window. Only narrow the discovery query.
+    # The exact legal-name comparison in listing() always uses the full name.
+    words = [w for w in name.split() if w.casefold() != 'компания']
+    return ' '.join(words) if len(words) >= 2 else name
+
+
+def complete_issuer_search(job, first):
+    """Check the whole FNS result before accepting a unique legal entity."""
+    total = first['totalElements']
+    if total == len(first['content']):
+        return first
+    size = first['size']
+    if (type(total) is not int or type(size) is not int or size <= 0
+            or first['number'] != 0 or first['totalPages'] != (total + size - 1) // size):
+        raise ValueError('Неверная разбивка выдачи ФНС')
+    # Retain only fields needed for matching. A duplicate ID or changed count
+    # means the search is incomplete, even if an exact hit appeared on page 1.
+    minimal = {}
+    job['result_pages'] = []
+    for n in range(first['totalPages']):
+        url = job['tool_ref'] + (f'&page={n}' if n else '')
+        if n:
+            page, when, error = read_public(url)
+        else:
+            page, when, error = first, job['searched_at'], None
+        job['result_pages'].append(dict(url=url, searched_at=when, error=error))
+        if (error or page['number'] != n or page['totalElements'] != total
+                or page['size'] != size or len(page['content']) != min(total - n*size, size)):
+            raise ValueError('Неполная выдача ФНС')
+        for record in page['content']:
+            key = record['id']
+            if type(key) is not int or key in minimal:
+                raise ValueError('Не удалось проверить уникальность записей ФНС')
+            minimal[key] = {k:record.get(k) for k in ('id','shortName','statusCode')}
+    return dict(content=list(minimal.values()), totalElements=total)
 
 
 def listing(url, page, company):
     """Filter actual result areas. Navigation links and snippets are not evidence."""
     host = urlsplit(url).hostname
+    if host == 'bo.nalog.gov.ru':
+        # Company-name search may return subsidiaries and unrelated namesakes.
+        # Only open an individual card if the result set is complete and unique.
+        records = page['content']
+        if (not isinstance(records, list) or type(page['totalElements']) is not int
+                or page['totalElements'] != len(records)):
+            raise ValueError('Неполная выдача ФНС')
+        matches = [r['id'] for r in records if r.get('statusCode') == 'ACTIVE'
+                   and short(Page(r.get('shortName') or '').body) == company
+                   and type(r.get('id')) is int and r['id'] > 0]
+        return ['https://bo.nalog.gov.ru/nbo/organizations/'+str(matches[0])] if len(matches) == 1 else []
     if host == 'api.gleif.org':
         if not isinstance(page, list):
             raise ValueError
@@ -177,7 +238,7 @@ def listing(url, page, company):
         return ids if len(ids) == 1 else []
     anchor, path = {
         'legalacts.ru': (r'найдено всего|ничего не найдено|документов не найдено', r'^/sud/[\w-]{12,}/'),
-        'rpn.gov.ru': (r'поиск по сайту|ничего не найдено', r'^/(?:press/news|opendata|statistics)/[\w-]+/'),
+        'rpn.gov.ru': (r'поиск по запросу|ничего не найдено', r'^/(?:press/news|opendata|statistics)/[\w-]+/'),
         'www.cbr.ru': (r'результаты поиска', r'^/(?:statistics|opendata|press|finorg|issuers|rbr|market_key_indicators|securities)/.+'),
         'www.interfax.ru': (r'поиск по новостям|совпадений', r'^/[a-z_]+/\d+/?$'),
     }[host]
@@ -191,7 +252,11 @@ def listing(url, page, company):
         section = before[1]
     else:
         section = page.body.casefold()
-        if host == 'www.interfax.ru' and 'ничего не найдено' in section:
+        if host == 'rpn.gov.ru':
+            section = section.rsplit('поиск по запросу', 1)[-1].split('контактная информация', 1)[0]
+            if 'ничего не найдено' not in section and not re.search(r'измен[её]н[оа]?:', section):
+                raise ValueError('Нет результатов Росприроднадзора')
+        if host in {'rpn.gov.ru', 'www.interfax.ru'} and 'ничего не найдено' in section:
             return []
     hits = {}
     for href, label in page.links:
@@ -207,6 +272,13 @@ def listing(url, page, company):
 
 def external_excerpt(url, page, company, year, topic, ref, when):
     host = urlsplit(url).hostname
+    if host == 'bo.nalog.gov.ru':
+        name = page['shortName']
+        if (str(page['id']) == url.rsplit('/',1)[1] and page['statusCode'] == 'ACTIVE'
+                and short(name) == company and re.fullmatch(r'\d{10}', str(page['inn']))):
+            return snapshot(url, NAMES[host], 'Карточка ФНС. Не подтверждает показатель или периметр группы.',
+                            'На дату поиска', 'shortName', name, ref, when, independence='independent')
+        return
     if host == 'api.gleif.org':
         entity = page['attributes']['entity']
         name = entity['legalName']['name']
@@ -275,13 +347,71 @@ def search_pages(batch, pool, progress, label):
         for future in as_completed(futures):
             job = futures[future]
             page, when, error = future.result()
-            if error == TRANSPORT_ERROR and attempt < 2:
+            # Never multiply a service-wide outage into repeated waves of timeouts.
+            # A failed query stays blocked and is represented in the search log.
+            if error == TRANSPORT_ERROR and attempt < 2 and not (
+                    attempt and len(futures) >= 5 and len(futures) >= len(batch)*.75):
                 pending.append(job)
                 continue
             done += 1
             if done % 3 == 0 or done == len(batch):
                 progress(f'{label} · запросы {done}/{len(batch)}')
             yield job, page, when, error, attempt
+
+
+def industry_registry(company, years, progress):
+    """Read the issuer register once, then inspect the relevant public assurance records."""
+    base = flow_external.REGISTER
+    key = 'Q' + digest(base + company)[:18]
+    entry = dict(id=key, stage='registry', query=company, tool=flow_external.PUBLISHER,
+                 direction='support', scope='reporting', tool_ref=base, source_ids=[], status='blocked',
+                 outcome_note='Регистр РСПП недоступен.')
+    jobs = [(entry, None)]
+    sources = {}
+    progress('Сверяю национальный регистр РСПП и свидетельства об общественном заверении')
+    try:
+        raw, _, final = fetch_public(base, timeout=9, max_bytes=2_000_000)
+        if final != base:
+            raise ValueError('Изменён адрес регистра')
+        names, certificates = flow_external.register(raw, company, years)
+    except (ValueError, OSError, TypeError, RecursionError) as exc:
+        entry.update(searched_at=now(), outcome_note=public_error(exc))
+        return jobs, sources
+    when = now()
+    entry.update(searched_at=when, status='completed', opened=[base], candidates=[base],
+                 outcome_note='В реестре нет однозначного совпадения с названием.')
+    if names:
+        pos, name = names[0]
+        src = snapshot(base, flow_external.PUBLISHER, 'Регистр нефинансовых отчётов. Только название участника.',
+                       'На дату поиска', f'REG.C[{pos}]', name, base, when, independence='independent')
+        sources[src['id']] = src
+        entry['source_ids'].append(src['id'])
+        entry['outcome_note'] = 'Название найдено в реестре нефинансовых отчётов. Показатели не проверены.'
+    for year, title, link in certificates:
+        job = dict(id='Q'+digest(link+title)[:18], stage='registry', query=title, tool=flow_external.PUBLISHER,
+                   tool_ref=link, direction='support', scope='assurance', source_ids=[], status='blocked')
+        jobs.append((job, year))
+        try:
+            # The register includes single-page scans of roughly 15 MB.
+            raw, mime, final = fetch_public(link, timeout=35, max_bytes=32_000_000)
+            details = flow_external.certificate(raw, mime, final, title, year)
+            if not details:
+                job.update(status='completed', searched_at=now(), opened=[link], candidates=[link],
+                           outcome_note='Свидетельство прочитано, но год, организация или заключение не совпали однозначно.')
+                continue
+        except (ValueError, OSError, RuntimeError, subprocess.SubprocessError) as exc:
+            job.update(searched_at=now(), outcome_note=public_error(exc))
+            continue
+        when = now()
+        src = snapshot(final, flow_external.PUBLISHER, 'Заверение отчёта. Не подтверждает отдельные показатели.',
+                       year, 'Свидетельство РСПП, с. 1', details['quote'], base, when,
+                       independence='independent', rspp_certificate=True, certificate_title=title,
+                       pdf_sha256=details['sha256'], issuer=short(flow_external._company(company)),
+                       report_type=details['report_type'])
+        sources[src['id']] = src
+        job.update(status='completed', searched_at=when, opened=[link], candidates=[link],
+                   source_ids=[src['id']], outcome_note='Прочитано свидетельство об общественном заверении отчёта.')
+    return jobs, sources
 
 
 def research(rows, company, progress):
@@ -295,14 +425,32 @@ def research(rows, company, progress):
         by_id[row['id']].append(key)
         jobs.setdefault(key, (job, year, topic))
 
+    # The financial regulator is not the source for all industrial disclosures.
+    # Preserve each refusal and attach the registry search only to relevant years.
+    financial = bool(re.search(r'банк\b|страхов|финансов|инвестиц.*фонд', company, re.I))
+    registries, sources = ([], {}) if financial or not rows else industry_registry(
+        company, {r['year'] for r in rows}, progress)
     for row in rows:
         year, topic, block = row['year'], row['topic'], row['block']
-        add(row, query('registry', company, 'https://api.gleif.org/api/v1/lei-records',
-                       'filter[fulltext]'), year, topic, 'identity')
-        add(row, query('registry', 'Сбербанк России' if company == 'сбербанк' else company,
-                       'https://www.cbr.ru/search/', 'text'), year, topic, 'identity')
-        add(row, query('registry', f'{company} {year} {topic}', 'https://www.cbr.ru/search/', 'text'),
-            year, topic, 'topic')
+        if not financial:
+            add(row, query('registry', issuer_terms(company), 'https://bo.nalog.gov.ru/advanced-search/organizations/search',
+                           'query', size=1000), year, topic, 'identity')
+        else:
+            add(row, query('registry', company, 'https://api.gleif.org/api/v1/lei-records',
+                           'filter[fulltext]'), year, topic, 'identity')
+            add(row, query('registry', 'Сбербанк России' if company == 'сбербанк' else company,
+                           'https://www.cbr.ru/search/', 'text'), year, topic, 'identity')
+        if financial:
+            target = query('registry', f'{company} {year} {topic}', 'https://www.cbr.ru/search/', 'text')
+        elif block == 'E':
+            target = query('regulators', f'{company} {year} {topic}', 'https://rpn.gov.ru/search/', 'q')
+        else:
+            # A court index covers disputes, not normal operating results. Keep
+            # adverse court searches separate from dated company news leads.
+            target = query('media', f'{company} {topic}', 'https://www.interfax.ru/search/news/',
+                           'phrase', df=f'{year}-01-01', dt=f'{year}-12-31', sec=0)
+        target['direction'] = 'support'
+        add(row, target, year, topic, 'topic')
         add(row, query('courts', f'{company} {year} {RISK.get(block, "нарушение")}',
                        'https://legalacts.ru/search/', 'term', 'court_cases'), year, topic)
         add(row, query('regulators', f'{company} {year}', 'https://rpn.gov.ru/search/',
@@ -312,11 +460,11 @@ def research(rows, company, progress):
         add(row, query('media', f'{company} {topic} нарушение', 'https://www.interfax.ru/search/news/',
                        'phrase', 'media_incidents', df=f'{year}-01-01', dt=f'{year}-12-31', sec=0), year, topic)
 
-    sources, documents = {}, {}
+    documents = {}
     # The pinned verifier requires chronological searches in stage order.
     # Only document downloads may overlap the next search stage. Record actual
     # search timestamps and wait for all articles before opening primary leads.
-    labels = {'registry': 'Сверяю записи реестра и Банка России', 'courts': 'Проверяю судебные акты',
+    labels = {'registry': 'Сверяю записи реестра и Банка России' if financial else 'Проверяю ГИР БО ФНС России', 'courts': 'Проверяю судебные акты',
               'regulators': 'Ищу материалы Росприроднадзора и акты по Ростехнадзору',
               'media': 'Проверяю сообщения о происшествиях', 'primary': 'Ищу первичные документы по сообщениям СМИ'}
     with ThreadPoolExecutor(max_workers=5) as pool, ThreadPoolExecutor(max_workers=3) as registry:
@@ -335,10 +483,17 @@ def research(rows, company, progress):
                     job['outcome_note'] = error
                     continue
                 try:
+                    if urlsplit(job['tool_ref']).hostname == 'bo.nalog.gov.ru':
+                        page = complete_issuer_search(job, page)
                     hits = listing(job['tool_ref'], page, company)
                 except (ValueError, KeyError, AttributeError, IndexError, TypeError):
                     job['outcome_note'] = 'Нельзя выделить поисковую выдачу.'
                     continue
+                if urlsplit(job['tool_ref']).hostname == 'bo.nalog.gov.ru':
+                    # Bind the form to the public issuer entry before using a government card.
+                    registered = [s['content'] for s in sources.values() if s['url'] == flow_external.REGISTER]
+                    if hits and registered and not flow_external.same_issuer(registered[0], page, hits[0]):
+                        hits = []
                 job.update(status='completed', candidates=hits)
                 # Start reading a hit as soon as its listing arrives. Each URL
                 # has just one future, even when several claims need it.
@@ -373,6 +528,11 @@ def research(rows, company, progress):
                     job['source_ids'].append(src['id'])
                 job['outcome_note'] = (f"Отобрано документов {len(job['candidates'])}, прочитано "
                                        f"{len(job['opened'])}, сохранено фрагментов {len(job['source_ids'])}.")
+                if urlsplit(job['tool_ref']).hostname == 'bo.nalog.gov.ru' and not job['source_ids']:
+                    if job['unavailable']:
+                        job.update(status='blocked', outcome_note='Карточка ФНС недоступна. '+job['unavailable'][0]['reason'])
+                    else:
+                        job['outcome_note'] = 'Запрос к ФНС выполнен. Однозначная карточка юрлица не установлена.'
                 if stage == 'media':
                     for sid in job['source_ids']:
                         follow = query('primary', f'{company} {year} {topic} суд', 'https://legalacts.ru/search/', 'term')
@@ -382,6 +542,10 @@ def research(rows, company, progress):
                         for group in by_id.values():
                             if job['id'] in group and follow['id'] not in group:
                                 group.append(follow['id'])
+    for row in rows:
+        for job, period in registries:
+            if period is None or period == row['year']:
+                add(row, job, period, row['topic'], job['scope'])
     return {cid: sorted([jobs[k][0] for k in keys], key=lambda j: j['searched_at'])
             for cid, keys in by_id.items()}, sources, [job for job, _, _ in jobs.values()]
 
@@ -394,10 +558,17 @@ def valid_quote(row):
                 and not row.get('repeat_of'))
 
 
-def disclosures(rows, all_rows):
+def disclosures(rows, all_rows, reports=None, selected=None):
     """Find related records in other editions, including nonselected PDF statements."""
     import flow_tables
     sources, links, searches = {}, {}, {}
+    import flow_longitudinal
+    aligned = flow_longitudinal.find(rows, all_rows, valid_quote, reports=reports)
+    # A pair supplied by the reviewer can fall outside the lexical top three.
+    # It must still pass all original period, issuer and literal-value checks.
+    requested = defaultdict(set)
+    for left, right in (selected or {}):
+        requested[left].add(right)
     pool = defaultdict(list)
     for row in all_rows:
         if row['quote'] and not row.get('table'):
@@ -422,7 +593,23 @@ def disclosures(rows, all_rows):
         if row.get('table'):
             matches = [(r['year'],r) for r in flow_tables.counterparts(row,all_rows,valid_quote)]
         ranked = sorted(matches, key=lambda x: -x[0])
-        for _, other in (ranked if row.get('table') else ranked[:3]):
+        related = {r['id']: r for _, r in (ranked if row.get('table') else ranked[:3])}
+        if not row.get('table'):
+            left = (row['report_id'], (row.get('refs') or [None])[0])
+            for other, _ in pool[row['block']] if requested.get(left) else ():
+                right = (other['report_id'], (other.get('refs') or [None])[0])
+                if (right in requested[left] and other['year']!=row['year']
+                        and other['url'].split('#')[0]!=row['url'].split('#')[0] and eligible(row,other)):
+                    related[other['id']] = other
+            for other, result in aligned.get(row['id'], []):
+                if (other['year']==row['year'] or other['company']!=row['company']
+                        or other['url'].split('#')[0]==row['url'].split('#')[0]
+                        or not other.get('quote') or other['quote']==row['quote']):
+                    continue
+                if result['relation']!='context' and not (valid_quote(row) and valid_quote(other)):
+                    continue
+                related[other['id']] = dict(other, _comparison=result)
+        for other in related.values():
             locator = f"{other['report_id']}, PDF с. {other['page']}"
             period = other['year']
             if row.get('table'):
@@ -440,7 +627,7 @@ def disclosures(rows, all_rows):
             query=f"{row['company']} {row['year']}, {row['topic']}, {row['id']}",
             direction='support', tool='Сопоставление фрагментов PDF', tool_ref=row['url'],
             searched_at=when, status='completed', source_ids=list(dict.fromkeys(sid for sid, _ in refs)),
-            outcome_note=f'Найдено тематических совпадений по другим годам {len(matches)}, отобрано {len(refs)}.')
+            outcome_note=f'Совпадений по ключевым словам или таблицам — {len(matches)}. Для сравнения отобрано {len(refs)}.')
     return searches, sources, links
 
 
@@ -552,6 +739,9 @@ def compare(rows, links, model, warnings):
     pairs = []
     for row in rows:
         for sid, other in links[row['id']]:
+            if other.get('_comparison'):
+                found[row['id']].append(dict(other['_comparison'], source=sid))
+                continue
             if row.get('table'):
                 match = flow_tables.comparison(row, other, sid)
                 if match:
@@ -649,9 +839,13 @@ def registry_matches(row, queries, sources):
     if not first or int(first['year']) != row['year']:
         return []
     matches = []
-    for sid in dict.fromkeys(s for q in queries for s in q['source_ids']):
+    for sid in dict.fromkeys(s for q in queries if q.get('status') == 'completed' for s in q['source_ids']):
         src = sources[sid]
-        if not src.get('official_statistics') or src['url'].split('#')[0] == row['url'].split('#')[0]:
+        if (not src.get('official_statistics') or src.get('independence') != 'independent'
+                or src.get('access') not in ('excerpt', 'full_text')
+                or urlsplit(src['url']).hostname not in ('www.cbr.ru','rpn.gov.ru')
+                or not re.match(r'^/(?:statistics|opendata)/', urlsplit(src['url']).path)
+                or src['url'].split('#')[0] == row['url'].split('#')[0]):
             continue
         text = compact(src['content'])
         second = re.search(pattern + r'(?=\.(?: |$)|$)', text, re.I)
@@ -671,11 +865,15 @@ def comparison_text(matches, refs, sources):
         locations = ', '.join(sources[m['source']]['locator'].split(', GRI')[0] for m in matches)
         return (f"{first['boundary']}. {first['metric']} за {first['period']} год — "
                 f"{first['first']} {first['unit']} Значение совпадает со столбцом за тот же год "
-                f"в сравнительных данных компании ({locations}).")
+                f"в сравнительных данных компании ({locations}). "
+                "Проверена согласованность раскрытия. Независимого подтверждения величины нет.")
     if matches:
         parts = []
         for m in matches:
             source = sources[m['source']]
+            if m.get('explanation'):
+                parts.append(f"{m['explanation']} ({source['locator']}).")
+                continue
             if m.get('needs_review'):
                 parts.append(f"Сверить показатель и границы по источнику {source['locator']}.")
                 continue
@@ -770,7 +968,9 @@ def assess(fc, plan, claim, row, queries, sources, matches, cross_year, revision
                                  reason=reason, alignment={key: dict(status='unknown', reason=reason) for key in fc.AXES}))
             if INCIDENT.search(src['content']) and tokens(row['statement']) & tokens(src['content']):
                 unresolved = True
-    if not verified:
+    if (row.get('table') or {}).get('revision_notice'):
+        reason = row['table']['revision_notice']
+    elif not verified:
         reason = 'Нужна сверка исходной формулировки и чисел на странице PDF.'
     elif declaration:
         reason = 'Заявлен принцип без самостоятельного измеримого результата.'
@@ -942,7 +1142,7 @@ def verify(reports, records, folder: Path, progress, model):
     if len(original) != len(rows):
         raise ValueError('В реестре повторяется идентификатор заявления.')
     progress('Сравниваю показатели и цели из отчётов разных лет')
-    local, sources, links = disclosures(rows, all_rows)
+    local, sources, links = disclosures(rows, all_rows, reports, model if isinstance(model, dict) else None)
     matched = compare(rows, links, model, warnings)
     cross_year_incomplete = bool(warnings)
     queries, docs, jobs = research(rows, company, progress)
@@ -987,6 +1187,8 @@ def verify(reports, records, folder: Path, progress, model):
         display = [label(s) for s in packet['sources'] if s['id'] not in identity-material]
         support = {e['source_id'] for e in packet['evidence'] if e['relation']=='supports'}
         support_url=next((s['url'] for s in packet['sources'] if s['id'] in support),'')
+        basis = ('external' if any(sources[s]['independence']=='independent' for s in support)
+                 else 'issuer_table' if row.get('table') else 'issuer_comparison') if code=='supported' else None
         original[cid].update(cross_year=row['cross_year'], verdict=verdict, reason=reason, sources=display,
                              support_url=support_url)
         presentation.append(dict(atom_id=cid, report_id=row['report_id'], year=row['year'], page=row['page'],
@@ -994,11 +1196,11 @@ def verify(reports, records, folder: Path, progress, model):
                                  statement=row['statement'], exact_quote=row['quote'], source_url=row['url'],
                                  type=row['type'], block=row['block'], cross_year=row['cross_year'],
                                  verdict=verdict, short_reason=reason, sources=display,
-                                 research_status=state, native_verdict=result))
+                                 research_status=state, native_verdict=result, verification_basis=basis))
         if row['type'] == 'обязательство':
             status = {'supported': 'achieved', 'contradicted': 'missed'}.get(code, 'open')
             goals.append(dict(claim_id=cid, status=status, cross_year=row['cross_year']))
-    assurances = assurance(reports, folder)
+    assurances = assurance(reports, folder) + public_assurance(reports, docs)
     card = compute_company_scorecard(company_id, predictions=predictions, dynamics_rows=goals,
                                      weights=APPROVED_INDEX_CONFIG['weights'], scale_mode=APPROVED_INDEX_CONFIG['scale_mode'],
                                      external_facts=None, assurance_rows=assurances or None)
@@ -1020,6 +1222,7 @@ def verify(reports, records, folder: Path, progress, model):
     if rows:
         warnings.append('События без проверенной даты, последствий и периметра исключены из индекса.')
     summary = dict(cross_year_incomplete=cross_year_incomplete, claims=len(rows), confirmed=coverage['supported'], conflicts=coverage['contradicted'],
+                   confirmed_external=sum(p['verification_basis']=='external' for p in presentation),
                    confirmed_tables=sum(bool(p['table']) and p['native_verdict']=='true' for p in presentation),
                    unfinished=sum(p['verdict']=='Проверка не завершена' for p in presentation),
                    pending=sum(p['verdict']=='Требуется ручная сверка' for p in presentation),

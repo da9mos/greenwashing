@@ -8,6 +8,7 @@ import time
 from flow_engine import write_json, RunError
 import discovery
 import flow_pdf
+import flow_prepared
 import flow_extract
 import flow_export
 import flow_local
@@ -49,7 +50,14 @@ def run(name, job, target, save, refresh=False, *, extra=(), review=None, prepar
             options.update(extra=extra,local=True)
         if registered:
             options['registered_only']=True
-        found=discovery.discover(name,job/'download',note,**options)
+        prepared = None
+        if review and not refresh and options.get('local'):
+            prepared = flow_prepared.restore(review, job, name, registered, extra)
+        if prepared is not None:
+            found, omissions = prepared
+            note('Проверены оригиналы из подготовки. Состав отчётов и контрольные суммы совпали.')
+        else:
+            found=discovery.discover(name,job/'download',note,**options)
     except discovery.DiscoveryError as exc:
         raise RunError(str(exc)) from None
     except ValueError:
@@ -72,7 +80,8 @@ def run(name, job, target, save, refresh=False, *, extra=(), review=None, prepar
     if prepare:
         _,bundles=flow_extract.packets(registry)
         flow_extract.agent_review(registry,bundles,flow_extract.instructions(),job/'review.json',None)
-        return dict(reports=reports,omissions=omissions,candidates=sum(len(ids) for _,ids in bundles))
+        return dict(reports=reports,omissions=omissions,input_signature=flow_prepared.signature(job,name,registered,extra),
+                    candidates=sum(len(ids) for _,ids in bundles))
     model=Reviewer()
     records,requests=flow_extract.classify(registry,proof,reviews,job,model,note,requested_form,review=review)
     del proof

@@ -61,6 +61,81 @@ MEASURE = re.compile(
     r'нулев\w* (?:уров|выброс|травматизм|смертност)|углеродн\w* нейтральност)', re.I)
 
 
+# Outcomes other than incidents and percentage changes: governance controls,
+# implemented social/environmental programmes and levels with explicit units.
+GOVERNANCE = re.compile(
+    r'антикоррупцион|противодействи\w* коррупци|делов\w* этик|кор\s?пора\s?тивн\w* этик|'
+    r'информационн\w* политик|комплаенс|персональн\w* данн|информационн\w* безопасност|'
+    r'кодекс\w* (?:поведения|поставщик)|политик\w* (?:в области|по качеств)|'
+    r'комитет\w* по (?:аудиту|назначениям|вознаграждениям)|комитет\w* (?:при )?совет\w* директор|'
+    r'независим\w* директор|совет\w* директор.{0,80}(?:комитет|устойчив\w* развити|цел[иья]м?)|'
+    r'(?:прошло|проведено) \d+ заседан|общ\w* собрани\w* акционеров.{0,70}утвержден|'
+    r'стратеги\w* (?:социально.)?устойчивого развити|стратегические ориентиры в области устойчивого развития')
+SOCIAL = re.compile(
+    r'охран\w* труда|безопасност\w* труда|текучест|ltifr|трудоустро|прошли обучение|производственн\w* травм|'
+    r'(?:работник|сотрудник)\w* с инвалидност|социальн\w* (?:инфраструктур|стратеги|программ|поддержк)|'
+    r'поддержк\w* (?:персонала|сотрудник|работник)|программ\w* (?:анонимной |добровольн\w* )?(?:медицин|социально)|'
+    r'созда\w* (?:[\d ]+ )?рабоч\w* мест|привлекательн\w*.{0,30}работодател|молодежн\w* совет')
+ENVIRONMENTAL = re.compile(
+    r'\b(?:выброс|сброс|охват\w* 1 и 2\b|энергопотреб|водопотреб|водозабор|отход(?:ов|ы|ами)\b|'
+    r'рекультив|утилизац|обезврежив|экологич\w* (?:производств|менеджмент|проект|программ)|'
+    r'очистн\w* сооружен|сохран\w* биоразнообраз|возобновляем\w* источник|сточн\w* вод)')
+PRACTICE = re.compile(
+    r'\b(?:действу(?:ет|ют)|действовал|введен[аоы]? в действие|определя(?:ет|ют)|определены|созда(?:н|на|но|ны|ют|ет|л[аои]?)\b|'
+    r'образован[ыоа]?\b|утвер(?:дил[аио]?|жден[аоы]?)\b|одобрил[аио]?\b|внедр(?:ил[аио]?|ен[аоы]?)\b|'
+    r'сформирова(?:л[аио]?|н[аоы]?)\b|ввел[аио]? в эксплуатацию|введен[ыао]? в эксплуатацию|прошли обучение|'
+    r'функционирует|проведено|прошло|задачей комитета|рассматривает и дает рекомендации|'
+    r'осуществляется|осуществляют|базируется|продолж\w* реализац|реализу(?:ет|ется|ются)|'
+    r'могут воспользоваться|трудятся|получил[аи]? статус|запустил|открыл|завершил|'
+    r'продолж\w* трансформац|направлена на поддержку|систем\w* количественной оценки|выявлено)')
+ISSUER = re.compile(r'\b(?:групп\w*|компани\w*|обществ\w*|пао|ао|ооо|предприяти\w*|мы|филиал\w*)\b')
+CONTROL = re.compile(r'определен[ыа]|определя[ею]т|задачей комитета|рассматривает и дает|осуществляется|базируется|'
+                     r'работодател|получил\w* статус|утвердил|одобрил|создан|проведено|прошло')
+ACTUAL = re.compile(r'\b(?:составил[аои]?|достиг(?:ла|ли|ло)?|зафиксировано|произведено|образовано|'
+                    r'утилизировано|переработано|направлено|израсходовано|прошли обучение|снизил[аи]?(?:сь|ся)?)\b')
+TARGET = re.compile(r'не (?:более|менее|выше|ниже|превысит)|снизить|сократить|сокращение|снижение|'
+                    r'довести до|увеличить|достичь|обязуется|поддерживать|обеспечить|целев\w* значени')
+PERIOD = re.compile(r'\b(?:отчетн\w* (?:году|год|период)|действу(?:ет|ют)\b|сравнен\w* с|к уровню|базов\w* год|ежегодно)')
+
+
+def current_disclosure(quote, year):
+    """Extra extraction for the live workflow. These are candidates, not verdicts."""
+    if len(quote) < 32:
+        return None
+    text = quote.lower().replace('ё', 'е')
+    years = re.findall(r'\b(?:19|20)\d\d\b', text)
+    if re.search(r'\b(?:о|об|для|по|при|из|на|в|к|с|и|или|включая|включая в себя)$', text):
+        return None
+    if years and max(map(int, years)) < int(year) and not PERIOD.search(text):
+        return None
+    target = (TARGET.search(text) and MEASURE.search(text)
+              and ('ежегодно' in text or any(int(y) >= int(year) for y in years))
+              and not re.search(r'\b(?:факт|достигнут|выполнен|составил|произошл)', text))
+    practice = PRACTICE.search(text)
+    measured = ACTUAL.search(text) and MEASURE.search(text)
+    if not (target or practice or measured):
+        return None
+    if SOCIAL.search(text):
+        if not (target or measured or ISSUER.search(text) or str(year) in text or CONTROL.search(text)):
+            return None
+        topic = 'S'
+    elif GOVERNANCE.search(text):
+        topic = 'G'
+        if not (target or (practice and (ISSUER.search(text) or CONTROL.search(text)))):
+            return None
+    elif ENVIRONMENTAL.search(text):
+        topic = 'E'
+        if not (target or measured or (practice and (ISSUER.search(text) or str(year) in text) and
+                re.search('запустил|открыл|завершил|очистн|внедр|количественной оценки|трансформац', text))):
+            return None
+    else:
+        return None
+    if (SCENARIO.search(text) or DRILL.search(text) or ACTIVITY.search(text)
+            or re.search(r'\b(?:сценари|прогнозир|предполагаетс|составил[иао]? бы\b)', text)):
+        return None
+    return topic + ('T' if target else 'R')
+
+
 def register_decision(claim, report_year):
     """Reproducible priority, separate from fact-check status and source coverage."""
     statement = claim['statement']
@@ -87,6 +162,17 @@ def register_decision(claim, report_year):
         reason = 'impact_change'
     else:
         action, reason = 'archive', 'other_disclosure'
+    # Legacy exports keep their exact selection. A new run opts in on the
+    # claim itself, so rebuilding the workbook from disk makes the same choice.
+    if action == 'archive' and not claim.get('repeat_of') and (claim.get('review') or {}).get('extended'):
+        table = claim.get('table')
+        if (table and table.get('statement') == statement and table.get('metric') and table.get('unit')
+                and table.get('columns', {}).get(str(report_year)) is not None):
+            action, reason = 'review', 'verified_table'
+        elif reason in ('other_disclosure', 'prior_period', 'no_measurable_target'):
+            tag = current_disclosure(statement, report_year)
+            if tag and (claim['type'] == 'результат' or (claim['type'] == 'обязательство' and tag[1] == 'T')):
+                action, reason = 'review', 'reported_disclosure' if tag[1] == 'R' else 'recurring_target'
     return {'version': REGISTER_VERSION, 'action': action, 'basis': reason, 'years': years}
 
 

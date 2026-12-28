@@ -14,6 +14,9 @@ import flow_tables
 import deepseek_api
 
 rules = rc.agent.iteration3
+# The deployed service pins the original registry. Enable the extra selection
+# only when its matching, reproducible register_decision is available.
+current_disclosure = getattr(rules, 'current_disclosure', None)
 SENSITIVE = re.compile(r'\b\S+@\S+\.\S+|https?://\S+|\+7[\s\-()0-9]{10,18}\d|\bsk-[a-zA-Z0-9]{12,}')
 E = re.compile(r'экологи|выброс|энерго|природоохран|водопотреб|водозабор|рекультив|утилизац|отход|сброс|парников|углерод|нефтеразлив|загрязн|биоразно|окружающ\w+ сред|CO[₂2]|климатич',re.I)
 S = re.compile(r'сотрудник|работник|персонал|инвалид|охран[ауые] труда|рабоч\w* мест|травм|профзаболев|несчастн\w* случа|социальн|благотвор|LTIFR|текучест|погиб|пострадал|работодател|смертельн|на производстве|промышленн\w+ безопасност',re.I)
@@ -68,13 +71,79 @@ EXTRA=re.compile(r'биоразно|углеродн|климатич|антим
 
 
 
+def eligible_text(quote, year):
+    if len(quote) < 24 or EXCLUDE.search(quote) or len(re.findall(r'[а-яa-z]{2,}', quote, re.I)) < 3:
+        return False
+    if not NON_CLAIM.search(quote):
+        return True
+    # A complete policy or committee statement can introduce a list. Do
+    # not treat the colon as a licence to accept a heading or a cut table.
+    return bool(quote.endswith(':') and not NON_CLAIM.search(quote[:-1])
+                and current_disclosure and current_disclosure(quote, year) == 'GR')
+
+
+COMPLIANCE = re.compile(r'\bсоблюдается\b', re.I)
+ANSWER = re.compile(r'^\W*(?:частично |не )?соблюдается(?:\s+критерий\s+\d+)?[.\s]+[А-ЯЁа-яё]', re.I)
+AMBIGUOUS_FRAGMENT = re.compile(
+    r'^[0-9 ]*(?:ISO|ГОСТ|GRI)\s*\d[\d .-]*[–—-]\s*|'
+    r'^[0-9 ]+(?:определяет|устанавливает|обеспечивает|контролирует)\b|'
+    r'^[а-яё].*\s[<>≥≤]\s*[\d ]+(?:[.,]\d+)?$', re.S)
+TRAINING_COMPLIANCE = re.compile(r'прошли обучение.{0,80}(?:коррупци|комплаенс)', re.I)
+TRAUMA = re.compile(r'травматизм|несчастн\w* случа|производственн\w* травм', re.I)
+
+
+def page_context(lines):
+    """Separate a governance questionnaire from the issuer's actual disclosures."""
+    text = ' '.join(lines.values()).lower()
+    if 'положение кодекса корпоративного управления' in text and 'примечание' in text:
+        return True
+    count = len(COMPLIANCE.findall(text))
+    return count >= 2 or (count > 0 and ('критери' in text or 'частично соблюдается' in text))
+
+
+def review_context(reports):
+    """The same page-level evidence is used in preparation and local fallback."""
+    return {(r['report_id'], n): page_context(lines)
+            for r in reports for batch in rc.batches(r) for n, lines in batch.items()}
+
+
+def local_label(source, year, compliance=False):
+    """Label an existing source block without remote inference or a stored answer."""
+    year = int(year)
+    if not eligible_text(source, year) or AMBIGUOUS_FRAGMENT.search(source):
+        return 'X'
+    if re.match(r'^\s*\d*\s*(?:понятие|термин)\s+[«\"]', source, re.I):
+        return 'X'
+    if compliance and (not ANSWER.match(source) or len(COMPLIANCE.findall(source)) != 1):
+        # A criterion may appear next to an unchecked or partially met status.
+        # Keep it in the human review packet but do not state it as a result.
+        return 'X'
+    extra = current_disclosure(source, year) if current_disclosure else None
+    if extra:
+        if extra[1] == 'T' and re.search(r'был[аио]? на допустимом уровне|(?:выше|ниже) целевого\b', source, re.I):
+            extra = extra[0] + 'R'
+        if TRAINING_COMPLIANCE.search(source):
+            return 'G' + extra[1]
+        if TRAUMA.search(source):
+            return 'S' + extra[1]
+        return extra
+    tag = independent(source, year)
+    if tag:
+        tag = restore_category(source, tag, year)
+        kind = 'обязательство' if tag[1] == 'T' else 'результат'
+        if rules.register_decision(dict(statement=source, type=kind), year)['action'] == 'review':
+            return tag
+    return 'X'
+
+
 def candidate(quote,year):
     """Use the exact upstream inclusion predicate as a superset for semantic review.
     Model-only topic decisions cannot suppress a material statement before this pass.
     """
-    if (len(quote)<24 or EXCLUDE.search(quote) or NON_CLAIM.search(quote) or
-        len(re.findall(r'[а-яa-z]{2,}',quote,re.I))<3):
+    if not eligible_text(quote, year):
         return False
+    if current_disclosure and current_disclosure(quote, year):
+        return True
     if not (rules.EVENT.search(quote) or rules.IMPACT.search(quote) or rules.MEASURE.search(quote)):
         return False
     if not (E.search(quote) or G.search(quote) or S.search(quote) or EXTRA.search(quote)
@@ -285,6 +354,7 @@ def classify(reports, proof, reviews, job, model, progress, requested_form='', *
               if i not in metadata}
         # A worker owns one run. Keep MuPDF on this thread while HTTPS requests are in flight.
         tables={}
+        adjustments=[]
         by_page={(r['report_id'],n):lines for r,group,_ in groups for n,lines in group.items()}
         for report in reports:
             rid=report['report_id']
@@ -292,9 +362,13 @@ def classify(reports, proof, reviews, job, model, progress, requested_form='', *
             with pymupdf.open(path) as pdf:
                 for n in range(1,len(pdf)+1):
                     text=proof[rid][n]
-                    if 'gri4039' in text and 'травм' in text:
-                        tables.update(flow_tables.scan(pdf[n-1],report,by_page[rid,n],text,requested_form))
-            progress(f'Проверены таблицы по травматизму в PDF за {report["year"]} год',.12)
+                    lines = by_page[rid,n]
+                    page_text = ' '.join(lines.values())
+                    if flow_tables.ADJUSTED.search(page_text):
+                        adjustments.append((rid, int(report['year']), n, folded(page_text)))
+                    tables.update(flow_tables.scan(pdf[n-1],report,lines,text,requested_form))
+            progress(f'Проверены годовые показатели в таблицах PDF за {report["year"]} год',.12)
+        tables = flow_tables.unique_series(tables)
         for future in as_completed(jobs):
             i=jobs[future]
             text,ids=bundles[i]
@@ -333,14 +407,19 @@ def classify(reports, proof, reviews, job, model, progress, requested_form='', *
         responses=[]
         for n,lines in group.items():
             decisions=[]
+            compliance=page_context(lines)
             for key,quote in lines.items():
                 cell=tables.get((rid,key))
                 if cell:
-                    decisions.append(f'{key}|S|Р|'+cell['statement'])
-                    matches[rid,key]=(quote,None,'SR','SR',None)
+                    topic=cell.get('block','S')
+                    decisions.append(f'{key}|{topic}|Р|'+cell['statement'])
+                    matches[rid,key]=(quote,None,topic+'R',topic+'R',None)
                     continue
                 chosen,anchor=picked.get((rid,key),(None,None))
-                rule=independent(quote,int(report['year']))
+                year=int(report['year'])
+                rule=local_label(quote,year,compliance)
+                if rule=='X':
+                    rule=None
                 if chosen=='X':
                     if review:
                         continue
@@ -350,12 +429,10 @@ def classify(reports, proof, reviews, job, model, progress, requested_form='', *
                             and rules.EVENT_RESULT.search(quote)))):
                         continue
                     chosen=None
-                if not (chosen or rule) or EXCLUDE.search(quote) or NON_CLAIM.search(quote) or len(quote)<24:
+                if not (chosen or rule) or (chosen and not eligible_text(quote,year)):
                     continue
                 # The model can only select a pre-existing, bounded source block.
                 # Preserve author wording, reject headings and standalone numbers.
-                if len(re.findall(r'[а-яa-z]{2,}',quote,re.I))<3:
-                    continue
                 statement=quote.lstrip(' +-−=—•·–@*›‣\t').replace('|','¦')
                 if not statement or statement.startswith(('=', '+','-','@')):continue
                 prior = next((line.split('|',1)[0] for line in decisions
@@ -363,7 +440,9 @@ def classify(reports, proof, reviews, job, model, progress, requested_form='', *
                 if prior:
                     duplicates[rid,key]=prior
                     continue
-                tag=chosen if review and chosen else restore_category(quote,chosen or rule,int(report['year']))
+                tag=chosen or rule
+                if chosen and not review:
+                    tag=restore_category(quote,chosen,year)
                 if not review and rule and rule[1]=='T' and chosen and chosen[1]!='T':
                     if re.search(r'к 20\d\d году|обязуемся|планируем|целевой показатель',quote,re.I):
                         tag=tag[0]+'T'
@@ -405,7 +484,7 @@ def classify(reports, proof, reviews, job, model, progress, requested_form='', *
             key=c['refs'][0]
             quote,chosen,rule,tag,anchor=matches[rid,key]
             c.update(exact_quote=quote,quote=quote,source_url=report['pdf_source_url']+'#page='+str(c['page']),
-                review={'model':chosen,'independent':rule,'accepted':tag,'anchor':anchor,
+                review={'extended':bool(current_disclosure),'model':chosen,'independent':rule,'accepted':tag,'anchor':anchor,
                         'literal_pdfium':folded(quote) in proof[rid][c['page']]})
             if not c['review']['literal_pdfium']:
                 c['checks'].append('Проверить порядок текста по вёрстке PDF')
@@ -413,6 +492,10 @@ def classify(reports, proof, reviews, job, model, progress, requested_form='', *
                 c['checks'].append('Классификация требует сверки')
             if (rid,key) in tables:
                 c['table']=tables[rid,key]
+                notice = flow_tables.revision_notice(c['table']['metric'], int(report['year']), adjustments)
+                if notice:
+                    c['table']['revision_notice'] = notice
+                    c['checks'].append(notice)
                 # The generic prose parser merges adjacent cells separated by a space
                 # as thousands. Only resolve this one warning on an independently read cell.
                 value=c['table']['columns'][str(report['year'])]
