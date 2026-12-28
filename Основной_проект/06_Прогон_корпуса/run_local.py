@@ -77,6 +77,55 @@ def comparison(claim, other_years):
     return 'Точный повтор в ' + ', '.join(years) if years else 'Точного повтора нет'
 
 
+def citation_in_pdf(quote, variants, page, *, continued=False):
+    """Check a reviewed quotation against the physical page or an explicit page break."""
+    def compact(text):
+        return re.sub(r'[\s\uffff]', '', checks.normalized(text))
+    text = compact(quote)
+    first = [compact(t) for t in variants.get(page, ())]
+    if not text:
+        return False
+    if not continued:
+        return any(text in t for t in first)
+    second = [compact(t) for t in variants.get(page + 1, ())]
+    return any(any(text[:i] in t for t in first) and any(text[i:] in t for t in second)
+               for i in range(20, len(text) - 19))
+
+
+def restore_reviewed_quotes(rows, reports, indexed):
+    """Reapply journalled text repairs only, without copying historical verdicts."""
+    root = ROOT / '04_Итоги_проверки' / 'Реестры'
+    if not (root/'Реестр.json').is_file():
+        return
+    reviewed = {r['id']:r for r in checks.read_json(root/'Реестр.json')
+                if r.get('origin') == 'archive' and r.get('source_review') == 'verified'}
+    journals = {}
+    for (code, _), group in rows.items():
+        for n, entry in enumerate(group):
+            quote, kind, block, status, reason, citation, source, proof, cid = entry
+            if not needs_review(citation) or cid not in reviewed:
+                continue
+            if code not in journals:
+                journals[code] = checks.read_json(root/'Журналы'/f'{code}.json')['claims']
+            log = journals[code].get(cid, {})
+            before = log.get('original', {})
+            fixed = reviewed[cid]
+            if (before.get('quote') != quote or before.get('source') != source[0]
+                    or log.get('verified') != 'verified' or fixed['code'] != code
+                    or company.digest(fixed['quote']) != log.get('statement_sha256')):
+                continue
+            rid, number = fixed['source'].rsplit(', с. ', 1)
+            page = int(number)
+            if rid not in reports or not source[0].startswith(rid + ', с. '):
+                continue
+            continued = f'с. {page}–{page+1}' in fixed['citation']
+            if not citation_in_pdf(fixed['quote'], indexed(rid), page, continued=continued):
+                continue
+            link = checks.pdf_link(reports[rid]['pdf_source_url'], page)
+            group[n] = (fixed['quote'], kind, block, status, reason, fixed['citation'],
+                        (fixed['source'], link), proof, cid)
+
+
 def prior_rows(reports, pages, indexed, pdf_dir, research, out, full):
     source = next(ROOT.glob('05_Дополнительные_материалы/Работы_Никиты_2026-11-15/03_*/outputs/review_v3/workbook_input.json'), None)
     if not source and not full:
@@ -92,6 +141,7 @@ def prior_rows(reports, pages, indexed, pdf_dir, research, out, full):
     pilot, _ = checks.pilot_predictions()
     live = checks.live_results(research)
     rows, _ = checks.claim_rows(raw, reports, pages, pilot, pdfs, live, matches)
+    restore_reviewed_quotes(rows, reports, indexed)
     keys = {(a['Заявление ID'], a['Отчёт'], a['Точная цитата'], reports[a['Отчёт']]['packaged_md_sha256']) for a in raw}
     packets = Counter(live[k][0] for k in keys & live.keys())
     info = dict(research=dict(sorted(packets.items())), linked_live_packets=sum(packets.values()))

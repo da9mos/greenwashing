@@ -240,6 +240,45 @@ class CatalogTests(unittest.TestCase):
 
 
 class DownloadTests(unittest.TestCase):
+    def test_title_identifies_issuer_without_subsidiary_prefix(self):
+        doc = [MagicMock() for _ in range(8)]
+        for page in doc:
+            page.get_text.return_value = "АО «Северсталь Менеджмент»"
+        doc[-1].get_text.return_value = "Единый отчёт ПАО «Северсталь» за 2023 год"
+        front = "ао северсталь менеджмент "
+        self.assertEqual(d._declared_issuer_form(doc, "Северсталь", front), "пао")
+        with self.assertRaises(ValueError):
+            d._declared_issuer_form(doc, "Северсталь", front, requested_form="ооо")
+
+    def test_registered_replay_requires_local_complete_matching_set(self):
+        sources = [d._Source("Demo", year, "ГО", "https://example.org/r", "mirror", sha256=digest * 64)
+                   for year, digest in [(2023, "a"), (2024, "b")]]
+        with tempfile.TemporaryDirectory() as folder, patch.object(d, "_mirrors", return_value=sources), \
+                patch.object(d, "_download") as download, patch.object(d, "_sources") as search:
+            def replay(**kwargs):
+                return d.discover("Demo", Path(folder), lambda _: None, registered_only=True, **kwargs)
+
+            with self.assertRaises(d.DiscoveryError):
+                replay()
+            with self.assertRaises(d.DiscoveryError):
+                replay(local=True, extra=["https://example.org/r"])
+            download.assert_not_called()
+
+            def fetch(group, *_):
+                row, = group
+                digest = row.sha256 if row.year == 2023 else second
+                if digest:
+                    return dict(year=row.year, type=row.kind, pages=1, _form="", sha256=digest,
+                                origin_url=row.origin, url=row.url)
+
+            download.side_effect = fetch
+            for second in [None, "c" * 64]:
+                with self.assertRaises(d.DiscoveryError):
+                    replay(local=True)
+            second = "b" * 64
+            self.assertEqual([r["year"] for r in replay(local=True)], [2023, 2024])
+            search.assert_not_called()
+
     @staticmethod
     def pdf(n=6, issuer="Example Group", year=2024):
         import pymupdf

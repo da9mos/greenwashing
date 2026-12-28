@@ -1,7 +1,9 @@
 """Offline batch regression tests. No network, stored packets or model required."""
 from pathlib import Path
+import json
 import tempfile
 import unittest
+from unittest.mock import patch
 import pymupdf
 
 import run_local as batch
@@ -13,6 +15,45 @@ class OfflineBatch(unittest.TestCase):
     def setUp(self):
         self.policy, _ = batch.config()
         self.sentence = 'В 2024 году объём водопотребления предприятия снизился на 12,7% к предыдущему году.'
+
+    def test_reviewed_quote_must_match_declared_physical_pages(self):
+        a, b = self.sentence[:43], self.sentence[43:]
+        layers = {2: [a + " footer"], 3: ["header " + b]}
+        matches = batch.citation_in_pdf
+        self.assertTrue(matches(self.sentence, layers, 2, continued=True))
+        self.assertFalse(matches(self.sentence, layers, 2))
+        self.assertFalse(matches(self.sentence.replace("12,7", "12,8"), layers, 2, continued=True))
+        self.assertFalse(matches(self.sentence, {2: [a], 4: [b]}, 2, continued=True))
+
+    def test_reviewed_quote_is_bound_to_original_digest_and_pdf(self):
+        with tempfile.TemporaryDirectory() as folder, patch.object(batch, "ROOT", Path(folder)):
+            root = Path(folder) / "04_Итоги_проверки" / "Реестры"
+            (root / "Журналы").mkdir(parents=True)
+            rid = "DEMO-2024-ОУР"
+            reports = {rid: {"pdf_source_url": "https://example.org/a.pdf"}}
+            source = rid + ", с. 1"
+            original = self.sentence[:-5]
+            fixed = dict(id="id", code="DEMO", quote=self.sentence, origin="archive",
+                         source_review="verified", source=rid + ", с. 2", citation="Проверено")
+            (root / "Реестр.json").write_text(json.dumps([fixed]))
+            entry = (original, "kind", "E", "status", "reason", "Сверить цитату в PDF",
+                     (source, "link"), "proof", "id")
+            group = [entry]
+
+            def restore(before, digest, pdf):
+                record = dict(original=dict(quote=before, source=source), verified="verified",
+                              statement_sha256=digest)
+                (root / "Журналы" / "DEMO.json").write_text(json.dumps({"claims": {"id": record}}))
+                batch.restore_reviewed_quotes({("DEMO", "2024"): group}, reports, lambda _: {2: [pdf]})
+
+            digest = batch.company.digest(self.sentence)
+            restore(original, "bad", self.sentence)
+            restore("wrong", digest, self.sentence)
+            restore(original, digest, "missing")
+            self.assertEqual(group, [entry])
+            restore(original, digest, self.sentence)
+            self.assertEqual(group[0][:5], (self.sentence, *entry[1:5]))
+            self.assertEqual(group[0][6][0], fixed["source"])
 
     def test_quality_filter(self):
         self.assertEqual(classify(self.sentence, '2024', self.policy), 'E')

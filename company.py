@@ -16,6 +16,7 @@ def main(argv=None):
     parser.add_argument('company', nargs='+', help='Название одной компании')
     parser.add_argument('--output', type=Path, default=ROOT / '.esg', help='Папка для отдельных запусков')
     parser.add_argument('--refresh', action='store_true', help='Заново прочитать PDF и проверить заявления')
+    parser.add_argument('--registered', action='store_true', help='Проверить только версии PDF из реестра проекта по SHA-256')
     selection = parser.add_mutually_exclusive_group()
     selection.add_argument('--prepare', action='store_true', help='Подготовить документы к разметке агентом')
     selection.add_argument('--review', type=Path, help='Сверить разметку агента с теми же PDF')
@@ -23,6 +24,8 @@ def main(argv=None):
     parser.add_argument('--report', nargs=3, action='append', metavar=('ГОД', 'ТИП', 'HTTPS'),
                         help='Дополнительный оригинал отчёта для проверки в каталогах')
     args = parser.parse_args(argv)
+    if args.registered and args.report:
+        parser.error('Для проверки зарегистрированных редакций нельзя добавлять другие PDF.')
     extra = []
     for year, kind, url in args.report or []:
         if year not in ('2023', '2024', '2025') or kind not in ('ГО','ОУР','ИО','ЭО') or not url.startswith('https://'):
@@ -70,7 +73,7 @@ def main(argv=None):
         print('Локальный отбор по правилам. Модель не вызывается.', flush=True)
     try:
         result = flow_run.run(name, folder, folder, show, refresh=args.refresh,
-                              extra=extra, review=args.review, prepare=args.prepare)
+                              extra=extra, review=args.review, prepare=args.prepare, registered=args.registered)
         if args.prepare:
             write_json(folder/'state.json', dict(result, started=started, status='prepared', query=name))
             for item in result['omissions']:

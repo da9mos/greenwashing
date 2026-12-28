@@ -19,7 +19,7 @@ import catalog
 STEPS=(1,14,30,58,81,88,96,100)
 
 
-def run(name, job, target, save, refresh=False, *, extra=(), review=None, prepare=False):
+def run(name, job, target, save, refresh=False, *, extra=(), review=None, prepare=False, registered=False):
     since=time.monotonic()
     current=0
     phase=since
@@ -47,6 +47,8 @@ def run(name, job, target, save, refresh=False, *, extra=(), review=None, prepar
         options = dict(omissions=omissions)
         if os.getenv('ESG_LOCAL_CHECKOUT')=='1':
             options.update(extra=extra,local=True)
+        if registered:
+            options['registered_only']=True
         found=discovery.discover(name,job/'download',note,**options)
     except discovery.DiscoveryError as exc:
         raise RunError(str(exc)) from None
@@ -61,7 +63,7 @@ def run(name, job, target, save, refresh=False, *, extra=(), review=None, prepar
     form=catalog.RU_FORM.match(catalog.norm(name))
     requested_form=form[0].strip() if form else ''
     fingerprint=flow_cache.fingerprint(found,requested_form)
-    recent=None if refresh or review or prepare or omissions else flow_cache.recent(company,fingerprint,target,found)
+    recent=None if refresh or review or prepare or registered or omissions else flow_cache.recent(company,fingerprint,target,found)
     if recent:
         return recent
     advance('Сверяем страницы, текст и контрольные суммы PDF')
@@ -85,6 +87,8 @@ def run(name, job, target, save, refresh=False, *, extra=(), review=None, prepar
         summary=evidence.verify(registry,records,folder,factcheck,
                                 evidence.agent_pairs(job/'review.json') if review else model.request)
     warnings=summary.pop('warnings')
+    if registered:
+        warnings.insert(0,'Использованы редакции PDF из реестра проекта. Другие редакции проверяйте отдельно.')
     count=sum(q['model_ok'] for q in requests)
     summary.update(text_pages_reused=sum(len(r["pages"]) for r in reviews.values() if r["reused_text"]),
                    model_packets=len(requests),model_ok=count,

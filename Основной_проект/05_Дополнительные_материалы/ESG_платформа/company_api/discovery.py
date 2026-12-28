@@ -509,6 +509,27 @@ def _issuer_form(front, company, catalog_form="", requested_form=""):
     return next(iter(forms), "")
 
 
+def _declared_issuer_form(doc, company, front, catalog_form="", requested_form=""):
+    """Use a complete quoted issuer in the report title, never a group-company prefix."""
+    titles = set()
+    names = {_words(s) for s in [company, *_SEED["companies"].get(company, [])[1:]]}
+    heading = re.compile(
+        r"\b(?:единый|годовой|интегрированный(?: годовой)?) отч[её]т "
+        r"(?P<form>" + _FORMS.pattern + r")\s*[«\"](?P<name>[^»\"]{1,160})[»\"]", re.I
+    )
+    for i in range(min(10, len(doc))):
+        page = " ".join(doc[i].get_text("text")[:16000].split())
+        for m in heading.finditer(page):
+            if _words(m["name"]) in names:
+                titles.add(_form(m["form"]))
+    if not titles:
+        return _issuer_form(front, company, catalog_form, requested_form)
+    if (len(titles) != 1 or (catalog_form and catalog_form not in titles)
+            or (requested_form and requested_form not in titles)):
+        raise ValueError("Юридическая форма компании не подтверждена")
+    return titles.pop()
+
+
 def _inspect(path, company, year, kind, catalog_form="", requested_form=""):
     import pymupdf
 
@@ -518,7 +539,7 @@ def _inspect(path, company, year, kind, catalog_form="", requested_form=""):
         if not doc.is_pdf or doc.needs_pass or doc.is_repaired or not 5 <= len(doc) <= 1500:
             raise ValueError("Формат, целостность или число страниц вне допустимых пределов")
         front = _match_report(company, year, [doc[i].get_text("text")[:16000] for i in range(5)])
-        form = _issuer_form(front, company, catalog_form, requested_form)
+        form = _declared_issuer_form(doc, company, front, catalog_form, requested_form)
         if kind in ("ГО", "ОУР") and re.search(
             r"\b(?:интегрированный (?:годовой )?отчет|единый годовой отчет|integrated annual report)\b",
             front[:1300],
@@ -662,9 +683,24 @@ def _download(group, folder, progress, budget):
     return None
 
 
-def discover(name: str, folder: Path, progress, *, extra=(), local=False, omissions=None) -> list[dict]:
+def discover(name: str, folder: Path, progress, *, extra=(), local=False, omissions=None, registered_only=False) -> list[dict]:
     """Download only verified reports into this job's private directory."""
-    groups = _sources(name, progress, extra=extra, local=local)
+    if registered_only:
+        # Explicit local replay of a registered corpus. Fresh search remains the default.
+        if (not local or extra or len(name) > 180 or re.search(r"[:/@\\?#]|[\x00-\x1f]", name)):
+            raise DiscoveryError("Повтор реестра доступен только локально, без дополнительных ссылок.")
+        groups = {}
+        for source in _mirrors():
+            if source.company != _company(name) or source.year not in _YEARS:
+                continue
+            if not re.fullmatch(r"[0-9a-f]{64}", source.sha256):
+                raise DiscoveryError("У записи реестра нет контрольной суммы")
+            groups[(source.year, source.kind)] = [replace(source, requested_form=_form(name))]
+        if not groups:
+            raise DiscoveryError("Компания не найдена в реестре")
+        progress("Повтор реестра по контрольным суммам. Свежие редакции не запрашиваются.")
+    else:
+        groups = _sources(name, progress, extra=extra, local=local)
     if not groups:
         return []
     folder = Path(folder).resolve()
@@ -716,6 +752,9 @@ def discover(name: str, folder: Path, progress, *, extra=(), local=False, omissi
             raise DiscoveryError(f"{reason} · {key[0]} · {key[1]}")
         found[key] = item
         digests.add(item["sha256"])
+    if registered_only and (set(found) != set(groups) or any(
+            item["sha256"] != groups[key][0].sha256 for key, item in found.items())):
+        raise DiscoveryError("Не удалось проверить весь комплект зарегистрированных отчётов")
     return [found[key] for key in sorted(found)]
 
 
